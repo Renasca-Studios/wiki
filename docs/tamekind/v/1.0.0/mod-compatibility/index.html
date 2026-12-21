@@ -1,0 +1,81 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mod compatibility | Tamekind 1.0.0 | Renasca Wiki</title><meta name="description" content="Tamekind 1.0.0 for Minecraft 26.2, 26.1.2, 26.1.1, 26.1">
+    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css">
+    <script defer src="/wiki/assets/wiki.js"></script>
+    </head><body><a class="skip" href="#content">Skip to content</a><header><div class="top">
+  <a class="brand" href="/wiki/"><img width="34" height="34" alt="" src="/wiki/assets/renasca.webp">Renasca <span>Wiki</span></a>
+  <button type="button" class="search" aria-label="Search the wiki"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button>
+  <nav aria-label="Community"><a href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a><a href="https://github.com/Renasca-Studios/wiki" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></nav>
+</div></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide" id="content"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/tamekind.png" alt=""><a href="/wiki/tamekind/v/1.0.0/">Tamekind</a></div>
+        <div class="editions" data-games="26.2,26.1.2,26.1.1,26.1"><label>Minecraft <select aria-label="Minecraft version" id="minecraft"><option value="26.4" data-target="/wiki/tamekind/mod-compatibility/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/10495008" data-version="1.1.0">26.4</option><option value="26.3" data-target="/wiki/tamekind/mod-compatibility/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/10494998" data-version="1.1.0">26.3</option><option value="26.2" data-target="/wiki/tamekind/v/1.0.0/mod-compatibility/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/8890103" data-version="1.0.0" selected>26.2</option><option value="26.1.2" data-target="/wiki/tamekind/v/1.0.0/mod-compatibility/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/all" data-version="1.0.0">26.1.2</option><option value="26.1.1" data-target="/wiki/tamekind/v/1.0.0/mod-compatibility/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/all" data-version="1.0.0">26.1.1</option><option value="26.1" data-target="/wiki/tamekind/v/1.0.0/mod-compatibility/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/all" data-version="1.0.0">26.1</option></select></label><a class="release" href="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/8890103" target="_blank" rel="noopener noreferrer"><span>1.0.0</span> <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></div>
+        <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
+        <nav id="sections" aria-label="Tamekind guide"><a  href="/wiki/tamekind/v/1.0.0/">Getting started</a><a  href="/wiki/tamekind/v/1.0.0/how-it-works/">How it works</a><details open><summary>Setup &amp; commands</summary><a  href="/wiki/tamekind/v/1.0.0/commands/">Commands</a><a  href="/wiki/tamekind/v/1.0.0/configuration/">Configuration</a><a aria-current="page" href="/wiki/tamekind/v/1.0.0/mod-compatibility/">Mod compatibility</a><a  href="/wiki/tamekind/v/1.0.0/datapack-tags/">Data pack tags</a><a  href="/wiki/tamekind/v/1.0.0/troubleshooting/">Troubleshooting</a></details></nav><a class="download" href="https://www.curseforge.com/minecraft/mc-mods/tamekind" target="_blank" rel="noopener noreferrer">CurseForge <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></aside><article><h1 id="mod-compatibility">Mod Compatibility</h1>
+<p>The short answer: <strong>most animal mods work with no action at all</strong>, because Tamekind's behaviour attaches to anything extending vanilla's <code>Animal</code> class, and its tuning is driven by datapack tags rather than a list of ids in Java.</p>
+<h2 id="works-with-no-action">Works with no action</h2>
+<ul>
+<li><strong>Any modded animal extending <code>Animal</code></strong> gets the full goal set, memory and level-of-detail automatically. That is most animal mods.</li>
+<li><strong>Any mod that adds blocks</strong> you want animals to graze on, shelter under or drink from: add them to the <a href="/wiki/tamekind/v/1.0.0/datapack-tags/">block tags</a>. No code either side.</li>
+<li><strong>Any mod that adds predators or prey</strong>: add them to <code>tamekind:predators_of/&lt;prey&gt;</code> and the food web works in both directions at once, because the same tag drives prey fleeing and predators hunting.</li>
+</ul>
+<h2 id="auto-detected">Auto-detected</h2>
+<table>
+<thead>
+<tr>
+<th>Mod</th>
+<th>What changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong><a href="https://modrinth.com/mod/serene-seasons" target="_blank" rel="noopener noreferrer">Serene Seasons</a></strong></td>
+<td>Winter triggers shelter-seeking even in clear weather, spring extends grazing, summer keeps heat-sensitive species in shade all day</td>
+</tr>
+<tr>
+<td><strong>Warband / vanilla raids</strong></td>
+<td>An active raid within 32 blocks pulls pasture animals into shelter, and active raiders count as direct threats</td>
+</tr>
+</tbody>
+</table>
+<p>Both are soft: no hard dependency, and Tamekind does not care whether they are installed.</p>
+<h2 id="needs-a-tag">Needs a tag</h2>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A modded animal should herd</td>
+<td>add its type to <code>tamekind:herdable</code></td>
+</tr>
+<tr>
+<td>A modded animal should never be touched by Tamekind</td>
+<td>add it to <code>tamekind:disabled</code></td>
+</tr>
+<tr>
+<td>A modded animal is a mount</td>
+<td>add it to <code>tamekind:mounts</code></td>
+</tr>
+<tr>
+<td>A modded predator should hunt vanilla prey</td>
+<td>add it to <code>tamekind:predators_of/&lt;prey&gt;</code></td>
+</tr>
+</tbody>
+</table>
+<p>Ship these in <strong>your own</strong> datapack or mod with <code>&quot;replace&quot;: false</code> and <code>&quot;required&quot;: false</code> on each entry. <code>required: false</code> is what lets a tag name an entity type from a mod that is not installed without breaking tag loading.</p>
+<h2 id="needs-code-and-why">Needs code, and why</h2>
+<p>Two limits worth knowing:</p>
+<ul>
+<li><strong>A modded predator needs a mixin to hunt.</strong> Prey fleeing is tag-driven and works for anything, but the hunting half attaches a target goal in <code>registerGoals</code>, and that is done per class for wolves and foxes. A modded wolf-alike will flee correctly but will not hunt until Tamekind adds it.</li>
+<li><strong>Creatures extending <code>PathfinderMob</code> directly</strong>, rather than <code>Animal</code>, get nothing. Tamekind's injection point is <code>Animal</code>.</li>
+</ul>
+<p>If either affects your mod, open an issue. These are the cases worth a code change.</p>
+<h2 id="other-ai-mods">Other AI mods</h2>
+<p>Tamekind injects goals into the same goal selector vanilla uses, at priorities 0 to 35. Another AI mod claiming the same priorities with the same flags will contend with it, and the goal selector cannot break a tie: whichever goal starts first keeps control.</p>
+<p><strong><code>/tamekind goals</code> reads the live selector</strong> and prints every same-priority flag collision, including goals belonging to vanilla and to other mods. If a behaviour never seems to fire, that command is the first thing to check. See <a href="/wiki/tamekind/v/1.0.0/troubleshooting/">Troubleshooting</a>.</p>
+<h2 id="mods-that-overlap">Mods that overlap</h2>
+<p>Tamekind deliberately does not touch loot tables, add items, or replace vanilla entities, so it stacks with most husbandry mods rather than fighting them. Where another mod also adds panic or shelter behaviour, expect both to run and the priorities to decide which wins. Turn off the overlapping Tamekind subsystem in the <a href="/wiki/tamekind/v/1.0.0/configuration/">config</a> if you prefer the other mod's version.</p>
+</article></main>
+    <footer><span>Renasca Studios</span><a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0" target="_blank" rel="noopener noreferrer">Modpack license <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></footer></body></html>

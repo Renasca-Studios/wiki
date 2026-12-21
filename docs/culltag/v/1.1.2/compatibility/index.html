@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Compatibility | CullTag 1.1.2 | Renasca Wiki</title><meta name="description" content="CullTag 1.1.2 for Minecraft 26.2, 26.1.2, 26.1.1, 26.1">
+    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css">
+    <script defer src="/wiki/assets/wiki.js"></script>
+    </head><body><a class="skip" href="#content">Skip to content</a><header><div class="top">
+  <a class="brand" href="/wiki/"><img width="34" height="34" alt="" src="/wiki/assets/renasca.webp">Renasca <span>Wiki</span></a>
+  <button type="button" class="search" aria-label="Search the wiki"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button>
+  <nav aria-label="Community"><a href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a><a href="https://github.com/Renasca-Studios/wiki" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></nav>
+</div></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide" id="content"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/culltag.webp" alt=""><a href="/wiki/culltag/v/1.1.2/">CullTag</a></div>
+        <div class="editions" data-games="26.2,26.1.2,26.1.1,26.1"><label>Minecraft <select aria-label="Minecraft version" id="minecraft"><option value="26.4.1" data-target="/wiki/culltag/compatibility/" data-download="https://modrinth.com/mod/culltag/version/mGu2FkpN" data-version="1.1.4">26.4.1</option><option value="26.4" data-target="/wiki/culltag/compatibility/" data-download="https://modrinth.com/mod/culltag/version/mGu2FkpN" data-version="1.1.4">26.4</option><option value="26.3" data-target="/wiki/culltag/compatibility/" data-download="https://modrinth.com/mod/culltag/version/7HwWNRkZ" data-version="1.1.4">26.3</option><option value="26.2" data-target="/wiki/culltag/v/1.1.2/compatibility/" data-download="https://modrinth.com/mod/culltag/version/G2bkdCXA" data-version="1.1.2" selected>26.2</option><option value="26.1.2" data-target="/wiki/culltag/v/1.1.2/compatibility/" data-download="https://modrinth.com/mod/culltag/version/i1Q7WI6U" data-version="1.1.2">26.1.2</option><option value="26.1.1" data-target="/wiki/culltag/v/1.1.2/compatibility/" data-download="https://modrinth.com/mod/culltag/version/i1Q7WI6U" data-version="1.1.2">26.1.1</option><option value="26.1" data-target="/wiki/culltag/v/1.1.2/compatibility/" data-download="https://modrinth.com/mod/culltag/version/i1Q7WI6U" data-version="1.1.2">26.1</option></select></label><a class="release" href="https://modrinth.com/mod/culltag/version/G2bkdCXA" target="_blank" rel="noopener noreferrer"><span>1.1.2</span> <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></div>
+        <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
+        <nav id="sections" aria-label="CullTag guide"><a  href="/wiki/culltag/v/1.1.2/">Getting started</a><a  href="/wiki/culltag/v/1.1.2/how-it-works/">How it works</a><details open><summary>Setup &amp; commands</summary><a  href="/wiki/culltag/v/1.1.2/commands/">Commands</a><a  href="/wiki/culltag/v/1.1.2/configuration/">Configuration</a><a aria-current="page" href="/wiki/culltag/v/1.1.2/compatibility/">Compatibility</a><a  href="/wiki/culltag/v/1.1.2/troubleshooting/">Troubleshooting</a></details></nav><a class="download" href="https://modrinth.com/mod/culltag" target="_blank" rel="noopener noreferrer">Modrinth <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></aside><article><h1 id="compatibility">Compatibility</h1>
+<p>CullTag is server-side only and touches one thing: outgoing packets about nametags. The places
+it can conflict with something else are all downstream of that.</p>
+<p><strong><a href="https://modrinth.com/mod/passable-foliage" target="_blank" rel="noopener noreferrer">PassableFoliage</a> is a hard incompatibility.</strong> It
+changes leaf collision shapes on both sides, and the two do not agree, so a ray that the server
+thinks hits leaves passes straight through on the client and nametags flicker near any tree.
+Fabric Loader refuses to start with both installed rather than letting that happen quietly.</p>
+<p><strong>Blocks another mod adds</strong> are handled by the <code>#culltag:transparent</code> tag. A modded glass or
+window block will hide nametags until it is added to that tag, which any datapack can do
+without a CullTag release. See <a href="/wiki/culltag/v/1.1.2/configuration/">Configuration</a>.</p>
+<p><strong>Mods that add named mobs</strong> are covered automatically. Nothing about <code>cull_entity_nametags</code>
+is vanilla-specific: it is every entity that reports a visible custom name.</p>
+<p><strong>Hologram plugins and mods</strong> are unaffected, as long as their armour stands are invisible,
+which is nearly always how they are built. Invisible entities are never culled.</p>
+<p><strong>Nickname and display-name mods</strong> are fine. Nothing here reads a display name.</p>
+<p><strong>Other mods that write entity metadata</strong> are fine. CullTag rewrites the shared-flags byte on
+its way out rather than changing it on the entity, so anything else reading or writing that
+byte server-side sees the real value.</p>
+<p><strong>Mods that add their own nametag rendering</strong> on the client cannot be culled by this, because
+CullTag works by giving a vanilla client the inputs that make vanilla's own rules hide the
+tag. A client-side mod that draws its own labels is outside that.</p>
+<p><strong>Scoreboard teams are not touched.</strong> Version 1.1.x used a per-viewer team override for its
+crouch-hiding feature, which cost that viewer the target's real team colour. Both the feature
+and the mechanism are gone, and the leftover <code>culltag_hidden</code> team is deleted from the world
+scoreboard the first time an upgraded server starts.</p>
+</article></main>
+    <footer><span>Renasca Studios</span><a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0" target="_blank" rel="noopener noreferrer">Modpack license <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></footer></body></html>

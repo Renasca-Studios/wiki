@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Troubleshooting | Tamekind 1.0.0 | Renasca Wiki</title><meta name="description" content="Tamekind 1.0.0 for Minecraft 26.2, 26.1.2, 26.1.1, 26.1">
+    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css">
+    <script defer src="/wiki/assets/wiki.js"></script>
+    </head><body><a class="skip" href="#content">Skip to content</a><header><div class="top">
+  <a class="brand" href="/wiki/"><img width="34" height="34" alt="" src="/wiki/assets/renasca.webp">Renasca <span>Wiki</span></a>
+  <button type="button" class="search" aria-label="Search the wiki"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button>
+  <nav aria-label="Community"><a href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a><a href="https://github.com/Renasca-Studios/wiki" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></nav>
+</div></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide" id="content"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/tamekind.png" alt=""><a href="/wiki/tamekind/v/1.0.0/">Tamekind</a></div>
+        <div class="editions" data-games="26.2,26.1.2,26.1.1,26.1"><label>Minecraft <select aria-label="Minecraft version" id="minecraft"><option value="26.4" data-target="/wiki/tamekind/troubleshooting/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/10495008" data-version="1.1.0">26.4</option><option value="26.3" data-target="/wiki/tamekind/troubleshooting/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/10494998" data-version="1.1.0">26.3</option><option value="26.2" data-target="/wiki/tamekind/v/1.0.0/troubleshooting/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/8890103" data-version="1.0.0" selected>26.2</option><option value="26.1.2" data-target="/wiki/tamekind/v/1.0.0/troubleshooting/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/all" data-version="1.0.0">26.1.2</option><option value="26.1.1" data-target="/wiki/tamekind/v/1.0.0/troubleshooting/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/all" data-version="1.0.0">26.1.1</option><option value="26.1" data-target="/wiki/tamekind/v/1.0.0/troubleshooting/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/all" data-version="1.0.0">26.1</option></select></label><a class="release" href="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/8890103" target="_blank" rel="noopener noreferrer"><span>1.0.0</span> <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></div>
+        <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
+        <nav id="sections" aria-label="Tamekind guide"><a  href="/wiki/tamekind/v/1.0.0/">Getting started</a><a  href="/wiki/tamekind/v/1.0.0/how-it-works/">How it works</a><details open><summary>Setup &amp; commands</summary><a  href="/wiki/tamekind/v/1.0.0/commands/">Commands</a><a  href="/wiki/tamekind/v/1.0.0/configuration/">Configuration</a><a  href="/wiki/tamekind/v/1.0.0/mod-compatibility/">Mod compatibility</a><a  href="/wiki/tamekind/v/1.0.0/datapack-tags/">Data pack tags</a><a aria-current="page" href="/wiki/tamekind/v/1.0.0/troubleshooting/">Troubleshooting</a></details></nav><a class="download" href="https://www.curseforge.com/minecraft/mc-mods/tamekind" target="_blank" rel="noopener noreferrer">CurseForge <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></aside><article><h1 id="troubleshooting">Troubleshooting</h1>
+<h2 id="a-behaviour-never-seems-to-fire">A behaviour never seems to fire</h2>
+<p><strong>Check the goal table first.</strong> This is the answer far more often than the behaviour's own conditions:</p>
+<pre><code>/tamekind goals
+</code></pre>
+<p>It prints the live goal selector for the nearest animal, including vanilla's goals and other mods', and flags every same-priority collision. A goal at a strictly <em>lower</em> priority holding <code>MOVE</code> wins every time, so a Tamekind behaviour sitting below it will never get to move the animal.</p>
+<p>Then check the animal itself:</p>
+<pre><code>/tamekind dump
+</code></pre>
+<p>That reports level-of-detail, herd size, alpha, sentinel, isolation, temperament, trust, danger, condition, scale and the rest.</p>
+<p>Common causes, in the order worth checking:</p>
+<ol>
+<li><strong>The animal is opted out.</strong> Leashed, mounted, named, breeding and tamed animals keep their vanilla AI by design. <code>dump</code> shows this.</li>
+<li><strong>Level-of-detail.</strong> Most behaviours only run at <code>FULL</code>, which means near a player. <code>/tamekind list</code> shows the breakdown nearby.</li>
+<li><strong>The subsystem is off.</strong> Check <code>/tamekind config</code> and the active profile.</li>
+<li><strong>A tag is empty.</strong> A <code>TagKey</code> with no datapack file resolves to an empty tag silently, and the behaviour it drives stops applying to anything.</li>
+</ol>
+<h2 id="animals-sound-like-they-are-being-hurt">Animals sound like they are being hurt</h2>
+<p>Fixed in 0.2.0. Earlier versions played the generic hurt sound as an alert cue, so walking up to a herd sounded like the animals were being damaged. Nothing was. They now use their own voice, pitched up.</p>
+<p>If you are on 0.2.0 or later and still hear it, <code>debugLogs=true</code> will name the real damage source:</p>
+<pre><code>[Tamekind] DAMAGE cow#123 amount=2.00 type=mob attacker=wolf scale=1.180 hp=8.0/10.0
+</code></pre>
+<p>Note that <strong>wolves genuinely hunt sheep, chickens and rabbits</strong> now. That is the predator food web working, not a bug. A <em>tamed</em> wolf will never hunt its owner's livestock.</p>
+<h2 id="animals-keep-changing-size">Animals keep changing size</h2>
+<p>Fixed in 0.2.0. The alpha's size bonus was re-evaluated every two seconds with no hysteresis, and because herd membership shifts as animals graze, the bonus flickered on and off.</p>
+<p><code>/tamekind dump</code> reports <code>scaleBase</code>, <code>scaleFinal</code> and <code>modifiers</code>. A steady gap between base and final is normal, since babies and alphas carry modifiers. A gap that keeps moving is not.</p>
+<h2 id="animals-escape-a-pen-or-trample-crops">Animals escape a pen, or trample crops</h2>
+<p>Stampede knockback only applies to a panicking herd above <code>minStampedeHerdSize</code>, and it skips babies and any animal opted out of Tamekind movement. Crop trampling is <strong>off by default</strong> (<code>stampedeCropDamageEnabled</code>).</p>
+<p>If animals are leaving an enclosure, the likely cause is panic escape scoring picking a position outside it. Raise <code>panicRadius</code> awareness or set <code>panicEnabled=false</code> for a fully static farm.</p>
+<h2 id="performance-on-a-large-farm">Performance on a large farm</h2>
+<p><code>/tamekind list</code> shows how many nearby animals are at each level-of-detail. If most are <code>FULL</code> on a big farm, lower <code>fullAiRange</code>.</p>
+<p>The most expensive moment in the mod is the start of rain, when shelter scanning runs herd-wide at once. <code>shelterSearchRadius</code> is the knob; it scales cubically, so small reductions help a lot.</p>
+<h2 id="enabling-diagnostics">Enabling diagnostics</h2>
+<pre><code>config/tamekind.properties
+  debugLogs=true
+</code></pre>
+<p>Then <code>/tamekind reload</code>. No restart needed. This logs the goal table with every collision once per config load, narrates alpha handovers with the resulting scale, and names the source of every hit an animal takes.</p>
+<h2 id="reporting-something">Reporting something</h2>
+<p>The useful bundle is:</p>
+<ol>
+<li><code>/tamekind dump</code> for the animal involved</li>
+<li><code>/tamekind goals</code> if a behaviour never fires</li>
+<li>The <code>[Tamekind]</code> log lines with <code>debugLogs=true</code></li>
+<li>Your mod list, if another AI mod is installed</li>
+</ol>
+</article></main>
+    <footer><span>Renasca Studios</span><a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0" target="_blank" rel="noopener noreferrer">Modpack license <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></footer></body></html>

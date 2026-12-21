@@ -24,12 +24,23 @@ function verify(href, origin) {
 }
 for(const origin of pages) {
   const html=read(path.join(root,origin,'index.html'));
-  for(const [,link] of html.matchAll(/(?:href|src)="([^"]+)"/g)) verify(link, origin);
+  for(const [,link] of html.matchAll(/(?:href|src|data-target|data-download)="([^"]+)"/g)) verify(link, origin);
+  for(const [a,href] of html.matchAll(/<a\b[^>]*href="(https?:[^"]+)"[^>]*>/g)) {
+    const external = new URL(href).origin !== 'https://renasca-studios.github.io';
+    assert.equal(a.includes('target="_blank" rel="noopener noreferrer"'),external,a);
+  }
+  if (origin!=='/')assert.equal((html.match(/aria-current="page"/g)||[]).length,1,origin);
   assert(!/D:\\|C:\\Users\\|127\.0\.0\.1|localhost:|\.work\/|WIKILINK|BUILDSLINK|LISTLINK/i.test(html),origin);
   const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map(x=>x[1]);
   assert.equal(ids.length,new Set(ids).size,origin+' duplicate ids');
 }
 for(const item of entries) { verify(item.href,'/');verify(item.icon,'/'); }
-assert.equal(pages.size,61);
+assert.equal(pages.size,130);
+assert.equal(entries.filter(x=>x.latest && !x.href.includes('#')).length,60);
+assert(entries.every(x=>x.games.length));
+for(const versions of Object.values(JSON.parse(read('releases.json')))){
+  const games=versions.flatMap(([,files])=>Object.keys(files));
+  assert.equal(games.length,new Set(games).size);
+}
 assert.equal(entries.filter(item=>item.href.includes('/jewelry/#')).length,102);
 console.log(pages.size+' pages, '+links+' internal links, images and search destinations. External hosts:', [...external].sort());

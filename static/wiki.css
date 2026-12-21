@@ -57,3 +57,35 @@ dialog::backdrop{background:#060808bb}.query{padding:10px 20px;gap:12px;border-b
 .results p{padding:4px 12px;color:var(--muted)}.results small{color:var(--muted);display:block;font-size:.85rem}
 @media(max-width:960px){.card{padding:18px;gap:16px}.card .mod-icon{width:60px;height:60px}.card>svg{display:none}.guide{grid-template-columns:205px minmax(0,1fr);gap:24px}.top nav{gap:12px}.top{gap:16px}}
 @media(max-width:760px){.top{height:64px}.top nav{display:none}.brand{font-size:19px}.search{flex:0 0 auto;padding:10px}.search span,.search kbd{display:none}.home{padding-block:20px}.hero{min-height:186px;align-items:end}.hero>div{padding:22px}.hero h1{font-size:2.3rem}.hero p{font-size:1rem;margin-top:.3rem}.hero:after{background:linear-gradient(0deg,#101421f5,transparent 94%)}.cards{grid-template-columns:1fr;gap:12px;margin-top:16px}.card{min-height:106px;padding:17px 14px}.card .mod-icon{width:54px;height:54px}.card h2{font-size:1.21rem}.card p{font-size:.92rem}.guide{display:block;padding-top:16px}.guide-name{display:none}aside{position:static;display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;margin-bottom:24px;border-bottom:1px solid var(--edge);padding:0 0 15px;max-height:none;width:100%;overflow:visible}aside nav{order:3;width:100%;margin-top:14px}.show-nav{display:flex;align-items:center;gap:8px;color:var(--accent);font-size:.92rem}.show-nav[aria-expanded=false]+nav{display:none}.download{display:none}article h1{font-size:2rem}article h2{font-size:1.4rem}.catalog .piece{gap:12px}.piece img{width:36px;height:36px}.filters input{flex-basis:100%}footer{font-size:.8rem}th,td{padding:8px}}
+
+@font-face{font-family:"Pixelify Sans";src:url("./pixelify.woff2") format("woff2");font-weight:400 700;font-display:swap}
+.hero h1,.brand{font-family:"Pixelify Sans",system-ui,sans-serif;font-weight:650;letter-spacing:-.035em}
+.brand{font-size:1.53rem;line-height:1.1}
+.brand span{font-weight:550}
+.hero h1{line-height:1;text-shadow:0 4px 0 #281c35}
+.filter-games{display:flex;justify-content:flex-end;margin:20px 0 14px}
+.filter-games label,.editions label,.editions,.release{display:flex;align-items:center;gap:9px;font-size:.94rem}
+.filter-games label,.editions label{color:var(--muted)}
+.filter-games select,.editions select{color:var(--fg);padding:5px 10px;font-size:.93rem}
+.cards{margin-top:0}.card[hidden]{display:none}
+.card small{color:var(--accent);font-size:.85rem;letter-spacing:0;margin-left:10px;font-weight:550}
+.editions{flex-wrap:wrap;justify-content:space-between;gap:8px;margin:0 0 15px;padding-bottom:13px;border-bottom:1px solid var(--edge)}
+.editions label{justify-content:space-between;flex:1}
+.editions label strong{font-size:.92rem;color:var(--fg);font-weight:500}
+.editions select{max-width:94px}
+.release,.beta{color:var(--accent);font-size:.89rem;line-height:1.4;font-weight:600;gap:4px}
+.release svg{width:14px;height:14px}
+.release:hover{text-decoration:underline}
+aside details summary{display:flex;align-items:center;justify-content:space-between;gap:4px;padding:8px 12px;border-radius:5px;cursor:pointer;font-size:.96rem;font-weight:550;color:var(--fg)}
+aside details summary::-webkit-details-marker{display:none}
+aside details summary:after{content:"";width:6px;height:6px;border-right:1.6px solid var(--muted);border-bottom:1.6px solid var(--muted);transform:rotate(-45deg);margin-right:3px}
+aside details[open] summary:after{transform:rotate(45deg)}
+aside details summary:hover{background:var(--panel)}
+aside nav details a{display:block;font-size:.92rem;margin:2px 0 2px 11px;padding:6px 12px;border-left:1px solid var(--edge);border-radius:0 6px 6px 0}
+aside nav details a[aria-current]{border-color:var(--accent)}
+@media(max-width:960px) and (min-width:761px){.editions label{min-width:100%}.editions{gap:6px}}
+@media(max-width:760px){
+ .brand{font-size:1.37rem}.hero h1{font-size:clamp(2.25rem,9vw,3.1rem)}
+ .editions{order:2;width:100%;justify-content:flex-start;margin:13px 0 0;border:0;padding:0;gap:15px}
+ .editions label{flex:none}.filter-games{margin:14px 0}.filter-games label{font-size:.9rem}
+}

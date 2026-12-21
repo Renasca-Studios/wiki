@@ -1,4 +1,51 @@
 const one = selector => document.querySelector(selector);
+const picker = one('#minecraft');
+const gameFilter = one('#game-filter');
+const requested = new URL(location.href).searchParams.get('mc');
+const inGame = (href,game) => {
+  const target = new URL(href,location.href);
+  if (game) target.searchParams.set('mc',game);
+  else target.searchParams.delete('mc');
+  return target.href;
+};
+let game = '';
+if (gameFilter) {
+  if ([...gameFilter.options].some(o=>o.value===requested)) gameFilter.value=requested;
+  else gameFilter.value='';
+  game=gameFilter.value;
+  for(const card of document.querySelectorAll('.card')){
+    if (!game) break;
+    const choice=JSON.parse(card.dataset.choices)[game];
+    card.hidden=!choice;
+    if(!choice)continue;
+    card.href=inGame(choice[1],game);
+    card.querySelector('small').textContent=choice[0];
+  }
+  gameFilter.addEventListener('change',()=>location.assign(inGame(location.href,gameFilter.value)));
+}
+if (picker) {
+  const choices=[...picker.options];
+  const chosen=choices.find(o=>o.value===requested) || choices.find(o=>o.defaultSelected);
+  picker.value=chosen.value;
+  const release=one('.release');
+  release.href=chosen.dataset.download;
+  release.title='Open '+chosen.dataset.version+' for Minecraft '+chosen.value;
+  const target=new URL(chosen.dataset.target,location.href);
+  if(location.pathname!==target.pathname) location.replace(inGame(target.href+location.hash,chosen.value));
+  picker.addEventListener('change',()=>{
+    const option=picker.selectedOptions[0];
+    const hash=option.dataset.target===location.pathname ? location.hash : '';
+    location.assign(inGame(option.dataset.target+hash,option.value));
+  });
+}
+const supported=one('.editions')?.dataset.games.split(',');
+if(supported?.includes(requested) || location.pathname.includes('/v/')) {
+  game=supported.includes(requested)?requested:supported[0];
+  for(const anchor of document.querySelectorAll('a[href]')){
+    if(anchor.origin!==location.origin || !anchor.pathname.startsWith('/wiki/'))continue;
+    anchor.href=inGame(anchor.href,game);
+  }
+}
 const nav = one('.show-nav');
 nav?.addEventListener('click', () => {
   nav.setAttribute('aria-expanded', String(nav.getAttribute('aria-expanded') !== 'true'));
@@ -19,6 +66,7 @@ function renderResults() {
   const words = term.split(/\s+/).filter(Boolean);
   const hits = [];
   for (const record of index) {
+    if (game ? !record.games.includes(game) : !record.latest) continue;
     if (!term && record.group !== record.title) continue;
     const title = normalize(record.title);
     if (!words.every(word => record.key.includes(word))) continue;
@@ -33,7 +81,7 @@ function renderResults() {
     const img = document.createElement('img');
     const copy = document.createElement('span');
     const note = document.createElement('small');
-    link.href = record.href;
+    link.href = inGame(record.href,game);
     img.src = record.icon;
     img.alt = '';
     copy.textContent = record.title;

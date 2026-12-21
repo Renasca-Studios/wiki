@@ -2,10 +2,18 @@ import fs from 'node:fs';
 import path from 'node:path';
 import MarkdownIt from 'markdown-it';
 import GithubSlugger from 'github-slugger';
+import {navigation} from './sections.mjs';
 
 const read = file => fs.readFileSync(file, 'utf8');
 const write = (file, text) => {
   fs.mkdirSync(path.dirname(file), {recursive: true});
+  if(file.endsWith('.html')) {
+    text=text.replace(/<a\b[^>]*\bhref="https?:\/\/[^"]+"[^>]*>/g,tag=>{
+      const href=tag.match(/href="([^"]+)"/)[1];
+      if(new URL(href).origin==='https://renasca-studios.github.io') return tag;
+      return tag.slice(0,-1)+' target="_blank" rel="noopener noreferrer">';
+    });
+  }
   fs.writeFileSync(file, text);
 };
 const md = new MarkdownIt({html: false, linkify: false});
@@ -33,8 +41,11 @@ const labels = {
   'Rules-and-Edge-Cases':'Death rules', 'Mod-Compatibility':'Mod compatibility',
   'Universal-Behaviors':'Detection & alerts', 'Squad-System':'Squad tactics'
 };
-const label = key => labels[key] || key.replaceAll('-', ' ').replace(/ [A-Z]/g,m=>m.toLowerCase());
-const url = (g,key='Home') => base + g.id + '/' + (key === 'Home' ? '' : key.toLowerCase() + '/');
+const releases = JSON.parse(read('releases.json'));
+const label = (key,g) => g?.version==='1.5.1' && g.id==='ascendant-armory' &&
+  ({'Trait-Synergies':'Trait synergies','Tiers':'Tiers'})[key] ||
+  labels[key] || key.replaceAll('-', ' ').replace(/ [A-Z]/g,m=>m.toLowerCase());
+const url = (g,key='Home') => (g.root || base + g.id + '/') + (key === 'Home' ? '' : key.toLowerCase() + '/');
 const icons = {
   arrow:'M4 12h16m-7-7 7 7-7 7',
   search:'M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6',
@@ -75,7 +86,7 @@ function catalog(text) {
     const id = image.slice(0,-4).replaceAll('_','-');
     const img = base+'assets/jewelry/'+image;
     if (!locations.has(name)) throw Error('Missing source for '+name);
-    index.push({title:name, group:'Regalia', text:desc.replaceAll('**',''), icon:img, href:base+'regalia/jewelry/#'+id});
+    index.push({title:name, group:'Regalia', text:desc.replaceAll('**',''), icon:img, href:base+'regalia/jewelry/#'+id, games:Object.keys(releases.regalia[0][1]),latest:true});
     rows.push(`<li class="piece" id="${id}" data-type="${type}" data-tag="${tag}">
       <img src="${img}" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#${id}">${esc(name)}</a></h3><p>${md.renderInline(desc)}</p>
@@ -106,14 +117,14 @@ function render(g, file, raw) {
       }
       if(t.type==='image'){
         const src=t.attrGet('src');
-        if(!src.startsWith('https://'))t.attrSet('src',base+g.id+'/'+src.replace(/^\.\//,''));
+        if(!src.startsWith('https://'))t.attrSet('src',url(g)+src.replace(/^\.\//,''));
         t.attrSet('loading','lazy');
       }
     }
   }
-  const title = file==='Home' ? g.title : label(file);
+  const title = file==='Home' ? g.title : label(file,g);
   const text = file==='Locations' ? 'Loot and trades. Contains spoilers.' : raw.replace(/!\[.*?\]\(.*?\)|https?:\/\/\S+|[|`*#]/g,' ').replace(/\s+/g,' ').trim();
-  index.push({title,group:g.title,text,icon:base+'assets/'+g.icon,href:url(g,file)});
+  index.push({title,group:g.title,text,icon:base+'assets/'+g.icon,href:url(g,file),games:g.games,latest:g.latest});
   if(file==='Jewelry')return catalog(raw);
   return md.renderer.render(tokens,md.options,{});
 }
@@ -121,26 +132,78 @@ function render(g, file, raw) {
 fs.mkdirSync('docs',{recursive:true});
 write('docs/.nojekyll','');
 fs.cpSync('static','docs/assets',{recursive:true});
-for(const g of guides) {
-  const dir='guides/'+g.id;
-  if(!fs.existsSync(dir))throw Error('Missing '+dir);
-  const files=fs.readdirSync(dir).filter(f=>f.endsWith('.md')&&!f.startsWith('_')).map(f=>f.slice(0,-3));
-  const order=['Home',...g.order,...files.filter(f=>!g.order.includes(f)&&f!=='Home').sort()];
-  g.files=order.filter(f=>files.includes(f));
-  for(const sub of ['images','assets'])if(fs.existsSync(dir+'/'+sub))fs.cpSync(dir+'/'+sub,'docs/'+g.id+'/'+sub,{recursive:true});
-  for(const file of g.files) {
-    const page=render(g,file,read(dir+'/'+file+'.md'));
-    const links=g.files.map(f=>`<a ${f===file?'aria-current="page"':''} href="${url(g,f)}">${esc(label(f))}</a>`).join('');
-    const side=`<aside><a class="back" href="${base}">← All mods</a><div class="guide-name">${art(g)}<a href="${url(g)}">${g.title}</a></div>
-      <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections">${icon('menu')} Guide pages</button>
-      <nav id="sections" aria-label="${g.title} guide">${links}</nav><a class="download" href="${g.download}">${g.id==='tamekind'?'CurseForge':'Modrinth'} ${icon('external')}</a></aside>`;
-    const title=file==='Home'?g.title:label(file)+' | '+g.title;
-    const inner=`<main class="guide" id="content">${side}<article>${page}</article></main>`;
-    write('docs/'+url(g,file).slice(base.length)+'index.html',layout(title,g.summary,inner));
+const font = 'node_modules/@fontsource-variable/pixelify-sans/';
+fs.copyFileSync(font+'files/pixelify-sans-latin-wght-normal.woff2','docs/assets/pixelify.woff2');
+fs.copyFileSync(font+'LICENSE','docs/assets/pixelify-LICENSE.txt');
+function editions(guide) {
+  const root='guides/'+guide.id;
+  return releases[guide.id].map(([version,downloads,shared],i) => {
+    const parts = shared ? [root+'/versions/'+shared] : [];
+    parts.push(i===0 ? root : root+'/versions/'+version);
+    const sources = new Map();
+    const dest = url(guide)+(i===0 ? '' : 'v/'+version+'/');
+    for(const dir of parts) {
+      for(const name of fs.readdirSync(dir)) {
+        if(name.endsWith('.md') && !name.startsWith('_')) sources.set(name.slice(0,-3), dir+'/'+name);
+      }
+      for(const sub of ['images','assets']) {
+        if(fs.existsSync(dir+'/'+sub)) fs.cpSync(dir+'/'+sub,'docs/'+dest.slice(base.length)+sub,{recursive:true});
+      }
+    }
+    if(!sources.has('Home'))throw Error('Missing overview '+dest);
+    const order = ['Home', ...guide.order];
+    const files = [...order.filter(f=>sources.has(f)), ...[...sources.keys()].filter(f=>!order.includes(f)).sort()];
+    return {...guide,root:dest,version,downloads,games:Object.keys(downloads),latest:i===0,sources,files};
+  });
+}
+
+function versionPicker(g,all,file) {
+  const choices = all.flatMap(edition=>edition.games.map(game=>{
+    const id = edition.downloads[game];
+    const download = !id ? '' : g.download+(g.id==='tamekind'?'/files/':'/version/')+id;
+    const target = url(edition,edition.sources.has(file)?file:'Home');
+    return {game,version:edition.version,download,target,selected:game===g.games[0]};
+  }));
+  const current=choices.find(c=>c.selected);
+  const options = choices.map(c=>`<option value="${c.game}" data-target="${c.target}" data-download="${c.download}" data-version="${c.version}"${c.selected?' selected':''}>${c.game}</option>`);
+  const control=choices.length===1 ? `<strong>${current.game}</strong>` :
+    `<select aria-label="Minecraft version" id="minecraft">${options.join('')}</select>`;
+  const release=current.download ? `<a class="release" href="${current.download}"><span>${g.version}</span> ${icon('external')}</a>` :
+    `<span class="beta">${g.version}</span>`;
+  return `<div class="editions" data-games="${g.games.join(',')}"><label>Minecraft ${control}</label>${release}</div>`;
+}
+
+for(const guide of guides) {
+  const all=editions(guide);
+  for(const g of all) {
+    for(const file of g.files) {
+      const page=render(g,file,read(g.sources.get(file)));
+      const links=navigation(g,file,f=>`<a ${f===file?'aria-current="page"':''} href="${url(g,f)}">${esc(label(f,g))}</a>`);
+      const download = g.id==='regalia' ? '' :
+        `<a class="download" href="${g.download}">${g.id==='tamekind'?'CurseForge':'Modrinth'} ${icon('external')}</a>`;
+      const side=`<aside><a class="back" href="${base}">← All mods</a><div class="guide-name">${art(g)}<a href="${url(g)}">${g.title}</a></div>
+        ${versionPicker(g,all,file)}
+        <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections">${icon('menu')} Guide pages</button>
+        <nav id="sections" aria-label="${g.title} guide">${links}</nav>${download}</aside>`;
+      const title=(file==='Home'?g.title:label(file,g)+' | '+g.title)+(g.latest?'':' '+g.version);
+      const inner=`<main class="guide" id="content">${side}<article>${page}</article></main>`;
+      write('docs/'+url(g,file).slice(base.length)+'index.html',layout(title,g.latest?g.summary:`${g.title} ${g.version} for Minecraft ${g.games.join(', ')}`,inner));
+    }
   }
 }
-const cards = guides.map(g=>`<a class="card" href="${url(g)}">${art(g)}<div><h2>${g.title}</h2><p>${esc(g.summary)}</p></div>${icon('arrow')}</a>`).join('');
-const home=`<main class="home" id="content"><section class="hero"><canvas aria-hidden="true"></canvas><div><h1>Renasca Wiki</h1><p>Player guides for our Minecraft mods.</p></div></section><section class="cards" aria-label="Mod guides">${cards}</section></main>`;
+const games=new Set();
+const cards=guides.map(g=>{
+  const choices={};
+  releases[g.id].forEach(([version,downloads],i)=>{
+    for(const game of Object.keys(downloads)){
+      games.add(game);
+      choices[game]=[version,url(g)+(i?'v/'+version+'/':'')];
+    }
+  });
+  return `<a class="card" href="${url(g)}" data-choices="${esc(JSON.stringify(choices))}">${art(g)}<div><h2>${g.title}<small></small></h2><p>${esc(g.summary)}</p></div>${icon('arrow')}</a>`;
+}).join('');
+const gameOptions=[...games].sort((a,b)=>b.localeCompare(a,'en',{numeric:true})).map(v=>`<option>${v}</option>`).join('');
+const home=`<main class="home" id="content"><section class="hero"><canvas aria-hidden="true"></canvas><div><h1>Renasca Wiki</h1><p>Player guides for our Minecraft mods.</p></div></section><div class="filter-games"><label>Minecraft <select id="game-filter"><option value="">All versions</option>${gameOptions}</select></label></div><section class="cards" aria-label="Mod guides">${cards}</section></main>`;
 write('docs/index.html',layout('Minecraft mod guides','Guides, recipes and builds for six Minecraft mods from Renasca Studios.',home,true));
 write('docs/search.json',JSON.stringify(index));
-console.log(guides.map(g=>g.title+' '+g.files.length).join(', '),index.length+' search results');
+console.log(guides.length+' mods, '+index.length+' search results');

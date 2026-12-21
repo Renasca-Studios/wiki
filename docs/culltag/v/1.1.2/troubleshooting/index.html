@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Troubleshooting | CullTag 1.1.2 | Renasca Wiki</title><meta name="description" content="CullTag 1.1.2 for Minecraft 26.2, 26.1.2, 26.1.1, 26.1">
+    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css">
+    <script defer src="/wiki/assets/wiki.js"></script>
+    </head><body><a class="skip" href="#content">Skip to content</a><header><div class="top">
+  <a class="brand" href="/wiki/"><img width="34" height="34" alt="" src="/wiki/assets/renasca.webp">Renasca <span>Wiki</span></a>
+  <button type="button" class="search" aria-label="Search the wiki"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button>
+  <nav aria-label="Community"><a href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a><a href="https://github.com/Renasca-Studios/wiki" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></nav>
+</div></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide" id="content"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/culltag.webp" alt=""><a href="/wiki/culltag/v/1.1.2/">CullTag</a></div>
+        <div class="editions" data-games="26.2,26.1.2,26.1.1,26.1"><label>Minecraft <select aria-label="Minecraft version" id="minecraft"><option value="26.4.1" data-target="/wiki/culltag/troubleshooting/" data-download="https://modrinth.com/mod/culltag/version/mGu2FkpN" data-version="1.1.4">26.4.1</option><option value="26.4" data-target="/wiki/culltag/troubleshooting/" data-download="https://modrinth.com/mod/culltag/version/mGu2FkpN" data-version="1.1.4">26.4</option><option value="26.3" data-target="/wiki/culltag/troubleshooting/" data-download="https://modrinth.com/mod/culltag/version/7HwWNRkZ" data-version="1.1.4">26.3</option><option value="26.2" data-target="/wiki/culltag/v/1.1.2/troubleshooting/" data-download="https://modrinth.com/mod/culltag/version/G2bkdCXA" data-version="1.1.2" selected>26.2</option><option value="26.1.2" data-target="/wiki/culltag/v/1.1.2/troubleshooting/" data-download="https://modrinth.com/mod/culltag/version/i1Q7WI6U" data-version="1.1.2">26.1.2</option><option value="26.1.1" data-target="/wiki/culltag/v/1.1.2/troubleshooting/" data-download="https://modrinth.com/mod/culltag/version/i1Q7WI6U" data-version="1.1.2">26.1.1</option><option value="26.1" data-target="/wiki/culltag/v/1.1.2/troubleshooting/" data-download="https://modrinth.com/mod/culltag/version/i1Q7WI6U" data-version="1.1.2">26.1</option></select></label><a class="release" href="https://modrinth.com/mod/culltag/version/G2bkdCXA" target="_blank" rel="noopener noreferrer"><span>1.1.2</span> <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></div>
+        <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
+        <nav id="sections" aria-label="CullTag guide"><a  href="/wiki/culltag/v/1.1.2/">Getting started</a><a  href="/wiki/culltag/v/1.1.2/how-it-works/">How it works</a><details open><summary>Setup &amp; commands</summary><a  href="/wiki/culltag/v/1.1.2/commands/">Commands</a><a  href="/wiki/culltag/v/1.1.2/configuration/">Configuration</a><a  href="/wiki/culltag/v/1.1.2/compatibility/">Compatibility</a><a aria-current="page" href="/wiki/culltag/v/1.1.2/troubleshooting/">Troubleshooting</a></details></nav><a class="download" href="https://modrinth.com/mod/culltag" target="_blank" rel="noopener noreferrer">Modrinth <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></aside><article><h1 id="troubleshooting">Troubleshooting</h1>
+<p>Start with <code>/culltag stats</code>. It answers most of these in one line.</p>
+<p><strong>Nothing is being hidden at all.</strong></p>
+<ul>
+<li><code>enabled=false</code> in the config, or <code>/culltag disable</code> was run and wrote it there.</li>
+<li>Sweeps climbing with rays at zero means everything is out of range, in another dimension, or
+filtered out as a spectator or invisible. Check <code>max_distance</code> against how far apart things
+actually are.</li>
+<li>Sweeps not climbing at all means the tick hook is not running, which usually means the mod
+failed to load. Check the server log for a mixin error at startup; <code>culltag.mixins.json</code>
+failing is fatal, so the server would not have started.</li>
+<li>Two players in the same room with a clear view of each other are supposed to see each
+other's nametags. That is the mod working.</li>
+</ul>
+<p><strong>A nametag shows through glass, a pane or a fence.</strong></p>
+<p>Intended. Those blocks are in <code>#culltag:transparent</code> because you can see through them, and
+hiding a nametag behind something you can see through is the opposite of what the mod is for.
+Add blocks to, or remove them from, that tag with a datapack; see
+<a href="/wiki/culltag/v/1.1.2/configuration/">Configuration</a>.</p>
+<p><strong>A named mob's nametag still shows through walls.</strong></p>
+<ul>
+<li><code>cull_entity_nametags=false</code> in the config.</li>
+<li>The mob is invisible. Invisible entities are deliberately never culled, so that hologram
+armour stands stay readable.</li>
+</ul>
+<p><strong>A nametag is stuck hidden.</strong></p>
+<ul>
+<li><code>/culltag disable</code> restores everything unconditionally, including overrides a client is
+holding that the server has lost track of. If a nametag comes back on disable and gets stuck
+again on enable, that is a bug worth reporting with the two positions involved.</li>
+<li>After a hot jar swap, run <code>/culltag disable</code> then <code>/culltag enable</code>. Clients can be holding
+overrides pushed by the previous jar that the new one knows nothing about.</li>
+</ul>
+<p><strong>A nametag disappears when the target is only <em>nearly</em> behind cover.</strong></p>
+<p>The ray ends at the nametag, not the eyes, so what matters is whether the floating tag is
+reachable, not whether the body is. That is deliberate and matches what the client would
+draw.</p>
+<p><strong>Nametags flicker.</strong></p>
+<ul>
+<li>Check for <a href="https://modrinth.com/mod/passable-foliage" target="_blank" rel="noopener noreferrer">PassableFoliage</a> or anything else that
+changes block collision shapes on the client only. That is the usual cause and the reason
+PassableFoliage is blocked outright.</li>
+<li>Things sitting on the exact boundary of <code>max_distance</code> will flicker as they cross it.
+Nothing to fix, but it explains the symptom.</li>
+</ul>
+<p><strong>Performance.</strong></p>
+<p><code>/culltag stats</code> reports average sweep time over the last 100 sweeps. If it is genuinely a
+problem, raise <code>check_interval_ticks</code> before lowering <code>max_distance</code>: the interval divides the
+whole cost, while the distance only trims the things at the edge. Turning off
+<code>cull_entity_nametags</code> is the other big lever if you have a lot of named visible mobs. Note
+that player cost grows with the square of how many players are close together, so a hundred
+players spread across a world is cheap and a hundred players in a lobby is not.</p>
+<p><strong>A <code>culltag_hidden</code> team is in my <code>/team list</code>.</strong></p>
+<p>Left over from 1.1.x, which used it for a feature that no longer exists. It is deleted
+automatically the first time the server starts on a version newer than 1.1.1.</p>
+</article></main>
+    <footer><span>Renasca Studios</span><a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0" target="_blank" rel="noopener noreferrer">Modpack license <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></footer></body></html>

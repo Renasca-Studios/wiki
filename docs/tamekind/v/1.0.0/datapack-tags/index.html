@@ -1,0 +1,116 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Data pack tags | Tamekind 1.0.0 | Renasca Wiki</title><meta name="description" content="Tamekind 1.0.0 for Minecraft 26.2, 26.1.2, 26.1.1, 26.1">
+    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css">
+    <script defer src="/wiki/assets/wiki.js"></script>
+    </head><body><a class="skip" href="#content">Skip to content</a><header><div class="top">
+  <a class="brand" href="/wiki/"><img width="34" height="34" alt="" src="/wiki/assets/renasca.webp">Renasca <span>Wiki</span></a>
+  <button type="button" class="search" aria-label="Search the wiki"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button>
+  <nav aria-label="Community"><a href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a><a href="https://github.com/Renasca-Studios/wiki" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></nav>
+</div></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide" id="content"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/tamekind.png" alt=""><a href="/wiki/tamekind/v/1.0.0/">Tamekind</a></div>
+        <div class="editions" data-games="26.2,26.1.2,26.1.1,26.1"><label>Minecraft <select aria-label="Minecraft version" id="minecraft"><option value="26.4" data-target="/wiki/tamekind/datapack-tags/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/10495008" data-version="1.1.0">26.4</option><option value="26.3" data-target="/wiki/tamekind/datapack-tags/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/10494998" data-version="1.1.0">26.3</option><option value="26.2" data-target="/wiki/tamekind/v/1.0.0/datapack-tags/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/8890103" data-version="1.0.0" selected>26.2</option><option value="26.1.2" data-target="/wiki/tamekind/v/1.0.0/datapack-tags/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/all" data-version="1.0.0">26.1.2</option><option value="26.1.1" data-target="/wiki/tamekind/v/1.0.0/datapack-tags/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/all" data-version="1.0.0">26.1.1</option><option value="26.1" data-target="/wiki/tamekind/v/1.0.0/datapack-tags/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/all" data-version="1.0.0">26.1</option></select></label><a class="release" href="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/8890103" target="_blank" rel="noopener noreferrer"><span>1.0.0</span> <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></div>
+        <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
+        <nav id="sections" aria-label="Tamekind guide"><a  href="/wiki/tamekind/v/1.0.0/">Getting started</a><a  href="/wiki/tamekind/v/1.0.0/how-it-works/">How it works</a><details open><summary>Setup &amp; commands</summary><a  href="/wiki/tamekind/v/1.0.0/commands/">Commands</a><a  href="/wiki/tamekind/v/1.0.0/configuration/">Configuration</a><a  href="/wiki/tamekind/v/1.0.0/mod-compatibility/">Mod compatibility</a><a aria-current="page" href="/wiki/tamekind/v/1.0.0/datapack-tags/">Data pack tags</a><a  href="/wiki/tamekind/v/1.0.0/troubleshooting/">Troubleshooting</a></details></nav><a class="download" href="https://www.curseforge.com/minecraft/mc-mods/tamekind" target="_blank" rel="noopener noreferrer">CurseForge <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></aside><article><h1 id="datapack-tags">Datapack Tags</h1>
+<p>Tamekind's tuning lives in tags rather than in Java, so a pack or another mod can reshape it without a code change and without waiting on a release. This is the supported way to influence Tamekind; the API is read-only on purpose.</p>
+<p>Ship your entries with <code>&quot;replace&quot;: false</code> so you extend rather than clobber, and <code>&quot;required&quot;: false</code> on any entry naming a mod that might not be installed.</p>
+<pre><code class="language-json">{
+  &quot;replace&quot;: false,
+  &quot;values&quot;: [
+    { &quot;id&quot;: &quot;somemod:capybara&quot;, &quot;required&quot;: false }
+  ]
+}
+</code></pre>
+<h2 id="entity-tags">Entity tags</h2>
+<p><code>data/tamekind/tags/entity_type/</code></p>
+<table>
+<thead>
+<tr>
+<th>Tag</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>herdable</code></td>
+<td>joins the whole herd layer: following, alpha election, the watch, shared positions, panic spread</td>
+</tr>
+<tr>
+<td><code>predators</code></td>
+<td>counts as a threat to any animal that sees it</td>
+</tr>
+<tr>
+<td><code>predators_of/&lt;namespace&gt;/&lt;path&gt;</code></td>
+<td><strong>drives both directions at once</strong>: the prey flees this predator, and the predator hunts the prey</td>
+</tr>
+<tr>
+<td><code>disabled</code></td>
+<td>Tamekind ignores this type entirely</td>
+</tr>
+<tr>
+<td><code>freezers</code></td>
+<td>freezes far longer when alerted, and skips the drift-away stage. Rabbits and chickens by default</td>
+</tr>
+<tr>
+<td><code>mating_displays</code></td>
+<td>performs a courtship display before breeding</td>
+</tr>
+<tr>
+<td><code>heat_sensitive</code></td>
+<td>seeks shade at midday and all summer</td>
+</tr>
+<tr>
+<td><code>mounts</code></td>
+<td>feeding counts as feeding a mount, which extends how long the trust lasts</td>
+</tr>
+</tbody>
+</table>
+<p><code>predators_of</code> is the interesting one. Because a single tag drives fleeing and hunting, adding wolf to <code>predators_of/minecraft/fox</code> makes wolves contest foxes in both directions with no code at all. That is exactly how the shipped wolf-versus-fox rivalry works.</p>
+<p><strong>Caveat:</strong> the hunting half only attaches for wolves and foxes today. A modded predator listed in <code>predators_of</code> will be fled from correctly, but will not itself hunt. See <a href="/wiki/tamekind/v/1.0.0/mod-compatibility/">Mod Compatibility</a>.</p>
+<h2 id="block-tags">Block tags</h2>
+<p><code>data/tamekind/tags/block/</code></p>
+<table>
+<thead>
+<tr>
+<th>Tag</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>grazing_blocks</code></td>
+<td>animals graze and rest here</td>
+</tr>
+<tr>
+<td><code>shelter_blocks</code></td>
+<td>counts as cover overhead, even under open sky</td>
+</tr>
+<tr>
+<td><code>comfort_blocks</code></td>
+<td>strongly preferred for resting and night huddles</td>
+</tr>
+<tr>
+<td><code>nest_blocks</code></td>
+<td>chickens will only lay near one of these</td>
+</tr>
+<tr>
+<td><code>water_blocks</code></td>
+<td>animals drink at the edge of these</td>
+</tr>
+<tr>
+<td><code>avoid_blocks</code></td>
+<td>never walked on or stood in. Lava, fire, cactus, powder snow</td>
+</tr>
+<tr>
+<td><code>soft_avoid_blocks</code></td>
+<td>avoided when there is a better option. Crops, farmland, snow</td>
+</tr>
+</tbody>
+</table>
+<p><code>soft_avoid_blocks</code> is what keeps a panicking herd off your wheat without making them refuse to cross a field to escape a wolf.</p>
+<p>Adding a modded hay-alike to <code>comfort_blocks</code> and a modded pond block to <code>water_blocks</code> is usually all a pack needs.</p>
+<h2 id="biome-tags">Biome tags</h2>
+<p><code>data/tamekind/tags/worldgen/biome/comfortable_in/&lt;namespace&gt;/&lt;path&gt;</code></p>
+<p>Per-species. An animal in a biome listed as comfortable for its type grazes longer and settles more readily. Keyed by species so a modded desert creature can be comfortable somewhere a cow is not.</p>
+<h2 id="a-tag-with-no-file-is-silently-empty">A tag with no file is silently empty</h2>
+<p>A <code>TagKey</code> whose JSON is missing resolves to an empty tag. Nothing throws and nothing logs, and the behaviour it drives simply stops applying to anything. If a habitat behaviour has stopped working after a datapack change, that is the first thing to check.</p>
+</article></main>
+    <footer><span>Renasca Studios</span><a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0" target="_blank" rel="noopener noreferrer">Modpack license <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></footer></body></html>

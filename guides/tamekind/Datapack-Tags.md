@@ -22,7 +22,7 @@ Use `"replace": false` to keep existing entries. Mark optional mod IDs with `"re
 | `managed` | enables Tamekind for a species derived from Minecraft's Animal class. Includes `#tamekind:herdable` and `#tamekind:mounts` by default |
 | `grazers` | allows managed animals to turn grass into dirt when mob griefing is enabled |
 | `herdable` | enables following, alpha election, watch duty, shared positions and panic spread |
-| `predators` | counts as a general threat, including the Frostbite in the 26.4 preview. Tamed animals and members of the same species are excluded |
+| `predators` | counts as a general threat, including the Frostbite in 26.4. Tamed animals and members of the same species are excluded |
 | `predators_of/<namespace>/<path>` | the named prey flees these predators. Wolves and foxes also use the tag to hunt |
 | `disabled` | disables Tamekind behaviours for this type while preserving existing saved memories and base size |
 | `freezers` | freezes far longer when alerted, and skips the drift-away stage. Rabbits and chickens by default |

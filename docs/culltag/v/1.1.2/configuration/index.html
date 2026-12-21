@@ -1,0 +1,76 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Configuration | CullTag 1.1.2 | Renasca Wiki</title><meta name="description" content="CullTag 1.1.2 for Minecraft 26.2, 26.1.2, 26.1.1, 26.1">
+    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css">
+    <script defer src="/wiki/assets/wiki.js"></script>
+    </head><body><a class="skip" href="#content">Skip to content</a><header><div class="top">
+  <a class="brand" href="/wiki/"><img width="34" height="34" alt="" src="/wiki/assets/renasca.webp">Renasca <span>Wiki</span></a>
+  <button type="button" class="search" aria-label="Search the wiki"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button>
+  <nav aria-label="Community"><a href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a><a href="https://github.com/Renasca-Studios/wiki" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></nav>
+</div></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide" id="content"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/culltag.webp" alt=""><a href="/wiki/culltag/v/1.1.2/">CullTag</a></div>
+        <div class="editions" data-games="26.2,26.1.2,26.1.1,26.1"><label>Minecraft <select aria-label="Minecraft version" id="minecraft"><option value="26.4.1" data-target="/wiki/culltag/configuration/" data-download="https://modrinth.com/mod/culltag/version/mGu2FkpN" data-version="1.1.4">26.4.1</option><option value="26.4" data-target="/wiki/culltag/configuration/" data-download="https://modrinth.com/mod/culltag/version/mGu2FkpN" data-version="1.1.4">26.4</option><option value="26.3" data-target="/wiki/culltag/configuration/" data-download="https://modrinth.com/mod/culltag/version/7HwWNRkZ" data-version="1.1.4">26.3</option><option value="26.2" data-target="/wiki/culltag/v/1.1.2/configuration/" data-download="https://modrinth.com/mod/culltag/version/G2bkdCXA" data-version="1.1.2" selected>26.2</option><option value="26.1.2" data-target="/wiki/culltag/v/1.1.2/configuration/" data-download="https://modrinth.com/mod/culltag/version/i1Q7WI6U" data-version="1.1.2">26.1.2</option><option value="26.1.1" data-target="/wiki/culltag/v/1.1.2/configuration/" data-download="https://modrinth.com/mod/culltag/version/i1Q7WI6U" data-version="1.1.2">26.1.1</option><option value="26.1" data-target="/wiki/culltag/v/1.1.2/configuration/" data-download="https://modrinth.com/mod/culltag/version/i1Q7WI6U" data-version="1.1.2">26.1</option></select></label><a class="release" href="https://modrinth.com/mod/culltag/version/G2bkdCXA" target="_blank" rel="noopener noreferrer"><span>1.1.2</span> <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></div>
+        <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
+        <nav id="sections" aria-label="CullTag guide"><a  href="/wiki/culltag/v/1.1.2/">Getting started</a><a  href="/wiki/culltag/v/1.1.2/how-it-works/">How it works</a><details open><summary>Setup &amp; commands</summary><a  href="/wiki/culltag/v/1.1.2/commands/">Commands</a><a aria-current="page" href="/wiki/culltag/v/1.1.2/configuration/">Configuration</a><a  href="/wiki/culltag/v/1.1.2/compatibility/">Compatibility</a><a  href="/wiki/culltag/v/1.1.2/troubleshooting/">Troubleshooting</a></details></nav><a class="download" href="https://modrinth.com/mod/culltag" target="_blank" rel="noopener noreferrer">Modrinth <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></aside><article><h1 id="configuration">Configuration</h1>
+<p><code>config/culltag.properties</code> is written on first start and rewritten every time it is read, so
+a key you delete comes back with its default and an unparseable value is replaced with one.
+Edits take effect on <code>/culltag reload</code> or a restart.</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Default</th>
+<th>Range</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>enabled</code></td>
+<td><code>true</code></td>
+<td></td>
+<td>Master switch. Turning it off restores every nametag immediately rather than just stopping the sweep.</td>
+</tr>
+<tr>
+<td><code>max_distance</code></td>
+<td><code>32</code></td>
+<td>1 to 64</td>
+<td>How far apart two things can be and still be checked. Beyond this they are left exactly as vanilla draws them.</td>
+</tr>
+<tr>
+<td><code>check_interval_ticks</code></td>
+<td><code>10</code></td>
+<td>1 to 40</td>
+<td>Server ticks between sweeps. 10 is about twice a second; 4 is about five times a second.</td>
+</tr>
+<tr>
+<td><code>cull_entity_nametags</code></td>
+<td><code>true</code></td>
+<td></td>
+<td>Also cull named mobs and armour stands, not just players.</td>
+</tr>
+</tbody>
+</table>
+<p>Notes on each:</p>
+<ul>
+<li><strong><code>max_distance</code></strong> is the main performance dial, because it decides how many things get a
+ray. It is capped at 64 because vanilla stops drawing nametags at 64 blocks, so checking
+further can never change what anybody sees.</li>
+<li><strong><code>check_interval_ticks</code></strong> is a latency dial, not an accuracy one. At 10 a player stepping
+out of cover can keep a hidden nametag for up to half a second. Lower it if that half second
+matters in PvP; the cost scales linearly.</li>
+<li><strong><code>cull_entity_nametags</code></strong> covers named mobs and named armour stands, which vanilla draws
+through walls exactly as it draws a player's. Invisible entities are always skipped, whatever
+this is set to, so armour stands used as holograms stay readable through terrain. Turn it off
+if you have a large number of named visible mobs in one place and want the sweep cheaper.</li>
+</ul>
+<p>Which blocks hide a nametag is <strong>not</strong> in this file. It is the <code>#culltag:transparent</code> block
+tag, which ships covering glass and stained glass, every glass pane, iron bars, chains,
+ladders and scaffolding. Anything in that tag is seen straight through; anything else with a
+collision shape blocks. Override it with a datapack the same way you would any vanilla tag:</p>
+<pre><code class="language-json">// data/yourpack/tags/block/... is not it; override CullTag's own tag instead:
+// data/culltag/tags/block/transparent.json
+{ &quot;replace&quot;: false, &quot;values&quot;: [&quot;minecraft:oak_leaves&quot;] }
+</code></pre>
+<p><code>enabled</code> is also written back to the file by <code>/culltag enable</code> and <code>/culltag disable</code>, so a
+toggle made in game survives a restart.</p>
+</article></main>
+    <footer><span>Renasca Studios</span><a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0" target="_blank" rel="noopener noreferrer">Modpack license <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></footer></body></html>

@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>How it works | Tamekind 1.0.0 | Renasca Wiki</title><meta name="description" content="Tamekind 1.0.0 for Minecraft 26.2, 26.1.2, 26.1.1, 26.1">
+    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css">
+    <script defer src="/wiki/assets/wiki.js"></script>
+    </head><body><a class="skip" href="#content">Skip to content</a><header><div class="top">
+  <a class="brand" href="/wiki/"><img width="34" height="34" alt="" src="/wiki/assets/renasca.webp">Renasca <span>Wiki</span></a>
+  <button type="button" class="search" aria-label="Search the wiki"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button>
+  <nav aria-label="Community"><a href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a><a href="https://github.com/Renasca-Studios/wiki" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></nav>
+</div></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide" id="content"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/tamekind.png" alt=""><a href="/wiki/tamekind/v/1.0.0/">Tamekind</a></div>
+        <div class="editions" data-games="26.2,26.1.2,26.1.1,26.1"><label>Minecraft <select aria-label="Minecraft version" id="minecraft"><option value="26.4" data-target="/wiki/tamekind/how-it-works/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/10495008" data-version="1.1.0">26.4</option><option value="26.3" data-target="/wiki/tamekind/how-it-works/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/10494998" data-version="1.1.0">26.3</option><option value="26.2" data-target="/wiki/tamekind/v/1.0.0/how-it-works/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/8890103" data-version="1.0.0" selected>26.2</option><option value="26.1.2" data-target="/wiki/tamekind/v/1.0.0/how-it-works/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/all" data-version="1.0.0">26.1.2</option><option value="26.1.1" data-target="/wiki/tamekind/v/1.0.0/how-it-works/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/all" data-version="1.0.0">26.1.1</option><option value="26.1" data-target="/wiki/tamekind/v/1.0.0/how-it-works/" data-download="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/all" data-version="1.0.0">26.1</option></select></label><a class="release" href="https://www.curseforge.com/minecraft/mc-mods/tamekind/files/8890103" target="_blank" rel="noopener noreferrer"><span>1.0.0</span> <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></div>
+        <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
+        <nav id="sections" aria-label="Tamekind guide"><a  href="/wiki/tamekind/v/1.0.0/">Getting started</a><a aria-current="page" href="/wiki/tamekind/v/1.0.0/how-it-works/">How it works</a><details><summary>Setup &amp; commands</summary><a  href="/wiki/tamekind/v/1.0.0/commands/">Commands</a><a  href="/wiki/tamekind/v/1.0.0/configuration/">Configuration</a><a  href="/wiki/tamekind/v/1.0.0/mod-compatibility/">Mod compatibility</a><a  href="/wiki/tamekind/v/1.0.0/datapack-tags/">Data pack tags</a><a  href="/wiki/tamekind/v/1.0.0/troubleshooting/">Troubleshooting</a></details></nav><a class="download" href="https://www.curseforge.com/minecraft/mc-mods/tamekind" target="_blank" rel="noopener noreferrer">CurseForge <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></aside><article><h1 id="how-it-works">How It Works</h1>
+<h2 id="herds">Herds</h2>
+<p>Any animal whose type is in <code>tamekind:herdable</code> joins a herd made of the same species within <code>herdSearchRadius</code> (16 blocks by default).</p>
+<p><strong>The alpha</strong> is the lowest-UUID adult among the animal and its herd-mates. Because every member scores the same candidate set, they all elect the same animal, which is what makes it usable as a shared reference. The alpha is visibly larger, and it publishes shelter, grazing and water positions into a shared memory the rest of the herd reads instead of each animal running its own search. That is both a behaviour and a performance decision.</p>
+<p><strong>The watch</strong> rotates. While a herd grazes, one adult holds its head up, sweeps its gaze around and scans at a wider radius than normal, broadcasting danger the moment it sees something. The shift is derived from game time, so nobody guards forever and no handover state has to be stored. The animal on watch is the one not eating, which is the visible tell.</p>
+<p><strong>Followers walk the alpha's route</strong> rather than making a beeline for it, so a moving herd strings out along ground already known to be walkable instead of clumping and shoving itself through terrain the alpha went around.</p>
+<h2 id="the-flight-response">The flight response</h2>
+<p>Fear has stages rather than a single panic flag:</p>
+<ol>
+<li><strong>Alert.</strong> The animal notices a threat further out than the panic radius, stops, and looks at it.</li>
+<li><strong>Freeze.</strong> It holds still. Rabbits and chickens (<code>tamekind:freezers</code>) freeze far longer.</li>
+<li><strong>Drift.</strong> Partway through the freeze, it starts backing away slowly.</li>
+<li><strong>Panic.</strong> Inside the panic radius, it runs.</li>
+</ol>
+<p>Escape positions are scored, not random. An animal avoids dead ends, water edges, and blocks in <code>avoid_blocks</code>; it penalises crops and snow; and at night it prefers lit ground. Babies panic slower and at shorter range. A wounded animal limps.</p>
+<p><strong>Danger spreads.</strong> One animal that sees a threat tells nearby herd-mates, with a cooldown so a herd cannot echo itself into a permanent panic. A danger memory outlasts the threat being visible, so animals stay skittish for a while afterwards.</p>
+<p><strong>A culled herd stops running.</strong> Adults that witness enough herd-mates killed nearby stop fleeing and hold their ground facing the threat. They never fight back; only the panic is suppressed. The count decays, so a herd farmed slowly over hours never turns defiant.</p>
+<h2 id="trust">Trust</h2>
+<p>Feed an animal and it remembers you, per player, persisted across reloads. Crouch while feeding and it bonds faster, since approaching calmly reads as less threatening. Trust decays linearly.</p>
+<p>Trust does things:</p>
+<ul>
+<li>a trusted player sprinting nearby frightens the animal less</li>
+<li>above a threshold, hits stop creating danger memories at all</li>
+<li>trusted animals slow-follow a nearby trusted player</li>
+<li>feeding a well-trusted animal can extend love mode</li>
+<li>trust spreads at a reduced rate to the herd around the animal you fed</li>
+</ul>
+<p>Hitting an animal costs trust and creates a danger memory it shares with its herd.</p>
+<h2 id="habitat-and-the-daily-rhythm">Habitat and the daily rhythm</h2>
+<p>Animals shelter from rain and storms, seek lit ground at night, take midday shade if they are heat-sensitive, drink at water edges, graze (actually eating the grass), wallow in mud if they are pigs, lay eggs near nest blocks if they are chickens, and huddle together to sleep.</p>
+<p><strong>Mothers and calves.</strong> Babies anchor to a nearby adult, calves that lose their parent call out and search, and an adult whose baby was hurt enters a guarding state where it moves toward the baby instead of fleeing.</p>
+<h2 id="individuality">Individuality</h2>
+<p><strong>Temperament</strong> is one of skittish, steady, bold or curious, derived from the entity UUID. It costs no storage, never changes, and scales how far the animal notices threats, how long it freezes, and how quickly it learns to trust you. Two cows in one field behave measurably differently.</p>
+<p><strong>Size</strong> varies per spawn, and a bred calf inherits the midpoint of its parents rather than rolling fresh, so breeding for size compounds across generations. Babies grow smoothly into adults. The alpha carries a small extra bonus.</p>
+<h2 id="the-predator-food-web">The predator food web</h2>
+<p><code>tamekind:predators_of/&lt;prey&gt;</code> drives both halves at once: the prey flees the predator, and the predator hunts the prey. A datapack edit is a real change to the food web, not a one-way flinch.</p>
+<p>Tamed predators never hunt on their own, matching vanilla, so your pet wolf will not work through your own flock.</p>
+<h2 id="level-of-detail">Level of detail</h2>
+<p>Every animal sits in one of four tiers by distance from the nearest player: <code>FULL</code>, <code>SIMPLE</code>, <code>SLEEP</code>, <code>HIBERNATE</code>. Most behaviour only runs at <code>FULL</code>. The tier is cached per entity with jitter so a large farm does not recalculate everything on the same tick.</p>
+<p>This is why Tamekind can afford a herd layer at all, and it is worth knowing when a behaviour &quot;does not work&quot; from across the map. <code>/tamekind list</code> shows the breakdown.</p>
+<h2 id="what-tamekind-never-touches">What Tamekind never touches</h2>
+<p>Leashed, mounted, named, breeding and tamed animals opt out of every movement behaviour and keep their vanilla AI entirely. Loot tables, drops and breeding mechanics are untouched. There are no new items, blocks, entities or recipes.</p>
+<p>The whole design rests on this: a vanilla farm has to keep working exactly as its builder expects.</p>
+</article></main>
+    <footer><span>Renasca Studios</span><a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0" target="_blank" rel="noopener noreferrer">Modpack license <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></footer></body></html>
