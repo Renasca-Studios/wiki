@@ -10,7 +10,7 @@ Chickens lay eggs without nests by default. Named, leashed, mounted, breeding an
 
 ## Installation
 
-Install Tamekind 1.1.0 for [Minecraft 26.3](https://www.curseforge.com/minecraft/mc-mods/tamekind/files/10494998) or [26.4](https://www.curseforge.com/minecraft/mc-mods/tamekind/files/10495008) with [Fabric API](https://modrinth.com/mod/fabric-api) on the server or in singleplayer. Use Java 25+ and Fabric Loader 0.20.1+. Players can join a Tamekind server with vanilla clients.
+Install Tamekind 1.1.0 for [Minecraft 26.3](https://www.curseforge.com/minecraft/mc-mods/tamekind/files/10494998) or [26.4 and 26.4.1](https://www.curseforge.com/minecraft/mc-mods/tamekind/files/10495008) with [Fabric API](https://modrinth.com/mod/fabric-api) on the server or in singleplayer. Use Java 25+ and Fabric Loader 0.20.1+. Players can join a Tamekind server with vanilla clients.
 
 [Approach a herd](How-It-Works.md#approaching-a-herd) at a walk. Sprinting can scatter the animals. Version 1.1.0 also adds dinner bells, herd calls and an advancements tab.
 

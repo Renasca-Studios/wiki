@@ -92,6 +92,9 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.goto(root+'tamekind/?mc=26.3');
   assert.equal(await page.locator('#minecraft').inputValue(),'26.3');
   assert((await page.locator('.cf').getAttribute('href')).endsWith('10494998'));
+  await selectVersion('#minecraft','26.4.1','/tamekind/');
+  assert.equal(await page.locator('#minecraft').inputValue(),'26.4.1');
+  assert((await page.locator('.cf').getAttribute('href')).endsWith('10495008'));
   await page.goto(root+'dreambound/?mc=26.1');
   assert.equal(await page.locator('#minecraft').inputValue(),'26.1');
   assert((await page.locator('.mr').getAttribute('href')).endsWith('m1SihnzA'));
