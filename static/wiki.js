@@ -1,7 +1,16 @@
 const one = selector => document.querySelector(selector);
 const picker = one('#minecraft');
 const gameFilter = one('#game-filter');
-const requested = new URL(location.href).searchParams.get('mc');
+const preference='renasca.minecraft';
+function savedVersion() {
+  try { return localStorage.getItem(preference); } catch { return null; }
+}
+function remember(value) {
+  try {
+    if(value) localStorage.setItem(preference,value);
+    else localStorage.removeItem(preference);
+  } catch { /* Explicit version links still work with storage disabled. */ }
+}
 const inGame = (href,game) => {
   const target = new URL(href,location.href);
   if (game) target.searchParams.set('mc',game);
@@ -9,43 +18,69 @@ const inGame = (href,game) => {
   return target.href;
 };
 let game = '';
-if (gameFilter) {
-  if ([...gameFilter.options].some(o=>o.value===requested)) gameFilter.value=requested;
-  else gameFilter.value='';
-  game=gameFilter.value;
+function showCards(value) {
+  game=value;
+  gameFilter.value=game;
   for(const card of document.querySelectorAll('.card')){
-    if (!game) break;
-    const choice=JSON.parse(card.dataset.choices)[game];
-    card.hidden=!choice;
-    if(!choice)continue;
-    card.href=inGame(choice[1],game);
-    card.querySelector('small').textContent=choice[0];
+    const choices=JSON.parse(card.dataset.choices);
+    const choice=choices[game];
+    card.hidden=Boolean(game && !choice);
+    card.href=inGame((choice || Object.values(choices)[0])[1],game);
+    card.querySelector('small').textContent=choice?.[0] || '';
   }
-  gameFilter.addEventListener('change',()=>location.assign(inGame(location.href,gameFilter.value)));
 }
-if (picker) {
-  const choices=[...picker.options];
-  const chosen=choices.find(o=>o.value===requested) || choices.find(o=>o.defaultSelected);
-  picker.value=chosen.value;
-  const release=one('.release');
-  release.href=chosen.dataset.download;
-  release.title='Open '+chosen.dataset.version+' for Minecraft '+chosen.value;
-  const target=new URL(chosen.dataset.target,location.href);
-  if(location.pathname!==target.pathname) location.replace(inGame(target.href+location.hash,chosen.value));
-  picker.addEventListener('change',()=>{
-    const option=picker.selectedOptions[0];
-    const hash=option.dataset.target===location.pathname ? location.hash : '';
-    location.assign(inGame(option.dataset.target+hash,option.value));
-  });
+function showGuide(option,manual) {
+  const {target,version,cf,mr,jar}=option.dataset;
+  if(target!==location.pathname) {
+    const href=inGame(target,option.value);
+    if(manual) location.assign(href);
+    else location.replace(href);
+    return;
+  }
+  picker.value=option.value;
+  one('.release').textContent=version;
+  one('.jar').href=jar;
+  one('.jar').title='Download '+version+' for Minecraft '+option.value;
+  one('.cf').href=cf;
+  if(mr) one('.mr').href=mr;
 }
-const supported=one('.editions')?.dataset.games.split(',');
-if(supported?.includes(requested) || location.pathname.includes('/v/')) {
-  game=supported.includes(requested)?requested:supported[0];
+function updateLinks() {
   for(const anchor of document.querySelectorAll('a[href]')){
-    if(anchor.origin!==location.origin || !anchor.pathname.startsWith('/wiki/'))continue;
+    if(anchor.origin!==location.origin || !anchor.pathname.startsWith('/wiki/') || anchor.closest('.card'))continue;
     anchor.href=inGame(anchor.href,game);
   }
 }
+function applyVersion(){
+  const explicit=new URL(location.href).searchParams.get('mc');
+  const saved=savedVersion();
+  const requested=explicit || saved;
+  const archive=location.pathname.includes('/v/');
+  if(gameFilter){
+    showCards([...gameFilter.options].some(o=>o.value===requested) ? requested : '');
+  } else if(picker){
+    const options=[...picker.options];
+    const preferred=options.find(o=>o.value===requested);
+    const selected=preferred && (!archive || explicit || preferred.dataset.target===location.pathname) ?
+      preferred : options.find(o=>o.defaultSelected);
+    game=(requested || archive) ? selected.value : '';
+    showGuide(selected,false);
+  } else {
+    game=requested && one('.editions')?.dataset.games.includes(requested) ? requested : '';
+  }
+  updateLinks();
+}
+function chooseVersion(event){
+  game=event.target.value;
+  remember(game);
+  if(picker)showGuide(picker.selectedOptions[0],true);
+  else showCards(game);
+  history.replaceState(null,'',inGame(location.href,game));
+  updateLinks();
+}
+picker?.addEventListener('change',chooseVersion);
+gameFilter?.addEventListener('change',chooseVersion);
+applyVersion();
+window.addEventListener('pageshow',applyVersion);
 const nav = one('.show-nav');
 nav?.addEventListener('click', () => {
   nav.setAttribute('aria-expanded', String(nav.getAttribute('aria-expanded') !== 'true'));

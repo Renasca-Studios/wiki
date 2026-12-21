@@ -75,7 +75,7 @@ dialog::backdrop{background:#060808bb}.query{padding:10px 20px;gap:12px;border-b
 .editions select{max-width:94px}
 .release,.beta{color:var(--accent);font-size:.89rem;line-height:1.4;font-weight:600;gap:4px}
 .release svg{width:14px;height:14px}
-.release:hover{text-decoration:underline}
+
 aside details summary{display:flex;align-items:center;justify-content:space-between;gap:4px;padding:8px 12px;border-radius:5px;cursor:pointer;font-size:.96rem;font-weight:550;color:var(--fg)}
 aside details summary::-webkit-details-marker{display:none}
 aside details summary:after{content:"";width:6px;height:6px;border-right:1.6px solid var(--muted);border-bottom:1.6px solid var(--muted);transform:rotate(-45deg);margin-right:3px}
@@ -89,3 +89,14 @@ aside nav details a[aria-current]{border-color:var(--accent)}
  .editions{order:2;width:100%;justify-content:flex-start;margin:13px 0 0;border:0;padding:0;gap:15px}
  .editions label{flex:none}.filter-games{margin:14px 0}.filter-games label{font-size:.9rem}
 }
+
+.downloads{width:100%;display:grid;gap:10px;margin-top:3px}
+.downloads div,.downloads a{display:flex;align-items:center;gap:4px}
+.downloads div{justify-content:space-between;flex-wrap:wrap;gap:6px 10px}
+.downloads a{font-size:.9rem;color:#d0d4da}
+.downloads svg{width:14px;height:14px}
+.downloads a:hover{color:var(--accent)}
+.downloads .jar{gap:8px;justify-content:center;font-weight:600;color:#ffe1c0;border:1px solid #6f4a30;border-radius:7px;padding:6px 12px;background:#35271e}
+.downloads .jar:hover{background:#493322;color:#fff0d2}
+.jar svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:760px){.downloads{display:flex;gap:10px 18px;align-items:center;flex-wrap:wrap;margin:0}.downloads .jar{padding:5px 8px}.downloads div{gap:13px}.editions{row-gap:11px}}

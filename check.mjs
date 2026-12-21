@@ -24,7 +24,12 @@ function verify(href, origin) {
 }
 for(const origin of pages) {
   const html=read(path.join(root,origin,'index.html'));
-  for(const [,link] of html.matchAll(/(?:href|src|data-target|data-download)="([^"]+)"/g)) verify(link, origin);
+  for(const [,link] of html.matchAll(/(?:href|src|data-target|data-mr|data-cf|data-jar)="([^"]+)"/g)) verify(link, origin);
+  if(origin!=='/' && !origin.startsWith('/regalia/')) {
+    assert(html.includes('class="cf" href="https://www.curseforge.com/'),origin);
+    assert(html.includes('class="jar" href="https://'),origin);
+    assert.equal(html.includes('class="mr" href="https://modrinth.com/'),!origin.startsWith('/tamekind/'),origin);
+  }
   for(const [a,href] of html.matchAll(/<a\b[^>]*href="(https?:[^"]+)"[^>]*>/g)) {
     const external = new URL(href).origin !== 'https://renasca-studios.github.io';
     assert.equal(a.includes('target="_blank" rel="noopener noreferrer"'),external,a);

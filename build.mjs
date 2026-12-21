@@ -3,6 +3,7 @@ import path from 'node:path';
 import MarkdownIt from 'markdown-it';
 import GithubSlugger from 'github-slugger';
 import {navigation} from './sections.mjs';
+import {createHash} from 'node:crypto';
 
 const read = file => fs.readFileSync(file, 'utf8');
 const write = (file, text) => {
@@ -42,6 +43,9 @@ const labels = {
   'Universal-Behaviors':'Detection & alerts', 'Squad-System':'Squad tactics'
 };
 const releases = JSON.parse(read('releases.json'));
+const downloads = JSON.parse(read('downloads.json'));
+const revision = name=>createHash('sha256').update(read('static/'+name)).digest('hex').slice(0,10);
+const cssVersion = revision('wiki.css'), scriptVersion = revision('wiki.js');
 const label = (key,g) => g?.version==='1.5.1' && g.id==='ascendant-armory' &&
   ({'Trait-Synergies':'Trait synergies','Tiers':'Tiers'})[key] ||
   labels[key] || key.replaceAll('-', ' ').replace(/ [A-Z]/g,m=>m.toLowerCase());
@@ -65,8 +69,8 @@ const search = `<dialog aria-label="Search guides and items"><div class="query">
 function layout(title, description, body, home=false) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
     <title>${esc(title)} | Renasca Wiki</title><meta name="description" content="${esc(description)}">
-    <link rel="icon" href="${base}assets/renasca.webp"><link rel="stylesheet" href="${base}assets/wiki.css">
-    <script defer src="${base}assets/wiki.js"></script>${home ? '<script defer src="/wiki/assets/landscape.js"></script>' : ''}
+    <link rel="icon" href="${base}assets/renasca.webp"><link rel="stylesheet" href="${base}assets/wiki.css?v=${cssVersion}">
+    <script defer src="${base}assets/wiki.js?v=${scriptVersion}"></script>${home ? '<script defer src="/wiki/assets/landscape.js"></script>' : ''}
     </head><body><a class="skip" href="#content">Skip to content</a>${header}${search}${body}
     <footer><span>Renasca Studios</span><a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0">Modpack license ${icon('external')}</a></footer></body></html>`;
 }
@@ -160,17 +164,21 @@ function editions(guide) {
 function versionPicker(g,all,file) {
   const choices = all.flatMap(edition=>edition.games.map(game=>{
     const id = edition.downloads[game];
-    const download = !id ? '' : g.download+(g.id==='tamekind'?'/files/':'/version/')+id;
+    const item = downloads[id];
+    const cf = id ? 'https://www.curseforge.com/minecraft/mc-mods/'+g.id+'/files/'+item.curseforge : '';
+    const mr = id && g.id!=='tamekind' ? g.download+'/version/'+id : '';
     const target = url(edition,edition.sources.has(file)?file:'Home');
-    return {game,version:edition.version,download,target,selected:game===g.games[0]};
+    return {game,version:edition.version,cf,mr,jar:item?.jar||'',target,selected:game===g.games[0]};
   }));
   const current=choices.find(c=>c.selected);
-  const options = choices.map(c=>`<option value="${c.game}" data-target="${c.target}" data-download="${c.download}" data-version="${c.version}"${c.selected?' selected':''}>${c.game}</option>`);
+  const options = choices.map(c=>`<option value="${c.game}" data-target="${c.target}" data-cf="${c.cf}" data-mr="${c.mr}" data-jar="${c.jar}" data-version="${c.version}"${c.selected?' selected':''}>${c.game}</option>`);
   const control=choices.length===1 ? `<strong>${current.game}</strong>` :
     `<select aria-label="Minecraft version" id="minecraft">${options.join('')}</select>`;
-  const release=current.download ? `<a class="release" href="${current.download}"><span>${g.version}</span> ${icon('external')}</a>` :
-    `<span class="beta">${g.version}</span>`;
-  return `<div class="editions" data-games="${g.games.join(',')}"><label>Minecraft ${control}</label>${release}</div>`;
+  const platform=(id,label)=>current[id] ? `<a class="${id}" href="${current[id]}">${label} ${icon('external')}</a>` : '';
+  const links=current.jar ? `<div class="downloads">
+    <a class="jar" href="${current.jar}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download .jar</a>
+    <div>${platform('mr','Modrinth')}${platform('cf','CurseForge')}</div></div>` : '';
+  return `<div class="editions" data-games="${g.games.join(',')}"><label>Minecraft ${control}</label><span class="release">${g.version}</span>${links}</div>`;
 }
 
 for(const guide of guides) {
@@ -179,12 +187,10 @@ for(const guide of guides) {
     for(const file of g.files) {
       const page=render(g,file,read(g.sources.get(file)));
       const links=navigation(g,file,f=>`<a ${f===file?'aria-current="page"':''} href="${url(g,f)}">${esc(label(f,g))}</a>`);
-      const download = g.id==='regalia' ? '' :
-        `<a class="download" href="${g.download}">${g.id==='tamekind'?'CurseForge':'Modrinth'} ${icon('external')}</a>`;
       const side=`<aside><a class="back" href="${base}">← All mods</a><div class="guide-name">${art(g)}<a href="${url(g)}">${g.title}</a></div>
         ${versionPicker(g,all,file)}
         <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections">${icon('menu')} Guide pages</button>
-        <nav id="sections" aria-label="${g.title} guide">${links}</nav>${download}</aside>`;
+        <nav id="sections" aria-label="${g.title} guide">${links}</nav></aside>`;
       const title=(file==='Home'?g.title:label(file,g)+' | '+g.title)+(g.latest?'':' '+g.version);
       const inner=`<main class="guide" id="content">${side}<article>${page}</article></main>`;
       write('docs/'+url(g,file).slice(base.length)+'index.html',layout(title,g.latest?g.summary:`${g.title} ${g.version} for Minecraft ${g.games.join(', ')}`,inner));
