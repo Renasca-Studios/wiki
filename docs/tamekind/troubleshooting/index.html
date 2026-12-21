@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Troubleshooting | Tamekind | Renasca Wiki</title><meta name="description" content="Read herd behavior, approach animals and build trust.">
+    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css">
+    <script defer src="/wiki/assets/wiki.js"></script>
+    </head><body><a class="skip" href="#content">Skip to content</a><header><div class="top">
+  <a class="brand" href="/wiki/"><img width="34" height="34" alt="" src="/wiki/assets/renasca.webp">Renasca <span>Wiki</span></a>
+  <button type="button" class="search" aria-label="Search the wiki"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button>
+  <nav aria-label="Community"><a href="https://discord.gg/rJez3V6mTR">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a><a href="https://github.com/Renasca-Studios/wiki">GitHub <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></nav>
+</div></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide" id="content"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/tamekind.png" alt=""><a href="/wiki/tamekind/">Tamekind</a></div>
+      <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
+      <nav id="sections" aria-label="Tamekind guide"><a  href="/wiki/tamekind/">Getting started</a><a  href="/wiki/tamekind/how-it-works/">How it works</a><a  href="/wiki/tamekind/datapack-tags/">Data pack tags</a><a  href="/wiki/tamekind/mod-compatibility/">Mod compatibility</a><a  href="/wiki/tamekind/commands/">Commands</a><a  href="/wiki/tamekind/configuration/">Configuration</a><a aria-current="page" href="/wiki/tamekind/troubleshooting/">Troubleshooting</a></nav><a class="download" href="https://www.curseforge.com/minecraft/mc-mods/tamekind">CurseForge <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></aside><article><h1 id="troubleshooting">Troubleshooting</h1>
+<h2 id="an-animal-ignores-the-herd">An animal ignores the herd</h2>
+<ol>
+<li>Stand beside it and run <code>/tamekind dump</code>. These <a href="/wiki/tamekind/commands/">commands</a> need Game Master permissions. Check movement status, simulation tier and herd size.</li>
+<li>Named, leashed, mounted, breeding and tamed animals skip movement by default. Most behaviors require <code>FULL</code> simulation.</li>
+<li>Check <code>/tamekind config</code> and <code>/tamekind profile</code>. For modded species, check <a href="/wiki/tamekind/datapack-tags/#entity-tags">managed and herdable tags</a>.</li>
+<li>Run <code>/tamekind goals</code>. Look for running goals that already control movement, including goals from other mods.</li>
+</ol>
+<h2 id="feeding-gives-no-trust">Feeding gives no trust</h2>
+<p>An adult in love or on cooldown cannot start another breeding timer. Check crowd limits and optional body condition rules. A rejected feed costs no food. Use <code>/tamekind trust</code> before and after an accepted feed.</p>
+<h2 id="chickens-stopped-laying">Chickens stopped laying</h2>
+<p>Check <code>requireChickenNest</code>. It defaults to <code>false</code>. If enabled, put hay or leaves below or directly beside each adult chicken. Poplar leaves count.</p>
+<h2 id="an-animal-sounds-hurt-or-changes-size">An animal sounds hurt or changes size</h2>
+<p>A higher-pitched call can be an alert. Enable <code>debugLogs</code> to identify real damage sources. Wild wolves may hunt sheep, chickens and rabbits.</p>
+<p>Use <code>/tamekind dump</code> to compare base and final scale. Growth, inherited size and herd leadership can affect the result. If you set a custom base, allow about a second for the size modifier to clear.</p>
+<h2 id="crops-or-pens-take-damage">Crops or pens take damage</h2>
+<p>Stampede crop damage requires both <code>stampedeCropDamageEnabled=true</code> and <code>minecraft:mob_griefing</code>. Check the enclosure for an open route and compare the behavior with <code>panicEnabled=false</code>.</p>
+<h2 id="a-large-farm-slows-down">A large farm slows down</h2>
+<p>Run <code>/tamekind list</code> near the farm. If most animals run at <code>FULL</code>, try lowering <code>fullAiRange</code>. For slowdowns during rain, reduce <code>shelterSearchRadius</code> or <code>shelterVerticalRadius</code>. See <a href="/wiki/tamekind/configuration/#accepted-values">accepted limits</a>.</p>
+<h2 id="settings-did-not-change">Settings did not change</h2>
+<p>Run <code>/tamekind reload</code>. A failed reload keeps the old settings. Correct the reported key and try again.</p>
+<p>Describe the problem with game and mod versions, species, settings, relevant command output and steps to reproduce.</p>
+</article></main>
+    <footer><span>Renasca Studios</span><a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0">Modpack license <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></footer></body></html>

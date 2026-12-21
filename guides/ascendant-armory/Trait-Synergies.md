@@ -1,0 +1,35 @@
+# Ascendant upgrades
+
+At four traits, [use one more Ascension Core at an anvil](Anvil-Mechanics.md#make-it-ascendant) and spend **12 levels** to pick one permanent effect. Taking the result locks all four traits. Make any replacements first.
+
+## Which effects can I choose?
+
+| Ascendant | Requires | Effect |
+| --- | --- | --- |
+| Cryoexecution | Weapon with Frostbite and Execution Damage | +9–25% damage against slowed targets |
+| Plague Doctor | Weapon with Venom and Heal Suppress | +9–25% damage against poisoned targets |
+| Stormbreaker | Weapon with Shock and Wither | +9–25% damage against weakened targets |
+| Overflow | Weapon with Life Steal | Excess healing from Life Steal grants up to 1–4 HP of absorption for 8 seconds |
+| Pursuit | Any weapon | +4–12% damage against targets below half health |
+| Reprisal | Armor or a supported artifact | Hostile mobs that hit you get Slowness I for 2–6 seconds |
+| Tempo | Mining tool | Mine with the right tool to gain Haste I for 2–6 seconds |
+
+Having a pair unlocks a choice. **Only the effect you pick applies.** For example, a sword with Frostbite, Execution Damage, Life Steal and Venom can take Cryoexecution, Overflow or Pursuit.
+
+Choose Cryoexecution and the first hit that triggers Frostbite slows the enemy. The next hit gets bonus damage while the enemy is slow. A teammate’s splash potion of Slowness also works.
+
+Overflow cannot stack with other absorption. Wearing several pieces with Reprisal applies only the longest slow.
+
+## Do I need to train before choosing?
+
+No. Your effect grows as you earn [stars](Practice.md) on all four traits. Add the stars together to check its strength.
+
+| Total stars | Cryoexecution, Plague Doctor or Stormbreaker | Overflow limit | Pursuit | Reprisal or Tempo |
+| ---: | ---: | ---: | ---: | ---: |
+| 4 | +9% | 1 HP | +4% | 2 seconds |
+| 8 | +13% | 1 HP | +6% | 3 seconds |
+| 12 | +17% | 2 HP | +8% | 4 seconds |
+| 16 | +21% | 3 HP | +10% | 5 seconds |
+| 20 | +25% | 4 HP | +12% | 6 seconds |
+
+[Older five-trait items](Tiers.md) take the first eligible effect from the top table automatically.

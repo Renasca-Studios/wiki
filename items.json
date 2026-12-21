@@ -1,0 +1,512 @@
+[
+  {
+    "name": "Adder’s Heart Amulet",
+    "tag": "Venom",
+    "image": "adders_heart.png"
+  },
+  {
+    "name": "Adrenaline Ring",
+    "tag": "Guard",
+    "image": "adrenaline.png"
+  },
+  {
+    "name": "Afterimage Ring",
+    "tag": "Blink",
+    "image": "afterimage.png"
+  },
+  {
+    "name": "Anchor Ring",
+    "tag": "Diving",
+    "image": "anchor.png"
+  },
+  {
+    "name": "Arrowcatch Ring",
+    "tag": "Guard",
+    "image": "arrowcatch.png"
+  },
+  {
+    "name": "Ballast Ring",
+    "tag": "Diving",
+    "image": "ballast.png"
+  },
+  {
+    "name": "Barbed Wire Ring",
+    "tag": "Volley",
+    "image": "barbed_wire.png"
+  },
+  {
+    "name": "Bell Metal Ring",
+    "tag": "Guard",
+    "image": "bell_metal.png"
+  },
+  {
+    "name": "Bitter Root Ring",
+    "tag": "Healing",
+    "image": "bitter_root.png"
+  },
+  {
+    "name": "Blind Spot Ring",
+    "tag": "Blink",
+    "image": "blind_spot.png"
+  },
+  {
+    "name": "Blood Price Ring",
+    "tag": "Blood",
+    "image": "blood_price.png"
+  },
+  {
+    "name": "Bracer Ring",
+    "tag": "Guard",
+    "image": "bracer.png"
+  },
+  {
+    "name": "Canary Ring",
+    "tag": "Mining",
+    "image": "canary.png"
+  },
+  {
+    "name": "Cinder Star Amulet",
+    "tag": "Flame",
+    "image": "cinder_star.png"
+  },
+  {
+    "name": "Cloudburst Ring",
+    "tag": "Storm",
+    "image": "cloudburst.png"
+  },
+  {
+    "name": "Cold Ash Ring",
+    "tag": "Flame",
+    "image": "cold_ash.png"
+  },
+  {
+    "name": "Cutpurse Ring",
+    "tag": "Blink",
+    "image": "cutpurse.png"
+  },
+  {
+    "name": "Double Hook Ring",
+    "tag": "Fishing",
+    "image": "double_hook.png"
+  },
+  {
+    "name": "Exile Ring",
+    "tag": "Curse",
+    "image": "exile.png"
+  },
+  {
+    "name": "Eye of the Rift Amulet",
+    "tag": "Blink",
+    "image": "eye_of_the_rift.png"
+  },
+  {
+    "name": "Fair Wind Ring",
+    "tag": "Travel",
+    "image": "fair_wind.png"
+  },
+  {
+    "name": "Famine Ring",
+    "tag": "Curse",
+    "image": "famine.png"
+  },
+  {
+    "name": "Featherweight Ring",
+    "tag": "Storm",
+    "image": "featherweight.png"
+  },
+  {
+    "name": "Firefly Ring",
+    "tag": "Flame",
+    "image": "firefly.png"
+  },
+  {
+    "name": "Flashpoint Ring",
+    "tag": "Flame",
+    "image": "flashpoint.png"
+  },
+  {
+    "name": "Flint Ring",
+    "tag": "Flame",
+    "image": "flint.png"
+  },
+  {
+    "name": "Flow Gauge Ring",
+    "tag": "Redstone",
+    "image": "flow_gauge.png"
+  },
+  {
+    "name": "Full Cup Ring",
+    "tag": "Healing",
+    "image": "full_cup.png"
+  },
+  {
+    "name": "Furrow Ring",
+    "tag": "Farming",
+    "image": "furrow.png"
+  },
+  {
+    "name": "Gilded Rim Ring",
+    "tag": "Guard",
+    "image": "gilded_rim.png"
+  },
+  {
+    "name": "Glass Heart Amulet",
+    "tag": "Blood",
+    "image": "glass_heart.png"
+  },
+  {
+    "name": "Glass Vein Ring",
+    "tag": "Blood",
+    "image": "glass_vein.png"
+  },
+  {
+    "name": "Grapnel Amulet",
+    "tag": "Fishing",
+    "image": "grapnel.png"
+  },
+  {
+    "name": "Harvest Moon Amulet",
+    "tag": "Farming",
+    "image": "harvest_moon.png"
+  },
+  {
+    "name": "Hedgehog Ring",
+    "tag": "Guard",
+    "image": "hedgehog.png"
+  },
+  {
+    "name": "Hemlock Ring",
+    "tag": "Venom",
+    "image": "hemlock.png"
+  },
+  {
+    "name": "Hollow Crown Amulet",
+    "tag": "Blood",
+    "image": "hollow_crown.png"
+  },
+  {
+    "name": "Honey Veil Ring",
+    "tag": "Farming",
+    "image": "honey_veil.png"
+  },
+  {
+    "name": "Honeycomb Ring",
+    "tag": "Healing",
+    "image": "honeycomb.png"
+  },
+  {
+    "name": "Hourglass Ring",
+    "tag": "Survival",
+    "image": "hourglass.png"
+  },
+  {
+    "name": "Keystone Amulet",
+    "tag": "Building",
+    "image": "keystone.png"
+  },
+  {
+    "name": "Kiln Ring",
+    "tag": "Survival",
+    "image": "kiln.png"
+  },
+  {
+    "name": "Lamplighter Ring",
+    "tag": "Mining",
+    "image": "lamplighter.png"
+  },
+  {
+    "name": "Last Rites Ring",
+    "tag": "Blood",
+    "image": "last_rites.png"
+  },
+  {
+    "name": "Live Wire Ring",
+    "tag": "Redstone",
+    "image": "live_wire.png"
+  },
+  {
+    "name": "Lodestone Ring",
+    "tag": "Mining",
+    "image": "lodestone.png"
+  },
+  {
+    "name": "Long Arm Ring",
+    "tag": "Building",
+    "image": "long_arm.png"
+  },
+  {
+    "name": "Long Toss Ring",
+    "tag": "Brewing",
+    "image": "long_toss.png"
+  },
+  {
+    "name": "Mercy Ring",
+    "tag": "Healing",
+    "image": "mercy.png"
+  },
+  {
+    "name": "Milestone Ring",
+    "tag": "Travel",
+    "image": "milestone.png"
+  },
+  {
+    "name": "Milkstone Ring",
+    "tag": "Brewing",
+    "image": "milkstone.png"
+  },
+  {
+    "name": "Mirror Shard Amulet",
+    "tag": "Guard",
+    "image": "mirror_shard.png"
+  },
+  {
+    "name": "Moonstone Ring",
+    "tag": "Blink",
+    "image": "moonstone.png"
+  },
+  {
+    "name": "Mosaic Ring",
+    "tag": "Building",
+    "image": "mosaic.png"
+  },
+  {
+    "name": "Nine Lives Ring",
+    "tag": "Blood",
+    "image": "nine_lives.png"
+  },
+  {
+    "name": "Open Hand Ring",
+    "tag": "Melee",
+    "image": "open_hand.png"
+  },
+  {
+    "name": "Ore Press Ring",
+    "tag": "Mining",
+    "image": "ore_press.png"
+  },
+  {
+    "name": "Pale Thorn Ring",
+    "tag": "Blood",
+    "image": "pale_thorn.png"
+  },
+  {
+    "name": "Penance Ring",
+    "tag": "Curse",
+    "image": "penance.png"
+  },
+  {
+    "name": "Piton Ring",
+    "tag": "Mining",
+    "image": "piton.png"
+  },
+  {
+    "name": "Quarry Heart Amulet",
+    "tag": "Mining",
+    "image": "quarry_heart.png"
+  },
+  {
+    "name": "Quick Pulse Ring",
+    "tag": "Healing",
+    "image": "quick_pulse.png"
+  },
+  {
+    "name": "Quick Sip Ring",
+    "tag": "Brewing",
+    "image": "quick_sip.png"
+  },
+  {
+    "name": "Quickstring Ring",
+    "tag": "Volley",
+    "image": "quickstring.png"
+  },
+  {
+    "name": "Quickthorn Ring",
+    "tag": "Guard",
+    "image": "quickthorn.png"
+  },
+  {
+    "name": "Ratchet Ring",
+    "tag": "Redstone",
+    "image": "ratchet.png"
+  },
+  {
+    "name": "Recurve Amulet",
+    "tag": "Volley",
+    "image": "recurve.png"
+  },
+  {
+    "name": "Red Thread Ring",
+    "tag": "Blood",
+    "image": "red_thread.png"
+  },
+  {
+    "name": "Saint’s Bell Amulet",
+    "tag": "Healing",
+    "image": "saints_bell.png"
+  },
+  {
+    "name": "Second Helping Ring",
+    "tag": "Healing",
+    "image": "second_helping.png"
+  },
+  {
+    "name": "Second Thoughts Ring",
+    "tag": "Building",
+    "image": "second_thoughts.png"
+  },
+  {
+    "name": "Shed Skin Ring",
+    "tag": "Venom",
+    "image": "shed_skin.png"
+  },
+  {
+    "name": "Shepherd’s Crook Ring",
+    "tag": "Farming",
+    "image": "shepherds_crook.png"
+  },
+  {
+    "name": "Skipping Stone Ring",
+    "tag": "Diving",
+    "image": "skipping_stone.png"
+  },
+  {
+    "name": "Slack Line Ring",
+    "tag": "Fishing",
+    "image": "slack_line.png"
+  },
+  {
+    "name": "Sleight of Hand Ring",
+    "tag": "Survival",
+    "image": "sleight_of_hand.png"
+  },
+  {
+    "name": "Snakebite Ring",
+    "tag": "Venom",
+    "image": "snakebite.png"
+  },
+  {
+    "name": "Soft Landing Ring",
+    "tag": "Farming",
+    "image": "soft_landing.png"
+  },
+  {
+    "name": "Soft Step Ring",
+    "tag": "Survival",
+    "image": "soft_step.png"
+  },
+  {
+    "name": "Spare String Ring",
+    "tag": "Survival",
+    "image": "spare_string.png"
+  },
+  {
+    "name": "Sparrow Ring",
+    "tag": "Volley",
+    "image": "sparrow.png"
+  },
+  {
+    "name": "Split Reed Ring",
+    "tag": "Volley",
+    "image": "split_reed.png"
+  },
+  {
+    "name": "Spool Ring",
+    "tag": "Redstone",
+    "image": "spool.png"
+  },
+  {
+    "name": "Static Ring",
+    "tag": "Storm",
+    "image": "static.png"
+  },
+  {
+    "name": "Surefoot Ring",
+    "tag": "Travel",
+    "image": "surefoot.png"
+  },
+  {
+    "name": "Tailwind Ring",
+    "tag": "Storm",
+    "image": "tailwind.png"
+  },
+  {
+    "name": "Thunderclap Ring",
+    "tag": "Storm",
+    "image": "thunderclap.png"
+  },
+  {
+    "name": "Thunderhead Amulet",
+    "tag": "Storm",
+    "image": "thunderhead.png"
+  },
+  {
+    "name": "Tide Bell Ring",
+    "tag": "Diving",
+    "image": "tide_bell.png"
+  },
+  {
+    "name": "Torchshot Ring",
+    "tag": "Volley",
+    "image": "torchshot.png"
+  },
+  {
+    "name": "Trailhead Ring",
+    "tag": "Travel",
+    "image": "trailhead.png"
+  },
+  {
+    "name": "Twin Fangs Amulet",
+    "tag": "Volley",
+    "image": "twin_fangs.png"
+  },
+  {
+    "name": "Unbroken Seal Amulet",
+    "tag": "Curse",
+    "image": "unbroken_seal.png"
+  },
+  {
+    "name": "Vault Ring",
+    "tag": "Travel",
+    "image": "vault.png"
+  },
+  {
+    "name": "Voltmeter Ring",
+    "tag": "Redstone",
+    "image": "voltmeter.png"
+  },
+  {
+    "name": "Wayfire Amulet",
+    "tag": "Travel",
+    "image": "wayfire.png"
+  },
+  {
+    "name": "Widow’s Kiss Ring",
+    "tag": "Venom",
+    "image": "widows_kiss.png"
+  },
+  {
+    "name": "Wildfire Ring",
+    "tag": "Curse",
+    "image": "wildfire.png"
+  },
+  {
+    "name": "Windrunner Amulet",
+    "tag": "Travel",
+    "image": "windrunner.png"
+  },
+  {
+    "name": "Witchglass Amulet",
+    "tag": "Brewing",
+    "image": "witchglass.png"
+  },
+  {
+    "name": "Woodpecker Ring",
+    "tag": "Survival",
+    "image": "woodpecker.png"
+  },
+  {
+    "name": "Wormhole Ring",
+    "tag": "Survival",
+    "image": "wormhole.png"
+  }
+]

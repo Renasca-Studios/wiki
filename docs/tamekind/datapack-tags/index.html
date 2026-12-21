@@ -1,0 +1,124 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Data pack tags | Tamekind | Renasca Wiki</title><meta name="description" content="Read herd behavior, approach animals and build trust.">
+    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css">
+    <script defer src="/wiki/assets/wiki.js"></script>
+    </head><body><a class="skip" href="#content">Skip to content</a><header><div class="top">
+  <a class="brand" href="/wiki/"><img width="34" height="34" alt="" src="/wiki/assets/renasca.webp">Renasca <span>Wiki</span></a>
+  <button type="button" class="search" aria-label="Search the wiki"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button>
+  <nav aria-label="Community"><a href="https://discord.gg/rJez3V6mTR">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a><a href="https://github.com/Renasca-Studios/wiki">GitHub <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></nav>
+</div></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide" id="content"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/tamekind.png" alt=""><a href="/wiki/tamekind/">Tamekind</a></div>
+      <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
+      <nav id="sections" aria-label="Tamekind guide"><a  href="/wiki/tamekind/">Getting started</a><a  href="/wiki/tamekind/how-it-works/">How it works</a><a aria-current="page" href="/wiki/tamekind/datapack-tags/">Data pack tags</a><a  href="/wiki/tamekind/mod-compatibility/">Mod compatibility</a><a  href="/wiki/tamekind/commands/">Commands</a><a  href="/wiki/tamekind/configuration/">Configuration</a><a  href="/wiki/tamekind/troubleshooting/">Troubleshooting</a></nav><a class="download" href="https://www.curseforge.com/minecraft/mc-mods/tamekind">CurseForge <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></aside><article><h1 id="datapack-tags">Datapack Tags</h1>
+<p>Use datapack tags to change which animals and blocks Tamekind recognises.</p>
+<p>Use <code>&quot;replace&quot;: false</code> to keep existing entries. Mark optional mod IDs with <code>&quot;required&quot;: false</code>. This example adds a herd animal when placed in <code>data/tamekind/tags/entity_type/herdable.json</code>.</p>
+<pre><code class="language-json">{
+  &quot;replace&quot;: false,
+  &quot;values&quot;: [
+    { &quot;id&quot;: &quot;somemod:capybara&quot;, &quot;required&quot;: false }
+  ]
+}
+</code></pre>
+<h2 id="entity-tags">Entity tags</h2>
+<p><code>data/tamekind/tags/entity_type/</code></p>
+<table>
+<thead>
+<tr>
+<th>Tag</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>managed</code></td>
+<td>enables Tamekind for a species derived from Minecraft's Animal class. Includes <code>#tamekind:herdable</code> and <code>#tamekind:mounts</code> by default</td>
+</tr>
+<tr>
+<td><code>grazers</code></td>
+<td>allows managed animals to turn grass into dirt when mob griefing is enabled</td>
+</tr>
+<tr>
+<td><code>herdable</code></td>
+<td>enables following, alpha election, watch duty, shared positions and panic spread</td>
+</tr>
+<tr>
+<td><code>predators</code></td>
+<td>counts as a general threat, including the Frostbite in the 26.4 preview. Tamed animals and members of the same species are excluded</td>
+</tr>
+<tr>
+<td><code>predators_of/&lt;namespace&gt;/&lt;path&gt;</code></td>
+<td>the named prey flees these predators. Wolves and foxes also use the tag to hunt</td>
+</tr>
+<tr>
+<td><code>disabled</code></td>
+<td>disables Tamekind behaviours for this type while preserving existing saved memories and base size</td>
+</tr>
+<tr>
+<td><code>freezers</code></td>
+<td>freezes far longer when alerted, and skips the drift-away stage. Rabbits and chickens by default</td>
+</tr>
+<tr>
+<td><code>mating_displays</code></td>
+<td>performs a courtship display before breeding</td>
+</tr>
+<tr>
+<td><code>heat_sensitive</code></td>
+<td>seeks shade at midday and all summer</td>
+</tr>
+<tr>
+<td><code>mounts</code></td>
+<td>feeding counts as feeding a mount, which extends how long the trust lasts</td>
+</tr>
+</tbody>
+</table>
+<p>For a solitary species, use <code>managed.json</code> instead. Add the same entry to <code>grazers.json</code> only for a grass eater. A predator listed as a threat does not have to be managed. After adding species, restart or reload the affected chunks so the animals receive their goals. Previously saved base sizes and memories are preserved.</p>
+<p>The shipped <code>predators_of/minecraft/fox</code> includes wolves. Set <code>predatorTurfConflictEnabled=false</code> to suppress this Tamekind rivalry at runtime. Vanilla targeting remains independent.</p>
+<p>Adding a predator makes prey flee. Only wolves and foxes get Tamekind hunting goals. See <a href="/wiki/tamekind/mod-compatibility/">Mod Compatibility</a>.</p>
+<h2 id="block-tags">Block tags</h2>
+<p><code>data/tamekind/tags/block/</code></p>
+<table>
+<thead>
+<tr>
+<th>Tag</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>grazing_blocks</code></td>
+<td>animals graze and rest here</td>
+</tr>
+<tr>
+<td><code>shelter_blocks</code></td>
+<td>counts as cover overhead, even under open sky</td>
+</tr>
+<tr>
+<td><code>comfort_blocks</code></td>
+<td>preferred ground for resting, including wool, wool stairs and wool slabs</td>
+</tr>
+<tr>
+<td><code>nest_blocks</code></td>
+<td>with <code>requireChickenNest=true</code>, a laying chicken needs one below or beside it. Hay and leaves, including poplar, count</td>
+</tr>
+<tr>
+<td><code>water_blocks</code></td>
+<td>animals drink at the edge of these</td>
+</tr>
+<tr>
+<td><code>avoid_blocks</code></td>
+<td>hazard detection and escape destination checks, including lava, fire, cactus, powder snow and the optional 26.4 brittle ice and icicle entries</td>
+</tr>
+<tr>
+<td><code>soft_avoid_blocks</code></td>
+<td>avoided when there is a better option. Crops, farmland, snow</td>
+</tr>
+</tbody>
+</table>
+<p>Stampede damage only applies to blocks in both <code>tamekind:soft_avoid_blocks</code> and <code>minecraft:crops</code>. It requires <code>stampedeCropDamageEnabled=true</code> and the mob griefing rule.</p>
+<p>Add soft ground to <code>comfort_blocks</code> and custom drinking water to <code>water_blocks</code>.</p>
+<h2 id="biome-tags">Biome tags</h2>
+<p><code>data/tamekind/tags/worldgen/biome/comfortable_in/&lt;namespace&gt;/&lt;path&gt;</code></p>
+<p>An animal grazes longer in a listed biome. Each species has its own list. The Dappled Forest is included for sheep, chickens, cows, pigs, rabbits and foxes. To extend this for cows, add biome IDs to <code>data/tamekind/tags/worldgen/biome/comfortable_in/minecraft/cow.json</code>.</p>
+<h2 id="missing-entries">Missing entries</h2>
+<p>If a behavior stops after a pack change, check the namespace and file path. Missing tag files can leave the eligible list empty.</p>
+</article></main>
+    <footer><span>Renasca Studios</span><a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0">Modpack license <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></footer></body></html>

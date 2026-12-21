@@ -1,0 +1,387 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Configuration | Warband | Renasca Wiki</title><meta name="description" content="Learn how mobs track you, call for help and break through defenses.">
+    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css">
+    <script defer src="/wiki/assets/wiki.js"></script>
+    </head><body><a class="skip" href="#content">Skip to content</a><header><div class="top">
+  <a class="brand" href="/wiki/"><img width="34" height="34" alt="" src="/wiki/assets/renasca.webp">Renasca <span>Wiki</span></a>
+  <button type="button" class="search" aria-label="Search the wiki"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button>
+  <nav aria-label="Community"><a href="https://discord.gg/rJez3V6mTR">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a><a href="https://github.com/Renasca-Studios/wiki">GitHub <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></nav>
+</div></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide" id="content"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/warband.webp" alt=""><a href="/wiki/warband/">Warband</a></div>
+      <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
+      <nav id="sections" aria-label="Warband guide"><a  href="/wiki/warband/">Getting started</a><a  href="/wiki/warband/squad-system/">Squad tactics</a><a  href="/wiki/warband/siege-and-repairs/">Siege and repairs</a><a  href="/wiki/warband/difficulty/">Difficulty</a><a  href="/wiki/warband/universal-behaviors/">Detection &amp; alerts</a><a  href="/wiki/warband/illager-war/">Illager war</a><a  href="/wiki/warband/multiplayer/">Multiplayer</a><a  href="/wiki/warband/blazes-and-witches/">Blazes and witches</a><a  href="/wiki/warband/bosses/">Bosses</a><a  href="/wiki/warband/commands/">Commands</a><a  href="/wiki/warband/compatibility/">Compatibility</a><a aria-current="page" href="/wiki/warband/configuration/">Configuration</a><a  href="/wiki/warband/creepers/">Creepers</a><a  href="/wiki/warband/endermen/">Endermen</a><a  href="/wiki/warband/extended-mobs/">Extended mobs</a><a  href="/wiki/warband/hoglins/">Hoglins</a><a  href="/wiki/warband/iron-golems/">Iron golems</a><a  href="/wiki/warband/phantoms/">Phantoms</a><a  href="/wiki/warband/piglins/">Piglins</a><a  href="/wiki/warband/skeletons/">Skeletons</a><a  href="/wiki/warband/slimes/">Slimes</a><a  href="/wiki/warband/spiders/">Spiders</a><a  href="/wiki/warband/zombies-and-drowned/">Zombies and drowned</a></nav><a class="download" href="https://modrinth.com/mod/warband">Modrinth <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></aside><article><h1 id="configuration">Configuration</h1>
+<p>Edit <code>config/warband.properties</code> on the server or in your singleplayer instance. Run <code>/warband reload</code> with Game Master permission. If the file can't be read or contains a non-finite number such as <code>NaN</code>, Warband keeps the last working settings. Check the log for the affected key.</p>
+<h2 id="profiles">Profiles</h2>
+<p>Choose a single <code>configProfile</code> value. Use <code>CUSTOM</code> if you want individual values to take priority.</p>
+<table>
+<thead>
+<tr>
+<th>Profile</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>CUSTOM</code></td>
+<td>Default. Uses the individual settings in the file.</td>
+</tr>
+<tr>
+<td><code>VANILLA_PLUS</code></td>
+<td>Fewer tactical mobs and smaller bonuses. Disables grudges, rivalries, bounty hunters, temporary blocks, boss abilities and horn commands.</td>
+</tr>
+<tr>
+<td><code>FANTASY</code></td>
+<td>Sets squad, combat, multiplayer and anti-farm values. Check separate feature switches if you've changed profiles.</td>
+</tr>
+</tbody>
+</table>
+<p>Older configs can use <code>SOFT</code> for <code>VANILLA_PLUS</code>. <code>RPG</code>, <code>BALANCED</code> and <code>BRUTAL</code> all select <code>FANTASY</code>.</p>
+<h2 id="regional-difficulty">Regional difficulty</h2>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>difficultyMode</code></td>
+<td><code>REGIONAL</code> or <code>DISTANCE</code>.</td>
+</tr>
+<tr>
+<td><code>regionalSampleRadiusChunks</code></td>
+<td>How far around players regional pressure samples.</td>
+</tr>
+<tr>
+<td><code>regionalBlendRate</code></td>
+<td>Base rate at which a cell moves toward current player pressure. Default <code>0.20</code>.</td>
+</tr>
+<tr>
+<td><code>regionalAccelerationPerSample</code> / <code>regionalAccelerationMax</code></td>
+<td>Faster learning for sustained pressure. Defaults <code>0.03</code> / <code>0.25</code>.</td>
+</tr>
+<tr>
+<td><code>regionalIncreaseDelaySeconds</code></td>
+<td>Sustained pressure required before a cell can rise. Default <code>0</code> (rises on the next sample).</td>
+</tr>
+<tr>
+<td><code>regionalDecayDelaySeconds</code></td>
+<td>Grace period before a cell decays after pressure leaves.</td>
+</tr>
+<tr>
+<td><code>regionalDecayRate</code></td>
+<td>Per-sample decay once decay starts.</td>
+</tr>
+<tr>
+<td><code>regionalPlayerBonus</code></td>
+<td>Extra regional target per additional nearby player.</td>
+</tr>
+<tr>
+<td><code>safeRadius</code></td>
+<td>Default 96 blocks around Overworld spawn. Encounter-specific minimums still apply.</td>
+</tr>
+<tr>
+<td><code>regionalSpawnRampBlocks</code></td>
+<td>Distance after the safe radius to reach full regional pressure. Default 256 blocks.</td>
+</tr>
+<tr>
+<td><code>overworldDepthDifficultyEnabled</code></td>
+<td>Adds cave pressure in the Overworld below <code>overworldDepthStartY</code>.</td>
+</tr>
+<tr>
+<td><code>overworldDepthStartY</code> / <code>overworldDepthMaxY</code> / <code>overworldDepthBonusMax</code></td>
+<td>Depth ramp: starts at the first Y, reaches max bonus at the second Y.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="multiplayer">Multiplayer</h2>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>maxSmartMobsPerPlayer</code></td>
+<td>Local limit for tactical mobs before counting extra players. Default 24.</td>
+</tr>
+<tr>
+<td><code>multiplayerFeaturesEnabled</code></td>
+<td>Enables threat memory, area smart budgets, shared intel, and death mercy.</td>
+</tr>
+<tr>
+<td><code>multiplayerSmartMobsPerExtraPlayer</code></td>
+<td>Extra tactical-AI budget per additional nearby active player.</td>
+</tr>
+<tr>
+<td><code>multiplayerEncounterBonusPerExtraPlayer</code></td>
+<td>Encounter enhancement multiplier per extra player.</td>
+</tr>
+<tr>
+<td><code>multiplayerDeathMercySeconds</code></td>
+<td>Duration of local pressure reduction after a player death.</td>
+</tr>
+<tr>
+<td><code>multiplayerDeathMercyRadius</code></td>
+<td>Radius of that mercy area.</td>
+</tr>
+<tr>
+<td><code>multiplayerDeathMercyStrength</code></td>
+<td>How strongly death mercy lowers encounter pressure.</td>
+</tr>
+<tr>
+<td><code>multiplayerDogpilePenalty</code></td>
+<td>Threat-score penalty per squadmate already targeting the same player.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="siege-and-obstacles">Siege and obstacles</h2>
+<p>See <a href="/wiki/warband/siege-and-repairs/">Siege and repairs</a> for repair timing, player edits and the <code>minecraft:mob_griefing</code> rule.</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>siegeMiningEnabled</code></td>
+<td>Diggers break through walls to reach a target they cannot path to. Default <code>true</code>.</td>
+</tr>
+<tr>
+<td><code>siegeMiningDeferToOtherMods</code></td>
+<td>Lets <a href="/wiki/warband/compatibility/">Zombie Break &amp; Build</a> handle mining. Default <code>true</code>.</td>
+</tr>
+<tr>
+<td><code>siegeMiningPermanent</code></td>
+<td>Leave future mined openings unrepaired. Default <code>false</code>.</td>
+</tr>
+<tr>
+<td><code>siegeMiningRestoreSeconds</code></td>
+<td>How long to wait before trying a repair. Default 90 seconds.</td>
+</tr>
+<tr>
+<td><code>siegeMiningBlockTag</code></td>
+<td>Default <code>warband:siege_breakable</code>. Includes wool stairs and slabs.</td>
+</tr>
+<tr>
+<td><code>creeperBreachEnabled</code></td>
+<td>Let trapped creepers deliberately blow a hole in a wall. Default <code>true</code>. Vanilla explosions still work when this is off.</td>
+</tr>
+<tr>
+<td><code>climbableBlocksEnabled</code></td>
+<td>Mobs climb ladders and vines. Default <code>true</code>.</td>
+</tr>
+<tr>
+<td><code>doorOpeningEnabled</code></td>
+<td>Illagers, piglins and drowned open wooden doors and shut them behind. Default <code>true</code>. Iron doors stay shut.</td>
+</tr>
+<tr>
+<td><code>explosionAvoidanceEnabled</code></td>
+<td>Mobs scatter from swelling creepers, lit TNT and wardens. Default <code>true</code>.</td>
+</tr>
+<tr>
+<td><code>vehicleEscapeEnabled</code></td>
+<td>Mobs can leave stationary boats and minecarts. Default <code>true</code>.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="alerts-and-sound">Alerts and sound</h2>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Default behavior</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>perceptionCuesEnabled=true</code></td>
+<td>Private action-bar alerts and sounds for suspicion, detection and losing pursuers</td>
+</tr>
+<tr>
+<td><code>tacticalBarksEnabled=true</code></td>
+<td>Shared mob sounds for tactical actions</td>
+</tr>
+</tbody>
+</table>
+<h2 id="ranged-and-projectile-tuning">Ranged and projectile tuning</h2>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>rangedTuningEnabled</code></td>
+<td>Skeleton shot timing and accuracy scale with Warband difficulty. Default <code>true</code>. Pillager crossbows are unchanged.</td>
+</tr>
+<tr>
+<td><code>rangedAccuracyBonusMax</code></td>
+<td>Maximum share of vanilla arrow spread removed at difficulty 1.0. Default <code>0.50</code>.</td>
+</tr>
+<tr>
+<td><code>rangedCadenceBonusMax</code></td>
+<td>Maximum share of vanilla shot interval removed at difficulty 1.0. Default <code>0.35</code>.</td>
+</tr>
+<tr>
+<td><code>ghastVolleyEnabled</code></td>
+<td>Ghasts fire short spread volleys instead of single fireballs. Default <code>true</code>.</td>
+</tr>
+<tr>
+<td><code>blazeFireballVariationEnabled</code></td>
+<td>Blazes vary fireball timing and spread. Default <code>true</code>.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="modded-mob-support">Modded mob support</h2>
+<p>Many mobs that extend a matching vanilla class inherit its tactics automatically. To add a different mob, set <code>customMobPools</code> to the pool name, <code>&gt;</code> and the entity ID. Separate IDs within a pool with commas and pools with a semicolon.</p>
+<pre><code class="language-properties">customMobPools=ZOMBIE_FAMILY&gt;examplemod:armored_zombie;SPIDER&gt;examplemod:giant_spider
+</code></pre>
+<p>The available pools are <code>SPIDER</code>, <code>CAVE_SPIDER</code>, <code>ABSTRACT_SKELETON</code>, <code>STRAY</code>, <code>BOGGED</code>, <code>RANGED_ATTACK</code>, <code>ZOMBIE_FAMILY</code>, <code>CREEPER</code>, <code>ENDERMAN</code>, <code>ABSTRACT_PIGLIN</code>, <code>BLAZE</code>, <code>WITCH</code>, <code>SLIME_FAMILY</code>, <code>HOGLIN_FAMILY</code>, <code>ILLAGER_LIKE</code>, <code>PHANTOM</code>, <code>GUARDIAN</code>, <code>SHULKER</code>, <code>GHAST</code>, <code>RAVAGER</code>, <code>WARDEN</code>.</p>
+<p>Illager mods are handled separately, through entity-type tags. See <a href="/wiki/warband/compatibility/#adding-another-illager-mod-yourself">Compatibility</a>.</p>
+<h2 id="translation">Translation</h2>
+<p>Warband ships English and Spanish (Spain) for alerts, faction reports and command replies. Clients without the language files see English. A resource pack can override <code>assets/warband/lang/en_us.json</code> or <code>es_es.json</code>. Keep numbered placeholders such as <code>%1$s</code> when translating names and messages.</p>
+<h2 id="tactics-and-debug">Tactics and debug</h2>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>disabledTactics</code></td>
+<td>Comma-separated tactic names to suppress, e.g. <code>SPIDER_WEB,ENDERMAN_DISRUPT</code>.</td>
+</tr>
+<tr>
+<td><code>debugTacticLogs</code></td>
+<td>Logs every tactic. Turn this off after troubleshooting to keep busy server logs readable.</td>
+</tr>
+<tr>
+<td><code>extendedMobTacticsEnabled</code></td>
+<td>Enables guardian, shulker, ghast, cave spider, ravager, and warden tactics.</td>
+</tr>
+<tr>
+<td><code>temporaryTacticBlocks</code></td>
+<td>Allows temporary webs, ice, pillars and Enderman obstructions.</td>
+</tr>
+<tr>
+<td><code>seekShelterEnabled</code></td>
+<td>Predictive sun shelter for sun-sensitive undead at dawn. Default <code>true</code>.</td>
+</tr>
+<tr>
+<td><code>spawnerDifficultyFloor</code></td>
+<td>Minimum difficulty (0.0–1.0) for spawner, trial spawner, and summoned mobs. Default <code>0.45</code>. Set to <code>0</code> to remove this minimum.</td>
+</tr>
+<tr>
+<td><code>naturalJockeysEnabled</code></td>
+<td>Out of combat, skeletons can mount spiders and baby zombies can mount chickens. Default <code>true</code>.</td>
+</tr>
+<tr>
+<td><code>naturalJockeyMinDifficulty</code></td>
+<td>Difficulty required before a mob is smart enough to form a jockey. Default <code>0.35</code>.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="illager-war">Illager War</h2>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>illagerFactionsEnabled</code></td>
+<td>Enables faction identity, ranks, and faction data.</td>
+</tr>
+<tr>
+<td><code>illagerDoctrineEnabled</code></td>
+<td>Enables faction doctrine behavior in normal combat.</td>
+</tr>
+<tr>
+<td><code>illagerGrudgesEnabled</code></td>
+<td>Enables survivor grudges, revenge patrols, heat, and bounty hunters.</td>
+</tr>
+<tr>
+<td><code>illagerRivalriesEnabled</code></td>
+<td>Allows rival factions to intercept revenge patrols.</td>
+</tr>
+<tr>
+<td><code>illagerRaidDoctrineEnabled</code></td>
+<td>Enables doctrine behavior during raids.</td>
+</tr>
+<tr>
+<td><code>illagerFactionBannersEnabled</code></td>
+<td>Gives faction banner visuals where applicable.</td>
+</tr>
+<tr>
+<td><code>illagerRoleGearEnabled</code></td>
+<td>Enables faction/role loadouts.</td>
+</tr>
+<tr>
+<td><code>illagerBountyHuntersEnabled</code></td>
+<td>Enables bounty hunter spawns from faction heat.</td>
+</tr>
+<tr>
+<td><code>illagerStrongholdsEnabled</code></td>
+<td>Enables mansion/outpost/camp/seat garrison treatment.</td>
+</tr>
+<tr>
+<td><code>mansionGarrisonFloor</code></td>
+<td>Minimum difficulty for faction seats.</td>
+</tr>
+<tr>
+<td><code>outpostGarrisonFloor</code></td>
+<td>Minimum difficulty for faction camps.</td>
+</tr>
+<tr>
+<td><code>warmarshalHealthBonus</code> / <code>warmarshalDamageBonus</code></td>
+<td>Warmarshal boss stat multipliers.</td>
+</tr>
+<tr>
+<td><code>raidPredationEnabled</code></td>
+<td>Active raiders pillage every animal in range once village defenders are down. Default <code>true</code>.</td>
+</tr>
+<tr>
+<td><code>raidFinaleBountyEnabled</code></td>
+<td>High-ominous raids summon a faction bounty hunter on the final wave. Default <code>true</code>.</td>
+</tr>
+<tr>
+<td><code>raidRivalInterceptEnabled</code></td>
+<td>Medium-or-higher ominous raids can attract a rival faction patrol that attacks the raiders. Default <code>true</code>.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="other-settings">Other settings</h2>
+<p><code>goatHornCommandEnabled</code> toggles <a href="/wiki/warband/iron-golems/">goat horn effects</a>. The file also covers squad size, stat bonuses, encounter pacing, anti-farm thresholds and XP scaling.</p>
+<h2 id="bosses">Bosses</h2>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>witherAbilitiesEnabled</code></td>
+<td>Toggle Warband phase abilities for the Wither. Default <code>true</code>.</td>
+</tr>
+<tr>
+<td><code>enderDragonAbilitiesEnabled</code></td>
+<td>Toggle Warband phase abilities for the Ender Dragon. Default <code>true</code>. Auto-suppressed if <a href="https://modrinth.com/mod/true-ending">True Ending</a> is loaded as either the Fabric mod or the datapack.</td>
+</tr>
+</tbody>
+</table>
+<p>If the new keys are absent, Warband uses the old <code>bossAbilitiesEnabled</code> value as the default for both.</p>
+</article></main>
+    <footer><span>Renasca Studios</span><a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0">Modpack license <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></footer></body></html>

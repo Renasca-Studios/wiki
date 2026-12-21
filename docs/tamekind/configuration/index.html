@@ -1,0 +1,142 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Configuration | Tamekind | Renasca Wiki</title><meta name="description" content="Read herd behavior, approach animals and build trust.">
+    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css">
+    <script defer src="/wiki/assets/wiki.js"></script>
+    </head><body><a class="skip" href="#content">Skip to content</a><header><div class="top">
+  <a class="brand" href="/wiki/"><img width="34" height="34" alt="" src="/wiki/assets/renasca.webp">Renasca <span>Wiki</span></a>
+  <button type="button" class="search" aria-label="Search the wiki"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button>
+  <nav aria-label="Community"><a href="https://discord.gg/rJez3V6mTR">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a><a href="https://github.com/Renasca-Studios/wiki">GitHub <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></nav>
+</div></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide" id="content"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/tamekind.png" alt=""><a href="/wiki/tamekind/">Tamekind</a></div>
+      <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
+      <nav id="sections" aria-label="Tamekind guide"><a  href="/wiki/tamekind/">Getting started</a><a  href="/wiki/tamekind/how-it-works/">How it works</a><a  href="/wiki/tamekind/datapack-tags/">Data pack tags</a><a  href="/wiki/tamekind/mod-compatibility/">Mod compatibility</a><a  href="/wiki/tamekind/commands/">Commands</a><a aria-current="page" href="/wiki/tamekind/configuration/">Configuration</a><a  href="/wiki/tamekind/troubleshooting/">Troubleshooting</a></nav><a class="download" href="https://www.curseforge.com/minecraft/mc-mods/tamekind">CurseForge <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></aside><article><h1 id="configuration">Configuration</h1>
+<p>Tamekind creates <code>config/tamekind.properties</code> on first launch. Existing files are preserved on upgrade. Add a missing key on its own line if you want to change its default.</p>
+<p>Run <code>/tamekind reload</code> after editing the file. A failed reload keeps every active setting and preserves the file for repair. On startup an invalid file leaves the built-in defaults active. Fix the key named in the message and reload again. A successful reload reads missing keys from the built-in defaults and clears temporary profiles.</p>
+<h2 id="accepted-values">Accepted values</h2>
+<p>Use <code>true</code> or <code>false</code> for switches. Values ignore surrounding spaces. Numbers must be finite. The allowed bounds include both endpoints.</p>
+<table>
+<thead>
+<tr>
+<th>Settings</th>
+<th>Limits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>shelterSearchRadius</code>, <code>grazeSearchRadius</code>, <code>drinkSearchRadius</code></td>
+<td>0 to 16 blocks horizontally</td>
+</tr>
+<tr>
+<td><code>shelterVerticalRadius</code></td>
+<td>0 to 6 blocks above and below</td>
+</tr>
+<tr>
+<td><code>panicCandidateCount</code>, <code>panicEscapeDistance</code>, <code>panicDropCheckDepth</code></td>
+<td>1 to 32 candidates, 1 to 32 blocks away, 0 to 12 blocks down</td>
+</tr>
+<tr>
+<td>Other configured animal search radii</td>
+<td>0 to 64 blocks. Threat scans stop at 96 blocks after modifiers</td>
+</tr>
+<tr>
+<td><code>fullAiRange</code>, <code>simpleAiRange</code>, <code>hibernateRange</code></td>
+<td>0 to 512 blocks in ascending order, ties allowed</td>
+</tr>
+<tr>
+<td><code>homeReturnMinDistance</code>, <code>homeReturnMaxDistance</code></td>
+<td>0 to 256 blocks, minimum no greater than maximum</td>
+</tr>
+<tr>
+<td>Crowd limits, minimum herd sizes, <code>cullVengeanceThreshold</code></td>
+<td>0 to 4096. Set the hard crowd limit to 0 to disable the check. Otherwise keep the soft limit at or below the hard limit</td>
+</tr>
+<tr>
+<td>Timers and intervals</td>
+<td>0 to 51,840,000 ticks. Some goals enforce a minimum delay</td>
+</tr>
+<tr>
+<td><code>seasonLengthDays</code>, <code>breedingSeason</code></td>
+<td>1 to 36,500 days and one of <code>spring</code>, <code>summer</code>, <code>autumn</code>, <code>winter</code> or <code>any</code></td>
+</tr>
+<tr>
+<td>Speed settings, panic multipliers, <code>stampedeKnockback</code>, <code>panicSoundVolume</code>, <code>mountFoodTrustMultiplier</code>, <code>crouchFeedTrustMultiplier</code>, <code>sentinelAlertRadiusMultiplier</code>, <code>isolationAlertMultiplier</code></td>
+<td>0 to 8, except <code>limpSpeedMultiplier</code> which is a fraction</td>
+</tr>
+<tr>
+<td>Other decimal settings</td>
+<td>0 to 1, including trust gains and thresholds, body condition, size variation, <code>stampedeHerdScaling</code> and probabilities</td>
+</tr>
+</tbody>
+</table>
+<p>Habitat and escape searches skip unloaded chunks. At maximum range one shelter search can still inspect up to 14,157 positions. Lower the horizontal radius first if dense herds cost too much server time.</p>
+<h2 id="profiles">Profiles</h2>
+<p>Use one of these temporary presets.</p>
+<pre><code>/tamekind profile vanilla+
+/tamekind profile realism
+/tamekind profile simulation
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Profile</th>
+<th>Character</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>vanilla+</code></td>
+<td>short ranges with herding, alerts, panic and trust. Disables habitat, stampedes and daily rhythm</td>
+</tr>
+<tr>
+<td><code>realism</code></td>
+<td>moderate ranges with habitat, stampedes and daily rhythm</td>
+</tr>
+<tr>
+<td><code>simulation</code></td>
+<td>wider ranges and more frequent distance checks</td>
+</tr>
+</tbody>
+</table>
+<p>A profile changes the running game. The next reload reapplies file settings and clears the active preset label. Opt-in features have their own settings.</p>
+<h2 id="common-settings">Common settings</h2>
+<p>The generated file documents the remaining options.</p>
+<h3 id="master-switches">Master switches</h3>
+<p><code>enabled=false</code> stops Tamekind behaviour. Switches for individual systems include <code>herdEnabled</code>, <code>alertEnabled</code>, <code>panicEnabled</code>, <code>habitatEnabled</code>, <code>trustEnabled</code>, <code>stampedeEnabled</code>, <code>dailyRhythmEnabled</code>, <code>babyAnchoringEnabled</code>, <code>parentGuardEnabled</code> and <code>homeReturnEnabled</code>.</p>
+<p><code>predatorTurfConflictEnabled=false</code> stops Tamekind's wolf-versus-fox pursuit and flight. Vanilla targeting can still occur.</p>
+<h3 id="farm-safety">Farm safety</h3>
+<p>The flags <code>respectLeashedAnimals</code>, <code>respectMountedAnimals</code>, <code>respectNamedAnimals</code>, <code>respectBreedingAnimals</code> and <code>respectTamedAnimals</code> default to true. They prevent Tamekind movement goals from starting and interrupt a current movement goal when its animal becomes exempt. Tamed mounts such as horses, llamas and camels count too. Feeding and trust can still work for these animals.</p>
+<p><code>breedingCrowdControlEnabled</code> checks the number of same-species animals nearby when an ordinary feed would begin breeding. The chance of refusing increases between <code>breedingCrowdSoftLimit</code> and <code>breedingCrowdHardLimit</code>. Refusal leaves the food with the player. Growth and pet healing remain available.</p>
+<p>Both grass consumption and crop trampling require the <code>minecraft:mob_griefing</code> game rule. You can disable this rule and still see animals grazing.</p>
+<h3 id="performance">Performance</h3>
+<p>Most behaviour runs within <code>fullAiRange</code> (48 blocks). <code>simpleAiRange</code> and <code>hibernateRange</code> handle more distant tiers. <code>shelterSearchRadius</code> (15) controls the width and depth searched for cover. <code>shelterVerticalRadius</code> controls the height searched.</p>
+<h3 id="opt-in-systems">Opt-in systems</h3>
+<p>Each of the following defaults to false.</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>What it adds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>conditionEnabled</code></td>
+<td>With daily rhythm active, completed grazing and drinking restore body condition. Worn animals slow down and decline ordinary breeding without consuming food. Named, leashed, mounted and tamed animals with protected movement skip this penalty because they cannot forage. Low condition never deals damage.</td>
+</tr>
+<tr>
+<td><code>seasonalBreedingEnabled</code></td>
+<td>Restricts unattended breeding to <code>breedingSeason</code> (spring by default). The vanilla pairing check still accepts a pair with a player-fed parent. Use <code>any</code> for all seasons.</td>
+</tr>
+<tr>
+<td><code>requireChickenNest</code></td>
+<td>Restores the previous strict nesting behaviour. Chickens need a block in <code>tamekind:nest_blocks</code> below or beside them to lay eggs.</td>
+</tr>
+<tr>
+<td><code>stampedeCropDamageEnabled</code></td>
+<td>Lets a panicking herd trample crops when mob griefing is on.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="debugging">Debugging</h3>
+<p><code>debugLogs</code> logs the goal table with collisions once per config load, narrates alpha handovers with the resulting scale, and names the source of every hit an animal takes. See <a href="/wiki/tamekind/troubleshooting/">Troubleshooting</a>.</p>
+</article></main>
+    <footer><span>Renasca Studios</span><a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0">Modpack license <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></footer></body></html>
