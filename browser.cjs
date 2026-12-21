@@ -31,9 +31,9 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.keyboard.press('Enter');
   await page.waitForURL('**/regalia/jewelry/#exile');
   await shot('result');
-  assert.equal(await page.locator('.piece').count(),102);
+  assert.equal(await page.locator('.piece').count(),120);
   await page.locator('#kind').selectOption('Amulet');
-  assert.equal(await page.locator('.piece:visible').count(),18);
+  assert.equal(await page.locator('.piece:visible').count(),20);
   await page.locator('#tag').selectOption('Building');
   assert.equal(await page.locator('.piece:visible').count(),1);
   await page.locator('.count button').click();
@@ -70,10 +70,10 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert.equal(await page.locator('.release').innerText(),'1.6.1');
   await page.goto(root+'warband/');
   assert.equal(await page.locator('#minecraft').inputValue(),'26.3');
-  assert((await page.locator('.cf').getAttribute('href')).endsWith('10427474'));
-  assert((await page.locator('.jar').getAttribute('href')).includes('wov0FIEl'));
+  assert((await page.locator('.cf').getAttribute('href')).endsWith('10499435'));
+  assert((await page.locator('.jar').getAttribute('href')).includes('HnrKtUSw'));
   await page.locator('#minecraft').selectOption('26.4.1');
-  assert((await page.locator('.cf').getAttribute('href')).endsWith('10495058'));
+  assert((await page.locator('.cf').getAttribute('href')).endsWith('10499367'));
   await page.locator('#minecraft').selectOption('26.3');
   await page.reload();
   assert.equal(await page.locator('#minecraft').inputValue(),'26.3');

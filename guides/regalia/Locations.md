@@ -2,7 +2,7 @@
 
 **Spoilers ahead.** The [item list](Jewelry.md) gives you the effects without these locations.
 
-For a crafted ring, surround the center ingredient with four copper ingots. Leave the corners empty. Villager prices are in emeralds before demand and discounts. Jewelry offers can vary between villagers.
+See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets. Villager prices are in emeralds before demand and discounts. Jewelry offers can vary between villagers.
 
 | Item | Source |
 | --- | --- |
@@ -14,6 +14,7 @@ For a crafted ring, surround the center ingredient with four copper ingots. Leav
 | Ballast Ring | Buried treasure |
 | Barbed Wire Ring | Mineshaft |
 | Bell Metal Ring | Expert armorer, 20 emeralds |
+| Bellows Ring | Nether fortress |
 | Bitter Root Ring | Expert cleric, 22 emeralds |
 | Blind Spot Ring | Ancient city |
 | Blood Price Ring | End city |
@@ -22,7 +23,9 @@ For a crafted ring, surround the center ingredient with four copper ingots. Leav
 | Cinder Star Amulet | Wither skeleton |
 | Cloudburst Ring | Trial vault |
 | Cold Ash Ring | Ruined portal |
+| Counterweight Ring | Stronghold storeroom |
 | Cutpurse Ring | End city |
+| Deep Pockets Ring | Buried treasure |
 | Double Hook Ring | Fishing treasure |
 | Exile Ring | End ship |
 | Eye of the Rift Amulet | Ender Dragon |
@@ -31,23 +34,27 @@ For a crafted ring, surround the center ingredient with four copper ingots. Leav
 | Featherweight Ring | Trial chamber |
 | Firefly Ring | Nether fortress |
 | Flashpoint Ring | Desert pyramid |
+| Fletching Ring | Expert fletcher, 24 emeralds |
 | Flint Ring | Ruined portal |
-| Flow Gauge Ring | Mineshaft |
+| Forgeheart Amulet | Wither |
 | Full Cup Ring | Buried treasure |
 | Furrow Ring | Journeyman farmer, 16 emeralds |
 | Gilded Rim Ring | Bastion |
 | Glass Heart Amulet | Elder Guardian |
 | Glass Vein Ring | Stronghold library |
-| Grapnel Amulet | Elder Guardian |
+| Glazier Ring | Journeyman mason, 16 emeralds |
+| Grapnel Amulet | Craft with a tripwire hook, two iron chains, two gold ingots and a diamond. |
 | Harvest Moon Amulet | Raid victory |
 | Hedgehog Ring | Trial chamber |
 | Hemlock Ring | Jungle temple |
+| High Tide Amulet | Elder Guardian |
 | Hollow Crown Amulet | Wither |
 | Honey Veil Ring | Woodland mansion |
 | Honeycomb Ring | Expert farmer, 18 emeralds |
 | Hourglass Ring | Master librarian, 32 emeralds |
-| Keystone Amulet | Ominous vault |
+| Keystone Amulet | Craft with a stonecutter, two iron chains, two gold ingots and a diamond. |
 | Kiln Ring | Master weaponsmith, 28 emeralds |
+| Kindling Ring | Ruined portal |
 | Lamplighter Ring | Journeyman toolsmith, 16 emeralds |
 | Last Rites Ring | Igloo basement |
 | Live Wire Ring | Jungle temple |
@@ -62,19 +69,25 @@ For a crafted ring, surround the center ingredient with four copper ingots. Leav
 | Mosaic Ring | Desert pyramid |
 | Nine Lives Ring | Woodland mansion |
 | Open Hand Ring | Bastion |
+| Orchard Ring | Craft with an apple and four copper ingots. |
 | Ore Press Ring | Mineshaft |
 | Pale Thorn Ring | Ancient city |
 | Penance Ring | Stronghold altar |
 | Piton Ring | Expert toolsmith, 22 emeralds |
+| Pocket Lever Ring | Mineshaft |
 | Quarry Heart Amulet | Ominous vault |
 | Quick Pulse Ring | Village temple |
 | Quick Sip Ring | Igloo basement |
+| Quickdraw Ring | Craft with an iron ingot and four copper ingots. |
 | Quickstring Ring | Expert fletcher, 24 emeralds |
 | Quickthorn Ring | Woodland mansion |
 | Ratchet Ring | Ancient city |
 | Recurve Amulet | Raid victory |
 | Red Thread Ring | Stronghold library |
+| Riposte Ring | Trial vault |
 | Saint’s Bell Amulet | Evoker |
+| Salvager Ring | Mineshaft |
+| Scaffold Ring | Craft with bamboo and four copper ingots. |
 | Second Helping Ring | Stronghold storeroom |
 | Second Thoughts Ring | Mineshaft |
 | Shed Skin Ring | Buried treasure |
@@ -83,6 +96,7 @@ For a crafted ring, surround the center ingredient with four copper ingots. Leav
 | Slack Line Ring | Craft with string. Also available from a journeyman fisherman, 16 emeralds. |
 | Sleight of Hand Ring | Master toolsmith, 28 emeralds |
 | Snakebite Ring | Jungle temple |
+| Snowshoe Ring | Craft with rabbit hide and four copper ingots. |
 | Soft Landing Ring | Craft with a feather. Also available from a taiga village. |
 | Soft Step Ring | Ancient city |
 | Spare String Ring | Master fletcher, 30 emeralds |
@@ -90,6 +104,7 @@ For a crafted ring, surround the center ingredient with four copper ingots. Leav
 | Split Reed Ring | Jungle temple |
 | Spool Ring | Expert toolsmith, 20 emeralds |
 | Static Ring | Ocean ruin |
+| Stillness Ring | Ancient city |
 | Surefoot Ring | Plains village |
 | Tailwind Ring | Trial vault |
 | Thunderclap Ring | Ominous vault |
@@ -99,9 +114,12 @@ For a crafted ring, surround the center ingredient with four copper ingots. Leav
 | Trailhead Ring | Craft with a compass. Also available from an expert cartographer, 24 emeralds. |
 | Twin Fangs Amulet | Raid victory |
 | Unbroken Seal Amulet | Warden |
+| Undertow Ring | Shipwreck |
+| Updraft Ring | End city |
 | Vault Ring | Trial chamber |
 | Voltmeter Ring | Craft with redstone dust. Also available from a jungle temple. |
 | Wayfire Amulet | Wither |
+| Wick Ring | Craft with a torch and four copper ingots. |
 | Widow’s Kiss Ring | Mineshaft |
 | Wildfire Ring | Nether fortress |
 | Windrunner Amulet | Ominous trial |

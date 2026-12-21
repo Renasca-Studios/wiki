@@ -7,13 +7,13 @@
   <button type="button" class="search" aria-label="Search the wiki"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button>
   <nav aria-label="Community"><a href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a><a href="https://github.com/Renasca-Studios/wiki" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></nav>
 </div></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide" id="content"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/regalia.png" alt=""><a href="/wiki/regalia/">Regalia</a></div>
-        <div class="editions" data-games="26.3"><label>Minecraft <strong>26.3</strong></label><span class="release">0.1.0-beta.1</span></div>
+        <div class="editions" data-games="26.3"><label>Minecraft <strong>26.3</strong></label><span class="release">0.1.0-beta.2</span></div>
         <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
         <nav id="sections" aria-label="Regalia guide"><a  href="/wiki/regalia/">Getting started</a><a aria-current="page" href="/wiki/regalia/jewelry/">Rings &amp; amulets</a><a  href="/wiki/regalia/builds/">Example builds</a><a  href="/wiki/regalia/locations/">Loot &amp; trades</a></nav></aside><article><h1>Rings &amp; amulets</h1><p>Wear up to three different rings and one amulet. Open a location only when you want a hint.</p>
     <div class="filters"><input aria-label="Filter by name or effect" type="search" placeholder="Find a name or effect">
     <select aria-label="Jewelry type" id="kind"><option value="">All jewelry</option><option value="Ring">Rings</option><option value="Amulet">Amulets</option></select>
     <select aria-label="Playstyle" id="tag"><option value="">All playstyles</option><option>Blink</option><option>Blood</option><option>Brewing</option><option>Building</option><option>Curse</option><option>Diving</option><option>Farming</option><option>Fishing</option><option>Flame</option><option>Guard</option><option>Healing</option><option>Melee</option><option>Mining</option><option>Redstone</option><option>Storm</option><option>Survival</option><option>Travel</option><option>Venom</option><option>Volley</option></select></div>
-    <div class="count"><output aria-live="polite">102 items</output><button type="button">Reset filters</button></div><ul class="catalog"><li class="piece" id="adrenaline" data-type="Ring" data-tag="Guard">
+    <div class="count"><output aria-live="polite">120 items</output><button type="button">Reset filters</button></div><ul class="catalog"><li class="piece" id="adrenaline" data-type="Ring" data-tag="Guard">
       <img src="/wiki/assets/jewelry/adrenaline.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#adrenaline">Adrenaline Ring</a></h3><p>Kills grant Speed I for 3s.</p>
       <div class="meta"><span>Guard</span><span>Cooldown 8s</span></div>
@@ -41,7 +41,11 @@
       <img src="/wiki/assets/jewelry/bell_metal.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#bell-metal">Bell Metal Ring</a></h3><p>Hits that cost you 3 hearts knock nearby mobs back 5 blocks.</p>
       <div class="meta"><span>Guard</span><span>Cooldown 8s</span></div>
-      <details><summary>Where to find it</summary>Expert armorer, 20 emeralds</details></div></li><li class="piece" id="bitter-root" data-type="Ring" data-tag="Healing">
+      <details><summary>Where to find it</summary>Expert armorer, 20 emeralds</details></div></li><li class="piece" id="bellows" data-type="Ring" data-tag="Flame">
+      <img src="/wiki/assets/jewelry/bellows.png" alt="" width="48" height="48" loading="lazy">
+      <div><h3><a href="#bellows">Bellows Ring</a></h3><p>Nearby furnaces smelt twice as fast.</p>
+      <div class="meta"><span>Flame</span></div>
+      <details><summary>Where to find it</summary>Nether fortress</details></div></li><li class="piece" id="bitter-root" data-type="Ring" data-tag="Healing">
       <img src="/wiki/assets/jewelry/bitter_root.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#bitter-root">Bitter Root Ring</a></h3><p>Eating clears one harmful effect. <strong>Food restores half as much hunger.</strong></p>
       <div class="meta"><span>Healing</span><span>Cooldown 10s</span></div>
@@ -69,11 +73,19 @@
       <img src="/wiki/assets/jewelry/cold_ash.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#cold-ash">Cold Ash Ring</a></h3><p>Catching fire grants Fire Resistance for 4s.</p>
       <div class="meta"><span>Flame</span><span>Cooldown 25s</span></div>
-      <details><summary>Where to find it</summary>Ruined portal</details></div></li><li class="piece" id="cutpurse" data-type="Ring" data-tag="Blink">
+      <details><summary>Where to find it</summary>Ruined portal</details></div></li><li class="piece" id="counterweight" data-type="Ring" data-tag="Volley">
+      <img src="/wiki/assets/jewelry/counterweight.png" alt="" width="48" height="48" loading="lazy">
+      <div><h3><a href="#counterweight">Counterweight Ring</a></h3><p>Walk at full speed while drawing a bow or loading a crossbow.</p>
+      <div class="meta"><span>Volley</span></div>
+      <details><summary>Where to find it</summary>Stronghold storeroom</details></div></li><li class="piece" id="cutpurse" data-type="Ring" data-tag="Blink">
       <img src="/wiki/assets/jewelry/cutpurse.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#cutpurse">Cutpurse Ring</a></h3><p>Get your pearl back if you land a melee kill within 3s of teleporting with it.</p>
       <div class="meta"><span>Blink</span><span>Cooldown 12s</span></div>
-      <details><summary>Where to find it</summary>End city</details></div></li><li class="piece" id="double-hook" data-type="Ring" data-tag="Fishing">
+      <details><summary>Where to find it</summary>End city</details></div></li><li class="piece" id="deep-pockets" data-type="Ring" data-tag="Mining">
+      <img src="/wiki/assets/jewelry/deep_pockets.png" alt="" width="48" height="48" loading="lazy">
+      <div><h3><a href="#deep-pockets">Deep Pockets Ring</a></h3><p>Attract XP orbs from 12 blocks away.</p>
+      <div class="meta"><span>Mining</span></div>
+      <details><summary>Where to find it</summary>Buried treasure</details></div></li><li class="piece" id="double-hook" data-type="Ring" data-tag="Fishing">
       <img src="/wiki/assets/jewelry/double_hook.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#double-hook">Double Hook Ring</a></h3><p>Reel in within 0.5s of a bite to catch an extra fish. Only fish catches qualify. No extra treasure or XP.</p>
       <div class="meta"><span>Fishing</span></div>
@@ -101,15 +113,15 @@
       <img src="/wiki/assets/jewelry/flashpoint.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#flashpoint">Flashpoint Ring</a></h3><p>Every fifth direct hit ignites nearby mobs. <strong>The burst knocks you back.</strong></p>
       <div class="meta"><span>Flame</span><span>Cooldown 4s</span></div>
-      <details><summary>Where to find it</summary>Desert pyramid</details></div></li><li class="piece" id="flint" data-type="Ring" data-tag="Flame">
+      <details><summary>Where to find it</summary>Desert pyramid</details></div></li><li class="piece" id="fletching" data-type="Ring" data-tag="Volley">
+      <img src="/wiki/assets/jewelry/fletching.png" alt="" width="48" height="48" loading="lazy">
+      <div><h3><a href="#fletching">Fletching Ring</a></h3><p>Fully drawn arrows fly 35% faster.</p>
+      <div class="meta"><span>Volley</span></div>
+      <details><summary>Where to find it</summary>Expert fletcher, 24 emeralds</details></div></li><li class="piece" id="flint" data-type="Ring" data-tag="Flame">
       <img src="/wiki/assets/jewelry/flint.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#flint">Flint Ring</a></h3><p>Your first hit on a full-health mob ignites it for 4s.</p>
       <div class="meta"><span>Flame</span><span>Cooldown 4s</span></div>
-      <details><summary>Where to find it</summary>Ruined portal</details></div></li><li class="piece" id="flow-gauge" data-type="Ring" data-tag="Redstone">
-      <img src="/wiki/assets/jewelry/flow_gauge.png" alt="" width="48" height="48" loading="lazy">
-      <div><h3><a href="#flow-gauge">Flow Gauge Ring</a></h3><p>Hold a hopper to see which way nearby hoppers point. A lock marks powered hoppers. Only visible hoppers within 8 blocks. Contents stay hidden.</p>
-      <div class="meta"><span>Redstone</span></div>
-      <details><summary>Where to find it</summary>Mineshaft</details></div></li><li class="piece" id="full-cup" data-type="Ring" data-tag="Healing">
+      <details><summary>Where to find it</summary>Ruined portal</details></div></li><li class="piece" id="full-cup" data-type="Ring" data-tag="Healing">
       <img src="/wiki/assets/jewelry/full_cup.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#full-cup">Full Cup Ring</a></h3><p>Finish a meal at full hunger to gain 2 gold hearts for 10s.</p>
       <div class="meta"><span>Healing</span><span>Cooldown 10s</span></div>
@@ -125,7 +137,11 @@
       <img src="/wiki/assets/jewelry/glass_vein.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#glass-vein">Glass Vein Ring</a></h3><p>Heal half a heart every 4s while standing still.</p>
       <div class="meta"><span>Blood</span></div>
-      <details><summary>Where to find it</summary>Stronghold library</details></div></li><li class="piece" id="hedgehog" data-type="Ring" data-tag="Guard">
+      <details><summary>Where to find it</summary>Stronghold library</details></div></li><li class="piece" id="glazier" data-type="Ring" data-tag="Building">
+      <img src="/wiki/assets/jewelry/glazier.png" alt="" width="48" height="48" loading="lazy">
+      <div><h3><a href="#glazier">Glazier Ring</a></h3><p>Break glass by hand to collect it intact.</p>
+      <div class="meta"><span>Building</span></div>
+      <details><summary>Where to find it</summary>Journeyman mason, 16 emeralds</details></div></li><li class="piece" id="hedgehog" data-type="Ring" data-tag="Guard">
       <img src="/wiki/assets/jewelry/hedgehog.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#hedgehog">Hedgehog Ring</a></h3><p>Melee attackers take 1 heart of thorn damage.</p>
       <div class="meta"><span>Guard</span><span>Cooldown 3s</span></div>
@@ -149,7 +165,11 @@
       <img src="/wiki/assets/jewelry/kiln.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#kiln">Kiln Ring</a></h3><p>Iron, gold and copper ores drop ingots. <strong>Lose the extra drops from Fortune.</strong></p>
       <div class="meta"><span>Survival</span></div>
-      <details><summary>Where to find it</summary>Master weaponsmith, 28 emeralds</details></div></li><li class="piece" id="lamplighter" data-type="Ring" data-tag="Mining">
+      <details><summary>Where to find it</summary>Master weaponsmith, 28 emeralds</details></div></li><li class="piece" id="kindling" data-type="Ring" data-tag="Flame">
+      <img src="/wiki/assets/jewelry/kindling.png" alt="" width="48" height="48" loading="lazy">
+      <div><h3><a href="#kindling">Kindling Ring</a></h3><p>Hitting a burning enemy extends the fire by 2s.</p>
+      <div class="meta"><span>Flame</span></div>
+      <details><summary>Where to find it</summary>Ruined portal</details></div></li><li class="piece" id="lamplighter" data-type="Ring" data-tag="Mining">
       <img src="/wiki/assets/jewelry/lamplighter.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#lamplighter">Lamplighter Ring</a></h3><p>Use a pickaxe on a wall to place a torch from your inventory.</p>
       <div class="meta"><span>Mining</span></div>
@@ -201,7 +221,11 @@
       <img src="/wiki/assets/jewelry/open_hand.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#open-hand">Open Hand Ring</a></h3><p>Melee attacks recharge 15% faster with an empty offhand.</p>
       <div class="meta"><span>Melee</span></div>
-      <details><summary>Where to find it</summary>Bastion</details></div></li><li class="piece" id="ore-press" data-type="Ring" data-tag="Mining">
+      <details><summary>Where to find it</summary>Bastion</details></div></li><li class="piece" id="orchard" data-type="Ring" data-tag="Farming">
+      <img src="/wiki/assets/jewelry/orchard.png" alt="" width="48" height="48" loading="lazy">
+      <div><h3><a href="#orchard">Orchard Ring</a></h3><p>Break leaves by hand to get a sapling.</p>
+      <div class="meta"><span>Farming</span></div>
+      <details><summary>Where to find it</summary>Craft with an apple and four copper ingots.</details></div></li><li class="piece" id="ore-press" data-type="Ring" data-tag="Mining">
       <img src="/wiki/assets/jewelry/ore_press.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#ore-press">Ore Press Ring</a></h3><p>Pack every 9 pieces of raw ore you collect into a block. Iron, gold and copper each pack separately.</p>
       <div class="meta"><span>Mining</span></div>
@@ -217,7 +241,11 @@
       <img src="/wiki/assets/jewelry/piton.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#piton">Piton Ring</a></h3><p>Hold sneak against a wall to hang on for up to 4s. Once per jump. Fall damage still counts the full drop.</p>
       <div class="meta"><span>Mining</span></div>
-      <details><summary>Where to find it</summary>Expert toolsmith, 22 emeralds</details></div></li><li class="piece" id="quick-pulse" data-type="Ring" data-tag="Healing">
+      <details><summary>Where to find it</summary>Expert toolsmith, 22 emeralds</details></div></li><li class="piece" id="flow-gauge" data-type="Ring" data-tag="Redstone">
+      <img src="/wiki/assets/jewelry/flow_gauge.png" alt="" width="48" height="48" loading="lazy">
+      <div><h3><a href="#flow-gauge">Pocket Lever Ring</a></h3><p>Open iron doors and trapdoors with an empty hand.</p>
+      <div class="meta"><span>Redstone</span></div>
+      <details><summary>Where to find it</summary>Mineshaft</details></div></li><li class="piece" id="quick-pulse" data-type="Ring" data-tag="Healing">
       <img src="/wiki/assets/jewelry/quick_pulse.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#quick-pulse">Quick Pulse Ring</a></h3><p>Regaining health grants Speed I for 10s.</p>
       <div class="meta"><span>Healing</span></div>
@@ -225,7 +253,11 @@
       <img src="/wiki/assets/jewelry/quick_sip.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#quick-sip">Quick Sip Ring</a></h3><p>Drink potions in 0.4s. <strong>Potions you drink last 25% less time.</strong> Last Rites cannot shorten this further.</p>
       <div class="meta"><span>Brewing</span></div>
-      <details><summary>Where to find it</summary>Igloo basement</details></div></li><li class="piece" id="quickstring" data-type="Ring" data-tag="Volley">
+      <details><summary>Where to find it</summary>Igloo basement</details></div></li><li class="piece" id="quickdraw" data-type="Ring" data-tag="Mining">
+      <img src="/wiki/assets/jewelry/quickdraw.png" alt="" width="48" height="48" loading="lazy">
+      <div><h3><a href="#quickdraw">Quickdraw Ring</a></h3><p>Switch to the fastest tool on your hotbar while mining.</p>
+      <div class="meta"><span>Mining</span></div>
+      <details><summary>Where to find it</summary>Craft with an iron ingot and four copper ingots.</details></div></li><li class="piece" id="quickstring" data-type="Ring" data-tag="Volley">
       <img src="/wiki/assets/jewelry/quickstring.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#quickstring">Quickstring Ring</a></h3><p>Draw bows 25% faster. <strong>Your arrows drop twice as fast.</strong></p>
       <div class="meta"><span>Volley</span></div>
@@ -241,7 +273,19 @@
       <img src="/wiki/assets/jewelry/red_thread.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#red-thread">Red Thread Ring</a></h3><p>If a hit leaves you at half health or less, hit back within 3s to recover half the damage. Strike the same attacker. Only lost red hearts count. Recover up to 2 hearts.</p>
       <div class="meta"><span>Blood</span><span>Cooldown 12s</span></div>
-      <details><summary>Where to find it</summary>Stronghold library</details></div></li><li class="piece" id="second-helping" data-type="Ring" data-tag="Healing">
+      <details><summary>Where to find it</summary>Stronghold library</details></div></li><li class="piece" id="riposte" data-type="Ring" data-tag="Melee">
+      <img src="/wiki/assets/jewelry/riposte.png" alt="" width="48" height="48" loading="lazy">
+      <div><h3><a href="#riposte">Riposte Ring</a></h3><p>Block a melee hit. Strike back within 3s for 1 extra heart of damage.</p>
+      <div class="meta"><span>Melee</span><span>Cooldown 10s</span></div>
+      <details><summary>Where to find it</summary>Trial vault</details></div></li><li class="piece" id="salvager" data-type="Ring" data-tag="Mining">
+      <img src="/wiki/assets/jewelry/salvager.png" alt="" width="48" height="48" loading="lazy">
+      <div><h3><a href="#salvager">Salvager Ring</a></h3><p>Recover material when a tool breaks.</p>
+      <div class="meta"><span>Mining</span></div>
+      <details><summary>Where to find it</summary>Mineshaft</details></div></li><li class="piece" id="scaffold" data-type="Ring" data-tag="Building">
+      <img src="/wiki/assets/jewelry/scaffold.png" alt="" width="48" height="48" loading="lazy">
+      <div><h3><a href="#scaffold">Scaffold Ring</a></h3><p>Sneak and place a block on top of a ledge to build underneath it.</p>
+      <div class="meta"><span>Building</span></div>
+      <details><summary>Where to find it</summary>Craft with bamboo and four copper ingots.</details></div></li><li class="piece" id="second-helping" data-type="Ring" data-tag="Healing">
       <img src="/wiki/assets/jewelry/second_helping.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#second-helping">Second Helping Ring</a></h3><p>Meals and healing splashes restore 1 more heart after 2s.</p>
       <div class="meta"><span>Healing</span><span>Cooldown 8s</span></div>
@@ -263,7 +307,7 @@
       <div class="meta"><span>Diving</span><span>Cooldown 6s</span></div>
       <details><summary>Where to find it</summary>Buried treasure</details></div></li><li class="piece" id="slack-line" data-type="Ring" data-tag="Fishing">
       <img src="/wiki/assets/jewelry/slack_line.png" alt="" width="48" height="48" loading="lazy">
-      <div><h3><a href="#slack-line">Slack Line Ring</a></h3><p>Fish stay on the hook 2 seconds longer.</p>
+      <div><h3><a href="#slack-line">Slack Line Ring</a></h3><p>Automatically reel in bites.</p>
       <div class="meta"><span>Fishing</span></div>
       <details><summary>Where to find it</summary>Craft with string. Also available from a journeyman fisherman, 16 emeralds.</details></div></li><li class="piece" id="sleight-of-hand" data-type="Ring" data-tag="Survival">
       <img src="/wiki/assets/jewelry/sleight_of_hand.png" alt="" width="48" height="48" loading="lazy">
@@ -273,7 +317,11 @@
       <img src="/wiki/assets/jewelry/snakebite.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#snakebite">Snakebite Ring</a></h3><p>Melee hits poison the target for 6s. <strong>You get Poison for 3s.</strong></p>
       <div class="meta"><span>Venom</span><span>Cooldown 6s</span></div>
-      <details><summary>Where to find it</summary>Jungle temple</details></div></li><li class="piece" id="soft-landing" data-type="Ring" data-tag="Farming">
+      <details><summary>Where to find it</summary>Jungle temple</details></div></li><li class="piece" id="snowshoe" data-type="Ring" data-tag="Travel">
+      <img src="/wiki/assets/jewelry/snowshoe.png" alt="" width="48" height="48" loading="lazy">
+      <div><h3><a href="#snowshoe">Snowshoe Ring</a></h3><p>Walk on powder snow and move freely through cobwebs.</p>
+      <div class="meta"><span>Travel</span></div>
+      <details><summary>Where to find it</summary>Craft with rabbit hide and four copper ingots.</details></div></li><li class="piece" id="soft-landing" data-type="Ring" data-tag="Farming">
       <img src="/wiki/assets/jewelry/soft_landing.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#soft-landing">Soft Landing Ring</a></h3><p>You never trample farmland.</p>
       <div class="meta"><span>Farming</span></div>
@@ -301,7 +349,11 @@
       <img src="/wiki/assets/jewelry/static.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#static">Static Ring</a></h3><p>Midair hits arc to one nearby mob, or two in rain.</p>
       <div class="meta"><span>Storm</span><span>Cooldown 6s</span></div>
-      <details><summary>Where to find it</summary>Ocean ruin</details></div></li><li class="piece" id="surefoot" data-type="Ring" data-tag="Travel">
+      <details><summary>Where to find it</summary>Ocean ruin</details></div></li><li class="piece" id="stillness" data-type="Ring" data-tag="Travel">
+      <img src="/wiki/assets/jewelry/stillness.png" alt="" width="48" height="48" loading="lazy">
+      <div><h3><a href="#stillness">Stillness Ring</a></h3><p>Walking and sprinting make no sculk vibrations.</p>
+      <div class="meta"><span>Travel</span></div>
+      <details><summary>Where to find it</summary>Ancient city</details></div></li><li class="piece" id="surefoot" data-type="Ring" data-tag="Travel">
       <img src="/wiki/assets/jewelry/surefoot.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#surefoot">Surefoot Ring</a></h3><p>Step up one-block ledges without jumping. Only on foot. Sneak to stop at ledges.</p>
       <div class="meta"><span>Travel</span></div>
@@ -323,9 +375,17 @@
       <div class="meta"><span>Volley</span></div>
       <details><summary>Where to find it</summary>Mineshaft</details></div></li><li class="piece" id="trailhead" data-type="Ring" data-tag="Travel">
       <img src="/wiki/assets/jewelry/trailhead.png" alt="" width="48" height="48" loading="lazy">
-      <div><h3><a href="#trailhead">Trailhead Ring</a></h3><p>Sneak and use a compass to mark your spot. Ordinary compasses lead back while you wear this ring.</p>
+      <div><h3><a href="#trailhead">Trailhead Ring</a></h3><p>Sneak and use a compass to mark your spot. The needle points there. Hold it to see your bed’s direction and distance.</p>
       <div class="meta"><span>Travel</span></div>
-      <details><summary>Where to find it</summary>Craft with a compass. Also available from an expert cartographer, 24 emeralds.</details></div></li><li class="piece" id="vault" data-type="Ring" data-tag="Travel">
+      <details><summary>Where to find it</summary>Craft with a compass. Also available from an expert cartographer, 24 emeralds.</details></div></li><li class="piece" id="undertow" data-type="Ring" data-tag="Diving">
+      <img src="/wiki/assets/jewelry/undertow.png" alt="" width="48" height="48" loading="lazy">
+      <div><h3><a href="#undertow">Undertow Ring</a></h3><p>Swim 30% faster with both hands empty.</p>
+      <div class="meta"><span>Diving</span></div>
+      <details><summary>Where to find it</summary>Shipwreck</details></div></li><li class="piece" id="updraft" data-type="Ring" data-tag="Travel">
+      <img src="/wiki/assets/jewelry/updraft.png" alt="" width="48" height="48" loading="lazy">
+      <div><h3><a href="#updraft">Updraft Ring</a></h3><p>Jump while gliding to trade speed for height.</p>
+      <div class="meta"><span>Travel</span></div>
+      <details><summary>Where to find it</summary>End city</details></div></li><li class="piece" id="vault" data-type="Ring" data-tag="Travel">
       <img src="/wiki/assets/jewelry/vault.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#vault">Vault Ring</a></h3><p>Sprint and jump into a mob to vault over it. Requires headroom and a clear landing. Cannot vault players or bosses.</p>
       <div class="meta"><span>Travel</span><span>Cooldown 4s</span></div>
@@ -333,7 +393,11 @@
       <img src="/wiki/assets/jewelry/voltmeter.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#voltmeter">Voltmeter Ring</a></h3><p>Look at redstone dust or a comparator to see its signal strength.</p>
       <div class="meta"><span>Redstone</span></div>
-      <details><summary>Where to find it</summary>Craft with redstone dust. Also available from a jungle temple.</details></div></li><li class="piece" id="widows-kiss" data-type="Ring" data-tag="Venom">
+      <details><summary>Where to find it</summary>Craft with redstone dust. Also available from a jungle temple.</details></div></li><li class="piece" id="wick" data-type="Ring" data-tag="Mining">
+      <img src="/wiki/assets/jewelry/wick.png" alt="" width="48" height="48" loading="lazy">
+      <div><h3><a href="#wick">Wick Ring</a></h3><p>Automatically place a torch from your inventory in darkness.</p>
+      <div class="meta"><span>Mining</span><span>Cooldown 5s</span></div>
+      <details><summary>Where to find it</summary>Craft with a torch and four copper ingots.</details></div></li><li class="piece" id="widows-kiss" data-type="Ring" data-tag="Venom">
       <img src="/wiki/assets/jewelry/widows_kiss.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#widows-kiss">Widow’s Kiss Ring</a></h3><p>Every third hit poisons for 4s.</p>
       <div class="meta"><span>Venom</span><span>Cooldown 1s</span></div>
@@ -361,7 +425,11 @@
       <img src="/wiki/assets/jewelry/eye_of_the_rift.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#eye-of-the-rift">Eye of the Rift Amulet</a></h3><p>Sneak and strike a mob to swap places. Direct pearl hits also swap you.</p>
       <div class="meta"><span>Blink</span><span>Cooldown 8s</span></div>
-      <details><summary>Where to find it</summary>Ender Dragon</details></div></li><li class="piece" id="glass-heart" data-type="Amulet" data-tag="Blood">
+      <details><summary>Where to find it</summary>Ender Dragon</details></div></li><li class="piece" id="forgeheart" data-type="Amulet" data-tag="Guard">
+      <img src="/wiki/assets/jewelry/forgeheart.png" alt="" width="48" height="48" loading="lazy">
+      <div><h3><a href="#forgeheart">Forgeheart Amulet</a></h3><p>Armor absorbs 25% more damage but wears out twice as fast.</p>
+      <div class="meta"><span>Guard</span></div>
+      <details><summary>Where to find it</summary>Wither</details></div></li><li class="piece" id="glass-heart" data-type="Amulet" data-tag="Blood">
       <img src="/wiki/assets/jewelry/glass_heart.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#glass-heart">Glass Heart Amulet</a></h3><p>Recover 1 heart every 8s outside combat. Replace each ring penalty with 1 less max heart. Dealing, taking or blocking a direct hit restarts the 8s timer.</p>
       <div class="meta"><span>Blood</span></div>
@@ -369,11 +437,15 @@
       <img src="/wiki/assets/jewelry/grapnel.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#grapnel">Grapnel Amulet</a></h3><p>Sneak and reel in your fishing rod to pull yourself to the hooked block. Up to 16 blocks. Walls stop you. You still take fall damage.</p>
       <div class="meta"><span>Fishing</span><span>Cooldown 5s</span></div>
-      <details><summary>Where to find it</summary>Elder Guardian</details></div></li><li class="piece" id="harvest-moon" data-type="Amulet" data-tag="Farming">
+      <details><summary>Where to find it</summary>Craft with a tripwire hook, two iron chains, two gold ingots and a diamond.</details></div></li><li class="piece" id="harvest-moon" data-type="Amulet" data-tag="Farming">
       <img src="/wiki/assets/jewelry/harvest_moon.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#harvest-moon">Harvest Moon Amulet</a></h3><p>Use a hoe to harvest a 3×3 patch. Pick 3 or more crop types for 1 extra of each.</p>
       <div class="meta"><span>Farming</span><span>Cooldown 2s</span></div>
-      <details><summary>Where to find it</summary>Raid victory</details></div></li><li class="piece" id="hollow-crown" data-type="Amulet" data-tag="Blood">
+      <details><summary>Where to find it</summary>Raid victory</details></div></li><li class="piece" id="high-tide" data-type="Amulet" data-tag="Diving">
+      <img src="/wiki/assets/jewelry/high_tide.png" alt="" width="48" height="48" loading="lazy">
+      <div><h3><a href="#high-tide">High Tide Amulet</a></h3><p>Swim through the air in rain for 5s. Land to recharge.</p>
+      <div class="meta"><span>Diving</span></div>
+      <details><summary>Where to find it</summary>Elder Guardian</details></div></li><li class="piece" id="hollow-crown" data-type="Amulet" data-tag="Blood">
       <img src="/wiki/assets/jewelry/hollow_crown.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#hollow-crown">Hollow Crown Amulet</a></h3><p>Healing past half health becomes gold hearts (max 3).</p>
       <div class="meta"><span>Blood</span></div>
@@ -381,7 +453,7 @@
       <img src="/wiki/assets/jewelry/keystone.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#keystone">Keystone Amulet</a></h3><p>Record up to 9 block placements and repeat them as a pattern. Rotate or mirror the preview before placing. Each copy uses your own blocks.</p>
       <div class="meta"><span>Building</span><span>Cooldown 1s</span></div>
-      <details><summary>Where to find it</summary>Ominous vault</details></div></li><li class="piece" id="mirror-shard" data-type="Amulet" data-tag="Guard">
+      <details><summary>Where to find it</summary>Craft with a stonecutter, two iron chains, two gold ingots and a diamond.</details></div></li><li class="piece" id="mirror-shard" data-type="Amulet" data-tag="Guard">
       <img src="/wiki/assets/jewelry/mirror_shard.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#mirror-shard">Mirror Shard Amulet</a></h3><p>Reflect 50% of damage blocked by your shield (max 3 hearts). <strong>Each reflection costs 16 extra shield durability.</strong> Unbreaking applies. Reflected damage cannot trigger other effects.</p>
       <div class="meta"><span>Guard</span><span>Cooldown 12s</span></div>

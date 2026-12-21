@@ -14,7 +14,7 @@ If a patrol sees you duck behind a wall, keep moving. The squad can search that 
 - [Endermen](Endermen.md) | [Slimes](Slimes.md) | [Phantoms](Phantoms.md) | [Other hostile mobs](Extended-Mobs.md)
 - [Piglins](Piglins.md) | [Hoglins](Hoglins.md) | [Blazes and witches](Blazes-and-Witches.md)
 
-## Install 1.5.1
+## Install 1.5.2
 
 Choose the **26.3** file for Minecraft Java 26.3. Use the **26.4** file for both 26.4 and 26.4.1. Find both versions on [Modrinth](https://modrinth.com/mod/warband/versions) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/warband/files/all). Install [Fabric API](https://modrinth.com/mod/fabric-api) with Java 25+ and Fabric Loader 0.20.1+. Install on the server for multiplayer or in your own instance for singleplayer. Guests can join without Warband.
 

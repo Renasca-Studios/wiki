@@ -40,6 +40,11 @@
     "image": "bell_metal.png"
   },
   {
+    "name": "Bellows Ring",
+    "tag": "Flame",
+    "image": "bellows.png"
+  },
+  {
     "name": "Bitter Root Ring",
     "tag": "Healing",
     "image": "bitter_root.png"
@@ -80,9 +85,19 @@
     "image": "cold_ash.png"
   },
   {
+    "name": "Counterweight Ring",
+    "tag": "Volley",
+    "image": "counterweight.png"
+  },
+  {
     "name": "Cutpurse Ring",
     "tag": "Blink",
     "image": "cutpurse.png"
+  },
+  {
+    "name": "Deep Pockets Ring",
+    "tag": "Mining",
+    "image": "deep_pockets.png"
   },
   {
     "name": "Double Hook Ring",
@@ -125,14 +140,19 @@
     "image": "flashpoint.png"
   },
   {
+    "name": "Fletching Ring",
+    "tag": "Volley",
+    "image": "fletching.png"
+  },
+  {
     "name": "Flint Ring",
     "tag": "Flame",
     "image": "flint.png"
   },
   {
-    "name": "Flow Gauge Ring",
-    "tag": "Redstone",
-    "image": "flow_gauge.png"
+    "name": "Forgeheart Amulet",
+    "tag": "Guard",
+    "image": "forgeheart.png"
   },
   {
     "name": "Full Cup Ring",
@@ -160,6 +180,11 @@
     "image": "glass_vein.png"
   },
   {
+    "name": "Glazier Ring",
+    "tag": "Building",
+    "image": "glazier.png"
+  },
+  {
     "name": "Grapnel Amulet",
     "tag": "Fishing",
     "image": "grapnel.png"
@@ -178,6 +203,11 @@
     "name": "Hemlock Ring",
     "tag": "Venom",
     "image": "hemlock.png"
+  },
+  {
+    "name": "High Tide Amulet",
+    "tag": "Diving",
+    "image": "high_tide.png"
   },
   {
     "name": "Hollow Crown Amulet",
@@ -208,6 +238,11 @@
     "name": "Kiln Ring",
     "tag": "Survival",
     "image": "kiln.png"
+  },
+  {
+    "name": "Kindling Ring",
+    "tag": "Flame",
+    "image": "kindling.png"
   },
   {
     "name": "Lamplighter Ring",
@@ -280,6 +315,11 @@
     "image": "open_hand.png"
   },
   {
+    "name": "Orchard Ring",
+    "tag": "Farming",
+    "image": "orchard.png"
+  },
+  {
     "name": "Ore Press Ring",
     "tag": "Mining",
     "image": "ore_press.png"
@@ -300,6 +340,11 @@
     "image": "piton.png"
   },
   {
+    "name": "Pocket Lever Ring",
+    "tag": "Redstone",
+    "image": "flow_gauge.png"
+  },
+  {
     "name": "Quarry Heart Amulet",
     "tag": "Mining",
     "image": "quarry_heart.png"
@@ -313,6 +358,11 @@
     "name": "Quick Sip Ring",
     "tag": "Brewing",
     "image": "quick_sip.png"
+  },
+  {
+    "name": "Quickdraw Ring",
+    "tag": "Mining",
+    "image": "quickdraw.png"
   },
   {
     "name": "Quickstring Ring",
@@ -340,9 +390,24 @@
     "image": "red_thread.png"
   },
   {
+    "name": "Riposte Ring",
+    "tag": "Melee",
+    "image": "riposte.png"
+  },
+  {
     "name": "Saint’s Bell Amulet",
     "tag": "Healing",
     "image": "saints_bell.png"
+  },
+  {
+    "name": "Salvager Ring",
+    "tag": "Mining",
+    "image": "salvager.png"
+  },
+  {
+    "name": "Scaffold Ring",
+    "tag": "Building",
+    "image": "scaffold.png"
   },
   {
     "name": "Second Helping Ring",
@@ -385,6 +450,11 @@
     "image": "snakebite.png"
   },
   {
+    "name": "Snowshoe Ring",
+    "tag": "Travel",
+    "image": "snowshoe.png"
+  },
+  {
     "name": "Soft Landing Ring",
     "tag": "Farming",
     "image": "soft_landing.png"
@@ -418,6 +488,11 @@
     "name": "Static Ring",
     "tag": "Storm",
     "image": "static.png"
+  },
+  {
+    "name": "Stillness Ring",
+    "tag": "Travel",
+    "image": "stillness.png"
   },
   {
     "name": "Surefoot Ring",
@@ -465,6 +540,16 @@
     "image": "unbroken_seal.png"
   },
   {
+    "name": "Undertow Ring",
+    "tag": "Diving",
+    "image": "undertow.png"
+  },
+  {
+    "name": "Updraft Ring",
+    "tag": "Travel",
+    "image": "updraft.png"
+  },
+  {
     "name": "Vault Ring",
     "tag": "Travel",
     "image": "vault.png"
@@ -478,6 +563,11 @@
     "name": "Wayfire Amulet",
     "tag": "Travel",
     "image": "wayfire.png"
+  },
+  {
+    "name": "Wick Ring",
+    "tag": "Mining",
+    "image": "wick.png"
   },
   {
     "name": "Widow’s Kiss Ring",

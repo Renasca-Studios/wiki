@@ -98,13 +98,13 @@ function catalog(text) {
       <details><summary>Where to find it</summary>${esc(locations.get(name))}</details></div></li>`);
     count++;
   }
-  if(count!==102) throw Error('Unexpected catalog size');
+  if(count!==120) throw Error('Unexpected catalog size');
   const options=[...new Set(entries.map(e=>e.tag))].sort().map(s=>`<option>${esc(s)}</option>`).join('');
   return `<h1>Rings &amp; amulets</h1><p>Wear up to three different rings and one amulet. Open a location only when you want a hint.</p>
     <div class="filters"><input aria-label="Filter by name or effect" type="search" placeholder="Find a name or effect">
     <select aria-label="Jewelry type" id="kind"><option value="">All jewelry</option><option value="Ring">Rings</option><option value="Amulet">Amulets</option></select>
     <select aria-label="Playstyle" id="tag"><option value="">All playstyles</option>${options}</select></div>
-    <div class="count"><output aria-live="polite">102 items</output><button type="button">Reset filters</button></div><ul class="catalog">${rows.join('')}</ul>`;
+    <div class="count"><output aria-live="polite">${count} items</output><button type="button">Reset filters</button></div><ul class="catalog">${rows.join('')}</ul>`;
 }
 
 function render(g, file, raw) {
