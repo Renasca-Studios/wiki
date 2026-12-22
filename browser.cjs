@@ -118,7 +118,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.goto(root+'lifelines/?mc=26.3#multiplayer');
   await page.waitForURL('**/heartsight/?mc=26.3#multiplayer');
   await page.evaluate(()=>window.scrollTo(0,0));
-  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.4');
+  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.5');
   assert.equal(await page.locator('.downloads').count(),0);
   assert.equal(await page.locator('article img').count(),2);
   for(const image of await page.locator('article img').all()) await image.evaluate(img=>img.decode());

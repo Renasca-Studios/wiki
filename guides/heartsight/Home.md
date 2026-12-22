@@ -14,7 +14,9 @@ Icons above the bar show up to six active effects. A small **2** on an icon mean
 
 ## Distance and Curse
 
-Bars shrink as the target moves away. Long mob names scale down to fit. When text gets too small to read, only the bars remain. Moving closer brings the names, HP and effect icons back.
+At the same distance, a chicken has a shorter bar than a zombie, and an iron golem has a longer one. Maximum HP sets the width. A hit changes the red fill. Absorption adds a gold strip without stretching the bar.
+
+Bars shrink as the target moves away. Long names scale down to fit. If the name needs the whole line, the HP number moves beside the bar. When text gets too small to read, only the bars remain. Moving closer brings the names, HP and effect icons back.
 
 With Afflicta, **purple on the right** shows how much maximum health Curse has locked. The player below has healed all 14 available HP. Milk unlocks one of the three purple hearts, leaving an empty heart to heal.
 
