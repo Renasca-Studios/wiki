@@ -49,6 +49,7 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Hemlock Ring | Jungle temple |
 | High Tide Amulet | Elder Guardian |
 | Hollow Crown Amulet | Wither |
+| Homeward Ring | Craft with a compass and four copper ingots. Also available from an expert cartographer, 24 emeralds. |
 | Honey Veil Ring | Woodland mansion |
 | Honeycomb Ring | Expert farmer, 18 emeralds |
 | Hourglass Ring | Master librarian, 32 emeralds |
@@ -111,7 +112,6 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Thunderhead Amulet | Ominous trial |
 | Tide Bell Ring | Elder Guardian |
 | Torchshot Ring | Mineshaft |
-| Trailhead Ring | Craft with a compass. Also available from an expert cartographer, 24 emeralds. |
 | Twin Fangs Amulet | Raid victory |
 | Unbroken Seal Amulet | Warden |
 | Undertow Ring | Shipwreck |
@@ -129,7 +129,7 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 
 ## How rewards work
 
-Each successful roll adds one piece alongside the normal reward. Pieces from the same source have equal odds.
+Each successful roll adds one piece alongside the normal reward. Pieces from the same source have equal odds. The table above covers the standalone collection. With Afflicta installed, additional jewelry can appear, including Bodkin at pillager outposts, Rainmaker in buried treasure and Caustic from witches in swamp huts.
 
 | Source | Chance | When to look |
 | --- | ---: | --- |
@@ -141,6 +141,7 @@ Each successful roll adds one piece alongside the normal reward. Pieces from the
 | Fishing | 8% | Each treasure catch in open water, alongside the treasure |
 | Wither skeleton | 1% | Player kill credit required |
 | Witch outside a raid | 2% | Player kill credit required |
+| Witch inside a swamp hut with Afflicta | 8% | Extra chance for Caustic on a player kill outside raids |
 | Raid witch | 25% | Player kill credit required |
 | Evoker | 10% | Player kill credit required |
 | Elder guardian | 40% | Normal death loot |

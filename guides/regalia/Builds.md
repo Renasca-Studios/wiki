@@ -6,9 +6,9 @@ These are starting points. Each ring works on its own. Swap one when the next tr
 
 ## First settlement
 
-**Trailhead, Milestone, Soft Landing.** Leave the amulet slot empty.
+**Homeward, Milestone, Soft Landing.** Leave the amulet slot empty.
 
-Mark home with a compass, lay a dirt path to the village and cut through the fields on the way back. These rings all use copper. Swap Soft Landing for Voltmeter when you start wiring the farm.
+Set your spawn at home, lay a dirt path to the village and cut through the fields on the way back. Carry an ordinary compass to find your bed. These rings all use copper. Swap Soft Landing for Voltmeter when you start wiring the farm.
 
 ## Build a bridge
 

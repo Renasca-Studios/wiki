@@ -65,7 +65,7 @@ See [Siege and repairs](Siege-and-Repairs.md) for repair timing, player edits an
 
 | Setting | Default behavior |
 | --- | --- |
-| `perceptionCuesEnabled=true` | Private action-bar alerts and sounds for suspicion, detection and losing pursuers |
+| `perceptionCuesEnabled=true` | Private sounds and particles when a mob searches for you or spots you |
 | `tacticalBarksEnabled=true` | Shared mob sounds for tactical actions |
 
 ## Ranged and projectile tuning
@@ -75,8 +75,8 @@ See [Siege and repairs](Siege-and-Repairs.md) for repair timing, player edits an
 | `rangedTuningEnabled` | Skeleton shot timing and accuracy scale with Warband difficulty. Default `true`. Pillager crossbows are unchanged. |
 | `rangedAccuracyBonusMax` | Maximum share of vanilla arrow spread removed at difficulty 1.0. Default `0.50`. |
 | `rangedCadenceBonusMax` | Maximum share of vanilla shot interval removed at difficulty 1.0. Default `0.35`. |
-| `ghastVolleyEnabled` | Ghasts fire short spread volleys instead of single fireballs. Default `true`. |
-| `blazeFireballVariationEnabled` | Blazes vary fireball timing and spread. Default `true`. |
+| `ghastVolleyEnabled` | Ghasts can add a spread to a normal fireball. Default `true`. |
+| `blazeFireballVariationEnabled` | Blazes can add one spread per charged burst. Default `true`. |
 
 ## Modded mob support
 
@@ -92,7 +92,7 @@ Illager mods are handled separately, through entity-type tags. See [Compatibilit
 
 ## Translation
 
-Warband ships English and Spanish (Spain) for alerts, faction reports and command replies. Clients without the language files see English. A resource pack can override `assets/warband/lang/en_us.json` or `es_es.json`. Keep numbered placeholders such as `%1$s` when translating names and messages.
+Warband ships English and Spanish (Spain) for raid warnings, faction reports and command replies. Clients without the language files see English. A resource pack can override `assets/warband/lang/en_us.json` or `es_es.json`. Keep numbered placeholders such as `%1$s` when translating names and messages.
 
 ## Tactics and debug
 

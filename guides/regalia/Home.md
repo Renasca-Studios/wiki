@@ -2,7 +2,7 @@
 
 [All rings and amulets](Jewelry.md) | [Example builds](Builds.md) | [Loot and trades (spoilers)](Locations.md)
 
-Regalia adds jewelry to survival in Fabric 26.3. You can wear three different rings and one amulet from the start. All four pieces show on your character. Everything here applies to the standalone beta.
+This guide covers **Regalia 0.1.0-beta.9** for Fabric 26.3. You can wear three different rings and one amulet from the start. The [catalog](Jewelry.md) covers the 100 rings and 20 amulets in the base collection.
 
 ![Jewelry beside your armor](https://renasca-studios.github.io/wiki/assets/regalia-beta2/inventory.png)
 
@@ -13,7 +13,7 @@ Pick up a copper ingot to unlock the recipes. Put four ingots on a crafting tabl
 | Center | Ring | Try it |
 | --- | --- | --- |
 | Feather | Soft Landing | Jump over your crops without trampling the field. |
-| Compass | Trailhead | Sneak and use a compass at your base. The needle points to your marker. Hold the compass to see the direction and distance to your bed. |
+| Compass | Homeward | Equip the ring and carry another ordinary compass. The needle points to your respawn bed. |
 | Redstone dust | Voltmeter | Look at redstone dust or a comparator to read its signal. |
 | Leather | Milestone | Sprint down a dirt path, then step onto grass to feel the difference. |
 | String | Slack Line | Cast once. The ring reels in a bite if you don’t do it yourself. |
@@ -22,6 +22,12 @@ Pick up a copper ingot to unlock the recipes. Put four ingots on a crafting tabl
 | Torch | Wick | Carry torches into a dark cave. The ring places one when you reach dark ground. |
 | Rabbit hide | Snowshoe | Cross powder snow without sinking. |
 | Iron ingot | Quickdraw | Start mining to borrow the fastest suitable tool from your hotbar. |
+
+### Finding your bed
+
+**Trailhead is now the Homeward Ring.** Existing rings still work. The needle spins if you have no respawn bed, the bed is gone or you’re in another dimension. Lodestone and recovery compasses keep their own targets.
+
+Since beta.6, Homeward follows your bed automatically. You no longer set a waypoint or see distance and direction messages.
 
 ## Make an amulet
 
@@ -39,6 +45,8 @@ Pick up an iron chain to learn both recipes. Use a **stonecutter** for Keystone 
 
 Shift-click a ring or amulet in your inventory. The slots sit to the left of your armor. If you already use a different Trinkets layout, switch to the flat sidebar with height 4 to see every slot together.
 
+Rings sit side by side on your hands. Amulets hang from a curved cord over your shoulders and sit above jackets and chestplates. Transparent slot edges in packs such as Faithful now show the inventory background.
+
 Wearing two of the same ring is blocked. Combat locks your jewelry for ten seconds. Wait for the lock to end before changing gear. Hover over a cooling piece to see the time remaining. Swapping in a spare won’t reset it.
 
 ![Exile Ring tooltip](https://renasca-studios.github.io/wiki/assets/regalia-beta2/en_us-exile.png)
@@ -47,7 +55,7 @@ The colored lines describe what happens when you wear a piece. On Exile, you gai
 
 ## Optional textures
 
-The mod includes 16x artwork. For a higher resolution, download [32x](https://renasca-studios.github.io/wiki/assets/regalia-beta2/Regalia-32x-0.1.0-beta.2-26.3.zip) or [64x](https://renasca-studios.github.io/wiki/assets/regalia-beta2/Regalia-64x-0.1.0-beta.2-26.3.zip). Put the ZIP in the `resourcepacks` folder of your profile and enable it in **Options > Resource Packs**. Pick one and place it above any other pack that changes jewelry. Other players can choose a different resolution.
+The mod includes 16x artwork. For a higher resolution, download [32x](https://renasca-studios.github.io/wiki/assets/regalia-beta9/Regalia-32x-0.1.0-beta.9-26.3.zip) or [64x](https://renasca-studios.github.io/wiki/assets/regalia-beta9/Regalia-64x-0.1.0-beta.9-26.3.zip). Put the ZIP in the `resourcepacks` folder of your profile and enable it in **Options > Resource Packs**. Pick one and place it above any other pack that changes jewelry. Other players can choose a different resolution.
 
 ## Install
 

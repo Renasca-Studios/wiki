@@ -1,6 +1,6 @@
 # All rings and amulets
 
-Fabric 26.3, Regalia 0.1.0-beta.2. Wear up to three different rings and one amulet. Drawbacks are in **bold**. A dash means the item has no separate cooldown.
+Fabric 26.3, Regalia 0.1.0-beta.9. Wear up to three different rings and one amulet. Drawbacks are in **bold**. A dash means the item has no separate cooldown.
 
 [Rings](#rings) | [Amulets](#amulets) | [Where to find them](Locations.md)
 
@@ -42,6 +42,7 @@ Fabric 26.3, Regalia 0.1.0-beta.2. Wear up to three different rings and one amul
 | **Glazier Ring** | Break glass by hand to collect it intact. | - |
 | **Hedgehog Ring** | Melee attackers take 1 heart of thorn damage. | 3s |
 | **Hemlock Ring** | Hits slow mobs with a harmful effect for 2s. | 5s |
+| **Homeward Ring** | An ordinary compass points to your respawn bed. The needle spins if the bed is missing or in another dimension. Lodestone and recovery compasses keep their own targets. | - |
 | **Honey Veil Ring** | Collect honey or honeycomb without angering bees. | - |
 | **Honeycomb Ring** | Eating restores 1 heart over 4s. Honey restores 2. | 8s |
 | **Hourglass Ring** | Hunger drains half as fast. **Eating takes twice as long.** | - |
@@ -98,7 +99,6 @@ Fabric 26.3, Regalia 0.1.0-beta.2. Wear up to three different rings and one amul
 | **Thunderclap Ring** | Falling attacks knock back nearby enemies. | 6s |
 | **Tide Bell Ring** | When your air runs out, you and all players within 8 blocks get a full breath. | 60s |
 | **Torchshot Ring** | Shoot an arrow to place a torch from your offhand where it lands. Only on a valid, permitted surface. A missed shot keeps the torch. | - |
-| **Trailhead Ring** | Sneak and use a compass to mark your spot. The needle points there. Hold it to see your bed’s direction and distance. | - |
 | **Undertow Ring** | Swim 30% faster with both hands empty. | - |
 | **Updraft Ring** | Jump while gliding to trade speed for height. | - |
 | **Vault Ring** | Sprint and jump into a mob to vault over it. Requires headroom and a clear landing. Cannot vault players or bosses. | 4s |
@@ -114,7 +114,7 @@ Fabric 26.3, Regalia 0.1.0-beta.2. Wear up to three different rings and one amul
 | Item | Effect | Cooldown |
 | --- | --- | ---: |
 | **Adder’s Heart Amulet** | Poison attackers for 4s. Poison heals up to 1 heart every 6s. | 6s |
-| **Cinder Star Amulet** | Every third hit on the same mob causes a blast. Burning mobs explode on the first hit. The blast puts out the target. Hits during cooldown do not count. | 5s |
+| **Cinder Star Amulet** | Three hits on the same mob cause a blast. Clipping another mob with a sword sweep keeps the count. Switching targets resets it. Burning mobs explode on the first hit. The blast puts out the target. Hits during cooldown do not count. | 5s |
 | **Eye of the Rift Amulet** | Sneak and strike a mob to swap places. Direct pearl hits also swap you. | 8s |
 | **Forgeheart Amulet** | Armor absorbs 25% more damage but wears out twice as fast. | - |
 | **Glass Heart Amulet** | Recover 1 heart every 8s outside combat. Replace each ring penalty with 1 less max heart. Dealing, taking or blocking a direct hit restarts the 8s timer. | - |

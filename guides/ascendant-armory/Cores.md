@@ -4,7 +4,7 @@ Use a crafting table. Each recipe makes one core. At an anvil, the gear goes on 
 
 ## Ascension Core
 
-Add one trait, up to four per item by default. At four traits, you can use another Ascension Core and **12 levels** to [choose a permanent Ascendant effect](Trait-Synergies.md). Pick up a gold ingot to unlock the recipe.
+Add one trait, up to three per item by default. At three traits, you can use another Ascension Core and **12 levels** to [choose a permanent Ascendant effect](Trait-Synergies.md). Pick up a gold ingot to unlock the recipe.
 
 | | | |
 | --- | --- | --- |

@@ -67,13 +67,13 @@ srv.listen(0,'127.0.0.1',async()=>{
   for(const href of await page.locator('dialog .results a').evaluateAll(nodes=>nodes.map(n=>n.href))) assert(href.includes('mc=26.2') && !href.includes('/ascendant-armory/traits/'));
   await page.keyboard.press('Escape');
   await selectVersion('#minecraft','26.3','/ascendant-armory/');
-  assert.equal(await page.locator('.release').innerText(),'1.6.1');
+  assert.equal(await page.locator('.release').innerText(),'1.6.2');
   await page.goto(root+'warband/');
   assert.equal(await page.locator('#minecraft').inputValue(),'26.3');
-  assert((await page.locator('.cf').getAttribute('href')).endsWith('10499435'));
-  assert((await page.locator('.jar').getAttribute('href')).includes('HnrKtUSw'));
+  assert((await page.locator('.cf').getAttribute('href')).endsWith('10521941'));
+  assert((await page.locator('.jar').getAttribute('href')).includes('F1kRA3jw'));
   await page.locator('#minecraft').selectOption('26.4.1');
-  assert((await page.locator('.cf').getAttribute('href')).endsWith('10499367'));
+  assert((await page.locator('.cf').getAttribute('href')).endsWith('10521959'));
   await page.locator('#minecraft').selectOption('26.3');
   await page.reload();
   assert.equal(await page.locator('#minecraft').inputValue(),'26.3');

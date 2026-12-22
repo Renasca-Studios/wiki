@@ -22,7 +22,7 @@ Use `true` or `false` for switches. Missing keys use these defaults.
 
 | Other mods | Default | Effect |
 | --- | --- | --- |
-| `enableUniversalGravesCompat` | `true` | Use spare slots to pass extra container contents to the grave. |
+| `enableUniversalGravesCompat` | `true` | Use spare slots to pass extra container contents and unprotected Trinkets Updated accessories to the grave. |
 | `debugUniversalGravesCompat` | `false` | Log protected items, grave transfers and overflow. |
 | `enableOhmegaCompat` | `true` | Include Ohmega accessory slots. |
 

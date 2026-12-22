@@ -8,7 +8,7 @@ On the server, check for `Dreambound initialized.` in the startup log and `enabl
 
 ## Missing item
 
-Compare `/dreambound preview` with the slots you used. Moving, enchanting or renaming gear can make it drop. Sleep again after adding or replacing a trait or choosing an Ascendant effect. [Normal practice](Mod-Compatibility.md#ascendant-armory) keeps protection.
+Compare `/dreambound preview` with what you carried at death. In 1.2.3, moving gear between supported slots is safe. On 1.2.2, check that the slots still match. Enchanting, dyeing or renaming gear can make it drop in either version. Sleep again after adding or replacing a trait or choosing an Ascendant effect. [Normal practice](Mod-Compatibility.md#ascendant-armory) keeps protection.
 
 An empty shulker can mean you moved the saved contents elsewhere. If the whole box dropped, check [container matching](Rules-and-Edge-Cases.md#shulker-boxes-and-bundles).
 

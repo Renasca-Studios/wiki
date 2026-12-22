@@ -4,13 +4,16 @@ If you're spotted, break line of sight and leave the last place they saw you. Th
 
 ## What the alerts mean
 
-| Action bar | What's happening |
-| --- | --- |
-| A mob is searching for you | You're in sight and within normal range, but concealment kept the mob from spotting you. Stay low or take cover. |
-| A mob spotted you | The mob acquired you as a target. Move behind solid cover. |
-| You lost your pursuers | The chase ended. Moving into sight again can restart it. |
+In 1.5.3, only you hear these sounds and see the particles above the mob.
 
-These sounds and messages are private to each player. To disable them, set `perceptionCuesEnabled=false`. Nearby players can still hear mobs signal a charge, flanking move, retreat, rally, lunge or search. Use `tacticalBarksEnabled=false` to silence those shared cues.
+| Cue | What's happening |
+| --- | --- |
+| Smoke and a sniff | A mob suspects you're nearby or is searching your last known position. Stay low and move away. |
+| Angry particles and a sharper call | The mob has spotted you. Move behind solid cover. |
+
+The action bar no longer announces a search, a sighting or the end of a chase. The low call at the end of a chase is gone too. Raid warnings and faction messages still appear.
+
+Set `perceptionCuesEnabled=false` to disable private cues. Nearby players can still hear mobs signal a charge, flanking move, retreat, rally, lunge or search. Use `tacticalBarksEnabled=false` to silence those shared cues.
 
 ## Concealment
 
@@ -26,6 +29,7 @@ The strictest limit applies, with a two-block minimum. Glowing removes these pen
 - At 0.35, mobs can scatter from a swelling creeper, primed TNT, a primed sulfur cube or a Warden.
 - At 0.40, illagers, piglins and Drowned can open wooden doors and close them behind them.
 - If a hostile gets stuck in a stationary boat or minecart, it can dismount. It can damage the vehicle only if it's empty and `minecraft:mob_griefing` is on.
+- Crowding or trapping mobs no longer sends them after the nearest player. They can still get an escape boost, and farm loot limits still apply.
 - Stranded diggers and creepers can try to breach walls. See [Siege and repairs](Siege-and-Repairs.md).
 
 ## Fighting as a group

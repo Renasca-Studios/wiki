@@ -5,7 +5,7 @@ Put the gear you want to keep on the **left**. Hover over the result to compare 
 | Right slot | Result | Survival cost |
 | --- | --- | --- |
 | Ascension Core | Add one trait | 1 core and 5 levels |
-| Ascension Core with four-trait gear | Choose a permanent Ascendant effect | 1 core and 12 levels |
+| Ascension Core with three-trait gear | Choose a permanent Ascendant effect | 1 core and 12 levels |
 | Chaos Core | Replace one selected trait | 1 core and 5 levels |
 | Matching gear | Donate a trait if no repair or enchantment merge takes priority | The donor and one level per trait on it |
 
@@ -15,7 +15,7 @@ Use **Previous trait** and **Next trait** above the anvil to compare up to three
 
 ![Anvil with a choice of traits above the item slots](images/upgrade.png)
 
-Every supported material can take up to four traits by default. If the anvil shows no result, check the item’s trait count, the [server limit](Configuration.md) and whether any unused traits remain in its pool. A single available choice needs no arrows.
+Every supported material can take up to three traits by default. If the anvil shows no result, check the item’s trait count, the [server limit](Configuration.md) and whether any unused traits remain in its pool. A single available choice needs no arrows.
 
 ## Reroll
 
@@ -38,11 +38,11 @@ Repairs and enchantment merges take priority. A repair that costs too much stays
 
 ## Make it Ascendant
 
-Put a four-trait item on the left and an **Ascension Core** on the right. You can do this at any star rank. If more than one [Ascendant effect](Trait-Synergies.md) is available, use the arrows to compare them.
+Put a three-trait item on the left and an **Ascension Core** on the right. You can do this at any star rank. If more than one [Ascendant effect](Trait-Synergies.md) is available, use the arrows to compare them.
 
-**Permanently locks rerolls** means taking the result locks all four traits and your chosen effect forever. It costs **one core and 12 levels**. Close the anvil without taking the item to cancel.
+**Permanently locks rerolls** means taking the result locks all three traits and your chosen effect forever. It costs **one core and 12 levels**. Close the anvil without taking the item to cancel.
 
-Five red dots on the icon mark the locked item. You can still earn stars, repair it, enchant it and use a grindstone. Chaos Cores and trait donations no longer work.
+Four red clusters flash as the item becomes Ascendant. Four red dots on the icon mark the locked item. You can still earn stars, repair it, enchant it and use a grindstone. Chaos Cores and trait donations no longer work.
 
 ## Disenchant without losing the item
 
@@ -61,8 +61,8 @@ Take the **regular grindstone output** to remove removable enchantments. You kee
 | 1 | 0 | 27 |
 | 2 | 1 | 55 |
 | 3 | 1 | 82 |
-| 4 | 2 | 110 |
+| 4 (older gear only) | 2 | 110 |
 
-Each paid Ascension Core addition counts once. Traits from new loot, donations, Creative upgrades, Chaos replacements and the final Ascendant upgrade add no credit. For example, if you find a sword with two traits and pay for two more, you recover one core and 55 XP by default.
+Each paid Ascension Core addition counts once. Traits from new loot, donations, Creative upgrades, Chaos replacements and the final Ascendant upgrade add no credit. For example, if you find a sword with one trait and pay for two more, you recover one core and 55 XP by default.
 
 The button appears only when there is a refund to collect. Salvage works at level zero. Each paid addition counts as 55 XP points, the cost of reaching five levels from zero. You recover half the total, rounded down, regardless of your current level. Creative players receive no XP. [Older gear](Tiers.md) has a separate rule for missing payment records.

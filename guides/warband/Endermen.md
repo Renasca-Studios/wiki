@@ -1,6 +1,6 @@
 # Endermen
 
-A patrol's report or an arrow landing nearby won't make an Enderman attack you. Eye contact and direct attacks can still provoke it.
+A patrol's report, a stray arrow landing nearby or a crowded trap won't make an Enderman attack you. Eye contact and direct attacks can still provoke it.
 
 ## Shooting an Enderman
 

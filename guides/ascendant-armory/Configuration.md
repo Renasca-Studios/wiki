@@ -14,7 +14,7 @@ Armory ignores old per-upgrade prices and enchantment limits. Adding or replacin
 
 | Setting | Default | Meaning |
 | --- | --- | --- |
-| `maxLevel` | 4 | Maximum trait count for new gear, from 1 to 4. Set to 4 to allow the final Ascendant upgrade at an anvil. |
+| `maxLevel` | 3 | Maximum trait count for new gear, from 1 to 3. Set to 3 to allow the final Ascendant upgrade at an anvil. |
 | `showInventoryLevelMarkers` | true | Show trait dots on item icons. Set to `false` on the client and restart to hide them. |
 | `playAnvilFeedback` | true | Extra anvil sounds and messages |
 | `enableSalvage` | true | Enable [grindstone salvage](Anvil-Mechanics.md#salvage) |

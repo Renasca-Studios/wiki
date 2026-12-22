@@ -5,7 +5,7 @@
 | `/dreambound preview` | Saved gear and XP, grouped by inventory area. Hover over an item to read its tooltip. |
 | `/dreambound status` | Whether you have a checkpoint. If you do, it also shows occupied slots, saved XP and server settings. |
 
-Preview shows the last save. Two identical stacks can appear together in chat, but recovery checks [each slot separately](Rules-and-Edge-Cases.md). Moving gear can change what comes back.
+Preview shows where your gear was when you saved. In 1.2.3, [recovery](Rules-and-Edge-Cases.md) counts matching items across slots and returns them where you carried them at death.
 
 ## Game Master commands
 

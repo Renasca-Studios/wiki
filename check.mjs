@@ -47,7 +47,7 @@ for(const origin of pages) {
   assert.equal(ids.length,new Set(ids).size,origin+' duplicate ids');
 }
 for(const item of entries) { verify(item.href,'/');verify(item.icon,'/'); }
-assert.equal(pages.size,136);
+assert.equal(pages.size,144);
 assert.equal(entries.filter(x=>x.latest && !x.href.includes('#')).length,66);
 assert(entries.every(x=>x.games.length));
 for(const versions of Object.values(JSON.parse(read('releases.json')))){
