@@ -23,13 +23,14 @@ const base = '/wiki/';
 const guides = [
   ['regalia', 'Regalia', 'Mix rings and amulets for your next trip, from a mining run to a raid.', ['Jewelry','Builds','Locations']],
   ['ascendant-armory', 'Ascendant Armory', 'Choose traits at the anvil and earn stars by using your gear.', ['Traits','Cores','Anvil-Mechanics','Practice','Trait-Synergies','Loot-Distribution','Tiers','Advancements']],
+  ['afflicta', 'Afflicta', 'Charge enemies with a trident, time shield blocks and brew cures for mob attacks.', ['Combat','Brewing','Mob-Attacks','Configuration']],
   ['warband', 'Warband', 'Learn how mobs track you, call for help and break through defenses.', ['Squad-System','Siege-and-Repairs','Difficulty','Universal-Behaviors','Illager-War','Multiplayer']],
   ['dreambound', 'Dreambound', 'See what sleeping saves and what drops when you die.', ['How-It-Works','Rules-and-Edge-Cases','Multiplayer']],
   ['tamekind', 'Tamekind', 'Read herd behavior, approach animals and build trust.', ['How-It-Works','Datapack-Tags','Mod-Compatibility']],
   ['culltag', 'CullTag', 'Find out when walls hide a name tag and how to set up your server.', ['How-It-Works','Configuration','Commands']]
 ].map(([id,title,summary,order]) => {
   const info = {id,title,summary,order};
-  info.icon = id + (['regalia','tamekind'].includes(id) ? '.png' : '.webp');
+  info.icon = id + (['regalia','tamekind','afflicta'].includes(id) ? '.png' : '.webp');
   info.download = id === 'tamekind' ? 'https://www.curseforge.com/minecraft/mc-mods/tamekind'
     : 'https://modrinth.com/mod/' + (id === 'regalia' ? 'regalia-jewelry' : id);
   return info;
@@ -117,11 +118,20 @@ function render(g, file, raw) {
         const link=t.attrGet('href');
         if(!link || /^(#|https?:|mailto:|\/)/.test(link))continue;
         const [target,hash] = link.split('#');
+        if (/^(images|assets)\//.test(target)) {
+          t.attrSet('href',url(g)+link);
+          continue;
+        }
         t.attrSet('href',url(g,target.replace(/^\.\//,'').replace(/\.md$/i,''))+(hash?'#'+hash:''));
       }
       if(t.type==='image'){
         const src=t.attrGet('src');
         if(!src.startsWith('https://'))t.attrSet('src',url(g)+src.replace(/^\.\//,''));
+        if (g.id==='afflicta' && src.endsWith('.png')) {
+          t.attrSet('width','24');
+          t.attrSet('height','24');
+          t.attrSet('style','image-rendering:pixelated;display:inline-block;vertical-align:middle;margin:0 4px 0 0;border-radius:0');
+        }
         t.attrSet('loading','lazy');
       }
     }
@@ -210,6 +220,6 @@ const cards=guides.map(g=>{
 }).join('');
 const gameOptions=[...games].sort((a,b)=>b.localeCompare(a,'en',{numeric:true})).map(v=>`<option>${v}</option>`).join('');
 const home=`<main class="home" id="content"><section class="hero"><canvas aria-hidden="true"></canvas><div><h1>Renasca Wiki</h1><p>Player guides for our Minecraft mods.</p></div></section><div class="filter-games"><label>Minecraft <select id="game-filter"><option value="">All versions</option>${gameOptions}</select></label></div><section class="cards" aria-label="Mod guides">${cards}</section></main>`;
-write('docs/index.html',layout('Minecraft mod guides','Guides, recipes and builds for six Minecraft mods from Renasca Studios.',home,true));
+write('docs/index.html',layout('Minecraft mod guides','Guides, recipes and builds for Minecraft mods from Renasca Studios.',home,true));
 write('docs/search.json',JSON.stringify(index));
 console.log(guides.length+' mods, '+index.length+' search results');

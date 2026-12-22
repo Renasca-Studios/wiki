@@ -6,7 +6,7 @@ const srv=http.createServer((req,res)=>{
  if(!name || name.endsWith('/')) name+='index.html';
  const file=path.resolve(doc,name);
  if(!req.url.startsWith('/wiki/')||!file.startsWith(doc+path.sep)||!fs.existsSync(file)){res.writeHead(404);res.end();return}
- const mime=({'.woff2':'font/woff2','.css':'text/css','.js':'text/javascript','.json':'application/json','.html':'text/html; charset=utf-8','.png':'image/png','.webp':'image/webp'})[path.extname(file)];
+ const mime=({'.woff2':'font/woff2','.css':'text/css','.js':'text/javascript','.json':'application/json','.html':'text/html; charset=utf-8','.gif':'image/gif','.png':'image/png','.webp':'image/webp'})[path.extname(file)];
  if(!mime){res.writeHead(404);res.end();return}
  res.setHeader('Content-Type',mime);
  res.end(fs.readFileSync(file));
@@ -24,7 +24,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.goto(root);
   const shot=async k=>{await page.waitForTimeout(280);assert(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth))};
   await shot('main');
-  assert.equal(await page.locator('.card').count(),6);
+  assert.equal(await page.locator('.card').count(),7);
   await page.keyboard.press('/');
   await page.locator('dialog input').fill('Exile');
   await page.waitForSelector('.results a');
@@ -108,9 +108,26 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.goto(root);
   assert.equal(await page.locator('#game-filter').inputValue(),'26.1');
   await page.locator('#game-filter').selectOption('');
-  assert.equal(await page.locator('.card:visible').count(),6);
+  assert.equal(await page.locator('.card:visible').count(),7);
   await page.reload();
   assert.equal(await page.locator('#game-filter').inputValue(),'');
+  await page.locator('#game-filter').selectOption('26.3');
+  await page.locator('a.card:has-text("Afflicta")').click();
+  await page.waitForURL('**/afflicta/?mc=26.3');
+  await shot('afflicta');
+  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.6');
+  assert.equal(await page.locator('.downloads').count(),0);
+  assert.equal(await page.locator('article img').count(),6);
+  await page.locator('article a[href*="brewing"]').first().click();
+  await page.waitForURL('**/afflicta/brewing/?mc=26.3');
+  await shot('brewing');
+  assert((await page.locator('article').innerText()).includes('Lightning rod'));
+  await page.keyboard.press('/');
+  await page.locator('dialog input').fill('Spore Cough');
+  await page.waitForSelector('.results a[href*="afflicta/mob-attacks"]');
+  await page.keyboard.press('Escape');
+  await page.goto(root+'?mc=26.4.1');
+  assert.equal(await page.locator('a.card:visible:has-text("Afflicta")').count(),0);
   assert.deepEqual(errors,[]);
   console.log(width,'passed');
  }

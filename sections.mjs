@@ -1,5 +1,6 @@
 const admin = ['Commands','Configuration','Compatibility','Mod-Compatibility','Datapack-Tags','Troubleshooting'];
 const sections = {
+  afflicta: [['Survival','Combat','Brewing','Mob-Attacks']],
   warband: [
     ['Combat & tactics', 'Difficulty','Squad-System','Universal-Behaviors','Siege-and-Repairs','Multiplayer'],
     ['Overworld mobs', 'Zombies-and-Drowned','Skeletons','Creepers','Spiders','Slimes','Phantoms','Iron-Golems'],
