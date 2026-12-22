@@ -24,7 +24,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.goto(root);
   const shot=async k=>{await page.waitForTimeout(280);assert(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth))};
   await shot('main');
-  assert.equal(await page.locator('.card').count(),7);
+  assert.equal(await page.locator('.card').count(),8);
   await page.keyboard.press('/');
   await page.locator('dialog input').fill('Exile');
   await page.waitForSelector('.results a');
@@ -108,10 +108,21 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.goto(root);
   assert.equal(await page.locator('#game-filter').inputValue(),'26.1');
   await page.locator('#game-filter').selectOption('');
-  assert.equal(await page.locator('.card:visible').count(),7);
+  assert.equal(await page.locator('.card:visible').count(),8);
   await page.reload();
   assert.equal(await page.locator('#game-filter').inputValue(),'');
   await page.locator('#game-filter').selectOption('26.3');
+  await page.locator('a.card:has-text("Lifelines")').click();
+  await page.waitForURL('**/lifelines/?mc=26.3');
+  await shot('lifelines');
+  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.2');
+  assert.equal(await page.locator('.downloads').count(),0);
+  await page.locator('article img').evaluate(image=>image.decode());
+  await page.keyboard.press('/');
+  await page.locator('dialog input').fill('absorption');
+  await page.waitForSelector('.results a[href*="lifelines/"]');
+  await page.keyboard.press('Escape');
+  await page.goto(root+'?mc=26.3');
   await page.locator('a.card:has-text("Afflicta")').click();
   await page.waitForURL('**/afflicta/?mc=26.3');
   await shot('afflicta');
@@ -128,6 +139,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.keyboard.press('Escape');
   await page.goto(root+'?mc=26.4.1');
   assert.equal(await page.locator('a.card:visible:has-text("Afflicta")').count(),0);
+  assert.equal(await page.locator('a.card:visible:has-text("Lifelines")').count(),0);
   assert.deepEqual(errors,[]);
   console.log(width,'passed');
  }

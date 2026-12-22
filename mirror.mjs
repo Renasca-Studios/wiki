@@ -10,7 +10,7 @@ assert.equal(git('remote','get-url','origin'),'https://github.com/Renasca-Studio
 assert.equal(git('status','--porcelain'),'','Review existing wiki edits first.');
 const site='https://renasca-studios.github.io/wiki/';
 const wiki='https://github.com/Renasca-Studios/wiki/wiki/';
-const mods=['regalia','ascendant-armory','afflicta','warband','dreambound','tamekind','culltag'];
+const mods=['regalia','ascendant-armory','afflicta','lifelines','warband','dreambound','tamekind','culltag'];
 const home=['# Renasca Wiki','',`[Search the website](${site}) | [Browse every ring and amulet](${site}regalia/jewelry/)`,''];
 const sidebar=[`[All guides](${wiki})`,''];
 for(const mod of mods){
@@ -34,6 +34,7 @@ for(const mod of mods){
     const link=site+mod+'/'+(file==='Home.md'?'':file.slice(0,-3).toLowerCase()+'/');
     fs.writeFileSync(path.join(root,slug(file)+'.md'),content+`\n\n[View on the website](${link}) | [${title}](${wiki}${mod})\n`);
   }
-  home.push(pageList.join(' | '),'');
+  if (pageList.length) home.push(pageList.join(' | '),'');
+  else home.push(read('Home.md').split('\n\n')[1],'');
 }
 for(const [file,lines] of [['Home',home],['_Sidebar',sidebar]])fs.writeFileSync(path.join(root,file+'.md'),lines.join('\n').trim()+'\n');

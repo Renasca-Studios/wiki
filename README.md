@@ -7,6 +7,7 @@
 | Regalia | [Jewelry, builds and controls](guides/regalia/Home.md) |
 | Ascendant Armory | [Anvils, stars and permanent upgrades](guides/ascendant-armory/Home.md) |
 | Afflicta | [Combat, brewing and mob attacks](guides/afflicta/Home.md) (alpha) |
+| Lifelines | [Health, absorption and effects](guides/lifelines/Home.md) (alpha) |
 | Warband | [Squads and mob behavior](guides/warband/Home.md) |
 | Dreambound | [Saving and recovering gear](guides/dreambound/Home.md) |
 | Tamekind | [Herds and trust](guides/tamekind/Home.md) |

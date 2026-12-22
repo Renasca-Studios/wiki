@@ -25,7 +25,11 @@ function verify(href, origin) {
 for(const origin of pages) {
   const html=read(path.join(root,origin,'index.html'));
   for(const [,link] of html.matchAll(/(?:href|src|data-target|data-mr|data-cf|data-jar)="([^"]+)"/g)) verify(link, origin);
-  if(origin.startsWith('/afflicta/')) {
+  if(origin.startsWith('/lifelines/')) {
+    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.2'),origin);
+    assert(!html.includes('class="downloads"') && !html.includes('modrinth.com/mod/lifelines'),origin);
+    assert(html.includes('images/absorption.png'),origin);
+  } else if(origin.startsWith('/afflicta/')) {
     assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.6'),origin);
     assert(!html.includes('class="downloads"'),origin);
   } else if(origin!=='/' && !origin.startsWith('/regalia/')) {
@@ -43,8 +47,8 @@ for(const origin of pages) {
   assert.equal(ids.length,new Set(ids).size,origin+' duplicate ids');
 }
 for(const item of entries) { verify(item.href,'/');verify(item.icon,'/'); }
-assert.equal(pages.size,135);
-assert.equal(entries.filter(x=>x.latest && !x.href.includes('#')).length,65);
+assert.equal(pages.size,136);
+assert.equal(entries.filter(x=>x.latest && !x.href.includes('#')).length,66);
 assert(entries.every(x=>x.games.length));
 for(const versions of Object.values(JSON.parse(read('releases.json')))){
   const games=versions.flatMap(([,files])=>Object.keys(files));
