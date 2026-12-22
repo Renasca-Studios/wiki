@@ -24,14 +24,14 @@ const guides = [
   ['regalia', 'Regalia', 'Mix rings and amulets for your next trip, from a mining run to a raid.', ['Jewelry','Builds','Locations']],
   ['ascendant-armory', 'Ascendant Armory', 'Choose traits at the anvil and earn stars by using your gear.', ['Traits','Cores','Anvil-Mechanics','Practice','Trait-Synergies','Loot-Distribution','Tiers','Advancements']],
   ['afflicta', 'Afflicta', 'Charge enemies with a trident, time shield blocks and brew cures for mob attacks.', ['Combat','Brewing','Mob-Attacks','Configuration']],
-  ['lifelines', 'Lifelines', 'Read health, absorption and active effects above mobs and players.', []],
+  ['heartsight', 'Heartsight', 'Read health, absorption and active effects above mobs and players.', []],
   ['warband', 'Warband', 'Learn how mobs track you, call for help and break through defenses.', ['Squad-System','Siege-and-Repairs','Difficulty','Universal-Behaviors','Illager-War','Multiplayer']],
   ['dreambound', 'Dreambound', 'See what sleeping saves and what drops when you die.', ['How-It-Works','Rules-and-Edge-Cases','Multiplayer']],
   ['tamekind', 'Tamekind', 'Read herd behavior, approach animals and build trust.', ['How-It-Works','Datapack-Tags','Mod-Compatibility']],
   ['culltag', 'CullTag', 'Find out when walls hide a name tag and how to set up your server.', ['How-It-Works','Configuration','Commands']]
 ].map(([id,title,summary,order]) => {
   const info = {id,title,summary,order};
-  info.icon = id + (['regalia','tamekind','afflicta','lifelines'].includes(id) ? '.png' : '.webp');
+  info.icon = id + (['regalia','tamekind','afflicta','heartsight'].includes(id) ? '.png' : '.webp');
   info.download = id === 'tamekind' ? 'https://www.curseforge.com/minecraft/mc-mods/tamekind'
     : 'https://modrinth.com/mod/' + (id === 'regalia' ? 'regalia-jewelry' : id);
   return info;
@@ -146,6 +146,10 @@ function render(g, file, raw) {
 
 fs.mkdirSync('docs',{recursive:true});
 write('docs/.nojekyll','');
+write('docs/lifelines/index.html', '<!doctype html><meta charset="utf-8"><title>Heartsight</title>' +
+  '<meta http-equiv="refresh" content="0;url=../heartsight/">' +
+  '<script>location.replace("../heartsight/"+location.search+location.hash)</script>' +
+  '<a href="../heartsight/">Read the Heartsight guide</a>');
 fs.cpSync('static','docs/assets',{recursive:true});
 const font = 'node_modules/@fontsource-variable/pixelify-sans/';
 fs.copyFileSync(font+'files/pixelify-sans-latin-wght-normal.woff2','docs/assets/pixelify.woff2');

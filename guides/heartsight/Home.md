@@ -1,4 +1,4 @@
-# Lifelines
+# Heartsight
 
 See how much health a mob or another player has left. A bar appears above their head when they take damage or gain absorption.
 
@@ -21,6 +21,8 @@ Icons above the bar show up to six active effects. A small **2** on an icon mean
 
 ## Multiplayer
 
-Install Lifelines and Fabric API on your client to see the bars. Adding the same build to the server lets you see mob absorption and effect icons that Minecraft can otherwise leave out. Friends without Lifelines can still join.
+Install Heartsight and Fabric API on your client to see the bars. Adding the same build to the server lets you see mob absorption and effect icons that Minecraft can otherwise leave out. Friends without Heartsight can still join.
+
+Earlier builds were called **Lifelines**. Replace the old jar when you update. Both names use the same mod ID.
 
 **Alpha for Fabric 26.3.** This build has no settings screen or configuration file yet. There is no public download.
