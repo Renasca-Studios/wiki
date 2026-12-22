@@ -118,9 +118,10 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.goto(root+'lifelines/?mc=26.3#multiplayer');
   await page.waitForURL('**/heartsight/?mc=26.3#multiplayer');
   await page.evaluate(()=>window.scrollTo(0,0));
-  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.3');
+  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.4');
   assert.equal(await page.locator('.downloads').count(),0);
-  await page.locator('article img').evaluate(image=>image.decode());
+  assert.equal(await page.locator('article img').count(),2);
+  for(const image of await page.locator('article img').all()) await image.evaluate(img=>img.decode());
   await page.keyboard.press('/');
   await page.locator('dialog input').fill('absorption');
   await page.waitForSelector('.results a[href*="heartsight/"]');
@@ -129,7 +130,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.locator('a.card:has-text("Afflicta")').click();
   await page.waitForURL('**/afflicta/?mc=26.3');
   await shot('afflicta');
-  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.6');
+  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.7');
   assert.equal(await page.locator('.downloads').count(),0);
   assert.equal(await page.locator('article img').count(),6);
   await page.locator('article a[href*="brewing"]').first().click();

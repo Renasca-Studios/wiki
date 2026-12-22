@@ -12,9 +12,17 @@ The pig started with **10 +8**. After a hit for 3 damage, it still has 10 HP and
 
 Icons above the bar show up to six active effects. A small **2** on an icon means level II. Boss bars keep their own colors and divisions.
 
+## Distance and Curse
+
+Bars shrink as the target moves away. Long mob names scale down to fit. When text gets too small to read, only the bars remain. Moving closer brings the names, HP and effect icons back.
+
+With Afflicta, **purple on the right** shows how much maximum health Curse has locked. The player below has healed all 14 available HP. Milk unlocks one of the three purple hearts, leaving an empty heart to heal.
+
+![A player at 14 HP has purple across the last three hearts of the overhead bar. The local player has three cracked purple hearts on the right of the HUD.](images/curse.png)
+
 ## Why did a bar disappear?
 
-- At full health with no absorption, the bar fades out in about three quarters of a second.
+- At full health with no absorption or locked hearts, the bar fades out in about three quarters of a second.
 - Bars only appear within 32 blocks and in clear view. Sneaking players, invisible targets and players hidden by team settings stay hidden.
 - In a crowd, up to 12 bars appear at once. Nearby targets get priority. If two bars overlap, one moves up or disappears until there is room.
 - You see your own health on the hotbar. Spectators see no overhead bars.

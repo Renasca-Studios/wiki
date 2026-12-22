@@ -26,11 +26,11 @@ for(const origin of pages) {
   const html=read(path.join(root,origin,'index.html'));
   for(const [,link] of html.matchAll(/(?:href|src|data-target|data-mr|data-cf|data-jar)="([^"]+)"/g)) verify(link, origin);
   if(origin.startsWith('/heartsight/')) {
-    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.3'),origin);
+    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.4'),origin);
     assert(!html.includes('class="downloads"') && !html.includes('modrinth.com/mod/heartsight'),origin);
-    assert(html.includes('images/absorption.png'),origin);
+    assert(html.includes('images/absorption.png') && html.includes('images/curse.png'),origin);
   } else if(origin.startsWith('/afflicta/')) {
-    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.6'),origin);
+    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.7'),origin);
     assert(!html.includes('class="downloads"'),origin);
   } else if(origin!=='/' && !origin.startsWith('/regalia/')) {
     assert(html.includes('class="cf" href="https://www.curseforge.com/'),origin);

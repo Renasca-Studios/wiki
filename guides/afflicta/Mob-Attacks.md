@@ -4,6 +4,8 @@
 
 A cracking purple heart means you gained a mark. Three marks lock one heart of maximum health for a minute. Up to three hearts can be locked at once, each with its own timer. You always keep at least one heart of maximum health.
 
+Each lock appears as a cracked purple heart at the right of your health row. Gold absorption hearts stay separate. [Heartsight](https://renasca-studios.github.io/wiki/heartsight/) also shows the locked portion on other players' health bars.
+
 - **Witch**. One in four potion throws at a player becomes a curse splash. Watch for the purple heart above the witch and move away from the impact. A splash adds one mark.
 - **Enderman**. After a hostile teleport, block or dodge the first hit. If it lands within three seconds, you gain one mark.
 - **Ender Dragon**. Each breath cloud adds two marks the first time it damages you. Stepping into another cloud can lock a heart.
