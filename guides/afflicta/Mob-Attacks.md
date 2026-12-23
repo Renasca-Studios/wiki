@@ -6,11 +6,10 @@ A cracking purple heart means you gained a mark. Three marks lock one heart of m
 
 Each lock appears as a cracked purple heart at the right of your health row. Gold absorption hearts stay separate. [Heartsight](https://renasca-studios.github.io/wiki/heartsight/) also shows the locked portion on other players' health bars.
 
-- **Witch**. One in four potion throws at a player becomes a curse splash. Watch for the purple heart above the witch and move away from the impact. A splash adds one mark.
-- **Enderman**. After a hostile teleport, block or dodge the first hit. If it lands within three seconds, you gain one mark.
+- **Enderman**. Each damaging melee hit adds one mark. Block or dodge to prevent it.
 - **Ender Dragon**. Each breath cloud adds two marks the first time it damages you. Stepping into another cloud can lock a heart.
 
-Partial marks fade after 20 seconds. **Milk** clears the partial marks and unlocks the oldest locked heart. The heart returns empty, so you still need to heal.
+Partial marks fade one minute after the latest mark. **Milk** clears the partial marks and unlocks the oldest locked heart. The heart returns empty, so you still need to heal.
 
 ## Spore Cough
 
@@ -22,6 +21,7 @@ Spore Cough interrupts sprinting for half a second at 8, 16 and 24 seconds. Drin
 
 | Mob | What changes | Counter |
 | --- | --- | --- |
-| Guardian or elder guardian | A beam adds two Shock charges. | Break line of sight. [Grounding](Brewing.md) prevents the next charge. |
-| Large slime or magma cube | A hit corrodes armor. | Stand in water for two seconds or drink milk. |
-| Armored vindicator | Gains a Bulwark stack the first time it takes damage. | Strip the stack with a fully charged axe hit. |
+| Guardian or elder guardian | A beam adds two levels of Shock. | Break line of sight. [Grounding](Brewing.md) prevents Shock. |
+| Witch | Half of potion throws at players become Etching. Each splash adds one level of Corroded. | Watch for green bubbles and move away from the splash. |
+| Large slime or magma cube | A hit corrodes armor. | Wait six seconds per level or drink milk. |
+| Armored vindicator | Gains one level of Bulwark the first time it takes damage. | Remove one level with a fully charged axe hit. |
