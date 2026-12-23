@@ -28,4 +28,4 @@ Each level lasts eight seconds. Drink a [Potion of Guard](Brewing.md) before a f
 
 ## Axes and Exposed
 
-A fully charged axe hit strips one level of Bulwark. Disable a player's shield with that swing and an orange cracked shield appears above them. The next direct hit within four seconds ignores 15% of their armor. The icon shatters when that hit lands.
+A fully charged axe hit strips one level of Bulwark. Disable a player's shield with that swing and an orange cracked shield appears above them. The next direct hit within four seconds deals 25% more damage after armor and Resistance. This works even on unarmored targets. The icon shatters when that hit lands.
