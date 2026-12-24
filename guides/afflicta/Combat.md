@@ -14,7 +14,7 @@ Watch for a blue bolt between two Overloaded targets. If they are still linked w
 
 ## Shields and Bulwark
 
-Raise your shield just before a hit. Block in the first half second to gain one level of **Bulwark**. Lower and raise your shield again for the next block. Holding it up through several hits only earns the first level.
+From alpha 11, a shield alone grants no **Bulwark**. Drink a [Potion of Guard](Brewing.md) for two levels or use a splash potion for one.
 
 | Level | Damage reduction |
 | --- | --- |
@@ -22,9 +22,7 @@ Raise your shield just before a hit. Block in the first half second to gain one 
 | II | 9% |
 | III | 12% |
 
-Each level lasts eight seconds. Drink a [Potion of Guard](Brewing.md) before a fight and one well-timed block takes you to the maximum.
-
-[Watch a timed block](images/bulwark.gif)
+Each level lasts eight seconds. With Regalia’s **Rampart Ring** equipped, blocking a hit grants one level. You can keep your shield raised. The ring takes two seconds to recharge.
 
 ## Axes and Exposed
 

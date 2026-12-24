@@ -19,6 +19,6 @@ A wet target needs only two trident hits to trigger Overloaded. If a witch splas
 
 Throw a splash water bottle at a mob. Hit it twice with a trident while water drips from it. On the second hit, listen for the warning and watch the burst catch nearby enemies.
 
-Hold **Shift** over a trident, shield, axe or brewing ingredient for a hint.
+Hold **Shift** over a trident, axe or brewing ingredient for a hint.
 
 [Combat](Combat.md) | [Brewing](Brewing.md) | [Mob attacks](Mob-Attacks.md) | [Setup](Configuration.md)

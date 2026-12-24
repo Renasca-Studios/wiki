@@ -12,7 +12,7 @@ mobEffectsEnabled=false
 
 Restart the server or reopen the world. Set the value back to `true` to restore the default.
 
-This stops the [extra mob attacks](Mob-Attacks.md). Vanilla attacks still deal damage and existing effects expire normally. Players can still brew potions, build Shock and time shield blocks. Other mods can still apply Afflicta effects.
+This stops the [extra mob attacks](Mob-Attacks.md). Vanilla attacks still deal damage and existing effects expire normally. Players can still brew potions, build Shock and gain Bulwark from Guard. Other mods can still apply Afflicta effects.
 
 ## Optional mods
 
