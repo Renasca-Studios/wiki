@@ -127,9 +127,28 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Woodpecker Ring | Woodland mansion |
 | Wormhole Ring | End ship |
 
+## Afflicta
+
+These pieces join the loot pools when Afflicta is installed.
+
+| Item | Source |
+| --- | --- |
+| Arc Gap Ring | Normal trial vault |
+| Bodkin Ring | Pillager outpost |
+| Caustic Ring | Kill a witch inside a swamp hut outside a raid (8% extra roll). |
+| Copper Coil Ring | Ominous trial vault |
+| Ground Wire Ring | Trial chamber |
+| Last Bastion Ring | Ancient city chest |
+| Rainmaker Ring | Buried treasure |
+| Rampart Ring | Bastion |
+| Unhexed Ring | Stronghold library |
+| Verdigris Ring | Trial chamber |
+| Iron Vow Amulet | Elder guardian |
+| Stormglass Amulet | Ominous trial spawner key reward |
+
 ## How rewards work
 
-Each successful roll adds one piece alongside the normal reward. Pieces from the same source have equal odds. The table above covers the standalone collection. With Afflicta installed, additional jewelry can appear, including Bodkin at pillager outposts, Rainmaker in buried treasure and Caustic from witches in swamp huts.
+Each successful roll adds one piece alongside the normal reward. Pieces from the same source have equal odds.
 
 | Source | Chance | When to look |
 | --- | ---: | --- |

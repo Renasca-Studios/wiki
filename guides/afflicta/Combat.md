@@ -22,7 +22,7 @@ From alpha 11, a shield alone grants no **Bulwark**. Drink a [Potion of Guard](B
 | II | 9% |
 | III | 12% |
 
-Each level lasts eight seconds. With Regalia’s **Rampart Ring** equipped, blocking a hit grants one level. You can keep your shield raised. The ring takes two seconds to recharge.
+Each level lasts eight seconds. With Regalia’s [**Rampart Ring**](https://renasca-studios.github.io/wiki/regalia/jewelry/#rampart) equipped, blocking a hit grants one level. You can keep your shield raised. The ring takes two seconds to recharge.
 
 ## Axes and Exposed
 

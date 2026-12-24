@@ -15,6 +15,10 @@ A wet target needs only two trident hits to trigger Overloaded. If a witch splas
 | ![](images/marks.png) **Curse marks** | Dodge the next hit. Three marks lock a heart. Milk clears the marks and unlocks one heart. |
 | ![](images/cough.png) **Spore Cough** | Leave the green cloud. Drink honey to stop coughing and keep sprinting. |
 
+## Regalia
+
+With both mods installed, you can find [10 rings and 2 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta). The **Rampart Ring** grants Bulwark when you block. Wear **Iron Vow** to make it last twice as long and share it with a nearby ally.
+
 ## Try it yourself
 
 Throw a splash water bottle at a mob. Hit it twice with a trident while water drips from it. On the second hit, listen for the warning and watch the burst catch nearby enemies.

@@ -31,8 +31,15 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.keyboard.press('Enter');
   await page.waitForURL('**/regalia/jewelry/#exile');
   await shot('result');
-  assert.equal(await page.locator('.piece').count(),120);
+  assert.equal(await page.locator('.piece').count(),132);
+  await page.goto(root+'regalia/jewelry/?collection=afflicta');
+  assert.equal(await page.locator('.piece:visible').count(),12);
+  await page.locator('#kind').selectOption('Ring');
+  assert.equal(await page.locator('.piece:visible').count(),10);
+  assert(await page.locator('#rampart').isVisible());
   await page.locator('#kind').selectOption('Amulet');
+  assert.equal(await page.locator('.piece:visible').count(),2);
+  await page.locator('#collection').selectOption('base');
   assert.equal(await page.locator('.piece:visible').count(),20);
   await page.locator('#tag').selectOption('Building');
   assert.equal(await page.locator('.piece:visible').count(),1);

@@ -598,5 +598,77 @@
     "name": "Wormhole Ring",
     "tag": "Survival",
     "image": "wormhole.png"
+  },
+  {
+    "name": "Arc Gap Ring",
+    "tag": "Storm",
+    "image": "arc_gap.png",
+    "requires": "Afflicta"
+  },
+  {
+    "name": "Bodkin Ring",
+    "tag": "Volley",
+    "image": "bodkin.png",
+    "requires": "Afflicta"
+  },
+  {
+    "name": "Caustic Ring",
+    "tag": "Venom",
+    "image": "caustic.png",
+    "requires": "Afflicta"
+  },
+  {
+    "name": "Copper Coil Ring",
+    "tag": "Storm",
+    "image": "copper_coil.png",
+    "requires": "Afflicta"
+  },
+  {
+    "name": "Ground Wire Ring",
+    "tag": "Storm",
+    "image": "ground_wire.png",
+    "requires": "Afflicta"
+  },
+  {
+    "name": "Last Bastion Ring",
+    "tag": "Guard",
+    "image": "last_bastion.png",
+    "requires": "Afflicta"
+  },
+  {
+    "name": "Rainmaker Ring",
+    "tag": "Storm",
+    "image": "rainmaker.png",
+    "requires": "Afflicta"
+  },
+  {
+    "name": "Rampart Ring",
+    "tag": "Guard",
+    "image": "rampart.png",
+    "requires": "Afflicta"
+  },
+  {
+    "name": "Unhexed Ring",
+    "tag": "Curse",
+    "image": "unhexed.png",
+    "requires": "Afflicta"
+  },
+  {
+    "name": "Verdigris Ring",
+    "tag": "Venom",
+    "image": "verdigris.png",
+    "requires": "Afflicta"
+  },
+  {
+    "name": "Iron Vow Amulet",
+    "tag": "Guard",
+    "image": "iron_vow.png",
+    "requires": "Afflicta"
+  },
+  {
+    "name": "Stormglass Amulet",
+    "tag": "Storm",
+    "image": "stormglass.png",
+    "requires": "Afflicta"
   }
 ]

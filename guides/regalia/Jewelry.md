@@ -2,7 +2,7 @@
 
 Fabric 26.3, Regalia 0.1.0-beta.9. Wear up to three different rings and one amulet. Drawbacks are in **bold**. A dash means the item has no separate cooldown.
 
-[Rings](#rings) | [Amulets](#amulets) | [Where to find them](Locations.md)
+[Rings](#rings) | [Amulets](#amulets) | [Afflicta](#afflicta) | [Where to find them](Locations.md)
 
 ## Rings
 
@@ -133,3 +133,22 @@ Fabric 26.3, Regalia 0.1.0-beta.9. Wear up to three different rings and one amul
 | **Wayfire Amulet** | Link two campfires with a blaze rod. Throw a pearl into one to travel to the other. One personal route, up to 512 blocks in the same dimension. Both fires must be lit. Normal pearl damage applies. | 60s |
 | **Windrunner Amulet** | Sprint through a crowd to knock mobs aside. Each empty armor slot adds 6% sprint speed. Sprint 6 blocks to start a 1s charge. Speed is passive, up to 24%. | 6s |
 | **Witchglass Amulet** | Potions you drink last twice as long. **Drinking a timed potion ends the previous one.** Instant potions, splashes and food are unaffected. | - |
+
+## Afflicta
+
+These ten rings and two amulets appear only when Afflicta and Regalia are both installed.
+
+| Item | Effect | Cooldown |
+| --- | --- | ---: |
+| **Arc Gap Ring** | Block within 0.5s of raising your shield to transfer all your Shock levels to the attacker. | 6s |
+| **Bodkin Ring** | Fully drawn arrows inflict Exposed for 4s. | 8s |
+| **Caustic Ring** | Taking melee damage corrodes enemies within 3 blocks for 6s. | 10s |
+| **Copper Coil Ring** | Midair hits add 2 levels of Shock. | 2s |
+| **Ground Wire Ring** | Hits add 1 level of Shock. | 3s |
+| **Last Bastion Ring** | Spend 2 levels of Bulwark to save a breaking shield at 1 durability. | 15s |
+| **Rainmaker Ring** | Thrown tridents soak enemies within 3 blocks of impact for 6s. | - |
+| **Rampart Ring** | Block a hit with a shield to gain 1 level of Bulwark for 8s. | 2s |
+| **Unhexed Ring** | Prevents new Curse marks. Existing marks and locked hearts expire normally. | - |
+| **Verdigris Ring** | Axe hits apply Corroded for 6s. | 5s |
+| **Iron Vow Amulet** | Your Bulwark lasts twice as long and also protects the nearest ally within 8 blocks. | - |
+| **Stormglass Amulet** | Sprint 12 blocks to charge your next 3 hits. Each adds 1 level of Shock. Overloaded mobs pull enemies in. Use all 3 hits before recharging. | 6s |

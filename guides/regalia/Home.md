@@ -2,7 +2,7 @@
 
 [All rings and amulets](Jewelry.md) | [Example builds](Builds.md) | [Loot and trades (spoilers)](Locations.md)
 
-This guide covers **Regalia 0.1.0-beta.9** for Fabric 26.3. You can wear three different rings and one amulet from the start. The [catalog](Jewelry.md) covers the 100 rings and 20 amulets in the base collection.
+This guide covers **Regalia 0.1.0-beta.9** for Fabric 26.3. You can wear three different rings and one amulet from the start. Regalia includes 100 rings and 20 amulets. Installing Afflicta adds [10 rings and 2 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta).
 
 ![Jewelry beside your armor](https://renasca-studios.github.io/wiki/assets/regalia-beta2/inventory.png)
 

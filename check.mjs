@@ -54,5 +54,10 @@ for(const versions of Object.values(JSON.parse(read('releases.json')))){
   const games=versions.flatMap(([,files])=>Object.keys(files));
   assert.equal(games.length,new Set(games).size);
 }
-assert.equal(entries.filter(item=>item.href.includes('/jewelry/#')).length,120);
+const jewelry=entries.filter(item=>item.href.includes('/jewelry/#'));
+assert.equal(jewelry.length,JSON.parse(read('items.json')).length);
+const optional=jewelry.filter(item=>item.text.includes('Requires Afflicta'));
+assert.equal(jewelry.length-optional.length,120);
+assert.equal(optional.filter(item=>item.title.endsWith(' Ring')).length,10);
+assert.equal(optional.filter(item=>item.title.endsWith(' Amulet')).length,2);
 console.log(pages.size+' pages, '+links+' internal links, images and search destinations. External hosts:', [...external].sort());

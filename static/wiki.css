@@ -49,7 +49,7 @@ article .catalog{list-style:none;padding:0;margin:0}
 .catalog .piece{display:flex;gap:20px;padding:22px 8px;margin:0;border-top:1px solid var(--edge)}
 .catalog .piece[hidden]{display:none}.piece:target{background:#2b251e;border-radius:7px}.piece img{image-rendering:pixelated;margin:0;flex:none}
 .piece h3{margin:0;font-size:1.22rem}.piece h3 a{color:var(--fg);text-decoration:none}.piece h3 a:hover{color:var(--accent)}
-.piece p{margin:6px 0}.piece p strong{font-weight:500;color:#ffac98}.meta,.piece details{font-size:.89rem}.meta{color:#adb3bf;gap:18px}
+.piece p{margin:6px 0}.piece p strong{font-weight:500;color:#ffac98}.meta,.piece details{font-size:.89rem}.meta{color:#adb3bf;gap:4px 14px;flex-wrap:wrap}.meta strong{color:#d2b4fc;font-weight:500}
 .piece summary{display:list-item;width:fit-content;cursor:pointer;color:var(--accent);margin-top:6px}
 dialog{padding:0;border:1px solid #43484c;color:var(--fg);background:#1c2024;width:min(620px,94%);border-radius:13px;box-shadow:0 20px 80px #0008;margin:10vh auto 0}
 dialog::backdrop{background:#060808bb}.query{padding:10px 20px;gap:12px;border-bottom:1px solid var(--edge)}.query input{flex:1;border:0;background:none;padding:9px;color:#fff}.query button{padding:6px}

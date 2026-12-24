@@ -87,23 +87,27 @@ function catalog(text) {
     if (!row.startsWith('| **')) continue;
     const [,raw,desc,time] = row.split('|').map(s=>s.trim());
     const name = raw.replaceAll('**','');
-    const {image,tag} = byName.get(name);
+    const {image,tag,requires} = byName.get(name);
+    if (!byName.delete(name)) throw Error('Duplicate item '+name);
+    const collection = requires ? requires.toLowerCase() : 'base';
+    const requirement = requires ? 'Requires '+requires : '';
     const type = name.endsWith(' Ring') ? 'Ring' : 'Amulet';
     const id = image.slice(0,-4).replaceAll('_','-');
     const img = base+'assets/jewelry/'+image;
     if (!locations.has(name)) throw Error('Missing source for '+name);
-    index.push({title:name, group:'Regalia', text:desc.replaceAll('**',''), icon:img, href:base+'regalia/jewelry/#'+id, games:Object.keys(releases.regalia[0][1]),latest:true});
-    rows.push(`<li class="piece" id="${id}" data-type="${type}" data-tag="${tag}">
+    index.push({title:name, group:'Regalia', text:[desc.replaceAll('**',''),requirement].filter(Boolean).join(' '), icon:img, href:base+'regalia/jewelry/#'+id, games:Object.keys(releases.regalia[0][1]),latest:true});
+    rows.push(`<li class="piece" id="${id}" data-type="${type}" data-tag="${tag}" data-collection="${esc(collection)}">
       <img src="${img}" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#${id}">${esc(name)}</a></h3><p>${md.renderInline(desc)}</p>
-      <div class="meta"><span>${esc(tag)}</span>${time==='-'?'':`<span>Cooldown ${esc(time)}</span>`}</div>
+      <div class="meta">${requires?`<strong>${esc(requirement)}</strong>`:''}<span>${esc(tag)}</span>${time==='-'?'':`<span>Cooldown ${esc(time)}</span>`}</div>
       <details><summary>Where to find it</summary>${esc(locations.get(name))}</details></div></li>`);
     count++;
   }
-  if(count!==120) throw Error('Unexpected catalog size');
+  if(byName.size || count!==entries.length) throw Error('Incomplete catalog: '+[...byName.keys()].join(', '));
   const options=[...new Set(entries.map(e=>e.tag))].sort().map(s=>`<option>${esc(s)}</option>`).join('');
   return `<h1>Rings &amp; amulets</h1><p>Wear up to three different rings and one amulet. Open a location only when you want a hint.</p>
     <div class="filters"><input aria-label="Filter by name or effect" type="search" placeholder="Find a name or effect">
+    <select aria-label="Collection" id="collection"><option value="">All collections</option><option value="base">Regalia only</option><option value="afflicta">Requires Afflicta</option></select>
     <select aria-label="Jewelry type" id="kind"><option value="">All jewelry</option><option value="Ring">Rings</option><option value="Amulet">Amulets</option></select>
     <select aria-label="Playstyle" id="tag"><option value="">All playstyles</option>${options}</select></div>
     <div class="count"><output aria-live="polite">${count} items</output><button type="button">Reset filters</button></div><ul class="catalog">${rows.join('')}</ul>`;
