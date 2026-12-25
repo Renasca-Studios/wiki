@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Death rules | Dreambound | Renasca Wiki</title><meta name="description" content="See what sleeping saves and what drops when you die.">
-    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css?v=74c9b21f9a">
-    <script defer src="/wiki/assets/wiki.js?v=06a7be46e1"></script>
+    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css?v=8d72ed9ea6"><style>main:not(:has(#minecraft option[value="26.3"]:checked)) [data-preview-mc="26.3"]{display:none}</style>
+    <script defer src="/wiki/assets/wiki.js?v=caf1aaca9d"></script>
     </head><body><a class="skip" href="#content">Skip to content</a><header><div class="top">
   <a class="brand" href="/wiki/"><img width="34" height="34" alt="" src="/wiki/assets/renasca.webp">Renasca <span>Wiki</span></a>
   <button type="button" class="search" aria-label="Search the wiki"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button>
@@ -12,7 +12,7 @@
     <div><a class="mr" href="https://modrinth.com/mod/dreambound/version/t2Ertoe6" target="_blank" rel="noopener noreferrer">Modrinth <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a><a class="cf" href="https://www.curseforge.com/minecraft/mc-mods/dreambound/files/10521973" target="_blank" rel="noopener noreferrer">CurseForge <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></div></div></div>
         <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
         <nav id="sections" aria-label="Dreambound guide"><a  href="/wiki/dreambound/">Getting started</a><details open><summary>Saving gear</summary><a  href="/wiki/dreambound/how-it-works/">How it works</a><a aria-current="page" href="/wiki/dreambound/rules-and-edge-cases/">Death rules</a><a  href="/wiki/dreambound/multiplayer/">Multiplayer</a></details><details><summary>Setup &amp; commands</summary><a  href="/wiki/dreambound/commands/">Commands</a><a  href="/wiki/dreambound/configuration/">Configuration</a><a  href="/wiki/dreambound/mod-compatibility/">Mod compatibility</a><a  href="/wiki/dreambound/troubleshooting/">Troubleshooting</a></details></nav></aside><article><h1 id="what-comes-back-after-death">What comes back after death</h1>
-<p>With <code>minecraft:keep_inventory</code> enabled, Minecraft handles death. Without a checkpoint, normal death rules apply. With a checkpoint, <strong>Dreambound 1.2.3</strong> matches items across your inventory, armor, offhand and supported accessory slots. Protected items return where you carried them at death. Splitting and merging stacks never increases the total you saved.</p>
+<p>With <code>minecraft:keep_inventory</code> enabled, Minecraft handles death. Without a checkpoint, items follow normal death rules. With a checkpoint, <strong>Dreambound 1.2.3</strong> matches items across your inventory, armor, offhand and supported accessory slots. Protected items return where you carried them at death. Splitting and merging stacks never increases the total you saved.</p>
 <p><strong>On 1.2.2</strong>, each slot matches only its own saved contents. Keep gear in place or save again after moving it. The examples below use 1.2.3.</p>
 <table>
 <thead>
@@ -48,20 +48,32 @@
 </tr>
 <tr>
 <td>The item has Curse of Binding</td>
-<td>Keep the item as it was at death, even if that slot was empty when you saved.</td>
+<td>In 1.2.3 you keep the item even if you never saved it.</td>
 </tr>
 </tbody>
 </table>
+<blockquote data-preview-mc="26.3">
+<p><strong>Private preview for Minecraft 26.3 (1.2.4)</strong></p>
+<p><strong>Curse of Binding</strong> follows the same saved count as other gear, whether you wore it or carried it. If you saved one helmet and picked up a second identical one, just one returns.</p>
+</blockquote>
 <p>Dropped items can burn or fall into the void. Protected gear never drops. <a href="/wiki/dreambound/mod-compatibility/">Grave and accessory mods</a> may handle other items.</p>
 <h2 id="shulker-boxes-and-bundles">Shulker boxes and bundles</h2>
 <p>A saved box containing 7 diamonds returns with 7 if you added 4 more. The extra 4 drop. If you moved all 7 into a chest, the box comes back empty.</p>
 <p>You can move the box and rearrange its contents. Each box matches just one saved box. If several look alike, Dreambound favors the one with the most matching contents. It keeps shulker gaps and checks one layer deep. Changing a nested container changes that item. With <code>containerAwareMatching=false</code>, editing the contents makes the entire container drop.</p>
 <h2 id="xp">XP</h2>
-<p>Save at level 10, spend three levels and die at level 7. You return at 7. XP above the saved amount drops as orbs.</p>
+<p>By default, if you save at level 10, spend three levels and die at level 7, you return at 7. XP above the saved amount drops as orbs.</p>
+<blockquote data-preview-mc="26.3">
+<p><strong>Private preview for Minecraft 26.3 (1.2.4)</strong></p>
+<p>Goobers enables <a href="/wiki/dreambound/configuration/"><code>destroyExperienceOnDeath</code></a>. In the same example you return at <strong>level 0</strong>. All XP is gone, even if you die without a checkpoint. You can still recover items from a grave, but it holds no XP. Your gear checkpoint works again on your next death.</p>
+</blockquote>
 <p>The calculation uses XP points. <code>experienceLossPercent</code> cuts the eligible amount by the configured percentage and rounds the retained points down. The difference drops. Setting <code>restoreExperience=false</code> leaves XP to Minecraft and other mods.</p>
 <h2 id="repeat-deaths">Repeat deaths</h2>
 <p>The same save works again unless the server enables <code>clearSnapshotOnRespawn</code>. By default, breaking either half of your bed or destroying your anchor ends future protection. An anchor's last charge protects that respawn.</p>
 <p>Dreambound checks the location on join, death and respawn when the chunk is loaded. Replacing the original bed with a straw bed invalidates it. Changes after death leave the pending recovery intact.</p>
+<blockquote data-preview-mc="26.3">
+<p><strong>Private preview for Minecraft 26.3 (1.2.4)</strong></p>
+<p>Breaking the bed or using the anchor’s final charge ends future protection even for offline players. Dreambound can check that record without loading the chunk. Replacing the bed still requires a fresh save.</p>
+</blockquote>
 <p><a href="/wiki/dreambound/mod-compatibility/#ascendant-armory">Ascendant Armory gear</a> | <a href="/wiki/dreambound/configuration/">Settings</a> | <a href="/wiki/dreambound/troubleshooting/">Troubleshooting</a></p>
 </article></main>
     <footer><span>Renasca Studios</span><a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0" target="_blank" rel="noopener noreferrer">Modpack license <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></footer></body></html>

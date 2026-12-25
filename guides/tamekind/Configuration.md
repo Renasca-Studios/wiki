@@ -56,7 +56,13 @@ The generated file documents the remaining options.
 
 The flags `respectLeashedAnimals`, `respectMountedAnimals`, `respectNamedAnimals`, `respectBreedingAnimals` and `respectTamedAnimals` default to true. They prevent Tamekind movement goals from starting and interrupt a current movement goal when its animal becomes exempt. Tamed mounts such as horses, llamas and camels count too. Feeding and trust can still work for these animals.
 
-`breedingCrowdControlEnabled` checks the number of same-species animals nearby when an ordinary feed would begin breeding. The chance of refusing increases between `breedingCrowdSoftLimit` and `breedingCrowdHardLimit`. Refusal leaves the food with the player. Growth and pet healing remain available.
+In 1.1.0, `breedingCrowdControlEnabled` checks the number of same-species animals nearby when an ordinary feed would begin breeding. The chance of refusing increases between `breedingCrowdSoftLimit` and `breedingCrowdHardLimit`. Refusal leaves the food with the player. Growth and pet healing remain available.
+
+> **Private preview for Minecraft 26.3 (1.1.1-alpha.1)**
+>
+> New configs have no breeding limit. With `breedingCrowdControlEnabled=true`, animals in the same pen count toward `breedingCrowdHardLimit` (24 by default) within `breedingCrowdRadius` (6 blocks). The soft limit is ignored. Breeding no longer fails at random.
+>
+> Nest visits, wallowing and searches for grass use `dailyRhythmEnabled` and `grazeSearchRadius` (5 blocks). A hen can return to a nest she remembers within `herdSearchRadius`. Only animals fleeing together add force to a stampede. Simultaneous collisions give each target one combined shove.
 
 Both grass consumption and crop trampling require the `minecraft:mob_griefing` game rule. You can disable this rule and still see animals grazing.
 

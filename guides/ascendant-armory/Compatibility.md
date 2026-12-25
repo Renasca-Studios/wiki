@@ -34,6 +34,10 @@ Check the other mod’s supported Minecraft versions before installing.
 | Better Vanilla Mobs | Rarity replaces the ordinary base drop rates. |
 | Hostile Mobs Improve Over Time | Improved mobs can give a core bonus based on the player’s difficulty score. |
 
+> **Private preview for Minecraft 26.3 (1.6.6)**
+>
+> **Artifacts support ends in this preview.** You can’t use cores on artifacts. Equipped artifacts no longer contribute traits or Ascendant effects. The table above describes the public release.
+
 Stackable items such as carved pumpkins cannot receive traits. For unfamiliar gear, try an Ascension Core at the anvil. You can inspect the result before paying.
 
 ## Modpacks

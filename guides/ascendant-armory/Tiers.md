@@ -23,6 +23,10 @@ Four red dots mark the permanent lock. You can still train, repair and enchant t
 
 The chestplate below has four traits. After conversion, it keeps Low Health Guard, Emergency Healing and Effect Resist. Evasion has the fewest stars, so it disappears. The chestplate gains Reprisal for free.
 
+> **Private preview for Minecraft 26.3 (1.6.6)**
+>
+> On this chestplate, [Emergency Healing](Traits.md#armor) becomes Natural Regeneration because the chestplate already has Low Health Guard. The two stars carry over.
+
 ![A chestplate before conversion with three stars on Low Health Guard, two on Emergency Healing, one on Evasion and four on Effect Resist](images/armor-ranks.png)
 
 In this older tooltip, Low Health Guard has 34 of the 60 hits needed for its next star. After conversion, you’ll see **34/100**. The fourth star now takes 100 hits.

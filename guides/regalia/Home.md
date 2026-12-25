@@ -2,19 +2,33 @@
 
 [All rings and amulets](Jewelry.md) | [Example builds](Builds.md) | [Loot and trades (spoilers)](Locations.md)
 
-**Regalia 0.1.0-beta.15** for Fabric 26.3 includes 100 rings and 21 amulets. You can wear three different rings and one amulet from the start. Installing Afflicta adds [10 rings and 2 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta).
+**Regalia 0.1.0-beta.19** for Fabric 26.3 includes 92 rings and 20 amulets. You can wear three different rings and one amulet from the start. Installing Afflicta adds [10 rings and 2 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta).
+
+This guide covers the private beta.19 preview. The public download is beta.15.
+
+With **Just Enough Items** installed, hover over a ring or amulet and press **R**. The **Found in** page lists loot locations, mob drops, trades and recipes for that piece. Craftable items still have a crafting grid. Afflicta jewelry appears only when Afflicta is installed.
 
 ![Rings and pendant on a player](https://renasca-studios.github.io/wiki/assets/regalia-beta14/jewelry.png)
 
 ![Jewelry beside your armor](https://renasca-studios.github.io/wiki/assets/regalia-beta14/slots.png)
 
-The guide covers beta.15 on the server. The public download is still beta.14.
-
 ## Coming from an earlier beta?
 
-Your Anchor Ring becomes [Undercurrent](https://renasca-studios.github.io/wiki/regalia/jewelry/#anchor). Reel in a mob and land a melee hit within four seconds for two extra hearts. Adder’s Heart still turns poison into healing. It no longer poisons attackers.
+Equip [Keel](https://renasca-studios.github.io/wiki/regalia/jewelry/#keel) before fighting shulkers to prevent Levitation. With [Second Wind](https://renasca-studios.github.io/wiki/regalia/jewelry/#second-wind) and ten maximum hearts, surviving a hit with three hearts or fewer heals two hearts. It recharges in 30 seconds.
 
-If you play with Afflicta, update it to **0.1.0-alpha.12** alongside Regalia. Your Rainmaker Ring becomes [Thunderbolt](https://renasca-studios.github.io/wiki/regalia/jewelry/#rainmaker). Aim for a direct hit with a thrown trident. Hitting the ground won’t trigger the bolt.
+Bracer, Firefly, Flashpoint, Glazier, Honey Veil, Mosaic, Orchard, Pocket Lever, Quickthorn, Thunderclap and Thunderhead have been retired. Old copies stay in your inventory but have no effect.
+
+Glass Heart becomes [Blood Pact](https://renasca-studios.github.io/wiki/regalia/jewelry/#glass-heart). It no longer heals you. Every ring penalty it replaces costs one maximum heart and gives you 10% more attack damage.
+
+Offensive jewelry can hit pets, mounts and other players. PvP and team rules still apply. **Eye of the Rift** can swap you into danger, including lava. **Arrowcatch** can collect a player’s recoverable arrow and **Vault** lets you jump over a player.
+
+**Blood Price** pauses natural healing while you sprint. Running no longer costs health. **Hollow Crown** turns each heart healed above half health into two gold hearts for ten seconds. Jewelry can give you up to five gold hearts in total.
+
+Taking Kiln mining? Copper keeps its normal yield. [Three amulets](Builds.md#choose-your-penalty) let you keep the extra ingots from Fortune too. Ore Press can pack ore with a full inventory if the blocks and leftover ore fit.
+
+Your Anchor Ring becomes [Undercurrent](https://renasca-studios.github.io/wiki/regalia/jewelry/#anchor). Reel in a target and land a melee hit within four seconds for two extra hearts. Adder’s Heart still turns poison into healing. It no longer poisons attackers.
+
+If you play with Afflicta, update it to **0.1.0-alpha.16** alongside Regalia. Your Rainmaker Ring becomes [Thunderbolt](https://renasca-studios.github.io/wiki/regalia/jewelry/#rainmaker). Aim for a direct hit with a thrown trident. Hitting the ground won’t trigger the bolt.
 
 ## Make your first ring
 
@@ -27,7 +41,6 @@ Pick up a copper ingot to unlock the recipes. Put four ingots on a crafting tabl
 | Redstone dust | Voltmeter | Look at redstone dust or a comparator to read its signal. |
 | Leather | Milestone | Sprint down a dirt path, then step onto grass to feel the difference. |
 | String | Slack Line | Cast once. The ring reels in a bite if you don’t do it yourself. |
-| Apple | Orchard | Break oak leaves by hand to collect a sapling. |
 | Bamboo | Scaffold | Sneak and place a block on top of an overhang to extend it downward. |
 | Torch | Wick | Carry torches into a dark cave. The ring places one when you reach dark ground. |
 | Rabbit hide | Snowshoe | Cross powder snow without sinking. |
@@ -65,7 +78,7 @@ The colored lines describe what happens when you wear a piece. On Exile, you gai
 
 ## Optional textures
 
-The mod includes 16x artwork. For a higher resolution, download [32x](https://renasca-studios.github.io/wiki/assets/regalia-beta9/Regalia-32x-0.1.0-beta.9-26.3.zip) or [64x](https://renasca-studios.github.io/wiki/assets/regalia-beta9/Regalia-64x-0.1.0-beta.9-26.3.zip). Put the ZIP in the `resourcepacks` folder of your profile and enable it in **Options > Resource Packs**. Pick one and place it above any other pack that changes jewelry. These beta.9 packs still show the old Anchor artwork for Undercurrent. Iron Debt uses its 16x texture.
+The mod includes 16x artwork. For a higher resolution, download [32x](https://renasca-studios.github.io/wiki/assets/regalia-beta9/Regalia-32x-0.1.0-beta.9-26.3.zip) or [64x](https://renasca-studios.github.io/wiki/assets/regalia-beta9/Regalia-64x-0.1.0-beta.9-26.3.zip). Put the ZIP in the `resourcepacks` folder of your profile and enable it in **Options > Resource Packs**. Pick one and place it above any other pack that changes jewelry. These beta.9 packs still show the old Anchor artwork for Undercurrent. Iron Debt and Keel use their 16x textures.
 
 ## Install
 

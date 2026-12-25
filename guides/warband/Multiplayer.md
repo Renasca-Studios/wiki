@@ -14,4 +14,10 @@ With the default settings, the local limit starts at 24 mobs with tactical AI. E
 
 After a death, Warband reduces the chance of enhanced encounters within 48 blocks of the death site for 45 seconds. The regional difficulty stays in place and surviving mobs can still attack.
 
+> **Private preview for Minecraft 26.3 (1.5.6)**
+>
+> Each extra player increases the chance of an enhanced encounter once. Creative players and spectators don’t count. The chance caps at 90% during buildup and 50% during rest. The reduction after a death applies after these caps.
+>
+> A farm check counts each trapped or crowded mob once per scan, even with several people nearby. Mobs still drop their normal loot and XP. Warband’s bonuses return after two clear scans or as soon as you turn off farm checks.
+
 Nearby participants in illager fights can share faction heat and grudges. Each player can check their own standing with `/warband intel`. See [Illager War](Illager-War.md) and [server settings](Configuration.md#multiplayer).

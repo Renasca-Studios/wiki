@@ -33,6 +33,8 @@ With Afflicta, **purple on the right** shows how much maximum health Curse has l
 
 Install Heartsight and Fabric API on your client to see the bars. Adding the same build to the server lets you see mob absorption and effect icons that Minecraft can otherwise leave out. Friends without Heartsight can still join.
 
+In **alpha.6**, the server sends effect icons only for visible targets within 32 blocks. If someone crouches, turns invisible or disappears behind cover, their icons clear that same tick. Team rules that hide a player’s name also hide their icons.
+
 Earlier builds were called **Lifelines**. Replace the old jar when you update. Both names use the same mod ID.
 
 **Alpha for Fabric 26.3.** This build has no settings screen or configuration file yet. There is no public download.

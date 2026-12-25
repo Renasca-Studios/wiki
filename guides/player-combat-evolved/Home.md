@@ -1,22 +1,24 @@
 # Player Combat Evolved
 
-**Private preview for Fabric 26.3.** Both the client and the server need the mod. There’s no public download yet.
+**Private preview 0.1.0-alpha.26 for Fabric 26.3.** Both the client and the server need the mod. There’s no public download yet.
 
 ## Attacks
 
 | Action | What happens |
 | --- | --- |
-| Left-click with a sword | Swing immediately. A full swing sweeps nearby targets, including animals. |
+| Left-click with a sword | Swing immediately. Early hits deal reduced damage to one target. Wait for a full swing to sweep nearby targets, including animals. |
 | Hold right-click with a sword | Release when the meter fills to thrust at one target. It costs 15 stamina. |
 | Hold right-click with an axe | Release at full charge to throw it for 25 stamina. Pick it up where it lands, or enchant it with Loyalty to bring it back. |
-| Crouch with a shield equipped | Raise the shield automatically. Each blocked hit costs 8 stamina. |
+| Crouch with a shield equipped | Raise the shield automatically. Each block costs 8 stamina. Below 8, the hit gets through and your shield drops for 0.8 seconds. |
 | Hold a fully drawn bow | After two seconds, holding the draw drains 10 stamina per second. At zero stamina you lower the bow. |
+
+Watch where you swing. A sweep can hit your own pets, and thrown axes and tridents can strike them too. Attacks and snowball knockback against other players follow the server’s PvP and friendly fire rules.
 
 ## Why didn’t I move?
 
-On level ground, a full thrust moves you up to 1¼ blocks in the direction you’re looking. It stops before the target or a wall. Jumping, swimming and releasing early all prevent the lunge. You can still take damage while lunging.
+On level ground, a full thrust moves you up to **2 blocks** over three ticks in the direction you’re looking. It stops before the target or a wall. Jumping, swimming and releasing early all prevent the lunge. You can still take damage while lunging.
 
-In alpha 23 the thrust takes 0.6 seconds to charge. Land a sword sweep and start charging with the same sword within one second to cut that to 0.4 seconds. The charge starts once your swing recovers.
+Sword thrusts and axe throws take **0.6 seconds** to charge once your swing recovers. Release right-click when the meter fills. The server checks how long you held the button when you release it. A short tap won’t launch an attack.
 
 ## Dodging
 

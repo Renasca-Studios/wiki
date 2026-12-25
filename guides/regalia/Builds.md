@@ -12,9 +12,9 @@ Set your spawn at home, lay a dirt path to the village and cut through the field
 
 ## Build a bridge
 
-**Keystone Amulet with Long Arm, Mosaic and Second Thoughts**
+**Keystone Amulet with Long Arm, Scaffold and Second Thoughts**
 
-Record a short span of the railing. Fill your last three hotbar slots with compatible blocks, such as stone bricks, cracked stone bricks and mossy stone bricks. The repeated sections keep their shape while the stonework varies. Long Arm lets you place blocks two blocks farther out, but mining is 25% slower. If a copy looks wrong, undo it while you still can.
+Record a short span of the railing. Long Arm lets you place blocks two blocks farther out, but mining is 25% slower. For supports, sneak and place a block on top of the bridge edge. Scaffold puts it underneath instead. If a copy looks wrong, undo it while you still can.
 
 1. Use paper on a block to start recording. Place up to nine blocks. To finish early, use the paper again.
 2. Use paper at the start of the next span to preview the copy. Sneak and use paper to rotate it. Use a compass to mirror it.
@@ -32,11 +32,13 @@ Block an arrow as the first shot lands. Arrowcatch lets you keep an ordinary arr
 
 Mirror Shard reflects half the blocked damage, up to three hearts. Each reflection costs another 16 shield durability before Unbreaking. Bring a spare for a long fight.
 
+With Afflicta, swap Arrowcatch for **Arc Gap** to shock nearby enemies when you block. Three pulses can trigger lightning. Each pulse costs two extra shield durability even if it hits a whole crowd. Swap Mirror Shard for [Iron Debt](#choose-your-penalty) if you’d rather wear down your armor.
+
 ## Hook and blade
 
 **Iron Debt Amulet with Undercurrent, Snakebite and Exile**
 
-Hook a pillager with a fishing rod and reel it away from the group. Switch to your sword. Your first melee hit on that pillager within four seconds deals two extra hearts and Snakebite poisons it. Undercurrent’s ten-second cooldown starts when you reel it in.
+Hook a pillager with a fishing rod and reel it away from the group. Switch to your sword. Your first melee hit on that pillager within four seconds deals two extra hearts and Snakebite adds another heart of damage. Undercurrent’s ten-second cooldown starts when you reel it in.
 
 Exile lets you sprint 15% faster. With Iron Debt you keep all ten hearts and avoid Snakebite’s poison. You gain two armor points, but your armor wears out 50% faster.
 
@@ -46,9 +48,11 @@ Exile lets you sprint 15% faster. With Iron Debt you keep all ten hearts and avo
 
 Crouch with a pickaxe to open a 3 × 3 face of stone or deepslate. Ores stay in place. Mine them separately and Lodestone collects the drops that fit in your inventory. Canary warns about lava touching the block under your crosshair. It cannot promise the whole face is safe. Use the pick on a wall to place a torch from your inventory.
 
-Every extra block costs two durability. For a long trip, swap Lamplighter for Ore Press to pack raw ores as you go.
+Every extra block costs two durability. For a long trip, swap Lamplighter for Ore Press to pack raw ores as you go. Even in a full inventory, nine raw iron can become a block in the same slot. If the blocks and leftover ore won’t both fit, the ore stays unpacked.
 
 ## Choose your penalty
+
+[Show rings with penalties](https://renasca-studios.github.io/wiki/regalia/jewelry/?penalties=1)
 
 **Long Arm, Hourglass and Exile** give you reach, slower hunger drain and faster sprinting. Ordinarily you mine more slowly, take longer to eat and lose two maximum hearts.
 
@@ -56,6 +60,8 @@ Every extra block costs two durability. For a long trip, swap Lamplighter for Or
 | --- | --- | --- |
 | Iron Debt | Each drawback costs 25% more armor wear. | 10 maximum hearts, 2 extra armor points and 75% more armor wear. |
 | Unbroken Seal | Each ring drawback becomes a 20% movement penalty. | 12 maximum hearts and a 60% movement penalty before speed bonuses. |
-| Glass Heart | Each drawback costs one maximum heart. | 7 maximum hearts. Recover one heart every 8 seconds outside combat. |
+| Blood Pact | Each drawback costs one maximum heart. | 7 maximum hearts and 30% more attack damage. |
 
-On scaffolding, Iron Debt lets you move at full speed while keeping your health. Unbroken Seal gives you two more hearts for a fall. Glass Heart can heal small falls between climbs. Only rings with a drawback count toward the cost.
+On scaffolding, Iron Debt lets you move at full speed while keeping your health. Unbroken Seal gives you two more hearts for a fall. Blood Pact makes you hit harder, but a fall can kill you sooner. Only rings with a drawback count toward the cost.
+
+For a mining trip, pair **Kiln** with any of these amulets. Kiln smelts the normal drops from iron, gold and copper ore, including multiple pieces of copper. With the amulet taking the penalty, extra drops from Fortune become ingots too.

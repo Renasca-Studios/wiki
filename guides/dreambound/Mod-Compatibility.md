@@ -6,6 +6,10 @@ See [installation](Home.md#installation) for required dependencies. These integr
 
 With **Dreambound 1.2.2 or 1.2.3**, earning stars in Ascendant Armory keeps your checkpoint valid. Your gear retains its current durability, kills, practice and remaining charge. Spent charge stays spent.
 
+> **Private preview for Minecraft 26.3 (1.2.4)**
+>
+> Dreambound recognizes Armory 1.6.6’s automatic [Emergency Healing conversion](https://renasca-studios.github.io/wiki/ascendant-armory/traits/#armor). The replacement trait on saved armor stays protected. Make a new save after changing a trait yourself.
+
 **Save again after changing gear.** In Armory 1.6.1 and 1.6.2, this includes adding or replacing a trait and choosing an Ascendant effect at the anvil. Armory 1.6.2 can verify automatic conversions of older four- and five-trait items. If you update a world, check the converted gear and refresh your checkpoint before fighting.
 
 In Armory 1.5.1, save again after a tier upgrade or reroll. On Dreambound 1.2.2, keep the item in its saved slot. If Armory cannot verify the changes, [ordinary matching rules](Rules-and-Edge-Cases.md) apply. Salvaging destroys the item permanently.

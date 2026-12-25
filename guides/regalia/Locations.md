@@ -2,6 +2,8 @@
 
 **Spoilers ahead.** The [item list](Jewelry.md) gives you the effects without these locations.
 
+In the private beta.19 preview, you can look up a single piece in **Just Enough Items**. Hover over it, press **R** and open **Found in**. The source descriptions are available in English and Spanish.
+
 See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets. Check the [drop chances](#how-rewards-work) for which kills need player credit. Looting does not change the listed chances. Villager prices are in emeralds before demand and discounts. Jewelry offers can vary between villagers.
 
 | Item | Source |
@@ -16,8 +18,8 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Bellows Ring | Nether fortress |
 | Bitter Root Ring | Expert cleric, 22 emeralds |
 | Blind Spot Ring | Ancient city |
+| Blood Pact Amulet | Elder Guardian |
 | Blood Price Ring | End city |
-| Bracer Ring | Pillager outpost or pillager (1%) |
 | Canary Ring | Mineshaft |
 | Cinder Star Amulet | Wither skeleton |
 | Cloudburst Ring | Trial vault |
@@ -31,17 +33,13 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Fair Wind Ring | Shipwreck |
 | Famine Ring | Monster room chest |
 | Featherweight Ring | Trial chamber |
-| Firefly Ring | Nether fortress |
-| Flashpoint Ring | Desert pyramid |
 | Fletching Ring | Expert fletcher, 24 emeralds or stray (1%) |
 | Flint Ring | Ruined portal |
 | Forgeheart Amulet | Wither |
 | Full Cup Ring | Buried treasure |
 | Furrow Ring | Journeyman farmer, 16 emeralds |
 | Gilded Rim Ring | Bastion |
-| Glass Heart Amulet | Elder Guardian |
 | Glass Vein Ring | Stronghold library |
-| Glazier Ring | Journeyman mason, 16 emeralds |
 | Grapnel Amulet | Craft with a tripwire hook, two iron chains, two gold ingots and a diamond. |
 | Harvest Moon Amulet | Raid victory |
 | Hedgehog Ring | Trial chamber |
@@ -49,10 +47,10 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | High Tide Amulet | Elder Guardian |
 | Hollow Crown Amulet | Wither |
 | Homeward Ring | Craft with a compass and four copper ingots. Also available from an expert cartographer, 24 emeralds. |
-| Honey Veil Ring | Woodland mansion |
 | Honeycomb Ring | Expert farmer, 18 emeralds |
 | Hourglass Ring | Master librarian, 32 emeralds |
 | Iron Debt Amulet | Warden (50%) |
+| Keel Ring | Shulker (3%) |
 | Keystone Amulet | Craft with a stonecutter, two iron chains, two gold ingots and a diamond. |
 | Kiln Ring | Master weaponsmith, 28 emeralds |
 | Kindling Ring | Ruined portal |
@@ -67,21 +65,17 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Milkstone Ring | Master farmer, 24 emeralds |
 | Mirror Shard Amulet | Elder Guardian |
 | Moonstone Ring | Stronghold altar |
-| Mosaic Ring | Desert pyramid |
 | Nine Lives Ring | Woodland mansion |
 | Open Hand Ring | Bastion |
-| Orchard Ring | Craft with an apple and four copper ingots. |
 | Ore Press Ring | Mineshaft |
 | Pale Thorn Ring | Ancient city |
 | Penance Ring | Stronghold altar |
 | Piton Ring | Expert toolsmith, 22 emeralds |
-| Pocket Lever Ring | Mineshaft |
 | Quarry Heart Amulet | Ominous vault |
 | Quick Pulse Ring | Village temple |
 | Quick Sip Ring | Igloo basement |
 | Quickdraw Ring | Craft with an iron ingot and four copper ingots. |
 | Quickstring Ring | Expert fletcher, 24 emeralds |
-| Quickthorn Ring | Woodland mansion |
 | Ratchet Ring | Ancient city |
 | Recurve Amulet | Raid victory |
 | Red Thread Ring | Stronghold library |
@@ -91,6 +85,7 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Scaffold Ring | Craft with bamboo and four copper ingots. |
 | Second Helping Ring | Stronghold storeroom |
 | Second Thoughts Ring | Mineshaft |
+| Second Wind Ring | Normal trial vault |
 | Shed Skin Ring | Buried treasure |
 | Shepherd’s Crook Ring | Journeyman shepherd, 16 emeralds |
 | Skipping Stone Ring | Buried treasure |
@@ -108,8 +103,6 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Stillness Ring | Ancient city |
 | Surefoot Ring | Plains village |
 | Tailwind Ring | Trial vault |
-| Thunderclap Ring | Ominous vault |
-| Thunderhead Amulet | Ominous trial |
 | Tide Bell Ring | Elder Guardian |
 | Torchshot Ring | Mineshaft |
 | Twin Fangs Amulet | Raid victory |
@@ -159,11 +152,11 @@ Each successful roll adds one piece alongside the normal reward. Pieces from the
 | Ominous vault | 25% | Each ominous vault unlock |
 | Ominous trial | 15% | When an ominous spawner awards a key |
 | Fishing | 8% | Each treasure catch in open water, alongside the treasure |
-| Pillager (non-captain) | 1% | Bracer on a player kill |
 | Pillager captain | 5% | Adrenaline on a player kill |
 | Vindicator | 3% | Riposte on a player kill |
 | Skeleton | 0.5% | Arrowcatch on a player kill |
 | Stray | 1% | Fletching on a player kill |
+| Shulker | 3% | Keel on a player kill |
 | Wither skeleton | 1% | Player kill credit required |
 | Witch outside a raid | 2% | Player kill credit required |
 | Witch inside a swamp hut with Afflicta | 8% | Extra chance for Caustic on a player kill outside raids |

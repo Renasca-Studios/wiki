@@ -23,7 +23,7 @@ const base = '/wiki/';
 const guides = [
   ['regalia', 'Regalia', 'Mix rings and amulets for your next trip, from a mining run to a raid.', ['Jewelry','Builds','Locations']],
   ['ascendant-armory', 'Ascendant Armory', 'Choose traits at the anvil and earn stars by using your gear.', ['Traits','Cores','Anvil-Mechanics','Practice','Trait-Synergies','Loot-Distribution','Tiers','Advancements']],
-  ['afflicta', 'Afflicta', 'Chain lightning between wet enemies, break a curse and brew antidotes.', ['Combat','Brewing','Mob-Attacks','Configuration']],
+  ['afflicta', 'Afflicta', 'Chain lightning between enemies, break a curse and brew antidotes.', ['Combat','Brewing','Mob-Attacks','Configuration']],
   ['player-combat-evolved', 'Player Combat Evolved', 'Charge a sword thrust, throw an axe and dodge in armor.', []],
   ['heartsight', 'Heartsight', 'Read health, absorption and active effects above mobs and players.', []],
   ['warband', 'Warband', 'Learn how mobs track you, call for help and break through defenses.', ['Squad-System','Siege-and-Repairs','Difficulty','Universal-Behaviors','Illager-War','Multiplayer']],
@@ -70,9 +70,12 @@ const header = `<header><div class="top">
 </div></header>`;
 const search = `<dialog aria-label="Search guides and items"><div class="query">${icon('search')}<input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search">${icon('close')}</button></div><div class="results"></div></dialog>`;
 function layout(title, description, body, home=false) {
+  // A public guide can span several game versions while a server preview only runs on one.
+  const previews = new Set([...body.matchAll(/data-preview-mc="([\d.]+)"/g)].map(match=>match[1]));
+  const styles = [...previews].map(game=>`main:not(:has(#minecraft option[value="${game}"]:checked)) [data-preview-mc="${game}"]{display:none}`).join('');
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
     <title>${esc(title)} | Renasca Wiki</title><meta name="description" content="${esc(description)}">
-    <link rel="icon" href="${base}assets/renasca.webp"><link rel="stylesheet" href="${base}assets/wiki.css?v=${cssVersion}">
+    <link rel="icon" href="${base}assets/renasca.webp"><link rel="stylesheet" href="${base}assets/wiki.css?v=${cssVersion}">${styles ? '<style>'+styles+'</style>' : ''}
     <script defer src="${base}assets/wiki.js?v=${scriptVersion}"></script>${home ? '<script defer src="/wiki/assets/landscape.js"></script>' : ''}
     </head><body><a class="skip" href="#content">Skip to content</a>${header}${search}${body}
     <footer><span>Renasca Studios</span><a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0">Modpack license ${icon('external')}</a></footer></body></html>`;
@@ -88,16 +91,17 @@ function catalog(text) {
     if (!row.startsWith('| **')) continue;
     const [,raw,desc,time] = row.split('|').map(s=>s.trim());
     const name = raw.replaceAll('**','');
-    const {image,tag,requires} = byName.get(name);
+    const {image,tag,requires,penalty=false} = byName.get(name);
     if (!byName.delete(name)) throw Error('Duplicate item '+name);
     const collection = requires ? requires.toLowerCase() : 'base';
     const requirement = requires ? 'Requires '+requires : '';
     const type = name.endsWith(' Ring') ? 'Ring' : 'Amulet';
+    if (penalty !== (type==='Ring' && desc.includes('**'))) throw Error('Ring penalty mismatch: '+name);
     const id = image.slice(0,-4).replaceAll('_','-');
     const img = base+'assets/jewelry/'+image;
     if (!locations.has(name)) throw Error('Missing source for '+name);
     index.push({title:name, group:'Regalia', text:[desc.replaceAll('**',''),requirement].filter(Boolean).join(' '), icon:img, href:base+'regalia/jewelry/#'+id, games:Object.keys(releases.regalia[0][1]),latest:true});
-    rows.push(`<li class="piece" id="${id}" data-type="${type}" data-tag="${tag}" data-collection="${esc(collection)}">
+    rows.push(`<li class="piece" id="${id}" data-type="${type}"${penalty?' data-penalty':''} data-collection="${esc(collection)}">
       <img src="${img}" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#${id}">${esc(name)}</a></h3><p>${md.renderInline(desc)}</p>
       <div class="meta">${requires?`<strong>${esc(requirement)}</strong>`:''}<span>${esc(tag)}</span>${time==='-'?'':`<span>Cooldown ${esc(time)}</span>`}</div>
@@ -105,19 +109,28 @@ function catalog(text) {
     count++;
   }
   if(byName.size || count!==entries.length) throw Error('Incomplete catalog: '+[...byName.keys()].join(', '));
-  const options=[...new Set(entries.map(e=>e.tag))].sort().map(s=>`<option>${esc(s)}</option>`).join('');
   return `<h1>Rings &amp; amulets</h1><p>Wear up to three different rings and one amulet. Open a location only when you want a hint.</p>
     <div class="filters"><input aria-label="Filter by name or effect" type="search" placeholder="Find a name or effect">
     <select aria-label="Collection" id="collection"><option value="">All collections</option><option value="base">Regalia only</option><option value="afflicta">Requires Afflicta</option></select>
     <select aria-label="Jewelry type" id="kind"><option value="">All jewelry</option><option value="Ring">Rings</option><option value="Amulet">Amulets</option></select>
-    <select aria-label="Playstyle" id="tag"><option value="">All playstyles</option>${options}</select></div>
+    <label><input type="checkbox" id="penalties"> Rings with penalties</label></div>
     <div class="count"><output aria-live="polite">${count} items</output><button type="button">Reset filters</button></div><ul class="catalog">${rows.join('')}</ul>`;
 }
 
 function render(g, file, raw) {
   const slugs = new GithubSlugger();
   const tokens = md.parse(raw,{});
+  const previews = [];
   for (let i=0;i<tokens.length;i++){
+    if(tokens[i].type==='blockquote_open'){
+      const preview=/^\*\*Private preview for Minecraft ([\d.]+) /.exec(tokens[i+2]?.content || '');
+      if(preview){
+        if(!g.games.includes(preview[1]))throw Error('Unknown preview game in '+g.id+'/'+file);
+        tokens[i].attrSet('data-preview-mc',preview[1]);
+        const [from,to] = tokens[i].map;
+        previews.push({game:preview[1],from,to});
+      }
+    }
     if(tokens[i].type==='heading_open') tokens[i].attrSet('id',slugs.slug(tokens[i+1].content.replace(/[*`]/g,'')));
     for (const t of tokens[i].children || []) {
       if (t.type==='link_open'){
@@ -143,8 +156,19 @@ function render(g, file, raw) {
     }
   }
   const title = file==='Home' ? g.title : label(file,g);
-  const text = file==='Locations' ? 'Loot and trades. Contains spoilers.' : raw.replace(/!\[.*?\]\(.*?\)|https?:\/\/\S+|[|`*#]/g,' ').replace(/\s+/g,' ').trim();
-  index.push({title,group:g.title,text,icon:base+'assets/'+g.icon,href:url(g,file),games:g.games,latest:g.latest});
+  // Search only the paragraphs visible for the selected game. All versions opens the default guide.
+  const byText = new Map();
+  const lines = raw.split('\n');
+  for (const game of g.games) {
+    const visible = previews.length ? lines.filter((_,line)=>!previews.some(p=>
+      p.game!==game && line>=p.from && line<p.to)).join('\n') : raw;
+    if (!byText.has(visible)) byText.set(visible,[]);
+    byText.get(visible).push(game);
+  }
+  for (const [visible,games] of byText) {
+    const text = file==='Locations' ? 'Loot and trades. Contains spoilers.' : visible.replace(/!\[.*?\]\(.*?\)|https?:\/\/\S+|[|`*#]/g,' ').replace(/\s+/g,' ').trim();
+    index.push({title,group:g.title,text,icon:base+'assets/'+g.icon,href:url(g,file),games,latest:g.latest && games.includes(g.games[0])});
+  }
   if(file==='Jewelry')return catalog(raw);
   return md.renderer.render(tokens,md.options,{});
 }

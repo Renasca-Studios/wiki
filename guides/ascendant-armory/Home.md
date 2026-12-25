@@ -4,6 +4,14 @@ A sword with **Frostbite** slows enemies. Add **Execution Damage** and you’ll 
 
 **Back up existing worlds before updating to 1.6.5.** Five-star traits become four-star traits. [Four- and five-trait items convert permanently](Tiers.md) on login or pickup. Each keeps three traits and locks in an Ascendant effect.
 
+> **Private preview for Minecraft 26.3 (1.6.6)**
+>
+> Killing hits [build charge](Traits.md#charge). If a kill fills the meter, the effect waits for a target that survives. For [Overcharge Damage](Traits.md#weapons), hold a ready ranged weapon for one extra second before firing.
+>
+> This preview drops [Artifacts support](Compatibility.md#other-integrations). Equipped artifacts no longer grant Armory bonuses.
+>
+> **Emergency Healing** becomes [Low Health Guard or another unused trait](Traits.md#armor). You keep your stars and progress. For healing after a hit, look for Regalia’s [Second Wind Ring](https://renasca-studios.github.io/wiki/regalia/jewelry/#second-wind).
+
 ## Give your sword its first trait
 
 1. Craft an [Ascension Core](Cores.md) with a diamond block in the center and four gold ingots directly above, below, left and right. Leave the corners empty.

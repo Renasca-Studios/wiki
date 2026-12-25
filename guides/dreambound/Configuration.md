@@ -20,6 +20,12 @@ Use `true` or `false` for switches. Missing keys use these defaults.
 | `notifySnapshotSaved` | `true` | Confirm each save in chat. |
 | `notifyRespawnRestore` | `true` | Confirm recovery on respawn. |
 
+> **Private preview for Minecraft 26.3 (1.2.4)**
+>
+> `destroyExperienceOnDeath` defaults to `false`. Set it to `true` to erase all XP on death, with or without a checkpoint. No XP reaches graves or drops as orbs. This overrides `restoreExperience` and `experienceLossPercent`. Minecraft’s `keep_inventory` rule still takes priority.
+>
+> Goobers uses `destroyExperienceOnDeath=true` and `clearSnapshotOnRespawn=false`. Players lose all XP and can reuse their gear checkpoints.
+
 | Other mods | Default | Effect |
 | --- | --- | --- |
 | `enableUniversalGravesCompat` | `true` | Use spare slots to pass extra container contents and unprotected Trinkets Updated accessories to the grave. |

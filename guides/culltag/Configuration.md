@@ -12,6 +12,10 @@ Edit `config/culltag.properties` on the server after first start. Run `/culltag 
 
 A shorter interval makes changes appear sooner. Check [sweep time](Commands.md) before and after adjusting it. If the file becomes unreadable, the old settings stay active. Fix the file and reload before relying on toggles to persist.
 
+> **Private preview for Minecraft 26.3 (Goobers settings)**
+>
+> Goobers uses `check_interval_ticks=3` and `max_distance=64`. At 20 TPS, names update every 0.15 seconds within 64 blocks.
+
 ## Keep raid markers while hiding players
 
 In CullTag 1.1.4 or newer, add `hide_player_waypoints=true` to `config/culltag.properties`. Run `/culltag reload` and check that the reply shows the setting is true. Then run `/gamerule minecraft:locator_bar true`. Update servers running 1.1.3 to use this setting.

@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
     <title>CullTag | Renasca Wiki</title><meta name="description" content="Find out when walls hide a name tag and how to set up your server.">
-    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css?v=74c9b21f9a">
-    <script defer src="/wiki/assets/wiki.js?v=06a7be46e1"></script>
+    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css?v=8d72ed9ea6"><style>main:not(:has(#minecraft option[value="26.3"]:checked)) [data-preview-mc="26.3"]{display:none}</style>
+    <script defer src="/wiki/assets/wiki.js?v=caf1aaca9d"></script>
     </head><body><a class="skip" href="#content">Skip to content</a><header><div class="top">
   <a class="brand" href="/wiki/"><img width="34" height="34" alt="" src="/wiki/assets/renasca.webp">Renasca <span>Wiki</span></a>
   <button type="button" class="search" aria-label="Search the wiki"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button>
@@ -14,6 +14,10 @@
         <nav id="sections" aria-label="CullTag guide"><a aria-current="page" href="/wiki/culltag/">Getting started</a><a  href="/wiki/culltag/how-it-works/">How it works</a><details><summary>Setup &amp; commands</summary><a  href="/wiki/culltag/commands/">Commands</a><a  href="/wiki/culltag/configuration/">Configuration</a><a  href="/wiki/culltag/compatibility/">Compatibility</a><a  href="/wiki/culltag/troubleshooting/">Troubleshooting</a></details></nav></aside><article><h1 id="culltag">CullTag</h1>
 <p>Behind a stone wall, your name disappears. Behind a glass window, it stays visible. CullTag checks the line from each viewer's eyes to the floating name. A low wall can hide your face while leaving your name in view.</p>
 <p><strong>Default range is 64 blocks.</strong> If you already have a config, set <code>max_distance=64</code> and run <code>/culltag reload</code> to use the full range. Visible names on mobs and armor stands count too.</p>
+<blockquote data-preview-mc="26.3">
+<p><strong>Private preview for Minecraft 26.3 (Goobers settings)</strong></p>
+<p>On Goobers, CullTag checks names every three ticks within the same 64-block range. <a href="/wiki/culltag/configuration/">Server settings</a></p>
+</blockquote>
 <h2 id="installation">Installation</h2>
 <p>Install <strong>CullTag 1.1.5</strong> and <a href="https://modrinth.com/mod/fabric-api" target="_blank" rel="noopener noreferrer">Fabric API</a> on a dedicated server. Use Java 25+ and Fabric Loader 0.20.1+. Players can join with vanilla clients. <a href="/wiki/culltag/compatibility/">Passable Foliage</a> is incompatible.</p>
 <table>

@@ -169,31 +169,39 @@ document.addEventListener('keydown',e=>{
 });
 if(one('.catalog')){
   const pieces=[...document.querySelectorAll('.piece')];
-  const filter=one('.filters input');
+  const filter=one('.filters input[type=search]');
   const collection=one('#collection');
   const selected=new URL(location.href).searchParams.get('collection');
   if (selected==='afflicta'||selected==='base') collection.value=selected;
   const kind=one('#kind');
-  const tag=one('#tag');
+  const penalties=one('#penalties');
+  penalties.checked=new URL(location.href).searchParams.get('penalties')==='1';
   const count=one('output');
-  function update(){
+  function update(event){
+    if(kind.value==='Amulet' && penalties.checked){
+      if(event?.target===penalties) kind.value='Ring';
+      else penalties.checked=false;
+    }
     let n=0;
     const words = normalize(filter.value).trim().split(/\s+/);
     for (const piece of pieces){
       const text = normalize(piece.querySelector('h3').textContent+' '+piece.querySelector('p').textContent+' '+piece.dataset.collection);
       piece.hidden = (collection.value && collection.value!==piece.dataset.collection) ||
           (kind.value && kind.value!==piece.dataset.type) ||
-          (tag.value && tag.value!==piece.dataset.tag) || words.some(word=>!text.includes(word));
+          (penalties.checked && !piece.hasAttribute('data-penalty')) || words.some(word=>!text.includes(word));
       if(!piece.hidden) n++;
     }
     const url=new URL(location.href);
     if(collection.value) url.searchParams.set('collection',collection.value);
     else url.searchParams.delete('collection');
+    if(penalties.checked) url.searchParams.set('penalties','1');
+    else url.searchParams.delete('penalties');
     if(url.href!==location.href) history.replaceState(null,'',url);
     count.textContent = n ? n+(n===1?' item':' items') : 'No matching items';
   }
   function reset(){
-    filter.value=kind.value=tag.value=collection.value='';
+    filter.value=kind.value=collection.value='';
+    penalties.checked=false;
     update();
   }
   function reveal(){
@@ -204,7 +212,7 @@ if(one('.catalog')){
     }
   }
   window.addEventListener('hashchange',reveal);
-  for(const field of [filter,kind,tag,collection]) field.addEventListener('input',update);
+  for(const field of [filter,kind,penalties,collection]) field.addEventListener('input',update);
   one('.count button').addEventListener('click',()=>{reset();filter.focus()});
   update();
   reveal();

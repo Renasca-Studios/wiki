@@ -15,6 +15,10 @@ At three traits, [use one more Ascension Core at an anvil](Anvil-Mechanics.md#ma
 | Reprisal | Armor or a supported artifact | Hostile mobs that hit you get Slowness I for 2–5 seconds |
 | Tempo | Mining tool | Mine with the right tool to gain Haste I for 2–5 seconds |
 
+> **Private preview for Minecraft 26.3 (1.6.6)**
+>
+> Reprisal requires armor. [Artifacts](Compatibility.md#other-integrations) no longer grant Armory effects.
+
 Having a pair unlocks a choice. **Only the effect you pick applies.** For example, a sword with Frostbite, Execution Damage and Life Steal can take Cryoexecution, Overflow or Pursuit.
 
 Choose Cryoexecution and the first hit that triggers Frostbite slows the enemy. The next hit gets bonus damage while the enemy is slow. A teammate’s splash potion of Slowness also works.

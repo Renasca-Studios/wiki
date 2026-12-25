@@ -16,6 +16,12 @@ When a faction sends a war patrol or crusade, nearby players get a 12-minute bre
 
 Kills in a faction's own territory draw more heat. Each gain gives you five minutes before that faction's heat starts falling by one point per minute. Logging out pauses the timer. Killing named members of a rival faction can also help. A rival patrol can intercept a revenge party or join a raid against the raiders.
 
+> **Private preview for Minecraft 26.3 (1.5.6)**
+>
+> When rival illagers turn on each other, both melee hits and arrows can hurt their opponent. Squadmates and bystanders still have friendly-fire protection. Ash Banner raiders can set you on fire only when they deal damage.
+>
+> Faction heat goes to the killer and anyone who damaged that illager in the previous 30 seconds. Those same players share the faction reset for killing a Warmarshal. Witnesses remember the killer, even on the first kill if a notable illager or a group of three saw it.
+
 ## Vindicators
 
 A Vindicator with an axe comes straight at you, even when its faction orders a flank or a firing line. A captain can still mark you with Glowing and give nearby allies Speed and Strength while closing in.

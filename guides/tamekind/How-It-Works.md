@@ -8,6 +8,19 @@ Walk or crouch to approach without startling animals. A sprint aimed within 1.5 
 
 A lookout that spots danger turns toward it and gives a pitched call with a brief particle above its head. Nearby animals of the same species can respond even if only the lookout saw the threat. Solid cover blocks direct sight.
 
+> **Private preview for Minecraft 26.3 (1.1.1-alpha.1)**
+>
+> | Watch for | What happens |
+> | --- | --- |
+> | Chickens near laying time | A hen remembers a reachable hay bale and returns to it. Without hay she still lays on schedule by default. |
+> | Pigs near mud | They walk over and kick up flecks of mud as they wallow. |
+> | Sheared sheep | They look for grass or edible plants. Eating regrows their wool. |
+> | Horses, donkeys and mules | They travel together as one herd. |
+> | Young animals near predators | Adults can step between their young and the threat. |
+> | Alarms | A cow can warn a flock of sheep within 16 blocks. A sheep must see the predator itself to pass on the warning. |
+>
+> Bell training and empty-hand cattle calls only apply to the public release. Use wheat or a lead to guide cows in this preview. Feeding trust no longer spreads through walls, floors or fences.
+
 ### Find the new interactions
 
 Feed an animal and open **Advancements → Tamekind**. Hover over the icons for short hints. Only the first feed shows a toast. The goals give no items and make no chat announcements.
@@ -19,6 +32,8 @@ Feed an animal and open **Advancements → Tamekind**. Hover over the icons for 
 
 ### Teach a dinner bell
 
+These lessons work in the public 1.1.0 release only.
+
 1. Choose a feeding spot within eight blocks of a bell. Bring a cow, sheep, goat, chicken or pig.
 2. Ring the bell, then feed the animal there within ten seconds. Look for a musical note. One ring counts once per animal. Wait until it can eat again before the next lesson.
 3. Repeat at the same spot with the same bell for three meals. Once the animal is a calm adult, ring the bell again within 32 blocks of it. It has up to 20 seconds to walk back. Open a path first. Danger and farm protections take priority.
@@ -27,9 +42,11 @@ Regular meals can bring an animal back at dawn even without a bell, unless it al
 
 ### Raise calmer animals
 
-Each generation lets a stranger sprint one block closer, down to two blocks after four generations. The younger line sets the pace. Breeding a fourth-generation animal with a wild one gives a first-generation baby. From the second generation onward, two meals teach a bell. Trust still depends on how each player treats that animal.
+Each generation lets a stranger sprint one block closer, down to two blocks after four generations. The younger line sets the pace. Breeding a fourth-generation animal with a wild one gives a first-generation baby. In public 1.1.0, two meals teach a bell from the second generation onward. Trust still depends on how each player treats that animal.
 
 ### Move cattle through a gate
+
+The public 1.1.0 release lets you call cattle with empty hands.
 
 1. Feed an adult cow wheat. Crouch while feeding for more trust. Wait between accepted feeds. Clicking during a breeding cooldown earns nothing.
 2. When the trust hint appears, wait for the breeding hearts to clear and open a route. For a large cow, open two gates side by side. Empty both hands, crouch and use the cow.

@@ -8,6 +8,10 @@ The tables show standard starting values at one star. Older gear, custom command
 
 A hit that damages a target and leaves it alive adds charge. At **100**, the effect triggers and you keep the remainder. A standard one-star Frostbite gains 13 per hit, so hit eight slows the target and leaves 4 charge. Pinning only charges on critical shots.
 
+> **Private preview for Minecraft 26.3 (1.6.6)**
+>
+> Killing hits also add charge. If a kill fills the meter, it shows **100/100** until your next qualifying hit leaves the target alive. You can save one activation and keep the excess charge from the hit that filled the meter. Pinning still requires a critical shot.
+
 | Trait | Weapons | Charge per hit at 1 star | At 4 stars | Effect |
 | --- | --- | ---: | ---: | --- |
 | Frostbite | Melee | 13 | 32.5 | Slowness II for 3 seconds |
@@ -34,9 +38,21 @@ A hit that damages a target and leaves it alive adds charge. At **100**, the eff
 | Reach | Melee | Reach 0.2 blocks farther. |
 | Attack Speed | Melee | Gain 0.1 attack speed points. |
 | Chain Damage | Melee | Deal 2% more damage per consecutive prior hit on the same target, up to five stacks. |
-| Overcharge Damage | Ranged | Deal 14% more damage on critical shots. |
+| Overcharge Damage | Ranged | In 1.6.5, deal 14% more damage on critical shots. |
+
+> **Private preview for Minecraft 26.3 (1.6.6)**
+>
+> **Overcharge Damage** applies when you hold a fully drawn bow, a ready trident or a loaded crossbow for **one extra second** before firing. Keep the same crossbow in the same hand. A critical hit alone no longer triggers Overcharge.
+>
+> With both traits at their standard one-star values, an overcharged shot gets 14% extra damage. A critical shot gets 17.5%. A shot that does both gets **31.5%**.
 
 ## Armor
+
+> **Private preview for Minecraft 26.3 (1.6.6)**
+>
+> **Emergency Healing** is gone from armor, loot and anvil offers. Existing gear converts on login, pickup or equip. You get **Low Health Guard** in the same slot. If you have it already, you get the first unused trait from Natural Regeneration, Melee Resistance, Max Health, Effect Resist and Sneak Guard, in that order.
+>
+> You keep the stars, progress and relative strength of the roll. Other traits and the Ascendant lock stay intact. Regalia’s [Second Wind Ring](https://renasca-studios.github.io/wiki/regalia/jewelry/#second-wind) now offers the healing effect separately.
 
 | Trait | Effect at rank 1 |
 | --- | --- |

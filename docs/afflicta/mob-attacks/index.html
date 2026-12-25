@@ -1,26 +1,50 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Mob attacks | Afflicta | Renasca Wiki</title><meta name="description" content="Chain lightning between wet enemies, break a curse and brew antidotes.">
-    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css?v=74c9b21f9a">
-    <script defer src="/wiki/assets/wiki.js?v=06a7be46e1"></script>
+    <title>Mob attacks | Afflicta | Renasca Wiki</title><meta name="description" content="Chain lightning between enemies, break a curse and brew antidotes.">
+    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css?v=8d72ed9ea6">
+    <script defer src="/wiki/assets/wiki.js?v=caf1aaca9d"></script>
     </head><body><a class="skip" href="#content">Skip to content</a><header><div class="top">
   <a class="brand" href="/wiki/"><img width="34" height="34" alt="" src="/wiki/assets/renasca.webp">Renasca <span>Wiki</span></a>
   <button type="button" class="search" aria-label="Search the wiki"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button>
   <nav aria-label="Community"><a href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a><a href="https://github.com/Renasca-Studios/wiki" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></nav>
 </div></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide" id="content"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/afflicta.png" alt=""><a href="/wiki/afflicta/">Afflicta</a></div>
-        <div class="editions" data-games="26.3"><label>Minecraft <strong>26.3</strong></label><span class="release">0.1.0-alpha.12</span></div>
+        <div class="editions" data-games="26.3"><label>Minecraft <strong>26.3</strong></label><span class="release">0.1.0-alpha.16</span></div>
         <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
         <nav id="sections" aria-label="Afflicta guide"><a  href="/wiki/afflicta/">Getting started</a><details open><summary>Survival</summary><a  href="/wiki/afflicta/combat/">Combat</a><a  href="/wiki/afflicta/brewing/">Brewing</a><a aria-current="page" href="/wiki/afflicta/mob-attacks/">Mob attacks</a></details><a  href="/wiki/afflicta/configuration/">Configuration</a></nav></aside><article><h1 id="mob-attacks">Mob attacks</h1>
 <h2 id="curse">Curse</h2>
-<p>A cracking purple heart means you gained a mark. Three marks lock one heart of maximum health for a minute. Up to three hearts can be locked at once, each with its own timer. You always keep at least one heart of maximum health.</p>
+<p>A cracking purple heart means you gained a mark. Every three marks lock one heart of maximum health for a minute. Each lock has its own timer. If you start with ten hearts, up to nine can be locked at once. Your last heart always stays available.</p>
 <p>Each lock appears as a cracked purple heart at the right of your health row. Gold absorption hearts stay separate. <a href="https://renasca-studios.github.io/wiki/heartsight/">Heartsight</a> also shows the locked portion on other players' health bars.</p>
-<ul>
-<li><strong>Enderman</strong>. Each damaging melee hit adds one mark. Block or dodge to prevent it.</li>
-<li><strong>Ender Dragon</strong>. Each breath cloud adds two marks the first time it damages you. Stepping into another cloud can lock a heart.</li>
-</ul>
+<p><strong>Endermen</strong> get one chance per damaging swing to add a mark. Block or dodge to prevent it.</p>
+<table>
+<thead>
+<tr>
+<th>Where you get hit</th>
+<th>Chance of a mark</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Overworld</td>
+<td>25%</td>
+</tr>
+<tr>
+<td>Nether</td>
+<td>50%</td>
+</tr>
+<tr>
+<td>End</td>
+<td>75%</td>
+</tr>
+<tr>
+<td>Other dimensions</td>
+<td>50%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ender Dragon</strong> breath adds two marks the first time each cloud damages you. Stepping into another cloud can lock a heart.</p>
 <p>Partial marks fade one minute after the latest mark. <strong>Milk</strong> clears the partial marks and unlocks the oldest locked heart. The heart returns empty, so you still need to heal.</p>
 <h2 id="spore-cough">Spore Cough</h2>
-<p>When a bogged misses and its arrow hits a block, it can leave a cloud of spores. Move more than two blocks from the impact before you spend four seconds in the cloud. Shear the bogged to stop new clouds.</p>
-<p>Spore Cough interrupts sprinting for half a second at 8, 16 and 24 seconds. Drink <strong>honey</strong> to end it early. You get ten seconds of immunity after the cough ends.</p>
+<p>When a bogged’s arrow hits a block, it can leave a spore cloud for six seconds. Move more than two blocks from the impact. Two seconds in the same cloud cause Spore Cough, even if you step out and back in. Shear the bogged to stop new clouds.</p>
+<p>Spore Cough stops you sprinting for 24 seconds. Drink <strong>milk or honey</strong> to sprint again immediately. You get ten seconds of immunity after the cough ends.</p>
 <h2 id="other-attacks">Other attacks</h2>
 <table>
 <thead>
@@ -38,7 +62,7 @@
 </tr>
 <tr>
 <td>Witch</td>
-<td>Half of potion throws at players become Etching. Each splash adds one level of Corroded.</td>
+<td>Against an armored player, each throw has a 50% chance to become Etching. A hit adds one level of Corroded. Against unarmored players, witches use their usual potions.</td>
 <td>Watch for green bubbles and move away from the splash.</td>
 </tr>
 <tr>

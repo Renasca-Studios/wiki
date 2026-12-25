@@ -4,6 +4,10 @@ Behind a stone wall, your name disappears. Behind a glass window, it stays visib
 
 **Default range is 64 blocks.** If you already have a config, set `max_distance=64` and run `/culltag reload` to use the full range. Visible names on mobs and armor stands count too.
 
+> **Private preview for Minecraft 26.3 (Goobers settings)**
+>
+> On Goobers, CullTag checks names every three ticks within the same 64-block range. [Server settings](Configuration.md)
+
 ## Installation
 
 Install **CullTag 1.1.5** and [Fabric API](https://modrinth.com/mod/fabric-api) on a dedicated server. Use Java 25+ and Fabric Loader 0.20.1+. Players can join with vanilla clients. [Passable Foliage](Compatibility.md) is incompatible.

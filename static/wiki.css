@@ -43,7 +43,8 @@ article li+li{margin-top:.5rem}article li::marker{color:var(--accent)}article co
 article pre,article table{display:block;max-width:100%;overflow:auto}article pre{padding:16px;background:#1e2126;border-radius:7px}pre code{background:none}
 article table{border-collapse:collapse;margin:1.2em 0;font-size:.94rem}th,td{border:1px solid #363b40;padding:9px 12px;text-align:left;min-width:110px;vertical-align:top}
 th{background:#252a2f}tr:nth-child(2n){background:#191c20}blockquote{border-left:3px solid var(--accent);padding-left:16px;margin-left:0}
-.filters{gap:12px;flex-wrap:wrap}.filters input{flex:1 1 210px}.filters select{flex:1 1 120px}
+.filters{gap:12px;flex-wrap:wrap}.filters input[type=search]{flex:1 1 210px}.filters select{flex:1 1 120px}
+.filters label{display:flex;align-items:center;gap:8px;cursor:pointer;padding:8px 0}.filters input[type=checkbox]{flex:none;accent-color:var(--accent);margin:0;width:18px;height:18px}
 .count{justify-content:space-between;margin:14px 0;color:var(--muted);font-size:.94rem}.count button{color:var(--accent)}
 article .catalog{list-style:none;padding:0;margin:0}
 .catalog .piece{display:flex;gap:20px;padding:22px 8px;margin:0;border-top:1px solid var(--edge)}

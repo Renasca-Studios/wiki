@@ -32,6 +32,10 @@ The strictest limit applies, with a two-block minimum. Glowing removes these pen
 - Crowding or trapping mobs no longer sends them after the nearest player. They can still get an escape boost, and farm loot limits still apply.
 - Stranded diggers and creepers can try to breach walls. See [Siege and repairs](Siege-and-Repairs.md).
 
+> **Private preview for Minecraft 26.3 (1.5.6)**
+>
+> [Farm checks](Multiplayer.md#fighting-near-a-teammate) can pause Warband’s bonuses. Trapped mobs keep their ordinary drops and XP.
+
 ## Fighting as a group
 
 [Squad members](Squad-System.md) regroup when nobody can see the target. Wounded zombies, spiders, piglins, hoglins and illagers can recruit a nearby ally. Squads wait 30 seconds between calls.

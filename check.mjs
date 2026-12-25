@@ -26,17 +26,20 @@ for(const origin of pages) {
   const html=read(path.join(root,origin,'index.html'));
   for(const [,link] of html.matchAll(/(?:href|src|data-target|data-mr|data-cf|data-jar)="([^"]+)"/g)) verify(link, origin);
   if(origin.startsWith('/heartsight/')) {
-    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.5'),origin);
+    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.6'),origin);
     assert(!html.includes('class="downloads"') && !html.includes('modrinth.com/mod/heartsight'),origin);
     assert(html.includes('images/absorption.png') && html.includes('images/curse.png'),origin);
   } else if(origin.startsWith('/player-combat-evolved/')) {
-    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.23'),origin);
+    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.26'),origin);
     assert(!html.includes('class="downloads"'),origin);
   } else if(origin.startsWith('/afflicta/')) {
-    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.12'),origin);
+    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.16'),origin);
+    assert(!/wet targets|dry ground|soaked|wet mob/i.test(html),origin);
     assert(!html.includes('class="downloads"'),origin);
   } else if(origin.startsWith('/regalia/')) {
-    assert(html.includes('class="cf" href="https://www.curseforge.com/minecraft/mc-mods/regalia/files/10605551"'),origin);
+    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-beta.19'),origin);
+    assert(html.includes('/regalia-0.1.0-beta.15-26.3.jar') && html.includes('Download beta.15'),origin);
+    assert(html.includes('class="cf" href="https://www.curseforge.com/minecraft/mc-mods/regalia/files/10610572"'),origin);
     assert(html.includes('class="jar" href="https://edge.forgecdn.net/') && !html.includes('class="mr"'),origin);
   } else if(origin!=='/') {
     assert(html.includes('class="cf" href="https://www.curseforge.com/'),origin);
@@ -56,6 +59,12 @@ for(const item of entries) { verify(item.href,'/');verify(item.icon,'/'); }
 assert.equal(pages.size,145);
 assert.equal(entries.filter(x=>x.latest && !x.href.includes('#')).length,67);
 assert(entries.every(x=>x.games.length));
+const privateResults=entries.filter(x=>x.text.includes('destroyExperienceOnDeath'));
+assert(privateResults.length>=2);
+for(const result of privateResults) assert.deepEqual(result.games,['26.3']);
+for(const result of entries.filter(x=>x.text.includes('Private preview for Minecraft 26.3'))) {
+  assert.deepEqual(result.games,['26.3'],result.href);
+}
 for(const versions of Object.values(JSON.parse(read('releases.json')))){
   const games=versions.flatMap(([,files])=>Object.keys(files));
   assert.equal(games.length,new Set(games).size);
@@ -63,7 +72,10 @@ for(const versions of Object.values(JSON.parse(read('releases.json')))){
 const jewelry=entries.filter(item=>item.href.includes('/jewelry/#'));
 assert.equal(jewelry.length,JSON.parse(read('items.json')).length);
 const optional=jewelry.filter(item=>item.text.includes('Requires Afflicta'));
-assert.equal(jewelry.length-optional.length,121);
+const baseItems=jewelry.filter(item=>!item.text.includes('Requires Afflicta'));
+const ringCount=baseItems.filter(item=>item.title.endsWith(' Ring')).length;
+assert.equal(baseItems.length-ringCount,20);
+assert(read('docs/regalia/index.html').includes(ringCount+' rings and 20 amulets'));
 assert.equal(optional.filter(item=>item.title.endsWith(' Ring')).length,10);
 assert.equal(optional.filter(item=>item.title.endsWith(' Amulet')).length,2);
 console.log(pages.size+' pages, '+links+' internal links, images and search destinations. External hosts:', [...external].sort());

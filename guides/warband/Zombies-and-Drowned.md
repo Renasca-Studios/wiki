@@ -4,6 +4,10 @@ Look at the Drowned's hand. **A trident means it can keep its distance and throw
 
 Zombies, husks, Drowned and zombified piglins count as the same family for recruitment. Drowned can open wooden doors and retreat when hurt. Ordinary zombies keep pressing the attack.
 
+> **Private preview for Minecraft 26.3 (1.5.6)**
+>
+> If Warband gives an empty-handed zombie bruiser a weapon, there’s a **50% chance of a sword and 50% chance of an axe**. The chance of getting a weapon, its material and Sharpness stay the same.
+
 On Minecraft 26.4 and 26.4.1, check a **Frostbite** for an ice ball. A Frostbite carrying one can attack from range. An unarmed one fights up close.
 
 ## What to expect

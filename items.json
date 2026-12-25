@@ -12,7 +12,8 @@
   {
     "name": "Afterimage Ring",
     "tag": "Blink",
-    "image": "afterimage.png"
+    "image": "afterimage.png",
+    "penalty": true
   },
   {
     "name": "Arrowcatch Ring",
@@ -42,7 +43,8 @@
   {
     "name": "Bitter Root Ring",
     "tag": "Healing",
-    "image": "bitter_root.png"
+    "image": "bitter_root.png",
+    "penalty": true
   },
   {
     "name": "Blind Spot Ring",
@@ -50,14 +52,15 @@
     "image": "blind_spot.png"
   },
   {
-    "name": "Blood Price Ring",
+    "name": "Blood Pact Amulet",
     "tag": "Blood",
-    "image": "blood_price.png"
+    "image": "glass_heart.png"
   },
   {
-    "name": "Bracer Ring",
-    "tag": "Guard",
-    "image": "bracer.png"
+    "name": "Blood Price Ring",
+    "tag": "Blood",
+    "image": "blood_price.png",
+    "penalty": true
   },
   {
     "name": "Canary Ring",
@@ -102,7 +105,8 @@
   {
     "name": "Exile Ring",
     "tag": "Curse",
-    "image": "exile.png"
+    "image": "exile.png",
+    "penalty": true
   },
   {
     "name": "Eye of the Rift Amulet",
@@ -117,22 +121,13 @@
   {
     "name": "Famine Ring",
     "tag": "Curse",
-    "image": "famine.png"
+    "image": "famine.png",
+    "penalty": true
   },
   {
     "name": "Featherweight Ring",
     "tag": "Storm",
     "image": "featherweight.png"
-  },
-  {
-    "name": "Firefly Ring",
-    "tag": "Flame",
-    "image": "firefly.png"
-  },
-  {
-    "name": "Flashpoint Ring",
-    "tag": "Flame",
-    "image": "flashpoint.png"
   },
   {
     "name": "Fletching Ring",
@@ -165,19 +160,9 @@
     "image": "gilded_rim.png"
   },
   {
-    "name": "Glass Heart Amulet",
-    "tag": "Blood",
-    "image": "glass_heart.png"
-  },
-  {
     "name": "Glass Vein Ring",
     "tag": "Blood",
     "image": "glass_vein.png"
-  },
-  {
-    "name": "Glazier Ring",
-    "tag": "Building",
-    "image": "glazier.png"
   },
   {
     "name": "Grapnel Amulet",
@@ -210,11 +195,6 @@
     "image": "hollow_crown.png"
   },
   {
-    "name": "Honey Veil Ring",
-    "tag": "Farming",
-    "image": "honey_veil.png"
-  },
-  {
     "name": "Honeycomb Ring",
     "tag": "Healing",
     "image": "honeycomb.png"
@@ -222,12 +202,18 @@
   {
     "name": "Hourglass Ring",
     "tag": "Survival",
-    "image": "hourglass.png"
+    "image": "hourglass.png",
+    "penalty": true
   },
   {
     "name": "Iron Debt Amulet",
     "tag": "Guard",
     "image": "iron_debt.png"
+  },
+  {
+    "name": "Keel Ring",
+    "tag": "Guard",
+    "image": "keel.png"
   },
   {
     "name": "Keystone Amulet",
@@ -237,7 +223,8 @@
   {
     "name": "Kiln Ring",
     "tag": "Survival",
-    "image": "kiln.png"
+    "image": "kiln.png",
+    "penalty": true
   },
   {
     "name": "Kindling Ring",
@@ -267,7 +254,8 @@
   {
     "name": "Long Arm Ring",
     "tag": "Building",
-    "image": "long_arm.png"
+    "image": "long_arm.png",
+    "penalty": true
   },
   {
     "name": "Long Toss Ring",
@@ -297,12 +285,8 @@
   {
     "name": "Moonstone Ring",
     "tag": "Blink",
-    "image": "moonstone.png"
-  },
-  {
-    "name": "Mosaic Ring",
-    "tag": "Building",
-    "image": "mosaic.png"
+    "image": "moonstone.png",
+    "penalty": true
   },
   {
     "name": "Nine Lives Ring",
@@ -313,11 +297,6 @@
     "name": "Open Hand Ring",
     "tag": "Melee",
     "image": "open_hand.png"
-  },
-  {
-    "name": "Orchard Ring",
-    "tag": "Farming",
-    "image": "orchard.png"
   },
   {
     "name": "Ore Press Ring",
@@ -332,17 +311,13 @@
   {
     "name": "Penance Ring",
     "tag": "Curse",
-    "image": "penance.png"
+    "image": "penance.png",
+    "penalty": true
   },
   {
     "name": "Piton Ring",
     "tag": "Mining",
     "image": "piton.png"
-  },
-  {
-    "name": "Pocket Lever Ring",
-    "tag": "Redstone",
-    "image": "flow_gauge.png"
   },
   {
     "name": "Quarry Heart Amulet",
@@ -357,7 +332,8 @@
   {
     "name": "Quick Sip Ring",
     "tag": "Brewing",
-    "image": "quick_sip.png"
+    "image": "quick_sip.png",
+    "penalty": true
   },
   {
     "name": "Quickdraw Ring",
@@ -367,12 +343,8 @@
   {
     "name": "Quickstring Ring",
     "tag": "Volley",
-    "image": "quickstring.png"
-  },
-  {
-    "name": "Quickthorn Ring",
-    "tag": "Guard",
-    "image": "quickthorn.png"
+    "image": "quickstring.png",
+    "penalty": true
   },
   {
     "name": "Ratchet Ring",
@@ -420,6 +392,11 @@
     "image": "second_thoughts.png"
   },
   {
+    "name": "Second Wind Ring",
+    "tag": "Healing",
+    "image": "second_wind.png"
+  },
+  {
     "name": "Shed Skin Ring",
     "tag": "Venom",
     "image": "shed_skin.png"
@@ -447,7 +424,8 @@
   {
     "name": "Snakebite Ring",
     "tag": "Venom",
-    "image": "snakebite.png"
+    "image": "snakebite.png",
+    "penalty": true
   },
   {
     "name": "Snowshoe Ring",
@@ -477,7 +455,8 @@
   {
     "name": "Split Reed Ring",
     "tag": "Volley",
-    "image": "split_reed.png"
+    "image": "split_reed.png",
+    "penalty": true
   },
   {
     "name": "Spool Ring",
@@ -503,16 +482,6 @@
     "name": "Tailwind Ring",
     "tag": "Storm",
     "image": "tailwind.png"
-  },
-  {
-    "name": "Thunderclap Ring",
-    "tag": "Storm",
-    "image": "thunderclap.png"
-  },
-  {
-    "name": "Thunderhead Amulet",
-    "tag": "Storm",
-    "image": "thunderhead.png"
   },
   {
     "name": "Tide Bell Ring",
@@ -582,7 +551,8 @@
   {
     "name": "Wildfire Ring",
     "tag": "Curse",
-    "image": "wildfire.png"
+    "image": "wildfire.png",
+    "penalty": true
   },
   {
     "name": "Windrunner Amulet",
@@ -608,7 +578,8 @@
     "name": "Arc Gap Ring",
     "tag": "Storm",
     "image": "arc_gap.png",
-    "requires": "Afflicta"
+    "requires": "Afflicta",
+    "penalty": true
   },
   {
     "name": "Bodkin Ring",
