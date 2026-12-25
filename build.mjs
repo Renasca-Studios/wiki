@@ -185,7 +185,7 @@ function versionPicker(g,all,file) {
     const id = edition.downloads[game];
     const item = downloads[id];
     const cf = id ? 'https://www.curseforge.com/minecraft/mc-mods/'+g.id+'/files/'+item.curseforge : '';
-    const mr = id && g.id!=='tamekind' ? g.download+'/version/'+id : '';
+    const mr = id && id!==String(item.curseforge) ? g.download+'/version/'+id : '';
     const target = url(edition,edition.sources.has(file)?file:'Home');
     return {game,version:edition.version,cf,mr,jar:item?.jar||'',target,selected:game===g.games[0]};
   }));

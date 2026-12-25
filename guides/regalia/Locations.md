@@ -2,15 +2,15 @@
 
 **Spoilers ahead.** The [item list](Jewelry.md) gives you the effects without these locations.
 
-See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets. Villager prices are in emeralds before demand and discounts. Jewelry offers can vary between villagers.
+See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets. Mob drops require kill credit. Looting does not change the listed chances. Villager prices are in emeralds before demand and discounts. Jewelry offers can vary between villagers.
 
 | Item | Source |
 | --- | --- |
 | Adder’s Heart Amulet | Raid witch |
-| Adrenaline Ring | Pillager outpost |
+| Adrenaline Ring | Pillager outpost or pillager captain (5%) |
 | Afterimage Ring | End city |
 | Anchor Ring | Ocean ruin |
-| Arrowcatch Ring | Trial vault |
+| Arrowcatch Ring | Trial vault or skeleton (0.5%) |
 | Ballast Ring | Buried treasure |
 | Barbed Wire Ring | Mineshaft |
 | Bell Metal Ring | Expert armorer, 20 emeralds |
@@ -18,7 +18,7 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Bitter Root Ring | Expert cleric, 22 emeralds |
 | Blind Spot Ring | Ancient city |
 | Blood Price Ring | End city |
-| Bracer Ring | Pillager outpost |
+| Bracer Ring | Pillager outpost or pillager (1%) |
 | Canary Ring | Mineshaft |
 | Cinder Star Amulet | Wither skeleton |
 | Cloudburst Ring | Trial vault |
@@ -34,7 +34,7 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Featherweight Ring | Trial chamber |
 | Firefly Ring | Nether fortress |
 | Flashpoint Ring | Desert pyramid |
-| Fletching Ring | Expert fletcher, 24 emeralds |
+| Fletching Ring | Expert fletcher, 24 emeralds or stray (1%) |
 | Flint Ring | Ruined portal |
 | Forgeheart Amulet | Wither |
 | Full Cup Ring | Buried treasure |
@@ -85,7 +85,7 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Ratchet Ring | Ancient city |
 | Recurve Amulet | Raid victory |
 | Red Thread Ring | Stronghold library |
-| Riposte Ring | Trial vault |
+| Riposte Ring | Trial vault or vindicator (3%) |
 | Saint’s Bell Amulet | Evoker |
 | Salvager Ring | Mineshaft |
 | Scaffold Ring | Craft with bamboo and four copper ingots. |

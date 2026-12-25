@@ -2,7 +2,7 @@
 
 [All rings and amulets](Jewelry.md) | [Example builds](Builds.md) | [Loot and trades (spoilers)](Locations.md)
 
-This guide covers **Regalia 0.1.0-beta.9** for Fabric 26.3. You can wear three different rings and one amulet from the start. Regalia includes 100 rings and 20 amulets. Installing Afflicta adds [10 rings and 2 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta).
+This guide covers **Regalia 0.1.0-beta.14** for Fabric 26.3. You can wear three different rings and one amulet from the start. Regalia includes 100 rings and 20 amulets. Installing Afflicta adds [10 rings and 2 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta).
 
 ![Jewelry beside your armor](https://renasca-studios.github.io/wiki/assets/regalia-beta2/inventory.png)
 
@@ -47,7 +47,7 @@ Shift-click a ring or amulet in your inventory. The slots sit to the left of you
 
 Rings sit side by side on your hands. Amulets hang from a curved cord over your shoulders and sit above jackets and chestplates. Transparent slot edges in packs such as Faithful now show the inventory background.
 
-Wearing two of the same ring is blocked. Combat locks your jewelry for ten seconds. Wait for the lock to end before changing gear. Hover over a cooling piece to see the time remaining. Swapping in a spare won’t reset it.
+Wearing two of the same ring is blocked. Padlocks appear on the slots during the ten-second combat lock. Hover over equipped jewelry to see how long is left. Stones flash when an effect triggers and stay dimly lit for timed bonuses. Hover over a cooling piece to see the time remaining. Swapping in a spare won’t reset it.
 
 ![Exile Ring tooltip](https://renasca-studios.github.io/wiki/assets/regalia-beta2/en_us-exile.png)
 

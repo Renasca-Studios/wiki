@@ -2,6 +2,8 @@
 
 Run **`/warband intel`** to see which factions are hunting you. Heat measures how much attention you've drawn. A grudge belongs to a particular survivor.
 
+When a faction sends a war patrol or crusade, nearby players get a 12-minute break from its assaults. A crusade also delays the next crusade for 30 minutes. Personal bounties and heat stay separate.
+
 ## Factions
 
 | Faction | In a fight | Rival |
@@ -12,7 +14,7 @@ Run **`/warband intel`** to see which factions are hunting you. Heat measures ho
 | Ash Banner | Brings marksmen and support closer and uses fire in raids | Red Ledger |
 | Iron Choir | Sends attackers wide around the flank | None |
 
-Kills in a faction's own territory draw more heat. Keeping out of trouble while online gives heat time to fade. Killing named members of a rival faction can also help. A rival patrol can intercept a revenge party or join a raid against the raiders.
+Kills in a faction's own territory draw more heat. Each gain gives you five minutes before that faction?s heat starts falling by one point per minute. Logging out pauses the timer. Killing named members of a rival faction can also help. A rival patrol can intercept a revenge party or join a raid against the raiders.
 
 ## Mansions and outposts
 

@@ -52,17 +52,17 @@ Take the **regular grindstone output** to remove removable enchantments. You kee
 
 **Salvage destroys the entire item**, including its enchantments and traits.
 
-1. Put the gear alone in the top grindstone slot.
+1. Put the gear alone in either grindstone slot.
 2. Select **Salvage...** to review the refund.
 3. Choose **Cancel** to keep the item or **Destroy item** to accept. Make room for any returned cores first.
 
-| Paid additions | Ascension Cores returned by default | Survival XP points |
+| Traits | Ascension Cores returned by default | Survival XP points |
 | ---: | ---: | ---: |
 | 1 | 0 | 27 |
 | 2 | 1 | 55 |
 | 3 | 1 | 82 |
 | 4 (older gear only) | 2 | 110 |
 
-Each paid Ascension Core addition counts once. Traits from new loot, donations, Creative upgrades, Chaos replacements and the final Ascendant upgrade add no credit. For example, if you find a sword with one trait and pay for two more, you recover one core and 55 XP by default.
+Found and added traits count equally. A sword you found with two traits gives the same reward as one you upgraded twice. Stars, rerolls and the Ascendant effect add no extra credit.
 
-The button appears only when there is a refund to collect. Salvage works at level zero. Each paid addition counts as 55 XP points, the cost of reaching five levels from zero. You recover half the total, rounded down, regardless of your current level. Creative players receive no XP. [Older gear](Tiers.md) has a separate rule for missing payment records.
+You can salvage at level zero. Each trait is worth 55 XP before the refund. You receive half the total, rounded down. Creative players receive no XP. [Converted gear](Tiers.md) keeps its fourth credit if it had one.

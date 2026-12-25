@@ -6,6 +6,7 @@ At three traits, [use one more Ascension Core at an anvil](Anvil-Mechanics.md#ma
 
 | Ascendant | Requires | Effect |
 | --- | --- | --- |
+| Deadly Precision | Critical Chance and Critical Damage with Player Combat Evolved | Restore 8 stamina when a melee critical hit deals damage. |
 | Cryoexecution | Weapon with Frostbite and Execution Damage | +9–25% damage against slowed targets |
 | Plague Doctor | Weapon with Venom and Heal Suppress | +9–25% damage against poisoned targets |
 | Stormbreaker | Weapon with Shock and Wither | +9–25% damage against weakened targets |

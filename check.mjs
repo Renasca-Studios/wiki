@@ -32,7 +32,10 @@ for(const origin of pages) {
   } else if(origin.startsWith('/afflicta/')) {
     assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.7'),origin);
     assert(!html.includes('class="downloads"'),origin);
-  } else if(origin!=='/' && !origin.startsWith('/regalia/')) {
+  } else if(origin.startsWith('/regalia/')) {
+    assert(html.includes('class="cf" href="https://www.curseforge.com/minecraft/mc-mods/regalia/files/10605551"'),origin);
+    assert(html.includes('class="jar" href="https://edge.forgecdn.net/') && !html.includes('class="mr"'),origin);
+  } else if(origin!=='/') {
     assert(html.includes('class="cf" href="https://www.curseforge.com/'),origin);
     assert(html.includes('class="jar" href="https://'),origin);
     assert.equal(html.includes('class="mr" href="https://modrinth.com/'),!origin.startsWith('/tamekind/'),origin);

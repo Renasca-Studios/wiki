@@ -18,7 +18,7 @@ Armory ignores old per-upgrade prices and enchantment limits. Adding or replacin
 | `showInventoryLevelMarkers` | true | Show trait dots on item icons. Set to `false` on the client and restart to hide them. |
 | `playAnvilFeedback` | true | Extra anvil sounds and messages |
 | `enableSalvage` | true | Enable [grindstone salvage](Anvil-Mechanics.md#salvage) |
-| `salvageRefundPercent` | 0.5 | Fraction of paid Ascension Cores returned, rounded down. XP refunds stay fixed. |
+| `salvageRefundPercent` | 0.5 | Cores returned per trait, rounded down. XP refunds stay fixed. |
 | `chaosGambleMode` | false | Vary the base strength of Chaos replacements |
 
 With gambling on, each replacement has a 25% chance of the weakest value, a 25% chance to exceed the strongest normal value and a 50% chance to land within the usual range.

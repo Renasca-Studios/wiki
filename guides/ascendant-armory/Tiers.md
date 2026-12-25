@@ -1,4 +1,4 @@
-# Upgrading to 1.6.2
+# Upgrading to 1.6.4
 
 **Back up your world and configuration before updating.** Four- and five-trait gear converts permanently when you log in or pick it up. This includes unlocked items with four gold dots in 1.6.1. Install [matching files](Compatibility.md) on the server and every client.
 
@@ -11,7 +11,7 @@
 
 For example, a sword with Cryoexecution keeps Frostbite and Execution Damage even if they each have only one star. The highest-ranked remaining trait takes the last spot.
 
-Four red dots mark the permanent lock. You can still train, repair and enchant the gear. You can no longer reroll or donate its traits. [Salvage](Anvil-Mechanics.md#salvage) keeps your paid credit, including a fourth paid addition. Older items without a payment record get credit for up to four active traits.
+Four red dots mark the permanent lock. You can still train, repair and enchant the gear. You can no longer reroll or donate its traits. [Salvage](Anvil-Mechanics.md#salvage) counts your active traits and preserves any existing fourth credit on converted gear.
 
 ## Example from an older world
 
@@ -29,10 +29,10 @@ Unascended gear stays editable and keeps its rolls and practice. Previously inac
 
 ## If you played 1.6.0
 
-Matching pairs no longer deal extra damage automatically. The older tooltip below shows Cryoexecution from two traits alone. In 1.6.2, add a third trait and choose Cryoexecution at the anvil.
+Matching pairs no longer deal extra damage automatically. The older tooltip below shows Cryoexecution from two traits alone. In 1.6.4, add a third trait and choose Cryoexecution at the anvil.
 
 ![Older sword tooltip showing the automatic Cryoexecution bonus from Frostbite and Execution Damage](images/traits.png)
 
 ## Earlier versions
 
-Minecraft 26.1 through 26.2 still use Armory 1.5.1 and its old tier rules. When moving to 1.6.2, enchanting follows Minecraft’s usual rules even on plain gear. Old per-upgrade prices and enchantment limits have no effect. The first load updates the old default Ascension Core drop settings. [Review the new defaults](Configuration.md).
+Minecraft 26.1 through 26.2 still use Armory 1.5.1 and its old tier rules. When moving to 1.6.4, enchanting follows Minecraft’s usual rules even on plain gear. Old per-upgrade prices and enchantment limits have no effect. The first load updates the old default Ascension Core drop settings. [Review the new defaults](Configuration.md).

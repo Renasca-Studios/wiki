@@ -8,8 +8,8 @@ Find your version on [Modrinth](https://modrinth.com/mod/ascendant-armory/versio
 
 | Minecraft | Ascendant Armory | Pufferfish’s Attributes |
 | --- | --- | --- |
-| 26.4 and 26.4.1 | 1.6.2 for 26.4 | Included. Remove the separate 26.3 Attributes jar. |
-| 26.3 | 1.6.2 for 26.3 | Install [0.8.4 for 26.3](https://modrinth.com/mod/attributes/version/6bBHTcWa) separately. |
+| 26.4 and 26.4.1 | 1.6.4 for 26.4 | Included. Remove the separate 26.3 Attributes jar. |
+| 26.3 | 1.6.4 for 26.3 | Install [0.8.4 for 26.3](https://modrinth.com/mod/attributes/version/6bBHTcWa) separately. |
 | 26.2 | 1.5.1 for 26.2 | Install [0.8.4](https://modrinth.com/mod/attributes/version/eWG492Rx) separately. |
 | 26.1, 26.1.1 and 26.1.2 | 1.5.1 for 26.1 | Install [0.8.4](https://modrinth.com/mod/attributes/version/eWG492Rx) separately. |
 
@@ -38,4 +38,4 @@ Stackable items such as carved pumpkins cannot receive traits. For unfamiliar ge
 
 ## Modpacks
 
-The Renasca Studios Mod License allows public and private modpacks to include the unmodified official 1.6.2 jar. Keep the license and copyright notices intact. Please credit Ascendant Armory and link its [official download page](https://modrinth.com/mod/ascendant-armory). Previous MIT releases remain MIT. Third-party libraries keep their own licenses.
+The [Renasca Studios Mod License](https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0) allows public and private modpacks to include the unmodified official 1.6.4 jar. Keep the license and copyright notices intact. Please credit Ascendant Armory and link its [official download page](https://modrinth.com/mod/ascendant-armory). Previous MIT releases remain MIT. Third-party libraries keep their own licenses.

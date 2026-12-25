@@ -22,6 +22,7 @@ A hit that damages a target and leaves it alive adds charge. At **100**, the eff
 | Trait | Weapons | Effect at rank 1 |
 | --- | --- | --- |
 | Life Steal | Both | Heal 4% of the HP removed. Taking 5 HP restores 0.20 HP. Absorption and overkill give no extra healing. |
+| Critical Chance | Melee | With Player Combat Evolved, each star adds 3 percentage points to your chance of a critical hit. |
 | Critical Damage | Both | Deal 17.5% more damage on critical hits. |
 | Opening Damage | Both | Deal 7.5% more damage if the target has at least 99% HP. |
 | Execution Damage | Both | Deal 13% more damage if the target has 35% HP or less. |

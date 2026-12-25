@@ -2,7 +2,7 @@
 
 A sword with **Frostbite** slows enemies. Add **Execution Damage** and you’ll have the option to finish the sword with [Cryoexecution](Trait-Synergies.md), dealing up to 25% more damage to slowed targets. You choose the final effect once you have three traits.
 
-**Back up existing worlds before updating to 1.6.2.** [Four- and five-trait items convert permanently](Tiers.md) on login or pickup. Each keeps three traits and locks in an Ascendant effect.
+**Back up existing worlds before updating to 1.6.4.** [Four- and five-trait items convert permanently](Tiers.md) on login or pickup. Each keeps three traits and locks in an Ascendant effect.
 
 ## Give your sword its first trait
 
@@ -23,7 +23,7 @@ A sword with **Frostbite** slows enemies. Add **Execution Damage** and you’ll 
 
 Look at the top left of the item icon. **One cyan, two magenta or three gold dots** count the traits. **Four red dots** mean the three traits and the Ascendant effect are locked. Held gear and worn armor sparkle in the same colors. [Hide the dots](Configuration.md#anvil-and-gear) in your client settings.
 
-This guide covers **1.6.2** on Fabric 26.3, 26.4 and 26.4.1. See [installation](Compatibility.md) for older versions.
+This guide covers **1.6.4** on Fabric 26.3, 26.4 and 26.4.1. See [installation](Compatibility.md) for older versions.
 
 [Browse traits](Traits.md) | [Find cores](Loot-Distribution.md) | [Advancements](Advancements.md) | [Commands](Commands.md) | [Settings](Configuration.md)
 

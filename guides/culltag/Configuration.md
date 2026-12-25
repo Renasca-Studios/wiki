@@ -5,7 +5,7 @@ Edit `config/culltag.properties` on the server after first start. Run `/culltag 
 | Key | Default | Effect |
 | --- | --- | --- |
 | `enabled` | `true` | Set to `false` to release nametag overrides. |
-| `max_distance` | `32` | Check targets within 1 to 64 blocks. Outside this distance vanilla rules apply. |
+| `max_distance` | `64` | Check targets within 1 to 64 blocks. Outside this distance vanilla rules apply. |
 | `check_interval_ticks` | `10` | Wait 1 to 40 ticks between checks. At 20 TPS, 10 ticks take half a second. |
 | `cull_entity_nametags` | `true` | Include visible names on mobs and armor stands. Set to `false` for players only. |
 | `hide_player_waypoints` | `false` | Hide all player dots on the locator bar. Mob markers stay available. |

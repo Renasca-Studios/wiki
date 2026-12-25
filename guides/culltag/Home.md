@@ -2,11 +2,11 @@
 
 Behind a stone wall, your name disappears. Behind a glass window, it stays visible. CullTag checks the line from each viewer's eyes to the floating name. A low wall can hide your face while leaving your name in view.
 
-**Default range is 32 blocks.** Farther away, Minecraft's usual rules apply. Visible names on mobs and armor stands count too.
+**Default range is 64 blocks.** If you already have a config, set `max_distance=64` and run `/culltag reload` to use the full range. Visible names on mobs and armor stands count too.
 
 ## Installation
 
-Install **CullTag 1.1.4** and [Fabric API](https://modrinth.com/mod/fabric-api) on a dedicated server. Use Java 25+ and Fabric Loader 0.20.1+. Players can join with vanilla clients. [Passable Foliage](Compatibility.md) is incompatible.
+Install **CullTag 1.1.5** and [Fabric API](https://modrinth.com/mod/fabric-api) on a dedicated server. Use Java 25+ and Fabric Loader 0.20.1+. Players can join with vanilla clients. [Passable Foliage](Compatibility.md) is incompatible.
 
 | Minecraft | Modrinth | CurseForge |
 | --- | --- | --- |

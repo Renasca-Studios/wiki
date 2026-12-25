@@ -118,6 +118,8 @@ Warband ships English and Spanish (Spain) for raid warnings, faction reports and
 | `illagerRaidDoctrineEnabled` | Enables doctrine behavior during raids. |
 | `illagerFactionBannersEnabled` | Gives faction banner visuals where applicable. |
 | `illagerRoleGearEnabled` | Enables faction/role loadouts. |
+| `illagerHeatGraceSeconds` | Seconds before heat starts falling after a gain. Default 300. |
+| `illagerHeatDecaySeconds` | Seconds online per point of heat lost after the grace period. Default 60. |
 | `illagerBountyHuntersEnabled` | Enables bounty hunter spawns from faction heat. |
 | `illagerStrongholdsEnabled` | Enables mansion/outpost/camp/seat garrison treatment. |
 | `mansionGarrisonFloor` | Minimum difficulty for faction seats. |
