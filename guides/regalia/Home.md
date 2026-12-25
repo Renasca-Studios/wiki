@@ -4,7 +4,9 @@
 
 This guide covers **Regalia 0.1.0-beta.14** for Fabric 26.3. You can wear three different rings and one amulet from the start. Regalia includes 100 rings and 20 amulets. Installing Afflicta adds [10 rings and 2 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta).
 
-![Jewelry beside your armor](https://renasca-studios.github.io/wiki/assets/regalia-beta2/inventory.png)
+![Rings and pendant on a player](https://renasca-studios.github.io/wiki/assets/regalia-beta14/jewelry.png)
+
+![Jewelry beside your armor](https://renasca-studios.github.io/wiki/assets/regalia-beta14/slots.png)
 
 ## Make your first ring
 
@@ -49,7 +51,7 @@ Rings sit side by side on your hands. Amulets hang from a curved cord over your 
 
 Wearing two of the same ring is blocked. Padlocks appear on the slots during the ten-second combat lock. Hover over equipped jewelry to see how long is left. Stones flash when an effect triggers and stay dimly lit for timed bonuses. Hover over a cooling piece to see the time remaining. Swapping in a spare won’t reset it.
 
-![Exile Ring tooltip](https://renasca-studios.github.io/wiki/assets/regalia-beta2/en_us-exile.png)
+![Combat lock and Exile Ring tooltip](https://renasca-studios.github.io/wiki/assets/regalia-beta14/combat.png)
 
 The colored lines describe what happens when you wear a piece. On Exile, you gain sprint speed and give up two hearts of maximum health. Some amulets change the price you pay. Try [the same three rings with two amulets](Builds.md#choose-your-penalty) to see the difference.
 
