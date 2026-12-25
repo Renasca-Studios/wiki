@@ -9,7 +9,7 @@ Go after the leader if you see one. Its death can shake the squad for **eight se
 | Marksman | Looks for a clear shot, backs away when rushed and uses cover. A Drowned needs a trident to fight at range. |
 | Support | Helps allies and can back away with the marksmen. |
 
-Older saves may list a Skirmisher. It uses Marksman movement rules.
+[Vindicators with axes](Illager-War.md#vindicators) close in for melee in any role, including Leader. Older saves may list a Skirmisher. It normally uses Marksman movement rules.
 
 ## Who follows a sighting?
 

@@ -10,7 +10,7 @@ assert.equal(git('remote','get-url','origin'),'https://github.com/Renasca-Studio
 assert.equal(git('status','--porcelain'),'','Review existing wiki edits first.');
 const site='https://renasca-studios.github.io/wiki/';
 const wiki='https://github.com/Renasca-Studios/wiki/wiki/';
-const mods=['regalia','ascendant-armory','afflicta','heartsight','warband','dreambound','tamekind','culltag'];
+const mods=['regalia','ascendant-armory','afflicta','player-combat-evolved','heartsight','warband','dreambound','tamekind','culltag'];
 const home=['# Renasca Wiki','',`[Search the website](${site}) | [Browse every ring and amulet](${site}regalia/jewelry/)`,''];
 const sidebar=[`[All guides](${wiki})`,''];
 for(const mod of mods){

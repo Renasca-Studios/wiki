@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Afflicta | Renasca Wiki</title><meta name="description" content="Charge enemies with a trident, time shield blocks and brew cures for mob attacks.">
+    <title>Afflicta | Renasca Wiki</title><meta name="description" content="Chain lightning between wet enemies, break a curse and brew antidotes.">
     <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css?v=74c9b21f9a">
     <script defer src="/wiki/assets/wiki.js?v=06a7be46e1"></script>
     </head><body><a class="skip" href="#content">Skip to content</a><header><div class="top">
@@ -7,11 +7,11 @@
   <button type="button" class="search" aria-label="Search the wiki"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button>
   <nav aria-label="Community"><a href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a><a href="https://github.com/Renasca-Studios/wiki" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></nav>
 </div></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide" id="content"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/afflicta.png" alt=""><a href="/wiki/afflicta/">Afflicta</a></div>
-        <div class="editions" data-games="26.3"><label>Minecraft <strong>26.3</strong></label><span class="release">0.1.0-alpha.7</span></div>
+        <div class="editions" data-games="26.3"><label>Minecraft <strong>26.3</strong></label><span class="release">0.1.0-alpha.12</span></div>
         <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
         <nav id="sections" aria-label="Afflicta guide"><a aria-current="page" href="/wiki/afflicta/">Getting started</a><details open><summary>Survival</summary><a  href="/wiki/afflicta/combat/">Combat</a><a  href="/wiki/afflicta/brewing/">Brewing</a><a  href="/wiki/afflicta/mob-attacks/">Mob attacks</a></details><a  href="/wiki/afflicta/configuration/">Configuration</a></nav></aside><article><h1 id="afflicta">Afflicta</h1>
-<p>A wet target needs only two trident hits to trigger Overloaded. If a witch splashes you with Etching, your armor protects you less for six seconds. Drink milk to clear it early.</p>
-<p><strong>Alpha preview for Fabric 26.3</strong>. There is no public download yet.</p>
+<p>Hit a wet mob twice with a trident and lightning can jump to two more enemies. A guardian can turn the tables on you. Drink <a href="/wiki/afflicta/brewing/">Grounding</a> before you dive.</p>
+<p><strong>Afflicta 0.1.0-alpha.12 for Fabric 26.3</strong> is a private preview. There is no public download yet.</p>
 <h2 id="what-hit-me">What hit me?</h2>
 <table>
 <thead>
@@ -23,11 +23,11 @@
 <tbody>
 <tr>
 <td><img src="/wiki/afflicta/images/shock.png" alt="" width="24" height="24" style="image-rendering:pixelated;display:inline-block;vertical-align:middle;margin:0 4px 0 0;border-radius:0" loading="lazy"> <strong>Shock</strong></td>
-<td>Break the guardian's line of sight. Stand on dry ground to lose one level of Shock every two seconds.</td>
+<td>Level III triggers lightning immediately. Stand on dry ground to lose one level every two seconds, or use <a href="/wiki/afflicta/brewing/">Grounding</a> to clear it.</td>
 </tr>
 <tr>
 <td><img src="/wiki/afflicta/images/overloaded.png" alt="" width="24" height="24" style="image-rendering:pixelated;display:inline-block;vertical-align:middle;margin:0 4px 0 0;border-radius:0" loading="lazy"> <strong>Overloaded</strong></td>
-<td>Blue arcs and a rising chime give you two seconds. Use <a href="/wiki/afflicta/brewing/">Grounding</a> to cancel the burst or move away from teammates.</td>
+<td>Lightning has already struck. You have four seconds before you can build Shock again. Use that time to get behind cover.</td>
 </tr>
 <tr>
 <td><img src="/wiki/afflicta/images/corroded.png" alt="" width="24" height="24" style="image-rendering:pixelated;display:inline-block;vertical-align:middle;margin:0 4px 0 0;border-radius:0" loading="lazy"> <strong>Corroded</strong></td>
@@ -48,9 +48,9 @@
 </tbody>
 </table>
 <h2 id="regalia">Regalia</h2>
-<p>With both mods installed, you can find <a href="https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta">10 rings and 2 amulets</a>. The <strong>Rampart Ring</strong> grants Bulwark when you block. Wear <strong>Iron Vow</strong> to make it last twice as long and share it with a nearby ally.</p>
+<p>With <a href="/wiki/afflicta/configuration/#optional-mods">Regalia beta.15</a>, you can find <a href="https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta">10 rings and 2 amulets</a>. The <strong>Rampart Ring</strong> grants Bulwark when you block. Wear <strong>Iron Vow</strong> to make it last twice as long and share it with a nearby ally.</p>
 <h2 id="try-it-yourself">Try it yourself</h2>
-<p>Throw a splash water bottle at a mob. Hit it twice with a trident while water drips from it. On the second hit, listen for the warning and watch the burst catch nearby enemies.</p>
+<p>Find a group of zombies. Throw a splash water bottle at one, then hit it twice with a trident while the drops are visible. Watch the blue bolts jump from one zombie to the next.</p>
 <p>Hold <strong>Shift</strong> over a trident, axe or brewing ingredient for a hint.</p>
 <p><a href="/wiki/afflicta/combat/">Combat</a> | <a href="/wiki/afflicta/brewing/">Brewing</a> | <a href="/wiki/afflicta/mob-attacks/">Mob attacks</a> | <a href="/wiki/afflicta/configuration/">Setup</a></p>
 </article></main>

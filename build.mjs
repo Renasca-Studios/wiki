@@ -23,7 +23,8 @@ const base = '/wiki/';
 const guides = [
   ['regalia', 'Regalia', 'Mix rings and amulets for your next trip, from a mining run to a raid.', ['Jewelry','Builds','Locations']],
   ['ascendant-armory', 'Ascendant Armory', 'Choose traits at the anvil and earn stars by using your gear.', ['Traits','Cores','Anvil-Mechanics','Practice','Trait-Synergies','Loot-Distribution','Tiers','Advancements']],
-  ['afflicta', 'Afflicta', 'Charge enemies with a trident, time shield blocks and brew cures for mob attacks.', ['Combat','Brewing','Mob-Attacks','Configuration']],
+  ['afflicta', 'Afflicta', 'Chain lightning between wet enemies, break a curse and brew antidotes.', ['Combat','Brewing','Mob-Attacks','Configuration']],
+  ['player-combat-evolved', 'Player Combat Evolved', 'Charge a sword thrust, throw an axe and dodge in armor.', []],
   ['heartsight', 'Heartsight', 'Read health, absorption and active effects above mobs and players.', []],
   ['warband', 'Warband', 'Learn how mobs track you, call for help and break through defenses.', ['Squad-System','Siege-and-Repairs','Difficulty','Universal-Behaviors','Illager-War','Multiplayer']],
   ['dreambound', 'Dreambound', 'See what sleeping saves and what drops when you die.', ['How-It-Works','Rules-and-Edge-Cases','Multiplayer']],
@@ -31,7 +32,7 @@ const guides = [
   ['culltag', 'CullTag', 'Find out when walls hide a name tag and how to set up your server.', ['How-It-Works','Configuration','Commands']]
 ].map(([id,title,summary,order]) => {
   const info = {id,title,summary,order};
-  info.icon = id + (['regalia','tamekind','afflicta','heartsight'].includes(id) ? '.png' : '.webp');
+  info.icon = id === 'player-combat-evolved' ? 'renasca.webp' : id + (['regalia','tamekind','afflicta','heartsight'].includes(id) ? '.png' : '.webp');
   info.download = id === 'tamekind' ? 'https://www.curseforge.com/minecraft/mc-mods/tamekind'
     : 'https://modrinth.com/mod/' + (id === 'regalia' ? 'regalia-jewelry' : id);
   return info;
@@ -184,7 +185,7 @@ function versionPicker(g,all,file) {
   const choices = all.flatMap(edition=>edition.games.map(game=>{
     const id = edition.downloads[game];
     const item = downloads[id];
-    const cf = id ? 'https://www.curseforge.com/minecraft/mc-mods/'+g.id+'/files/'+item.curseforge : '';
+    const cf = id ? 'https://www.curseforge.com/minecraft/mc-mods/'+g.id+(item.curseforge ? '/files/'+item.curseforge : '/files/all') : '';
     const mr = id && id!==String(item.curseforge) ? g.download+'/version/'+id : '';
     const target = url(edition,edition.sources.has(file)?file:'Home');
     return {game,version:edition.version,cf,mr,jar:item?.jar||'',target,selected:game===g.games[0]};
@@ -195,7 +196,7 @@ function versionPicker(g,all,file) {
     `<select aria-label="Minecraft version" id="minecraft">${options.join('')}</select>`;
   const platform=(id,label)=>current[id] ? `<a class="${id}" href="${current[id]}">${label} ${icon('external')}</a>` : '';
   const links=current.jar ? `<div class="downloads">
-    <a class="jar" href="${current.jar}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download .jar</a>
+    <a class="jar" href="${current.jar}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download ${esc(downloads[g.downloads[current.game]]?.previous || ".jar")}</a>
     <div>${platform('mr','Modrinth')}${platform('cf','CurseForge')}</div></div>` : '';
   return `<div class="editions" data-games="${g.games.join(',')}"><label>Minecraft ${control}</label><span class="release">${g.version}</span>${links}</div>`;
 }

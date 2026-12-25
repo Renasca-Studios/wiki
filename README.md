@@ -7,6 +7,7 @@
 | Regalia | [Jewelry, builds and controls](guides/regalia/Home.md) |
 | Ascendant Armory | [Anvils, stars and permanent upgrades](guides/ascendant-armory/Home.md) |
 | Afflicta | [Combat, brewing and mob attacks](guides/afflicta/Home.md) (alpha) |
+| Player Combat Evolved | [Attacks, stamina and armor weight](guides/player-combat-evolved/Home.md) (alpha) |
 | Heartsight | [Health, absorption and effects](guides/heartsight/Home.md) (alpha) |
 | Warband | [Squads and mob behavior](guides/warband/Home.md) |
 | Dreambound | [Saving and recovering gear](guides/dreambound/Home.md) |
@@ -16,6 +17,8 @@
 ## Update a guide
 
 Edit Markdown under `guides/`. Keep links relative to the current guide. Run `npm ci`, `npm run build` and `npm test` with Node 22 or newer. Publish the guides and rebuilt `docs/` together. GitHub Pages serves that directory from the main branch at `/wiki/`.
+
+Update the guide on every server rollout, even when the build is private. Mark previews and leave their download IDs empty. When a file goes public, verify the jar and publish the guide with the new links on the site and GitHub wiki.
 
 ## Minecraft versions
 

@@ -21,7 +21,7 @@ Spore Cough interrupts sprinting for half a second at 8, 16 and 24 seconds. Drin
 
 | Mob | What changes | Counter |
 | --- | --- | --- |
-| Guardian or elder guardian | A beam adds two levels of Shock. | Break line of sight. [Grounding](Brewing.md) prevents Shock. |
+| Guardian or elder guardian | A beam adds two levels of Shock. Even one existing level lets the beam trigger [chain lightning](Combat.md#chain-lightning). | Break line of sight or use [Grounding](Brewing.md). |
 | Witch | Half of potion throws at players become Etching. Each splash adds one level of Corroded. | Watch for green bubbles and move away from the splash. |
 | Large slime or magma cube | A hit corrodes armor. | Wait six seconds per level or drink milk. |
 | Armored vindicator | Gains one level of Bulwark the first time it takes damage. | Remove one level with a fully charged axe hit. |

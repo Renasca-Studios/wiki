@@ -121,7 +121,8 @@
   },
   "10605551": {
     "curseforge": 10605551,
-    "jar": "https://edge.forgecdn.net/files/10605/551/regalia-0.1.0-beta.14-26.3.jar"
+    "jar": "https://edge.forgecdn.net/files/10605/551/regalia-0.1.0-beta.14-26.3.jar",
+    "previous": "beta.14"
   },
   "G05mCz9H": {
     "curseforge": 10605865,
@@ -130,5 +131,21 @@
   "r10uLQNT": {
     "curseforge": 10605860,
     "jar": "https://cdn.modrinth.com/data/Lf5UXIxZ/versions/r10uLQNT/culltag-26.4-1.1.5.jar"
+  },
+  "FchAwnTD": {
+    "curseforge": null,
+    "jar": "https://cdn.modrinth.com/data/d0onuC0a/versions/FchAwnTD/warband-1.5.5%2B26.3.jar"
+  },
+  "DPrZXRlj": {
+    "curseforge": null,
+    "jar": "https://cdn.modrinth.com/data/d0onuC0a/versions/DPrZXRlj/warband-1.5.5%2B26.4.jar"
+  },
+  "S2Mle6LZ": {
+    "curseforge": null,
+    "jar": "https://cdn.modrinth.com/data/mfB1SJlT/versions/S2Mle6LZ/ascensioncores-1.6.5%2Bmc26.3.jar"
+  },
+  "Z4wWHEdJ": {
+    "curseforge": null,
+    "jar": "https://cdn.modrinth.com/data/mfB1SJlT/versions/Z4wWHEdJ/ascensioncores-1.6.5%2Bmc26.4.jar"
   }
 }

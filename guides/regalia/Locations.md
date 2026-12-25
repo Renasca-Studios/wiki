@@ -2,14 +2,13 @@
 
 **Spoilers ahead.** The [item list](Jewelry.md) gives you the effects without these locations.
 
-See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets. Mob drops require kill credit. Looting does not change the listed chances. Villager prices are in emeralds before demand and discounts. Jewelry offers can vary between villagers.
+See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets. Check the [drop chances](#how-rewards-work) for which kills need player credit. Looting does not change the listed chances. Villager prices are in emeralds before demand and discounts. Jewelry offers can vary between villagers.
 
 | Item | Source |
 | --- | --- |
 | Adder’s Heart Amulet | Raid witch |
 | Adrenaline Ring | Pillager outpost or pillager captain (5%) |
 | Afterimage Ring | End city |
-| Anchor Ring | Ocean ruin |
 | Arrowcatch Ring | Trial vault or skeleton (0.5%) |
 | Ballast Ring | Buried treasure |
 | Barbed Wire Ring | Mineshaft |
@@ -53,6 +52,7 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Honey Veil Ring | Woodland mansion |
 | Honeycomb Ring | Expert farmer, 18 emeralds |
 | Hourglass Ring | Master librarian, 32 emeralds |
+| Iron Debt Amulet | Warden (50%) |
 | Keystone Amulet | Craft with a stonecutter, two iron chains, two gold ingots and a diamond. |
 | Kiln Ring | Master weaponsmith, 28 emeralds |
 | Kindling Ring | Ruined portal |
@@ -113,7 +113,8 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Tide Bell Ring | Elder Guardian |
 | Torchshot Ring | Mineshaft |
 | Twin Fangs Amulet | Raid victory |
-| Unbroken Seal Amulet | Warden |
+| Unbroken Seal Amulet | Warden (50%) |
+| Undercurrent Ring | Ocean ruin |
 | Undertow Ring | Shipwreck |
 | Updraft Ring | End city |
 | Vault Ring | Trial chamber |
@@ -139,8 +140,8 @@ These pieces join the loot pools when Afflicta is installed.
 | Copper Coil Ring | Ominous trial vault |
 | Ground Wire Ring | Trial chamber |
 | Last Bastion Ring | Ancient city chest |
-| Rainmaker Ring | Buried treasure |
 | Rampart Ring | Bastion |
+| Thunderbolt Ring | Buried treasure |
 | Unhexed Ring | Stronghold library |
 | Verdigris Ring | Trial chamber |
 | Iron Vow Amulet | Elder guardian |
@@ -158,13 +159,19 @@ Each successful roll adds one piece alongside the normal reward. Pieces from the
 | Ominous vault | 25% | Each ominous vault unlock |
 | Ominous trial | 15% | When an ominous spawner awards a key |
 | Fishing | 8% | Each treasure catch in open water, alongside the treasure |
+| Pillager (non-captain) | 1% | Bracer on a player kill |
+| Pillager captain | 5% | Adrenaline on a player kill |
+| Vindicator | 3% | Riposte on a player kill |
+| Skeleton | 0.5% | Arrowcatch on a player kill |
+| Stray | 1% | Fletching on a player kill |
 | Wither skeleton | 1% | Player kill credit required |
 | Witch outside a raid | 2% | Player kill credit required |
 | Witch inside a swamp hut with Afflicta | 8% | Extra chance for Caustic on a player kill outside raids |
 | Raid witch | 25% | Player kill credit required |
 | Evoker | 10% | Player kill credit required |
 | Elder guardian | 40% | Normal death loot |
-| Wither, warden, Ender Dragon | 100% | Normal death loot |
+| Warden | 100% | One amulet, either Iron Debt or Unbroken Seal, with equal odds |
+| Wither, Ender Dragon | 100% | Normal death loot |
 
 The End city pool covers treasure rooms outside the ship. Stronghold altars use corridor chests and storerooms use crossing chests. Trial chamber loot includes corridors, entrances, supplies, intersections and intersection barrels. All three shipwreck chest types qualify. Village loot appears in temples, plains houses and taiga houses.
 

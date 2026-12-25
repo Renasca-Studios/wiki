@@ -38,6 +38,8 @@ disabledWeaponTraits=venom,wither
 | Armor | `disabledArmorTraits` |
 | Tools | `disabledToolTraits` |
 
+Use `enfeeble` to exclude the trait that applies Weakness. An existing `shock` entry still excludes that same trait.
+
 `enableCurseTraits=true` allows [curses](Traits.md#curses) in randomly generated traits. `curseChance=0.10` gives a 10% chance when both normal and cursed traits are available. Anvil choices offer positive traits. Disabling a trait leaves existing rolls intact.
 
 ## Loot

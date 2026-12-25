@@ -6,16 +6,18 @@ The tables show standard starting values at one star. Older gear, custom command
 
 ## Charge
 
-A hit that damages a target and leaves it alive adds charge. At **100**, the effect triggers and you keep the remainder. For example, 96 plus 10 triggers the effect and leaves 6. Pinning only charges on critical shots. A matching pair lets you [choose an Ascendant effect](Trait-Synergies.md) that deals bonus damage against affected targets.
+A hit that damages a target and leaves it alive adds charge. At **100**, the effect triggers and you keep the remainder. A standard one-star Frostbite gains 13 per hit, so hit eight slows the target and leaves 4 charge. Pinning only charges on critical shots.
 
-| Trait | Weapons | Charge per hit | Effect |
-| --- | --- | ---: | --- |
-| Frostbite | Melee | 6.5 | Slowness II for 3 seconds |
-| Venom | Both | 6.5 | Poison II for 5 seconds |
-| Shock | Both | 6.5 | Weakness for 3 seconds |
-| Wither | Both | 5.5 | Wither for 4 seconds |
-| Heal Suppress | Both | 5.5 | Halves healing for 4 seconds |
-| Pinning | Ranged | 5.5 per critical shot | Slowness VII for 2 seconds |
+| Trait | Weapons | Charge per hit at 1 star | At 4 stars | Effect |
+| --- | --- | ---: | ---: | --- |
+| Frostbite | Melee | 13 | 32.5 | Slowness II for 3 seconds |
+| Venom | Both | 13 | 32.5 | Poison II for 5 seconds |
+| Enfeeble | Both | 13 | 32.5 | Weakness for 3 seconds |
+| Wither | Both | 11 | 27.5 | Wither for 4 seconds |
+| Heal Suppress | Both | 11 | 27.5 | Halves healing for 4 seconds |
+| Pinning | Ranged, critical shots only | 11 | 27.5 | Slowness VII for 2 seconds |
+
+**Enfeeble** used to be called Shock. It still applies vanilla Weakness and pairs with Wither for [Stormbreaker](Trait-Synergies.md). Afflicta’s [Shock](https://renasca-studios.github.io/wiki/afflicta/combat/) is a separate effect.
 
 ## Weapons
 

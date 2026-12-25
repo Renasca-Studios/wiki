@@ -16,6 +16,6 @@ This stops the [extra mob attacks](Mob-Attacks.md). Vanilla attacks still deal d
 
 ## Optional mods
 
-Afflicta works on its own. For the full jewelry integration, use Regalia 0.1.0-beta.5 or beta.6 with Trinkets Updated 4.2.1. Regalia versions before beta.3 are incompatible.
+Afflicta works on its own. If you use Regalia, install **Regalia 0.1.0-beta.15 or newer** with Trinkets Updated 4.2.1. Earlier Regalia builds cannot load with Afflicta alpha.12. Existing Rainmaker rings become [Thunderbolt Rings](Combat.md#chain-lightning).
 
 The particle artwork ships with the mod. Your Minecraft particle setting controls how much you see.

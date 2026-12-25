@@ -4,7 +4,7 @@ If you're spotted, break line of sight and leave the last place they saw you. Th
 
 ## What the alerts mean
 
-In 1.5.4, only you hear these sounds and see the particles above the mob.
+Only the player being tracked hears these sounds and sees the particles above the mob.
 
 | Cue | What's happening |
 | --- | --- |

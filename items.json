@@ -15,11 +15,6 @@
     "image": "afterimage.png"
   },
   {
-    "name": "Anchor Ring",
-    "tag": "Diving",
-    "image": "anchor.png"
-  },
-  {
     "name": "Arrowcatch Ring",
     "tag": "Guard",
     "image": "arrowcatch.png"
@@ -228,6 +223,11 @@
     "name": "Hourglass Ring",
     "tag": "Survival",
     "image": "hourglass.png"
+  },
+  {
+    "name": "Iron Debt Amulet",
+    "tag": "Guard",
+    "image": "iron_debt.png"
   },
   {
     "name": "Keystone Amulet",
@@ -540,6 +540,11 @@
     "image": "unbroken_seal.png"
   },
   {
+    "name": "Undercurrent Ring",
+    "tag": "Fishing",
+    "image": "anchor.png"
+  },
+  {
     "name": "Undertow Ring",
     "tag": "Diving",
     "image": "undertow.png"
@@ -636,15 +641,15 @@
     "requires": "Afflicta"
   },
   {
-    "name": "Rainmaker Ring",
-    "tag": "Storm",
-    "image": "rainmaker.png",
-    "requires": "Afflicta"
-  },
-  {
     "name": "Rampart Ring",
     "tag": "Guard",
     "image": "rampart.png",
+    "requires": "Afflicta"
+  },
+  {
+    "name": "Thunderbolt Ring",
+    "tag": "Storm",
+    "image": "rainmaker.png",
     "requires": "Afflicta"
   },
   {

@@ -29,8 +29,11 @@ for(const origin of pages) {
     assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.5'),origin);
     assert(!html.includes('class="downloads"') && !html.includes('modrinth.com/mod/heartsight'),origin);
     assert(html.includes('images/absorption.png') && html.includes('images/curse.png'),origin);
+  } else if(origin.startsWith('/player-combat-evolved/')) {
+    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.23'),origin);
+    assert(!html.includes('class="downloads"'),origin);
   } else if(origin.startsWith('/afflicta/')) {
-    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.7'),origin);
+    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.12'),origin);
     assert(!html.includes('class="downloads"'),origin);
   } else if(origin.startsWith('/regalia/')) {
     assert(html.includes('class="cf" href="https://www.curseforge.com/minecraft/mc-mods/regalia/files/10605551"'),origin);
@@ -50,8 +53,8 @@ for(const origin of pages) {
   assert.equal(ids.length,new Set(ids).size,origin+' duplicate ids');
 }
 for(const item of entries) { verify(item.href,'/');verify(item.icon,'/'); }
-assert.equal(pages.size,144);
-assert.equal(entries.filter(x=>x.latest && !x.href.includes('#')).length,66);
+assert.equal(pages.size,145);
+assert.equal(entries.filter(x=>x.latest && !x.href.includes('#')).length,67);
 assert(entries.every(x=>x.games.length));
 for(const versions of Object.values(JSON.parse(read('releases.json')))){
   const games=versions.flatMap(([,files])=>Object.keys(files));
@@ -60,7 +63,7 @@ for(const versions of Object.values(JSON.parse(read('releases.json')))){
 const jewelry=entries.filter(item=>item.href.includes('/jewelry/#'));
 assert.equal(jewelry.length,JSON.parse(read('items.json')).length);
 const optional=jewelry.filter(item=>item.text.includes('Requires Afflicta'));
-assert.equal(jewelry.length-optional.length,120);
+assert.equal(jewelry.length-optional.length,121);
 assert.equal(optional.filter(item=>item.title.endsWith(' Ring')).length,10);
 assert.equal(optional.filter(item=>item.title.endsWith(' Amulet')).length,2);
 console.log(pages.size+' pages, '+links+' internal links, images and search destinations. External hosts:', [...external].sort());

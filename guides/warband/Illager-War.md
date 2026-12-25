@@ -10,11 +10,17 @@ When a faction sends a war patrol or crusade, nearby players get a 12-minute bre
 | --- | --- | --- |
 | Black Horn | Closes quickly on distant targets | Pale Axe |
 | Pale Axe | Sends bruisers straight at the front line | Black Horn |
-| Red Ledger | Keeps marksmen and leaders in a firing line | Ash Banner |
+| Red Ledger | Keeps marksmen and ranged leaders in a firing line | Ash Banner |
 | Ash Banner | Brings marksmen and support closer and uses fire in raids | Red Ledger |
 | Iron Choir | Sends attackers wide around the flank | None |
 
-Kills in a faction's own territory draw more heat. Each gain gives you five minutes before that faction?s heat starts falling by one point per minute. Logging out pauses the timer. Killing named members of a rival faction can also help. A rival patrol can intercept a revenge party or join a raid against the raiders.
+Kills in a faction's own territory draw more heat. Each gain gives you five minutes before that faction's heat starts falling by one point per minute. Logging out pauses the timer. Killing named members of a rival faction can also help. A rival patrol can intercept a revenge party or join a raid against the raiders.
+
+## Vindicators
+
+A Vindicator with an axe comes straight at you, even when its faction orders a flank or a firing line. A captain can still mark you with Glowing and give nearby allies Speed and Strength while closing in.
+
+During a raid, a Vindicator already attacking you keeps swinging while you’re in sight and within axe range. If you step out of reach, it can turn toward a villager or iron golem.
 
 ## Mansions and outposts
 

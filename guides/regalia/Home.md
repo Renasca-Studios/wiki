@@ -2,11 +2,19 @@
 
 [All rings and amulets](Jewelry.md) | [Example builds](Builds.md) | [Loot and trades (spoilers)](Locations.md)
 
-This guide covers **Regalia 0.1.0-beta.14** for Fabric 26.3. You can wear three different rings and one amulet from the start. Regalia includes 100 rings and 20 amulets. Installing Afflicta adds [10 rings and 2 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta).
+**Regalia 0.1.0-beta.15** for Fabric 26.3 includes 100 rings and 21 amulets. You can wear three different rings and one amulet from the start. Installing Afflicta adds [10 rings and 2 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta).
 
 ![Rings and pendant on a player](https://renasca-studios.github.io/wiki/assets/regalia-beta14/jewelry.png)
 
 ![Jewelry beside your armor](https://renasca-studios.github.io/wiki/assets/regalia-beta14/slots.png)
+
+The guide covers beta.15 on the server. The public download is still beta.14.
+
+## Coming from an earlier beta?
+
+Your Anchor Ring becomes [Undercurrent](https://renasca-studios.github.io/wiki/regalia/jewelry/#anchor). Reel in a mob and land a melee hit within four seconds for two extra hearts. Adder’s Heart still turns poison into healing. It no longer poisons attackers.
+
+If you play with Afflicta, update it to **0.1.0-alpha.12** alongside Regalia. Your Rainmaker Ring becomes [Thunderbolt](https://renasca-studios.github.io/wiki/regalia/jewelry/#rainmaker). Aim for a direct hit with a thrown trident. Hitting the ground won’t trigger the bolt.
 
 ## Make your first ring
 
@@ -53,11 +61,11 @@ Wearing two of the same ring is blocked. Padlocks appear on the slots during the
 
 ![Combat lock and Exile Ring tooltip](https://renasca-studios.github.io/wiki/assets/regalia-beta14/combat.png)
 
-The colored lines describe what happens when you wear a piece. On Exile, you gain sprint speed and give up two hearts of maximum health. Some amulets change the price you pay. Try [the same three rings with two amulets](Builds.md#choose-your-penalty) to see the difference.
+The colored lines describe what happens when you wear a piece. On Exile, you gain sprint speed and give up two hearts of maximum health. Some amulets change the price you pay. Try [the same three rings with three different amulets](Builds.md#choose-your-penalty) to see the difference.
 
 ## Optional textures
 
-The mod includes 16x artwork. For a higher resolution, download [32x](https://renasca-studios.github.io/wiki/assets/regalia-beta9/Regalia-32x-0.1.0-beta.9-26.3.zip) or [64x](https://renasca-studios.github.io/wiki/assets/regalia-beta9/Regalia-64x-0.1.0-beta.9-26.3.zip). Put the ZIP in the `resourcepacks` folder of your profile and enable it in **Options > Resource Packs**. Pick one and place it above any other pack that changes jewelry. Other players can choose a different resolution.
+The mod includes 16x artwork. For a higher resolution, download [32x](https://renasca-studios.github.io/wiki/assets/regalia-beta9/Regalia-32x-0.1.0-beta.9-26.3.zip) or [64x](https://renasca-studios.github.io/wiki/assets/regalia-beta9/Regalia-64x-0.1.0-beta.9-26.3.zip). Put the ZIP in the `resourcepacks` folder of your profile and enable it in **Options > Resource Packs**. Pick one and place it above any other pack that changes jewelry. These beta.9 packs still show the old Anchor artwork for Undercurrent. Iron Debt uses its 16x texture.
 
 ## Install
 

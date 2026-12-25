@@ -1,6 +1,6 @@
 # All rings and amulets
 
-Fabric 26.3, Regalia 0.1.0-beta.9. Wear up to three different rings and one amulet. Drawbacks are in **bold**. A dash means the item has no separate cooldown.
+Fabric 26.3, Regalia 0.1.0-beta.15. Wear up to three different rings and one amulet. Drawbacks are in **bold**. A dash means the item has no separate cooldown.
 
 [Rings](#rings) | [Amulets](#amulets) | [Afflicta](#afflicta) | [Where to find them](Locations.md)
 
@@ -10,7 +10,6 @@ Fabric 26.3, Regalia 0.1.0-beta.9. Wear up to three different rings and one amul
 | --- | --- | ---: |
 | **Adrenaline Ring** | Kills grant Speed I for 3s. | 8s |
 | **Afterimage Ring** | Double-tap sneak to return to your position 3s ago. **Gain Slowness II for 3s on return.** Only position changes. Requires a safe destination in the same dimension. | 60s |
-| **Anchor Ring** | Hold sneak to walk on the seabed at normal walking speed. You still need air. Release sneak to swim. | - |
 | **Arrowcatch Ring** | Block an arrow with your shield to keep it. Collect one ordinary arrow per shot. No copies from Infinity, Multishot or other players. | - |
 | **Ballast Ring** | Hold jump underwater to surface twice as fast. | - |
 | **Barbed Wire Ring** | Every third hit pins a mob for 1s. | 5s |
@@ -99,6 +98,7 @@ Fabric 26.3, Regalia 0.1.0-beta.9. Wear up to three different rings and one amul
 | **Thunderclap Ring** | Falling attacks knock back nearby enemies. | 6s |
 | **Tide Bell Ring** | When your air runs out, you and all players within 8 blocks get a full breath. | 60s |
 | **Torchshot Ring** | Shoot an arrow to place a torch from your offhand where it lands. Only on a valid, permitted surface. A missed shot keeps the torch. | - |
+| **Undercurrent Ring** | Reel a hooked mob to your feet. Your next melee hit on it within 4s deals 2 extra hearts. | 10s |
 | **Undertow Ring** | Swim 30% faster with both hands empty. | - |
 | **Updraft Ring** | Jump while gliding to trade speed for height. | - |
 | **Vault Ring** | Sprint and jump into a mob to vault over it. Requires headroom and a clear landing. Cannot vault players or bosses. | 4s |
@@ -113,8 +113,8 @@ Fabric 26.3, Regalia 0.1.0-beta.9. Wear up to three different rings and one amul
 
 | Item | Effect | Cooldown |
 | --- | --- | ---: |
-| **Adder’s Heart Amulet** | Poison attackers for 4s. Poison heals up to 1 heart every 6s. | 6s |
-| **Cinder Star Amulet** | Three hits on the same mob cause a blast. Clipping another mob with a sword sweep keeps the count. Switching targets resets it. Burning mobs explode on the first hit. The blast puts out the target. Hits during cooldown do not count. | 5s |
+| **Adder’s Heart Amulet** | Poison heals you instead of hurting you, up to 1 heart every 6s. | 6s |
+| **Cinder Star Amulet** | Blast a mob in 3 hits, or 1 if burning. Puts out the fire. | 5s |
 | **Eye of the Rift Amulet** | Sneak and strike a mob to swap places. Direct pearl hits also swap you. | 8s |
 | **Forgeheart Amulet** | Armor absorbs 25% more damage but wears out twice as fast. | - |
 | **Glass Heart Amulet** | Recover 1 heart every 8s outside combat. Replace each ring penalty with 1 less max heart. Dealing, taking or blocking a direct hit restarts the 8s timer. | - |
@@ -122,6 +122,7 @@ Fabric 26.3, Regalia 0.1.0-beta.9. Wear up to three different rings and one amul
 | **Harvest Moon Amulet** | Use a hoe to harvest a 3×3 patch. Pick 3 or more crop types for 1 extra of each. | 2s |
 | **High Tide Amulet** | Swim through the air in rain for 5s. Land to recharge. | - |
 | **Hollow Crown Amulet** | Healing past half health becomes gold hearts (max 3). | - |
+| **Iron Debt Amulet** | Gain 2 armor points. Replace each ring penalty with **25% more armor wear.** | - |
 | **Keystone Amulet** | Record up to 9 block placements and repeat them as a pattern. Rotate or mirror the preview before placing. Each copy uses your own blocks. | 1s |
 | **Mirror Shard Amulet** | Reflect 50% of damage blocked by your shield (max 3 hearts). **Each reflection costs 16 extra shield durability.** Unbreaking applies. Reflected damage cannot trigger other effects. | 12s |
 | **Quarry Heart Amulet** | Sneak to mine a 3×3 face of stone or deepslate. **Each extra block costs 2 pickaxe durability.** Skips ores and protected blocks. Stops before the pick breaks. | - |
@@ -136,7 +137,7 @@ Fabric 26.3, Regalia 0.1.0-beta.9. Wear up to three different rings and one amul
 
 ## Afflicta
 
-These ten rings and two amulets appear only when Afflicta and Regalia are both installed.
+These ten rings and two amulets require [Afflicta](https://renasca-studios.github.io/wiki/afflicta/). Use Afflicta 0.1.0-alpha.12 with Regalia 0.1.0-beta.15.
 
 | Item | Effect | Cooldown |
 | --- | --- | ---: |
@@ -146,9 +147,9 @@ These ten rings and two amulets appear only when Afflicta and Regalia are both i
 | **Copper Coil Ring** | Midair hits add 2 levels of Shock. | 2s |
 | **Ground Wire Ring** | Hits add 1 level of Shock. | 3s |
 | **Last Bastion Ring** | Spend 2 levels of Bulwark to save a breaking shield at 1 durability. | 15s |
-| **Rainmaker Ring** | Thrown tridents soak enemies within 3 blocks of impact for 6s. | - |
 | **Rampart Ring** | Block a hit with a shield to gain 1 level of Bulwark for 8s. | 2s |
+| **Thunderbolt Ring** | Thrown tridents call down a bolt for 2 extra hearts. Other enemies within 3 blocks gain 1 level of Shock. | 10s |
 | **Unhexed Ring** | Prevents new Curse marks. Existing marks and locked hearts expire normally. | - |
 | **Verdigris Ring** | Axe hits apply Corroded for 6s. | 5s |
-| **Iron Vow Amulet** | Your Bulwark lasts twice as long and also protects the nearest ally within 8 blocks. | - |
-| **Stormglass Amulet** | Sprint 12 blocks to charge your next 3 hits. Each adds 1 level of Shock. Overloaded mobs pull enemies in. Use all 3 hits before recharging. | 6s |
+| **Iron Vow Amulet** | Your Bulwark lasts twice as long and also protects the nearest ally within 8 blocks. Only the higher level applies. | - |
+| **Stormglass Amulet** | Sprint 12 blocks to charge your next 3 direct hits. Each adds 1 level of Shock. Chain lightning pulls mobs toward the first target. Use all 3 hits before recharging. | 6s |

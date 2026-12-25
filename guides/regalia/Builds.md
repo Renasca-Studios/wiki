@@ -32,6 +32,14 @@ Block an arrow as the first shot lands. Arrowcatch lets you keep an ordinary arr
 
 Mirror Shard reflects half the blocked damage, up to three hearts. Each reflection costs another 16 shield durability before Unbreaking. Bring a spare for a long fight.
 
+## Hook and blade
+
+**Iron Debt Amulet with Undercurrent, Snakebite and Exile**
+
+Hook a pillager with a fishing rod and reel it away from the group. Switch to your sword. Your first melee hit on that pillager within four seconds deals two extra hearts and Snakebite poisons it. Undercurrent’s ten-second cooldown starts when you reel it in.
+
+Exile lets you sprint 15% faster. With Iron Debt you keep all ten hearts and avoid Snakebite’s poison. You gain two armor points, but your armor wears out 50% faster.
+
 ## Dig a tunnel
 
 **Quarry Heart Amulet with Canary, Lamplighter and Lodestone**
@@ -46,7 +54,8 @@ Every extra block costs two durability. For a long trip, swap Lamplighter for Or
 
 | Amulet | What you give up | Result with a ten-heart base |
 | --- | --- | --- |
+| Iron Debt | Each drawback costs 25% more armor wear. | 10 maximum hearts, 2 extra armor points and 75% more armor wear. |
 | Unbroken Seal | Each ring drawback becomes a 20% movement penalty. | 12 maximum hearts and a 60% movement penalty before speed bonuses. |
 | Glass Heart | Each drawback costs one maximum heart. | 7 maximum hearts. Recover one heart every 8 seconds outside combat. |
 
-Choose Unbroken Seal if you're working from scaffolding. Glass Heart makes it easier to move around, but leaves little room for a bad fall. Neither amulet needs three drawbacks to work. Taking off just one of these rings removes one penalty.
+On scaffolding, Iron Debt lets you move at full speed while keeping your health. Unbroken Seal gives you two more hearts for a fall. Glass Heart can heal small falls between climbs. Only rings with a drawback count toward the cost.
