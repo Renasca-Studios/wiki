@@ -213,3 +213,48 @@ if(one('.catalog')){
   update();
   reveal();
 }
+
+if (one('.gear-slots')) {
+  let active, tapped;
+  function positionTip() {
+    if (!active) return;
+    const tip = active.querySelector('.gear-tip');
+    const box = active.getBoundingClientRect();
+    const left = box.left + (box.width - tip.offsetWidth) / 2;
+    const above = box.top - tip.offsetHeight - 12;
+    tip.style.left = Math.min(innerWidth - tip.offsetWidth - 16, Math.max(16, left))+'px';
+    tip.style.top = (above >= one('header').offsetHeight + 10 ? above : box.bottom + 12)+'px';
+  }
+  function hideTip() {
+    if (active) active.querySelector('.gear-tip').hidden = true;
+    active = tapped = null;
+  }
+  function showTip(slot) {
+    if (active !== slot) hideTip();
+    active = slot;
+    slot.querySelector('.gear-tip').hidden = false;
+    positionTip();
+  }
+  for (const slot of document.querySelectorAll('.gear-slot')) {
+    slot.addEventListener('pointerenter',event=>{
+      if(event.pointerType!=='touch') showTip(slot);
+    });
+    slot.addEventListener('pointerleave',event=>{
+      if(event.pointerType!=='touch' && active===slot && !slot.matches(':focus-visible')) hideTip();
+    });
+    slot.addEventListener('focus',()=>showTip(slot));
+    slot.addEventListener('blur',()=>{if(active===slot)hideTip()});
+    // First tap reads the item. A second tap follows its catalog link.
+    slot.addEventListener('click',event=>{
+      if(event.pointerType==='touch' && tapped!==slot){
+        event.preventDefault();
+        showTip(slot);
+        tapped=slot;
+      }
+    });
+  }
+  document.addEventListener('pointerdown',e=>{if(active && !active.contains(e.target))hideTip()});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')hideTip()});
+  window.addEventListener('resize',positionTip);
+  window.addEventListener('scroll',positionTip,{passive:true});
+}

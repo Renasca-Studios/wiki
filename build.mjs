@@ -23,7 +23,7 @@ const base = '/wiki/';
 const guides = [
   ['regalia', 'Regalia', 'Mix rings and amulets for your next trip, from a mining run to a raid.', ['Jewelry','Builds','Locations']],
   ['ascendant-armory', 'Ascendant Armory', 'Choose traits at the anvil and earn stars by using your gear.', ['Traits','Cores','Anvil-Mechanics','Practice','Trait-Synergies','Loot-Distribution','Tiers','Advancements']],
-  ['afflicta', 'Afflicta', 'Chain lightning between enemies, break a curse and brew antidotes.', ['Combat','Brewing','Mob-Attacks','Configuration']],
+  ['afflicta', 'Afflicta', 'Chain lightning between enemies, break a curse and brew antidotes.', ['Combat','Brewing','Mob-Attacks','Configuration','Developers']],
   ['player-combat-evolved', 'Player Combat Evolved', 'Charge a sword thrust, throw an axe and dodge in armor.', []],
   ['heartsight', 'Heartsight', 'Read health, absorption and active effects above mobs and players.', []],
   ['warband', 'Warband', 'Learn how mobs track you, call for help and break through defenses.', ['Squad-System','Siege-and-Repairs','Difficulty','Universal-Behaviors','Illager-War','Multiplayer']],
@@ -82,15 +82,18 @@ function layout(title, description, body, home=false) {
 }
 const index = [];
 const entries = JSON.parse(read('items.json'));
+function jewelryRows(text) {
+  return text.split('\n').filter(line=>line.startsWith('| **')).map(line=>{
+    const [,raw,desc,time] = line.split('|').map(s=>s.trim());
+    return {name:raw.replaceAll('**',''),desc,time};
+  });
+}
 function catalog(text) {
   const byName = new Map(entries.map(x=>[x.name,x]));
   const locations = new Map(read('guides/regalia/Locations.md').split('\n').map(line=>line.split('|').slice(1,3).map(s=>s.trim())));
   let count = 0;
   const rows = [];
-  for(const row of text.split('\n')) {
-    if (!row.startsWith('| **')) continue;
-    const [,raw,desc,time] = row.split('|').map(s=>s.trim());
-    const name = raw.replaceAll('**','');
+  for(const {name,desc,time} of jewelryRows(text)) {
     const {image,tag,requires,penalty=false} = byName.get(name);
     if (!byName.delete(name)) throw Error('Duplicate item '+name);
     const collection = requires ? requires.toLowerCase() : 'base';
@@ -115,6 +118,44 @@ function catalog(text) {
     <select aria-label="Jewelry type" id="kind"><option value="">All jewelry</option><option value="Ring">Rings</option><option value="Amulet">Amulets</option></select>
     <label><input type="checkbox" id="penalties"> Penalties</label></div>
     <div class="count"><output aria-live="polite">${count} items</output><button type="button">Reset filters</button></div><ul class="catalog">${rows.join('')}</ul>`;
+}
+
+// Keep the GitHub wiki's plain text and sprites usable without JavaScript.
+// On the site, each illustrated section becomes a row of four equipment slots.
+function exampleBuilds(g,tokens) {
+  const art = new Map(entries.map(item=>[item.name,item]));
+  const jewelry = new Map(jewelryRows(read(g.sources.get('Jewelry'))).map(item=>[item.name,item]));
+  const starts = tokens.flatMap((t,i)=>t.type==='heading_open'?[i]:[]);
+  return starts.map((start,i)=>{
+    const section=tokens.slice(start,starts[i+1]);
+    const pieces=section.flatMap(t=>t.children?.filter(c=>c.type==='image')||[]);
+    if(!pieces.length) return md.renderer.render(section,md.options,{});
+    const name=section[1].content;
+    const tag=section[0].tag;
+    const id=section[0].attrGet('id');
+    const phrase=section.find(t=>t.type==='inline' && t!==section[1]);
+    if(pieces.length!==4 || new Set(pieces.map(p=>p.content)).size!==4)
+      throw Error('Expected four different items for '+name);
+    const slots=pieces.map((piece,n)=>{
+      const item=art.get(piece.content);
+      const type=n?'Ring':'Amulet';
+      if(!item?.name.endsWith(' '+type) || !piece.attrGet('src').endsWith('/'+item.image))
+        throw Error('Wrong '+type+' or sprite for '+name+': '+piece.content);
+      const {desc,time}=jewelry.get(item.name);
+      const href=url(g,'Jewelry')+'#'+item.image.slice(0,-4).replaceAll('_','-');
+      const tip='tooltip-'+id+'-'+n;
+      return `<a class="gear-slot" href="${esc(href)}" aria-label="${esc(item.name)}" aria-describedby="${tip}">
+        <img src="${base}assets/jewelry/${item.image}" width="48" height="48" alt="">
+        <span id="${tip}" class="gear-tip" role="tooltip" hidden>
+          <b>${esc(item.name)}</b><span>${md.renderInline(desc)}</span>${time==='-'?'':'<span class="recharge">Cooldown '+esc(time)+'</span>'}
+        </span></a>`;
+    }).join('');
+    const addon=pieces.some(p=>art.get(p.content).requires);
+    return `<section class="gear-build" id="${id}">
+      <div class="gear-copy"><${tag}>${esc(name)}</${tag}>${addon?'<small>Requires Afflicta</small>':''}
+        <p>${md.renderInline(phrase.content)}</p></div>
+      <div role="group" class="gear-slots" aria-label="${esc(name)}">${slots}</div></section>`;
+  }).join('\n');
 }
 
 function render(g, file, raw) {
@@ -170,6 +211,7 @@ function render(g, file, raw) {
     index.push({title,group:g.title,text,icon:base+'assets/'+g.icon,href:url(g,file),games,latest:g.latest && games.includes(g.games[0])});
   }
   if(file==='Jewelry')return catalog(raw);
+  if(g.id==='regalia' && file==='Builds')return exampleBuilds(g,tokens);
   return md.renderer.render(tokens,md.options,{});
 }
 

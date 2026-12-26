@@ -1,0 +1,85 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Developers | Afflicta | Renasca Wiki</title><meta name="description" content="Chain lightning between enemies, break a curse and brew antidotes.">
+    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css?v=6b2e5ee98b">
+    <script defer src="/wiki/assets/wiki.js?v=f4bc504f40"></script>
+    </head><body><a class="skip" href="#content">Skip to content</a><header><div class="top">
+  <a class="brand" href="/wiki/"><img width="34" height="34" alt="" src="/wiki/assets/renasca.webp">Renasca <span>Wiki</span></a>
+  <button type="button" class="search" aria-label="Search the wiki"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button>
+  <nav aria-label="Community"><a href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a><a href="https://github.com/Renasca-Studios/wiki" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></nav>
+</div></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide" id="content"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/afflicta.png" alt=""><a href="/wiki/afflicta/">Afflicta</a></div>
+        <div class="editions" data-games="26.3"><label>Minecraft <strong>26.3</strong></label><span class="release">0.1.0-beta.1</span></div>
+        <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
+        <nav id="sections" aria-label="Afflicta guide"><a  href="/wiki/afflicta/">Getting started</a><details><summary>Survival</summary><a  href="/wiki/afflicta/combat/">Combat</a><a  href="/wiki/afflicta/brewing/">Brewing</a><a  href="/wiki/afflicta/mob-attacks/">Mob attacks</a></details><details open><summary>Setup &amp; commands</summary><a aria-current="page" href="/wiki/afflicta/developers/">Developers</a><a  href="/wiki/afflicta/configuration/">Configuration</a></details></nav></aside><article><h1 id="using-afflicta-as-a-library">Using Afflicta as a library</h1>
+<p>Call <code>AfflictaApi</code> on the server thread. The server owns the levels, timers and damage. The same jar on each client supplies the icons, particles, sounds and health display.</p>
+<h2 id="add-the-dependency">Add the dependency</h2>
+<p>For Minecraft 26.3, use Java 25, Fabric Loader 0.20.1 or later and Fabric API. Place your copy of the preview jar in your project’s <code>libs</code> directory. Add this dependency to <code>build.gradle</code> in a 26.3 Fabric Loom project.</p>
+<pre><code class="language-groovy">dependencies {
+    implementation files('libs/afflicta-0.1.0-beta.1+26.3.jar')
+}
+</code></pre>
+<p>Add <code>&quot;status_plus&quot;: &quot;&gt;=0.1.0-beta.1&quot;</code> inside <code>depends</code> in your <code>fabric.mod.json</code>. Install Afflicta separately on both sides. Keep its classes out of your jar. Clients must match the server's exact Afflicta version.</p>
+<h2 id="choose-the-sources">Choose the sources</h2>
+<p>In <code>config/status_plus.properties</code>, set <code>libraryOnly=true</code> and restart the game or dedicated server. This turns off Afflicta's own sources, including weapon hits, mob abilities, lightning, brewing and drinking Dragon's Breath. Integrations can still grant effects. Existing timers continue to run.</p>
+<p>Leave <code>libraryOnly=false</code> and set <code>mobEffectsEnabled=false</code> to disable only the extra mob abilities. Both switches belong to the server. Their defaults are <code>false</code> and <code>true</code> respectively.</p>
+<h2 id="apply-an-effect">Apply an effect</h2>
+<p>Call the following method once when your projectile hits a living target. Pass the shooter as the attacker. A successful third level arms the lightning strike with its one-second warning.</p>
+<pre><code class="language-java">import net.minecraft.world.entity.LivingEntity;
+import studio.renasca.statusplus.api.AfflictaApi;
+
+public final class StormShot {
+    public static boolean onImpact(LivingEntity shooter, LivingEntity target) {
+        return AfflictaApi.shock(shooter, target, 1);
+    }
+}
+</code></pre>
+<p>Use the API to apply a dose so the timer, immunity and visual cue agree. Levels start at one. For example, <code>AfflictaApi.level(target, AfflictaApi.Effect.CURSE)</code> returns zero if the target has no locked hearts.</p>
+<table>
+<thead>
+<tr>
+<th>Call</th>
+<th>Behavior</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>shock(attacker, target, levels)</code></td>
+<td>Add Shock and check the threshold. Returns whether the application succeeded.</td>
+</tr>
+<tr>
+<td><code>bulwark(target, levels)</code></td>
+<td>Protect against one damaging hit, up to level III.</td>
+</tr>
+<tr>
+<td><code>corrode(attacker, target, levels)</code></td>
+<td>Reduce effective armor. For an environmental source, pass the target twice.</td>
+</tr>
+<tr>
+<td><code>expose(target)</code></td>
+<td>Open a four-second window for the next direct hit.</td>
+</tr>
+<tr>
+<td><code>curse(target)</code></td>
+<td>Lock one heart for 60 seconds on a mob or player.</td>
+</tr>
+<tr>
+<td><code>sporeContact(player)</code></td>
+<td>Call every tick a ServerPlayer touches spores. Stop on exit.</td>
+</tr>
+<tr>
+<td><code>level(target, effect)</code></td>
+<td>Read the displayed level or zero.</td>
+</tr>
+<tr>
+<td><code>cleanse(target, effect)</code></td>
+<td>Clear the effect and its timers. Shock and Overloaded reject cleansing.</td>
+</tr>
+<tr>
+<td><code>libraryOnly()</code></td>
+<td>Check whether built-in sources are disabled.</td>
+</tr>
+</tbody>
+</table>
+<p>The <code>Effect</code> constants are <code>SHOCK</code>, <code>OVERLOADED</code>, <code>BULWARK</code>, <code>CORRODED</code>, <code>EXPOSED</code>, <code>CURSE</code> and <code>SPORE_SICKNESS</code>. Use <code>effect.holder()</code> to look up an effect for display.</p>
+<p>For optional integration, check <code>FabricLoader.getInstance().isModLoaded(&quot;status_plus&quot;)</code> before calling a separate class that imports Afflicta. Test your mod with the jar absent as well as in library mode.</p>
+</article></main>
+    <footer><span>Renasca Studios</span><a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0" target="_blank" rel="noopener noreferrer">Modpack license <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></footer></body></html>

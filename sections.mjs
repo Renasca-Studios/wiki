@@ -1,4 +1,4 @@
-const admin = ['Commands','Configuration','Compatibility','Mod-Compatibility','Datapack-Tags','Troubleshooting'];
+const admin = ['Developers','Commands','Configuration','Compatibility','Mod-Compatibility','Datapack-Tags','Troubleshooting'];
 const sections = {
   afflicta: [['Survival','Combat','Brewing','Mob-Attacks']],
   warband: [

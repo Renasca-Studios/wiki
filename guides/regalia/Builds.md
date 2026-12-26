@@ -1,75 +1,75 @@
 # Example builds
 
-[All jewelry](Jewelry.md) | [Getting started](Home.md)
-
-These are starting points. Each ring works on its own. Swap one when the next trip calls for something different.
-
-## First settlement
-
-**Homeward, Milestone, Soft Landing.** Leave the amulet slot empty.
-
-Set your spawn at home, lay a dirt path to the village and cut through the fields on the way back. Carry an ordinary compass to find your bed. These rings all use copper.
-
-## Build a bridge
-
-**Grapnel Amulet with Long Arm and Piton**
-
-Hook the opposite bank with a fishing rod. Sneak and reel in to pull yourself across a gap of up to 16 blocks. Long Arm gives you two extra blocks of placement reach as you build back toward the first bank. If you slip, hold sneak against the wall to hang on with Piton for up to four seconds. You still take fall damage.
-
-## Guard a teammate
-
-**Iron Vow Amulet with Rampart, Last Bastion and Copper Coil** · Requires Afflicta
-
-Block a hit to gain Bulwark I. Stay within eight blocks of your teammate. If they have no Bulwark, their next hit costs you that level and deals 25% less damage. If your shield breaks, Last Bastion gives you three levels for a 75% reduction on one hit. Iron Vow gives each level 60 seconds to expire.
-
-Jump and throw a trident to add Copper Coil’s two levels of Shock to the trident’s own level. That triggers [chain lightning](https://renasca-studios.github.io/wiki/afflicta/combat/#chain-lightning) even if you land before the trident hits.
+[All jewelry](Jewelry.md)
 
 ## Hold a doorway
 
-**Mirror Shard Amulet with Gilded Rim, Penance and Arrowcatch**
+Block arrows to heal, reflect damage and keep the arrows.
 
-Block an arrow as the first shot lands. Arrowcatch lets you keep an ordinary arrow. Gilded Rim can give you two temporary hearts and Penance can heal two hearts. These effects recharge separately. Penance halves healing from other sources, so letting the fight move past your shield is risky.
-
-Mirror Shard reflects half the blocked damage, up to three hearts. Each reflection costs another 32 shield durability before Unbreaking. Bring a spare for a long fight.
-
-With Afflicta, swap Arrowcatch for **Arc Gap** to shock nearby enemies when you block. Three pulses can trigger lightning. Each pulse costs two extra shield durability even if it hits a whole crowd. Swap Mirror Shard for [Iron Debt](#choose-your-penalty) if you’d rather wear down your armor.
+![Mirror Shard Amulet](https://renasca-studios.github.io/wiki/assets/jewelry/mirror_shard.png) Mirror Shard / ![Gilded Rim Ring](https://renasca-studios.github.io/wiki/assets/jewelry/gilded_rim.png) Gilded Rim / ![Penance Ring](https://renasca-studios.github.io/wiki/assets/jewelry/penance.png) Penance / ![Arrowcatch Ring](https://renasca-studios.github.io/wiki/assets/jewelry/arrowcatch.png) Arrowcatch
 
 ## Hook and blade
 
-**Iron Debt Amulet with Undercurrent, Snakebite and Exile**
+Reel an enemy in and strike within 4s for two extra hearts of damage.
 
-Hook a pillager with a fishing rod and reel it away from the group. Switch to your sword. Your first melee hit on that pillager within four seconds deals two extra hearts and Snakebite adds another heart of damage. Undercurrent’s ten-second cooldown starts when you reel it in.
-
-Exile lets you sprint 15% faster. With Iron Debt you keep all ten hearts and avoid Snakebite’s poison. You gain two armor points, but your armor wears out 50% faster.
+![Iron Debt Amulet](https://renasca-studios.github.io/wiki/assets/jewelry/iron_debt.png) Iron Debt / ![Undercurrent Ring](https://renasca-studios.github.io/wiki/assets/jewelry/anchor.png) Undercurrent / ![Snakebite Ring](https://renasca-studios.github.io/wiki/assets/jewelry/snakebite.png) Snakebite / ![Exile Ring](https://renasca-studios.github.io/wiki/assets/jewelry/exile.png) Exile
 
 ## Dig a tunnel
 
-**Quarry Heart Amulet with Canary, Lamplighter and Lodestone**
+Sneak to mine a 3×3 tunnel, then use your pick on the wall to place a torch.
 
-Crouch with a pickaxe to open a 3 × 3 face of stone or deepslate. Ores stay in place. Mine them separately and Lodestone collects the drops that fit in your inventory. Canary warns about lava touching the block under your crosshair. It cannot promise the whole face is safe. Use the pick on a wall to place a torch from your inventory.
-
-Every extra block costs two durability. To smelt ores as you mine, swap Lamplighter for Kiln. You’ll need an amulet that replaces penalties to keep the Fortune bonus too.
+![Quarry Heart Amulet](https://renasca-studios.github.io/wiki/assets/jewelry/quarry_heart.png) Quarry Heart / ![Canary Ring](https://renasca-studios.github.io/wiki/assets/jewelry/canary.png) Canary / ![Lamplighter Ring](https://renasca-studios.github.io/wiki/assets/jewelry/lamplighter.png) Lamplighter / ![Lodestone Ring](https://renasca-studios.github.io/wiki/assets/jewelry/lodestone.png) Lodestone
 
 ## Fight a crowd
 
-**Forgeheart Amulet with Hemlock, Pestilence and Pale Thorn**
+Splash one enemy with Weakness, then kill it to spread the effect.
 
-Throw a splash potion of Poison, then finish one enemy. Pestilence spreads the remaining Poison to enemies within six blocks. If one hit takes more than half your maximum health, Pale Thorn adds Slowness II within five blocks for three seconds. Hemlock gives you 20% more damage against a target with both effects. A higher level of Poison still counts as one effect.
+![Forgeheart Amulet](https://renasca-studios.github.io/wiki/assets/jewelry/forgeheart.png) Forgeheart / ![Hemlock Ring](https://renasca-studios.github.io/wiki/assets/jewelry/hemlock.png) Hemlock / ![Pestilence Ring](https://renasca-studios.github.io/wiki/assets/jewelry/long_toss.png) Pestilence / ![Pale Thorn Ring](https://renasca-studios.github.io/wiki/assets/jewelry/pale_thorn.png) Pale Thorn
 
-Each armor piece below half durability gives you 10% more attack damage with Forgeheart. Taking hits wears your armor twice as fast. Check your boots before the next fight.
+## Build a bridge
+
+Hook the far bank with your fishing rod, then sneak and reel yourself across.
+
+![Grapnel Amulet](https://renasca-studios.github.io/wiki/assets/jewelry/grapnel.png) Grapnel / ![Long Arm Ring](https://renasca-studios.github.io/wiki/assets/jewelry/long_arm.png) Long Arm / ![Piton Ring](https://renasca-studios.github.io/wiki/assets/jewelry/piton.png) Piton / ![Featherweight Ring](https://renasca-studios.github.io/wiki/assets/jewelry/featherweight.png) Featherweight
+
+## Guard a teammate
+
+Block to share Bulwark with a teammate within eight blocks.
+
+![Iron Vow Amulet](https://renasca-studios.github.io/wiki/assets/jewelry/iron_vow.png) Iron Vow / ![Rampart Ring](https://renasca-studios.github.io/wiki/assets/jewelry/rampart.png) Rampart / ![Last Bastion Ring](https://renasca-studios.github.io/wiki/assets/jewelry/last_bastion.png) Last Bastion / ![Arc Gap Ring](https://renasca-studios.github.io/wiki/assets/jewelry/arc_gap.png) Arc Gap
+
+Requires Afflicta.
+
+## First settlement
+
+Link campfires at home and in the village, then throw a pearl into either fire to travel.
+
+![Wayfire Amulet](https://renasca-studios.github.io/wiki/assets/jewelry/wayfire.png) Wayfire / ![Milestone Ring](https://renasca-studios.github.io/wiki/assets/jewelry/milestone.png) Milestone / ![Soft Landing Ring](https://renasca-studios.github.io/wiki/assets/jewelry/soft_landing.png) Soft Landing / ![Homeward Ring](https://renasca-studios.github.io/wiki/assets/jewelry/trailhead.png) Homeward
+
+## Three targets
+
+Fully draw your bow to hit up to three enemies with one tipped arrow.
+
+![Recurve Amulet](https://renasca-studios.github.io/wiki/assets/jewelry/recurve.png) Recurve / ![Quickstring Ring](https://renasca-studios.github.io/wiki/assets/jewelry/quickstring.png) Quickstring / ![Fletching Ring](https://renasca-studios.github.io/wiki/assets/jewelry/fletching.png) Fletching / ![Counterweight Ring](https://renasca-studios.github.io/wiki/assets/jewelry/counterweight.png) Counterweight
 
 ## Choose your penalty
 
-[Show rings with penalties](https://renasca-studios.github.io/wiki/regalia/jewelry/?penalties=1)
+Keep the same three [rings with penalties](https://renasca-studios.github.io/wiki/regalia/jewelry/?penalties=1) and swap the amulet.
 
-**Long Arm, Hourglass and Exile** give you reach, slower hunger drain and faster sprinting. Ordinarily you mine more slowly, take longer to eat and lose two maximum hearts.
+### Armor wear
 
-| Amulet | What you give up | Result with a ten-heart base |
-| --- | --- | --- |
-| Iron Debt | Each drawback costs 25% more armor wear. | 10 maximum hearts, 2 extra armor points and 75% more armor wear. |
-| Unbroken Seal | Each ring drawback becomes a 20% movement penalty. | 12 maximum hearts and a 60% movement penalty before speed bonuses. |
-| Blood Pact | Each drawback costs one maximum heart. | 7 maximum hearts and 30% more attack damage. |
+Gain two armor points, but wear out armor 75% faster.
 
-On scaffolding, Iron Debt lets you move at full speed while keeping your health. Unbroken Seal gives you two more hearts for a fall. Blood Pact makes you hit harder, but a fall can kill you sooner. Only rings with a drawback count toward the cost.
+![Iron Debt Amulet](https://renasca-studios.github.io/wiki/assets/jewelry/iron_debt.png) Iron Debt / ![Long Arm Ring](https://renasca-studios.github.io/wiki/assets/jewelry/long_arm.png) Long Arm / ![Hourglass Ring](https://renasca-studios.github.io/wiki/assets/jewelry/hourglass.png) Hourglass / ![Exile Ring](https://renasca-studios.github.io/wiki/assets/jewelry/exile.png) Exile
 
-For a mining trip, pair **Kiln** with any of these amulets. Kiln smelts the normal drops from iron, gold and copper ore, including multiple pieces of copper. With the amulet taking the penalty, extra drops from Fortune become ingots too.
+### Movement speed
+
+Gain two hearts in exchange for a 60% movement penalty before sprint bonuses.
+
+![Unbroken Seal Amulet](https://renasca-studios.github.io/wiki/assets/jewelry/unbroken_seal.png) Unbroken Seal / ![Long Arm Ring](https://renasca-studios.github.io/wiki/assets/jewelry/long_arm.png) Long Arm / ![Hourglass Ring](https://renasca-studios.github.io/wiki/assets/jewelry/hourglass.png) Hourglass / ![Exile Ring](https://renasca-studios.github.io/wiki/assets/jewelry/exile.png) Exile
+
+### Maximum health
+
+Trade three hearts for 30% more attack damage.
+
+![Blood Pact Amulet](https://renasca-studios.github.io/wiki/assets/jewelry/glass_heart.png) Blood Pact / ![Long Arm Ring](https://renasca-studios.github.io/wiki/assets/jewelry/long_arm.png) Long Arm / ![Hourglass Ring](https://renasca-studios.github.io/wiki/assets/jewelry/hourglass.png) Hourglass / ![Exile Ring](https://renasca-studios.github.io/wiki/assets/jewelry/exile.png) Exile

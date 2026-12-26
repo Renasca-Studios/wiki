@@ -33,22 +33,23 @@ srv.listen(0,'127.0.0.1',async()=>{
   await shot('result');
   assert.equal(await page.locator('.piece').count(),JSON.parse(fs.readFileSync('items.json','utf8')).length);
   await page.goto(root+'regalia/jewelry/?collection=afflicta');
-  assert.equal(await page.locator('.piece:visible').count(),13);
+  assert.equal(await page.locator('.piece:visible').count(),20);
   await page.locator('#kind').selectOption('Ring');
-  assert.equal(await page.locator('.piece:visible').count(),11);
+  assert.equal(await page.locator('.piece:visible').count(),15);
   assert(await page.locator('#rampart').isVisible());
   assert(await page.locator('#enamel').isVisible());
   assert(await page.locator('#antivenom').isHidden());
   await page.locator('#kind').selectOption('Amulet');
-  assert.equal(await page.locator('.piece:visible').count(),2);
+  assert.equal(await page.locator('.piece:visible').count(),5);
   await page.locator('#collection').selectOption('base');
-  assert.equal(await page.locator('.piece:visible').count(),18);
+  assert.equal(await page.locator('.piece:visible').count(),25);
   assert.equal(await page.locator('#tag').count(),0);
   const penalties=page.getByRole('checkbox',{name:'Penalties', exact:true});
   await penalties.check();
   assert.equal(await page.locator('#kind').inputValue(),'Amulet');
-  assert.equal(await page.locator('.piece:visible').count(),7);
-  for (const id of ['forgeheart','iron-debt','unbroken-seal','glass-heart','quarry-heart','mirror-shard','witchglass']) {
+  assert.equal(await page.locator('.piece:visible').count(),13);
+  for (const id of ['forgeheart','iron-debt','unbroken-seal','glass-heart','quarry-heart','mirror-shard','witchglass',
+                    'nullstone','outrider','sun-idol','salvage-bell','harpoon','palimpsest']) {
     assert(await page.locator('#'+id+' p strong').isVisible(),id);
   }
   for (const name of ['Blood Pact','Iron Debt','Unbroken Seal']) {
@@ -64,21 +65,46 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert(await page.locator('#salt').isHidden());
   await page.locator('#kind').selectOption('');
   await page.locator('#collection').selectOption('');
-  assert.equal(await page.locator('.piece:visible').count(),22);
-  assert.equal(await page.locator('.piece[data-type="Amulet"]:visible').count(),7);
+  assert.equal(await page.locator('.piece:visible').count(),32);
+  assert.equal(await page.locator('.piece[data-type="Amulet"]:visible').count(),16);
   await page.locator('#collection').selectOption('afflicta');
-  assert.equal(await page.locator('.piece:visible').count(),1);
-  assert(await page.locator('#arc-gap').isVisible());
+  assert.equal(await page.locator('.piece:visible').count(),5);
+  for (const id of ['arc-gap','fulminate','conduit','iron-choir','iron-scales']) {
+    assert(await page.locator('#'+id+' p strong').isVisible(),id);
+  }
   await page.reload();
   assert(await penalties.isChecked());
-  assert.equal(await page.locator('.piece:visible').count(),1);
+  assert.equal(await page.locator('.piece:visible').count(),5);
   await page.locator('#kind').selectOption('Amulet');
   assert(await penalties.isChecked());
-  assert.equal(await page.locator('.piece:visible').count(),0);
+  assert.equal(await page.locator('.piece:visible').count(),3);
   await page.locator('.count button').click();
   await page.locator('.filters input[type=search]').fill('sprint 15%');
   await page.locator('.piece:visible summary').first().click();
   await shot('filter');
+  await page.goto(root+'regalia/builds/?mc=26.3');
+  const loadouts=page.locator('.gear-build');
+  assert.equal(await loadouts.count(),11);
+  assert(await loadouts.evaluateAll(rows=>rows.every(row=>{
+    const slots=[...row.querySelectorAll('.gear-slot')];
+    return slots.length===4 && slots.every((s,i)=>s.ariaLabel.endsWith(i?' Ring':' Amulet')
+      && s.querySelector('img').naturalWidth>0 && s.getAttribute('aria-describedby')===s.querySelector('[role=tooltip]').id);
+  })));
+  const mirror=page.getByRole('link',{name:'Mirror Shard Amulet',exact:true});
+  const visibleTip=page.locator('.gear-tip:visible');
+  await mirror.hover();
+  assert.equal(await visibleTip.locator('b').innerText(),'Mirror Shard Amulet');
+  assert.match(await visibleTip.locator('strong').innerText(),/32 extra shield durability/);
+  assert.equal(await visibleTip.locator('.recharge').innerText(),'Cooldown 12s');
+  await shot('builds');
+  await page.keyboard.press('Escape');
+  assert.equal(await visibleTip.count(),0);
+  await page.mouse.move(4,4);
+  await mirror.focus();
+  await page.keyboard.press('Tab');
+  assert.equal(await visibleTip.locator('b').innerText(),'Gilded Rim Ring');
+  await page.keyboard.press('Enter');
+  await page.waitForURL('**/regalia/jewelry/?mc=26.3#gilded-rim');
   await page.goto(root+'ascendant-armory/');
   await shot('armory');
   if(width<500)await page.locator('.show-nav').click();
@@ -201,8 +227,11 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.waitForURL('**/culltag/v/1.1.2/?mc=26.2');
   assert.equal(await page.locator('.release').innerText(),'1.1.2');
   await page.goto(root+'regalia/');
-  assert.equal(await page.locator('.release').innerText(),'0.1.0-beta.20');
+  assert.equal(await page.locator('.release').innerText(),'1.0.0');
   assert((await page.locator('article').innerText()).includes('Found in'));
+  for (const word of ['100 rings and 25 amulets','15 rings and 5 amulets','config/regalia.properties','disabledItems','afflictaJewelryEnabled']) {
+    assert((await page.locator('article').innerText()).includes(word),word);
+  }
   assert((await page.locator('.jar').getAttribute('href')).endsWith('regalia-0.1.0-beta.15-26.3.jar'));
   assert.equal(await page.locator('.editions strong').innerText(),'26.3');
   await page.goto(root+'regalia/jewelry/?mc=26.3');
@@ -222,7 +251,14 @@ srv.listen(0,'127.0.0.1',async()=>{
     ['marrow','Wither','Ruined portal'],
     ['antivenom','Poison','Desert pyramid'],
     ['snowdrop','Slowness','Snowy village house chest'],
-    ['enamel','Corroded','Expert armorer, 20 emeralds']
+    ['enamel','Corroded','Expert armorer, 20 emeralds'],
+    ['skimmer','run across water','Drowned (2%'],
+    ['webshot','cobweb','Cave spider (1%'],
+    ['glint','12 blocks','Village cartographer chest'],
+    ['trailhead','respawn bed','village cartographer chest'],
+    ['confluence','within 6 blocks','Elder Guardian'],
+    ['iron-scales','Corroded','suspicious gravel in trail ruins'],
+    ['conduit','4 additional targets','suspicious sand in a desert well']
   ]) {
     const item=page.locator('#'+id), description=await item.innerText();
     assert(description.includes(effect) && !description.includes('Cooldown'),id);
@@ -237,10 +273,13 @@ srv.listen(0,'127.0.0.1',async()=>{
   const bastion=await page.locator('#last-bastion').innerText();
   assert(bastion.includes('Bulwark III') && !bastion.includes('Cooldown'));
   await page.goto(root+'regalia/jewelry/?penalties=1&mc=26.3');
-  assert.equal(await page.locator('.piece:visible').count(),22);
+  assert.equal(await page.locator('.piece:visible').count(),32);
   await page.locator('.count button').click();
   assert.equal(new URL(page.url()).searchParams.get('mc'),'26.3');
   assert(!new URL(page.url()).searchParams.has('penalties'));
+  await page.goto(root+'regalia/locations/?mc=26.3');
+  assert((await page.locator('article').innerText()).includes('Brushing replaces the usual find'));
+  assert((await page.locator('article').innerText()).includes('With Afflicta, Iron Vow joins the pool (20% each)'));
   await page.goto(root+'warband/siege-and-repairs/?mc=26.3');
   await selectVersion('#minecraft','26.1','/warband/v/1.4.0/');
   await page.goto(root);
@@ -265,7 +304,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.goto(root+'lifelines/?mc=26.3#multiplayer');
   await page.waitForURL('**/heartsight/?mc=26.3#multiplayer');
   await page.evaluate(()=>window.scrollTo(0,0));
-  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.7');
+  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.8');
   assert((await page.locator('article').innerText()).includes('same tick'));
   assert.equal(await page.locator('.downloads').count(),0);
   assert.equal(await page.locator('article img').count(),2);
@@ -278,16 +317,19 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.locator('a.card:has-text("Afflicta")').click();
   await page.waitForURL('**/afflicta/?mc=26.3');
   await shot('afflicta');
-  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.17');
+  assert.equal(await page.locator('.release').innerText(),'0.1.0-beta.1');
   assert((await page.locator('article').innerText()).includes('25%, 50% or 75%'));
   assert.equal(await page.locator('.downloads').count(),0);
   const effects = page.locator('article table').first();
-  assert.equal(await effects.locator('tbody tr').count(),8);
-  assert.equal(await effects.locator('tbody img').count(),8);
+  assert.equal(await effects.locator('tbody tr').count(),7);
+  assert.equal(await effects.locator('tbody img').count(),7);
   assert.equal(await effects.locator('thead th').last().innerText(),'How to remove');
-  assert((await effects.innerText()).includes('Three marks apply Curse.'));
+  assert((await effects.innerText()).includes('Enderman and dragon clouds'));
   assert((await effects.innerText()).includes('No cure.'));
   assert((await effects.innerText()).includes('Overloaded'));
+  assert.doesNotMatch(await effects.innerText(),/\b(?:Regalia|jewelry|rings?|amulets?|Iron Vow|Bodkin)\b/i);
+  assert.equal(await effects.locator('a[href*="regalia"]').count(),0);
+  assert.equal(await page.locator('article a[href*="regalia/jewelry/"][href*="collection=afflicta"]').count(),1);
   assert(await effects.locator('img').evaluateAll(images=>images.every(image=>image.complete && image.naturalWidth>0)));
   await page.locator('article a[href*="brewing"]').first().click();
   await page.waitForURL('**/afflicta/brewing/?mc=26.3');

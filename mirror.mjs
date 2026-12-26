@@ -39,4 +39,4 @@ for(const mod of mods){
 }
 for(const [file,lines] of [['Home',home],['_Sidebar',sidebar]])fs.writeFileSync(path.join(root,file+'.md'),lines.join('\n').trim()+'\n');
 
-fs.writeFileSync(path.join(root,'lifelines.md'),'# Lifelines\n\nLifelines is now called [Heartsight]('+wiki+'heartsight).\n');
+fs.writeFileSync(path.join(root,'lifelines.md'),'# Heartsight\n\n[Open the Heartsight guide]('+wiki+'heartsight).\n');

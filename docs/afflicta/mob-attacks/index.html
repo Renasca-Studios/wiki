@@ -1,47 +1,20 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Mob attacks | Afflicta | Renasca Wiki</title><meta name="description" content="Chain lightning between enemies, break a curse and brew antidotes.">
-    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css?v=8d72ed9ea6">
-    <script defer src="/wiki/assets/wiki.js?v=a529d00aa5"></script>
+    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css?v=6b2e5ee98b">
+    <script defer src="/wiki/assets/wiki.js?v=f4bc504f40"></script>
     </head><body><a class="skip" href="#content">Skip to content</a><header><div class="top">
   <a class="brand" href="/wiki/"><img width="34" height="34" alt="" src="/wiki/assets/renasca.webp">Renasca <span>Wiki</span></a>
   <button type="button" class="search" aria-label="Search the wiki"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button>
   <nav aria-label="Community"><a href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a><a href="https://github.com/Renasca-Studios/wiki" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></nav>
 </div></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide" id="content"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/afflicta.png" alt=""><a href="/wiki/afflicta/">Afflicta</a></div>
-        <div class="editions" data-games="26.3"><label>Minecraft <strong>26.3</strong></label><span class="release">0.1.0-alpha.17</span></div>
+        <div class="editions" data-games="26.3"><label>Minecraft <strong>26.3</strong></label><span class="release">0.1.0-beta.1</span></div>
         <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
-        <nav id="sections" aria-label="Afflicta guide"><a  href="/wiki/afflicta/">Getting started</a><details open><summary>Survival</summary><a  href="/wiki/afflicta/combat/">Combat</a><a  href="/wiki/afflicta/brewing/">Brewing</a><a aria-current="page" href="/wiki/afflicta/mob-attacks/">Mob attacks</a></details><a  href="/wiki/afflicta/configuration/">Configuration</a></nav></aside><article><h1 id="mob-attacks">Mob attacks</h1>
+        <nav id="sections" aria-label="Afflicta guide"><a  href="/wiki/afflicta/">Getting started</a><details open><summary>Survival</summary><a  href="/wiki/afflicta/combat/">Combat</a><a  href="/wiki/afflicta/brewing/">Brewing</a><a aria-current="page" href="/wiki/afflicta/mob-attacks/">Mob attacks</a></details><details><summary>Setup &amp; commands</summary><a  href="/wiki/afflicta/developers/">Developers</a><a  href="/wiki/afflicta/configuration/">Configuration</a></details></nav></aside><article><h1 id="mob-attacks">Mob attacks</h1>
 <h2 id="curse">Curse</h2>
-<p>A cracking purple heart means you gained a mark. Three marks apply Curse. Each level locks one heart of maximum health for a minute. Each lock has its own timer. If you start with ten hearts, up to nine can be locked at once. Your last heart always stays available.</p>
-<p>Each lock appears as a cracked purple heart at the right of your health row. Gold absorption hearts stay separate. <a href="https://renasca-studios.github.io/wiki/heartsight/">Heartsight</a> also shows the locked portion on other players' health bars.</p>
-<p><strong>Endermen</strong> get one chance per damaging swing to add a mark. Block or dodge to prevent it.</p>
-<table>
-<thead>
-<tr>
-<th>Where you get hit</th>
-<th>Chance of a mark</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Overworld</td>
-<td>25%</td>
-</tr>
-<tr>
-<td>Nether</td>
-<td>50%</td>
-</tr>
-<tr>
-<td>End</td>
-<td>75%</td>
-</tr>
-<tr>
-<td>Other dimensions</td>
-<td>50%</td>
-</tr>
-</tbody>
-</table>
-<p><strong>Ender Dragon</strong> breath adds two marks the first time each cloud damages you. Stepping into another cloud can lock a heart.</p>
-<p>Partial marks fade one minute after the latest mark. <strong>Milk</strong> clears the partial marks and unlocks the oldest locked heart. The heart returns empty, so you still need to heal.</p>
+<p>A hostile Enderman leaves a purple cloud where it stood when it teleports. Step clear of that spot for three seconds. The cloud reaches 1½ blocks from the center. You can only collect Dragon’s Breath from the dragon.</p>
+<p>The Ender Dragon’s breath still deals its usual damage. Both kinds of cloud lock one heart on first contact. Walking back into the same cloud won’t cost a second heart. A different cloud can lock another.</p>
+<p>Each heart unlocks after 60 seconds. A bucket of milk unlocks the oldest one early. It comes back empty, so you still need to heal.</p>
+<p>Look for cracked purple hearts on the right of your health row. Gold absorption hearts stay separate. <a href="https://renasca-studios.github.io/wiki/heartsight/">Heartsight</a> shows the locked part of a player or mob’s health bar in purple.</p>
 <h2 id="spore-sickness">Spore Sickness</h2>
 <p>When a bogged’s arrow hits a block, it can leave a spore cloud for six seconds. Move more than two blocks from the impact. Touch the cloud and you lose the ability to sprint immediately. Shear the bogged to stop new clouds.</p>
 <table>

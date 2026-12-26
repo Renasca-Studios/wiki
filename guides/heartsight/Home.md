@@ -20,7 +20,7 @@ At the same distance, a chicken has a shorter bar than a zombie, and an iron gol
 
 Bars shrink as the target moves away. Long names scale down to fit. If the name needs the whole line, the HP number moves beside the bar. When text gets too small to read, only the bars remain. Moving closer brings the names, HP and effect icons back.
 
-With Afflicta, **purple on the right** shows how much maximum health Curse has locked. The player below has healed all 14 available HP. Milk unlocks one of the three purple hearts, leaving an empty heart to heal.
+With Afflicta, **purple on the right** shows how much maximum health Curse has locked on mobs and players. Even at full available health the purple section stays visible. The player below has healed all 14 available HP. Milk unlocks one of the three purple hearts, leaving an empty heart to heal.
 
 ![A player at 14 HP has purple across the last three hearts of the overhead bar. The local player has three cracked purple hearts on the right of the HUD.](images/curse.png)
 
@@ -33,10 +33,54 @@ With Afflicta, **purple on the right** shows how much maximum health Curse has l
 
 ## Multiplayer
 
-Install Heartsight and Fabric API on your client to see the bars. If the server runs **Heartsight alpha.7**, you must have the same version to join. Servers with Heartsight can send mob absorption and effects that Minecraft sometimes leaves out.
+Install Heartsight and Fabric API on your client to see the bars. If the server runs **Heartsight alpha.8**, you must have the same version to join. Servers with Heartsight can send mob absorption and effects that Minecraft sometimes leaves out.
 
-Use **alpha.7** on both sides to share short-lived effects and the overflow count. The server sends icons only for visible targets within 32 blocks. If someone crouches, turns invisible or disappears behind cover, their icons clear that same tick. Team rules that hide a player’s name also hide their icons.
+Use **alpha.8** on both sides to share short-lived effects and the overflow count. The server sends icons only for visible targets within 32 blocks. If someone crouches, turns invisible or disappears behind cover, their icons clear that same tick. Team rules that hide a player’s name also hide their icons.
 
-Earlier builds were called **Lifelines**. Replace the old jar when you update. Both names use the same mod ID.
 
-**Alpha for Fabric 26.3.** This build has no settings screen or configuration file yet. There is no public download.
+**Alpha for Fabric 26.3.** There is no public download yet.
+
+## Client colors
+
+
+Open `config/heartsight.properties` after the first launch. Change any six-digit RGB value and restart Minecraft. Each player can use a different palette. Delete the file to restore all defaults on the next launch.
+
+The frame, empty space and end caps apply to ordinary and boss bars. White leaves effect icons in their original colors. For health and boss bars, remove a `.highlight` line to let Heartsight derive the top edge from its fill.
+
+| Setting | Default | Changes |
+| --- | --- | --- |
+| `frame` | `#1C1620` | Bar border |
+| `empty` | `#483036` | Missing health |
+| `ends` | `#C39D6E` | End caps |
+| `health` | `#E45249` | Current health |
+| `health.highlight` | `#FD7B79` | Top edge of current health |
+| `health.distant` | `#F36954` | Current health at a distance |
+| `curse` | `#994EE0` | Locked health |
+| `curse.highlight` | `#D7A7FF` | Top edge of locked health |
+| `absorption.frame` | `#211525` | Absorption border |
+| `absorption.highlight` | `#FFEB94` | Top edge of absorption |
+| `absorption` | `#F9AF25` | Absorption fill |
+| `absorption.edge` | `#FFF4C2` | Leading edge of absorption |
+| `absorption.plus` | `#FFDF65` | Overflow plus sign |
+| `text.name` | `#FFF4DC` | Mob name |
+| `text.hp` | `#FFD5C3` | Remaining HP |
+| `text.absorption` | `#FFCE54` | Extra HP |
+| `text.effectLevel` | `#FFFFFF` | Effect level |
+| `text.extraEffects` | `#FFFFFF` | Number of hidden effects |
+| `effects.tint` | `#FFFFFF` | Effect icon tint |
+| `boss.name` | `#FFFFFF` | Boss name |
+| `boss.divider` | `#1C1620` | Boss bar divisions |
+| `boss.pink` | `#F57FAB` | Pink boss bar |
+| `boss.pink.highlight` | `#FD7FBB` | Top edge of pink boss bar |
+| `boss.blue` | `#67ADFF` | Blue boss bar |
+| `boss.blue.highlight` | `#7FBDFF` | Top edge of blue boss bar |
+| `boss.green` | `#6ACE73` | Green boss bar |
+| `boss.green.highlight` | `#7BFF7B` | Top edge of green boss bar |
+| `boss.yellow` | `#FFCC55` | Yellow boss bar |
+| `boss.yellow.highlight` | `#FFFD7D` | Top edge of yellow boss bar |
+| `boss.purple` | `#AD72FF` | Purple boss bar |
+| `boss.purple.highlight` | `#BD7BFF` | Top edge of purple boss bar |
+| `boss.red` | `#E34B46` | Red boss bar |
+| `boss.red.highlight` | `#FB7B7F` | Top edge of red boss bar |
+| `boss.white` | `#EDE3CE` | White boss bar |
+| `boss.white.highlight` | `#FDFBFF` | Top edge of white boss bar |

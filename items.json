@@ -84,6 +84,16 @@
     "image": "cold_ash.png"
   },
   {
+    "name": "Cold Snap Ring",
+    "tag": "Guard",
+    "image": "cold_snap.png"
+  },
+  {
+    "name": "Confluence Amulet",
+    "tag": "Brewing",
+    "image": "confluence.png"
+  },
+  {
     "name": "Counterweight Ring",
     "tag": "Volley",
     "image": "counterweight.png"
@@ -92,6 +102,11 @@
     "name": "Cutpurse Ring",
     "tag": "Blink",
     "image": "cutpurse.png"
+  },
+  {
+    "name": "Deep Cut Ring",
+    "tag": "Melee",
+    "image": "deep_cut.png"
   },
   {
     "name": "Double Hook Ring",
@@ -124,6 +139,11 @@
     "name": "Featherweight Ring",
     "tag": "Storm",
     "image": "featherweight.png"
+  },
+  {
+    "name": "Firebreak Ring",
+    "tag": "Flame",
+    "image": "firebreak.png"
   },
   {
     "name": "Fletching Ring",
@@ -162,9 +182,25 @@
     "image": "glass_vein.png"
   },
   {
+    "name": "Gleaner Ring",
+    "tag": "Farming",
+    "image": "gleaner.png"
+  },
+  {
+    "name": "Glint Ring",
+    "tag": "Mining",
+    "image": "glint.png"
+  },
+  {
     "name": "Grapnel Amulet",
     "tag": "Fishing",
     "image": "grapnel.png"
+  },
+  {
+    "name": "Harpoon Amulet",
+    "tag": "Diving",
+    "image": "harpoon.png",
+    "penalty": true
   },
   {
     "name": "Harvest Moon Amulet",
@@ -185,6 +221,11 @@
     "name": "Hollow Crown Amulet",
     "tag": "Blood",
     "image": "hollow_crown.png"
+  },
+  {
+    "name": "Homeward Ring",
+    "tag": "Travel",
+    "image": "trailhead.png"
   },
   {
     "name": "Honeycomb Ring",
@@ -241,6 +282,11 @@
     "penalty": true
   },
   {
+    "name": "Long Reach Ring",
+    "tag": "Mining",
+    "image": "long_reach.png"
+  },
+  {
     "name": "Marrow Ring",
     "tag": "Curse",
     "image": "marrow.png"
@@ -278,14 +324,37 @@
     "image": "nine_lives.png"
   },
   {
+    "name": "Nullstone Amulet",
+    "tag": "Curse",
+    "image": "nullstone.png",
+    "penalty": true
+  },
+  {
     "name": "Open Hand Ring",
     "tag": "Melee",
     "image": "open_hand.png"
   },
   {
+    "name": "Outrider Amulet",
+    "tag": "Volley",
+    "image": "outrider.png",
+    "penalty": true
+  },
+  {
+    "name": "Overcast Ring",
+    "tag": "Fishing",
+    "image": "overcast.png"
+  },
+  {
     "name": "Pale Thorn Ring",
     "tag": "Blood",
     "image": "pale_thorn.png"
+  },
+  {
+    "name": "Palimpsest Amulet",
+    "tag": "Brewing",
+    "image": "palimpsest.png",
+    "penalty": true
   },
   {
     "name": "Penance Ring",
@@ -332,6 +401,11 @@
     "penalty": true
   },
   {
+    "name": "Recall Ring",
+    "tag": "Volley",
+    "image": "recall.png"
+  },
+  {
     "name": "Recurve Amulet",
     "tag": "Volley",
     "image": "recurve.png"
@@ -347,6 +421,11 @@
     "image": "riposte.png"
   },
   {
+    "name": "Rook Ring",
+    "tag": "Volley",
+    "image": "rook.png"
+  },
+  {
     "name": "Saint’s Bell Amulet",
     "tag": "Healing",
     "image": "saints_bell.png"
@@ -355,6 +434,22 @@
     "name": "Salt Ring",
     "tag": "Diving",
     "image": "salt.png"
+  },
+  {
+    "name": "Salvage Bell Amulet",
+    "tag": "Mining",
+    "image": "salvage_bell.png",
+    "penalty": true
+  },
+  {
+    "name": "Sapper Ring",
+    "tag": "Mining",
+    "image": "sapper.png"
+  },
+  {
+    "name": "Scout Ring",
+    "tag": "Travel",
+    "image": "scout.png"
   },
   {
     "name": "Second Helping Ring",
@@ -375,6 +470,16 @@
     "name": "Shepherd’s Crook Ring",
     "tag": "Farming",
     "image": "shepherds_crook.png"
+  },
+  {
+    "name": "Sidewinder Ring",
+    "tag": "Guard",
+    "image": "sidewinder.png"
+  },
+  {
+    "name": "Skimmer Ring",
+    "tag": "Diving",
+    "image": "skimmer.png"
   },
   {
     "name": "Skipping Stone Ring",
@@ -423,6 +528,11 @@
     "image": "spool.png"
   },
   {
+    "name": "Spur Ring",
+    "tag": "Travel",
+    "image": "spur.png"
+  },
+  {
     "name": "Static Ring",
     "tag": "Storm",
     "image": "static.png"
@@ -433,9 +543,25 @@
     "image": "stillness.png"
   },
   {
+    "name": "Sun Idol Amulet",
+    "tag": "Flame",
+    "image": "sun_idol.png",
+    "penalty": true
+  },
+  {
+    "name": "Sunbaked Ring",
+    "tag": "Building",
+    "image": "sunbaked.png"
+  },
+  {
     "name": "Surefoot Ring",
     "tag": "Travel",
     "image": "surefoot.png"
+  },
+  {
+    "name": "Swift Stitch Ring",
+    "tag": "Building",
+    "image": "swift_stitch.png"
   },
   {
     "name": "Tailwind Ring",
@@ -451,11 +577,6 @@
     "name": "Torchshot Ring",
     "tag": "Volley",
     "image": "torchshot.png"
-  },
-  {
-    "name": "Homeward Ring",
-    "tag": "Travel",
-    "image": "trailhead.png"
   },
   {
     "name": "Twin Fangs Amulet",
@@ -487,6 +608,11 @@
     "name": "Wayfire Amulet",
     "tag": "Travel",
     "image": "wayfire.png"
+  },
+  {
+    "name": "Webshot Ring",
+    "tag": "Volley",
+    "image": "webshot.png"
   },
   {
     "name": "Wick Ring",
@@ -557,6 +683,19 @@
     "requires": "Afflicta"
   },
   {
+    "name": "Fault Line Ring",
+    "tag": "Melee",
+    "image": "fault_line.png",
+    "requires": "Afflicta"
+  },
+  {
+    "name": "Fulminate Ring",
+    "tag": "Storm",
+    "image": "fulminate.png",
+    "requires": "Afflicta",
+    "penalty": true
+  },
+  {
     "name": "Ground Wire Ring",
     "tag": "Storm",
     "image": "ground_wire.png",
@@ -569,9 +708,21 @@
     "requires": "Afflicta"
   },
   {
+    "name": "Rally Ring",
+    "tag": "Guard",
+    "image": "rally.png",
+    "requires": "Afflicta"
+  },
+  {
     "name": "Rampart Ring",
     "tag": "Guard",
     "image": "rampart.png",
+    "requires": "Afflicta"
+  },
+  {
+    "name": "Scour Ring",
+    "tag": "Venom",
+    "image": "scour.png",
     "requires": "Afflicta"
   },
   {
@@ -591,6 +742,27 @@
     "tag": "Venom",
     "image": "verdigris.png",
     "requires": "Afflicta"
+  },
+  {
+    "name": "Conduit Amulet",
+    "tag": "Storm",
+    "image": "conduit.png",
+    "requires": "Afflicta",
+    "penalty": true
+  },
+  {
+    "name": "Iron Choir Amulet",
+    "tag": "Guard",
+    "image": "iron_choir.png",
+    "requires": "Afflicta",
+    "penalty": true
+  },
+  {
+    "name": "Iron Scales Amulet",
+    "tag": "Venom",
+    "image": "iron_scales.png",
+    "requires": "Afflicta",
+    "penalty": true
   },
   {
     "name": "Iron Vow Amulet",

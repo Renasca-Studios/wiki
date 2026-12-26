@@ -2,22 +2,13 @@
 
 ## Curse
 
-A cracking purple heart means you gained a mark. Three marks apply Curse. Each level locks one heart of maximum health for a minute. Each lock has its own timer. If you start with ten hearts, up to nine can be locked at once. Your last heart always stays available.
+A hostile Enderman leaves a purple cloud where it stood when it teleports. Step clear of that spot for three seconds. The cloud reaches 1½ blocks from the center. You can only collect Dragon’s Breath from the dragon.
 
-Each lock appears as a cracked purple heart at the right of your health row. Gold absorption hearts stay separate. [Heartsight](https://renasca-studios.github.io/wiki/heartsight/) also shows the locked portion on other players' health bars.
+The Ender Dragon’s breath still deals its usual damage. Both kinds of cloud lock one heart on first contact. Walking back into the same cloud won’t cost a second heart. A different cloud can lock another.
 
-**Endermen** get one chance per damaging swing to add a mark. Block or dodge to prevent it.
+Each heart unlocks after 60 seconds. A bucket of milk unlocks the oldest one early. It comes back empty, so you still need to heal.
 
-| Where you get hit | Chance of a mark |
-| --- | --- |
-| Overworld | 25% |
-| Nether | 50% |
-| End | 75% |
-| Other dimensions | 50% |
-
-**Ender Dragon** breath adds two marks the first time each cloud damages you. Stepping into another cloud can lock a heart.
-
-Partial marks fade one minute after the latest mark. **Milk** clears the partial marks and unlocks the oldest locked heart. The heart returns empty, so you still need to heal.
+Look for cracked purple hearts on the right of your health row. Gold absorption hearts stay separate. [Heartsight](https://renasca-studios.github.io/wiki/heartsight/) shows the locked part of a player or mob’s health bar in purple.
 
 ## Spore Sickness
 

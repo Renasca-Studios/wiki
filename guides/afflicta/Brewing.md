@@ -7,6 +7,12 @@ Start with water bottles and nether wart in a fueled brewing stand. Once you hav
 | Turtle scute | Guard | Drink for Bulwark II (50%) or splash for Bulwark I (25%). The next damaging hit spends it. Unused levels expire after 30s. |
 | Slimeball | Etching | Apply one level of Corroded. Throw this one at an enemy. |
 
+## Curse
+
+Drink **Dragon’s Breath** to lock one of your hearts for 60 seconds. To curse a mob or another player, put the bottle in the bottom of a brewing stand and add gunpowder above it. Skip the water bottle and nether wart.
+
+A splash, lingering dose or tipped arrow locks one heart on each target it hits. The dragon’s breath attacks lock one heart per cloud and still deal their usual damage.
+
 ## Splash potions and arrows
 
 1. Add gunpowder to turn the potion into a splash potion.

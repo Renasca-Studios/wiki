@@ -1,26 +1,26 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Configuration | Afflicta | Renasca Wiki</title><meta name="description" content="Chain lightning between enemies, break a curse and brew antidotes.">
-    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css?v=8d72ed9ea6">
-    <script defer src="/wiki/assets/wiki.js?v=a529d00aa5"></script>
+    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css?v=6b2e5ee98b">
+    <script defer src="/wiki/assets/wiki.js?v=f4bc504f40"></script>
     </head><body><a class="skip" href="#content">Skip to content</a><header><div class="top">
   <a class="brand" href="/wiki/"><img width="34" height="34" alt="" src="/wiki/assets/renasca.webp">Renasca <span>Wiki</span></a>
   <button type="button" class="search" aria-label="Search the wiki"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button>
   <nav aria-label="Community"><a href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a><a href="https://github.com/Renasca-Studios/wiki" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></nav>
 </div></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide" id="content"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/afflicta.png" alt=""><a href="/wiki/afflicta/">Afflicta</a></div>
-        <div class="editions" data-games="26.3"><label>Minecraft <strong>26.3</strong></label><span class="release">0.1.0-alpha.17</span></div>
+        <div class="editions" data-games="26.3"><label>Minecraft <strong>26.3</strong></label><span class="release">0.1.0-beta.1</span></div>
         <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
-        <nav id="sections" aria-label="Afflicta guide"><a  href="/wiki/afflicta/">Getting started</a><details><summary>Survival</summary><a  href="/wiki/afflicta/combat/">Combat</a><a  href="/wiki/afflicta/brewing/">Brewing</a><a  href="/wiki/afflicta/mob-attacks/">Mob attacks</a></details><a aria-current="page" href="/wiki/afflicta/configuration/">Configuration</a></nav></aside><article><h1 id="configuration">Configuration</h1>
-<p>Afflicta requires <strong>Minecraft Java 26.3</strong>, Java 25, Fabric Loader 0.20.1 or newer and Fabric API. Install the same build on the server and every client. In singleplayer, install it in your client profile. Back up the world before trying an alpha build.</p>
+        <nav id="sections" aria-label="Afflicta guide"><a  href="/wiki/afflicta/">Getting started</a><details><summary>Survival</summary><a  href="/wiki/afflicta/combat/">Combat</a><a  href="/wiki/afflicta/brewing/">Brewing</a><a  href="/wiki/afflicta/mob-attacks/">Mob attacks</a></details><details open><summary>Setup &amp; commands</summary><a  href="/wiki/afflicta/developers/">Developers</a><a aria-current="page" href="/wiki/afflicta/configuration/">Configuration</a></details></nav></aside><article><h1 id="configuration">Configuration</h1>
+<p>Afflicta requires <strong>Minecraft Java 26.3</strong>, Java 25, Fabric Loader 0.20.1 or newer and Fabric API. Install the same build on the server and every client. In singleplayer, install it in your client profile. Back up the world before trying a beta build.</p>
 <h2 id="turn-off-mob-abilities">Turn off mob abilities</h2>
-<p>After the first world load, edit <code>config/status_plus.properties</code> on the server or in your singleplayer instance. The file keeps Afflicta's original internal name.</p>
+<p>After the first world load, edit <code>config/status_plus.properties</code> on the server or in your singleplayer instance.</p>
 <pre><code class="language-properties">mobEffectsEnabled=false
 </code></pre>
-<p>Restart the server or reopen the world. Set the value back to <code>true</code> to restore the default.</p>
+<p>Restart the server or Minecraft. Set the value back to <code>true</code> to restore the default.</p>
 <p>This stops the <a href="/wiki/afflicta/mob-attacks/">extra mob attacks</a>. Vanilla attacks still deal damage and existing effects expire normally. Players can still brew potions, build Shock and gain Bulwark from Guard. Other mods can still apply Afflicta effects.</p>
-<h2 id="optional-mods">Optional mods</h2>
-<p>Afflicta works on its own. For this preview, pair <strong>Afflicta alpha.17</strong> with <strong>Regalia beta.20</strong> and Trinkets Updated 4.2.1. Existing Rainmaker rings become <a href="/wiki/afflicta/combat/#chain-lightning">Thunderbolt Rings</a>.</p>
-<p>With a <strong>Bitter Root Ring</strong>, eating clears one harmful effect every ten seconds. Shock and Overloaded cannot be cleansed. Clearing Corrosion restores the armor points it took away. Food restores half as much hunger while you wear the ring.</p>
-<p>The <strong>Enamel Ring</strong> blocks new levels of Corroded while worn. It has no cooldown. Milk still clears existing levels.</p>
+<h2 id="library-mode">Library mode</h2>
+<p>Set <code>libraryOnly=true</code> to disable all built-in sources, including brewing, Dragon’s Breath, weapon triggers and extra mob abilities. Other mods can still apply effects. Restart Minecraft or the server after changing the file. The default is <code>false</code>.</p>
+<p>See the <a href="/wiki/afflicta/developers/">developer guide</a> for the API and an example.</p>
+<h2 id="visual-effects">Visual effects</h2>
 <p>The particle artwork ships with the mod. Your Minecraft particle setting controls how much you see.</p>
 </article></main>
     <footer><span>Renasca Studios</span><a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0" target="_blank" rel="noopener noreferrer">Modpack license <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></footer></body></html>
