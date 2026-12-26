@@ -329,10 +329,11 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.locator('a.guide-link:has-text("Player Combat Evolved")').click();
   await page.waitForURL('**/player-combat-evolved/?mc=26.3');
   assert.equal(await page.locator('.downloads').count(),0);
-  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.32');
+  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.33');
   assert((await page.locator('article').innerText()).includes('2 blocks'));
   const combatArticle = await page.locator('article').innerText();
   assert(!/stamina/i.test(combatArticle));
+  for (const text of ['low opening', 'one attack animation', 'cueOffset=23', 'defaults to 15']) assert(combatArticle.includes(text),text);
   for (const text of ['three ticks (0.15 seconds)', '0.8 seconds', '1.2 seconds', '1.6 seconds', 'The arrow refills', 'even if you hold crouch']) assert(combatArticle.includes(text),text);
   assert((await page.locator('article').innerText()).includes('Early hits'));
   assert((await page.locator('article').innerText()).includes('Multishot keeps its usual fan'));

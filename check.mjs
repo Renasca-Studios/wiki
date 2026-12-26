@@ -31,7 +31,8 @@ for(const origin of pages) {
     assert(!html.includes('class="downloads"') && !html.includes('modrinth.com/mod/heartsight'),origin);
     assert(html.includes('images/absorption.png') && html.includes('images/curse.png'),origin);
   } else if(origin.startsWith('/player-combat-evolved/')) {
-    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.32'),origin);
+    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.33'),origin);
+    assert(html.includes('cueOffset=23') && html.includes('config/footwork-client.properties'),origin);
     assert(!html.includes('class="downloads"'),origin);
   } else if(origin.startsWith('/afflicta/')) {
     assert(html.includes('data-games="26.3"') && html.includes('0.1.0-beta.4'),origin);
