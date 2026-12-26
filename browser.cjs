@@ -293,7 +293,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await shot('brewing');
   assert((await page.locator('article').innerText()).includes('Turtle scute'));
   await page.keyboard.press('/');
-  await page.locator('dialog input').fill('Spore Cough');
+  await page.locator('dialog input').fill('Spore Sickness');
   await page.waitForSelector('.results a[href*="afflicta/mob-attacks"]');
   await page.keyboard.press('Escape');
   await page.goto(root+'?mc=26.4.1');

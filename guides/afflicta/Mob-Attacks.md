@@ -19,7 +19,7 @@ Each lock appears as a cracked purple heart at the right of your health row. Gol
 
 Partial marks fade one minute after the latest mark. **Milk** clears the partial marks and unlocks the oldest locked heart. The heart returns empty, so you still need to heal.
 
-## Spore Cough
+## Spore Sickness
 
 When a bogged’s arrow hits a block, it can leave a spore cloud for six seconds. Move more than two blocks from the impact. Touch the cloud and you lose the ability to sprint immediately. Shear the bogged to stop new clouds.
 
@@ -29,9 +29,9 @@ When a bogged’s arrow hits a block, it can leave a spore cloud for six seconds
 | 2 seconds | II | 16 seconds |
 | 4 seconds | III | 32 seconds |
 
-If you leave at III, the cough drops to II with 16 seconds left and I with 8 seconds left. Overlapping clouds count once. A direct arrow hit can still poison you. The cloud itself only causes Spore Cough.
+If you leave at III, the sickness drops to II with 16 seconds left and I with 8 seconds left. Overlapping clouds count once. A direct arrow hit can still poison you. The cloud itself only causes Spore Sickness.
 
-**Milk or honey** clears Spore Cough. You get ten seconds of immunity after the cough ends.
+**Milk or honey** clears Spore Sickness. You get ten seconds of immunity after the sickness ends.
 
 ## Other attacks
 
