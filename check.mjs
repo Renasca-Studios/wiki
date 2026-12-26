@@ -31,10 +31,10 @@ for(const origin of pages) {
     assert(!html.includes('class="downloads"') && !html.includes('modrinth.com/mod/heartsight'),origin);
     assert(html.includes('images/absorption.png') && html.includes('images/curse.png'),origin);
   } else if(origin.startsWith('/player-combat-evolved/')) {
-    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.28'),origin);
+    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.29'),origin);
     assert(!html.includes('class="downloads"'),origin);
   } else if(origin.startsWith('/afflicta/')) {
-    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-beta.3'),origin);
+    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-beta.4'),origin);
     assert(!/wet targets|dry ground|wet mob/i.test(html),origin);
     assert(!html.includes('class="downloads"'),origin);
   } else if(origin.startsWith('/regalia/')) {

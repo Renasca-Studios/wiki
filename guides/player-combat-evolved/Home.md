@@ -1,6 +1,6 @@
 # Player Combat Evolved
 
-**Private preview 0.1.0-alpha.28 for Fabric 26.3.** The server checks for the same version on every client before you join. There’s no public download yet.
+**Private preview 0.1.0-alpha.29 for Fabric 26.3.** The server checks for the same version on every client before you join. There’s no public download yet.
 
 ## Attacks
 
@@ -23,6 +23,8 @@ Watch where you swing. A sweep can hit your own pets, and thrown axes and triden
 On level ground, a full thrust moves you up to **2 blocks** over three ticks in the direction you’re looking. It stops before the target or a wall. Jumping, swimming and releasing early all prevent the lunge. You can still take damage while lunging.
 
 Sword thrusts and axe throws take **0.6 seconds** to charge once your swing recovers. Release right-click when the meter fills. The server checks how long you held the button when you release it. A short tap won’t launch an attack.
+
+Hit or miss, the sword takes **0.6 seconds** to return after a thrust. Then the normal attack meter starts filling. Left-clicking early deals reduced damage without a sweep.
 
 ## Dodging
 

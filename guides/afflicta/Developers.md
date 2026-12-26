@@ -8,7 +8,7 @@ For Minecraft 26.3, use Java 25, Fabric Loader 0.20.1 or later and Fabric API. P
 
 ```groovy
 dependencies {
-    implementation files('libs/afflicta-0.1.0-beta.3+26.3.jar')
+    implementation files('libs/afflicta-0.1.0-beta.4+26.3.jar')
 }
 ```
 
@@ -49,7 +49,7 @@ Use the API to apply a dose so the timer, immunity and visual cue agree. Levels 
 | `cleanse(target, effect)` | Clear the effect and its timers. Shock and Overloaded reject cleansing. |
 | `libraryOnly()` | Check whether built-in sources are disabled. |
 
-Curse stores a separate HP amount and deadline for each wound. The level rounds locked hearts up for display only. Use the target's current maximum for healing checks. Milk removes every lock without healing. The original `Blights.lockHeart(target)` entry point follows the same rules.
+Curse stores a separate HP amount and deadline for each wound. The API returns 1 while any health is locked and 0 otherwise. The effect timer shows when the next wound unlocks. Use the target's current maximum for healing checks. Milk removes every lock without healing. The original `Blights.lockHeart(target)` entry point follows the same rules.
 
 The `Effect` constants are `SHOCK`, `OVERLOADED`, `BULWARK`, `CORRODED`, `EXPOSED`, `CURSE` and `SPORE_SICKNESS`. Use `effect.holder()` to look up an effect for display.
 

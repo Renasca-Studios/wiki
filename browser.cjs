@@ -326,7 +326,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.locator('a.guide-link:has-text("Player Combat Evolved")').click();
   await page.waitForURL('**/player-combat-evolved/?mc=26.3');
   assert.equal(await page.locator('.downloads').count(),0);
-  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.28');
+  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.29');
   assert((await page.locator('article').innerText()).includes('2 blocks'));
   assert((await page.locator('article').innerText()).includes('Below 8'));
   assert((await page.locator('article').innerText()).includes('Early hits'));
@@ -351,7 +351,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.locator('a.guide-link:has-text("Afflicta")').click();
   await page.waitForURL('**/afflicta/?mc=26.3');
   await shot('afflicta');
-  assert.equal(await page.locator('.release').innerText(),'0.1.0-beta.3');
+  assert.equal(await page.locator('.release').innerText(),'0.1.0-beta.4');
   assert((await page.locator('article').innerText()).includes('25%, 50% or 75%'));
   assert.equal(await page.locator('.downloads').count(),0);
   const effects = page.locator('article table').first();

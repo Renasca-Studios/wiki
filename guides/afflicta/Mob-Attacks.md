@@ -2,7 +2,7 @@
 
 ## Curse
 
-**Curse locks missing health.** If an attack leaves you at 7 of 10 hearts, those three empty hearts turn purple for a minute. You can still lose health, but you can’t heal past seven. A new wound has its own timer. Drink milk to unlock every heart at once, then eat or use a healing potion.
+**Curse locks missing health.** If an attack leaves you at 7 of 10 hearts, those three empty hearts turn purple for a minute. You can still lose health, but you can’t heal past seven. Each wound has its own timer. Curse has no levels. The purple hearts show how much health is locked, and the timer shows when the next wound unlocks. Drink milk to unlock every heart at once, then eat or use a healing potion.
 
 A hostile **Enderman** leaves a purple cloud where it stood for three seconds. Step inside and it deals one heart of magic damage, then locks your missing health. It hits again every second you stay inside. Overlapping Enderman clouds share the same timer.
 
