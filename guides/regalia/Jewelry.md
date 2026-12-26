@@ -16,7 +16,7 @@ Fabric 26.3, Regalia 0.1.0-beta.20 private preview. Wear up to three different r
 | **Barbed Wire Ring** | Every third direct hit pins the target for 1s. Sweep damage doesn’t count. | 5s |
 | **Bell Metal Ring** | Lose at least 3 hearts to one hit to knock back enemies within 5 blocks. | 8s |
 | **Bellows Ring** | Nearby furnaces smelt twice as fast. | - |
-| **Bitter Root Ring** | Eating clears one harmful effect. With Afflicta, removing Shock clears its buildup and removing Corrosion restores your armor. **Food restores half as much hunger.** | 10s |
+| **Bitter Root Ring** | Eating clears one harmful effect. With Afflicta, Corroded can be cleared. Shock cannot. **Food restores half as much hunger.** | 10s |
 | **Blood Price Ring** | Sprint without spending hunger. **Natural healing stops while sprinting.** | - |
 | **Canary Ring** | Your pick chirps and flashes if the block you aim at touches lava. | - |
 | **Cloudburst Ring** | Every fourth hit lifts the target for 2s. | 6s |

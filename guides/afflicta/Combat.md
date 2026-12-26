@@ -18,9 +18,9 @@ At **Shock III**, lightning strikes immediately. Each jump picks the nearest vis
 | First jump | 1½ hearts |
 | Second jump | 1 heart |
 
-Each enemy can be hit once per chain. Jumps deal damage without adding Shock. They skip calm animals. Direct hits can still affect your pets. Other players can be struck when PvP and team rules allow it.
+Each jump gives its target one level of Shock. If the target was already at II, it reaches III and calls down another bolt. Each enemy can trigger one bolt per chain reaction. Jumps skip calm animals. Direct hits can still affect your pets. Other players can be struck when PvP and team rules allow it.
 
-The first target loses all three levels. **Overloaded** flashes for a second. A hit during that second can already start a new chain.
+Shock itself deals no damage and cannot be cleansed. The strike spends all three levels. The next hit can start building Shock immediately.
 
 With Regalia’s **Copper Coil Ring**, a melee hit while airborne adds two levels of Shock. For projectiles, the moment you fire counts. Jump, shoot and land before the arrow hits and you still get both levels. Jumping after the shot won’t work. Copper Coil recharges in two seconds.
 

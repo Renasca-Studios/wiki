@@ -15,7 +15,7 @@ const home=['# Renasca Wiki','',`[Search the website](${site}) | [Browse every r
 const sidebar=[`[All guides](${wiki})`,''];
 for(const mod of mods){
   const dir=path.join('guides',mod);
-  const read=name=>fs.readFileSync(path.join(dir,name),'utf8').trim();
+  const read=name=>fs.readFileSync(path.join(dir,name),'utf8').replaceAll('\r\n','\n').trim();
   const title=read('Home.md').split('\n')[0].replace(/^# /,'').trim();
   const slug=file=>mod+(file==='Home.md'?'':'-'+file.slice(0,-3).toLowerCase());
   sidebar.push(`- [${title}](${wiki}${mod})`);

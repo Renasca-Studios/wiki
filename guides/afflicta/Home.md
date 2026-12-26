@@ -1,15 +1,14 @@
 # Afflicta
 
-| Effect | Sources | Duration | What happens |
-| --- | --- | --- | --- |
-| ![](images/shock.png) **Shock** | Tridents, guardian beams, [Regalia](#regalia) | 8s per level | Level III deals 2 hearts of magic damage and arcs to two more enemies for 1½ and 1 heart. |
-| ![](images/overloaded.png) **Overloaded** | Shock III | 1s | Marks the lightning strike. New hits can build Shock immediately. |
-| ![](images/bulwark.png) **Bulwark** | Guard potions, armored vindicators, Regalia | 30s per level or one hit | The next hit that deals damage spends all levels to reduce damage by 25%, 50% or 75%. |
-| ![](images/corroded.png) **Corroded** | Etching, witches, large slimes and magma cubes | 6s per level | Lowers armor by 20% at I or 40% at II. Leaves durability intact. |
-| ![](images/exposed.png) **Exposed** | Axes that disable shields, Bodkin Ring | 4s or one hit | The next direct hit deals 25% more damage. |
-| ![](images/marks.png) **Curse marks** | Endermen, dragon breath | 60s from last mark | Three marks apply Curse. Milk clears partial marks. |
-| ![](images/curse.png) **Curse** | Three Curse marks | 60s per heart | Locks a heart of maximum health. Milk unlocks the oldest one. |
-| ![](images/cough.png) **Spore Cough** | Touch a bogged’s spore cloud | 4s plus 4s per second inside | Stops sprinting immediately. Milk or honey clears the cough. |
+| Effect | Source | Duration | What happens | How to remove |
+| --- | --- | --- | --- | --- |
+| ![](images/shock.png) **Shock** | Tridents, guardian beams, [Regalia](#regalia) | 8s per level | Shock deals no damage. At III, lightning hits you for 2 hearts and can jump twice for 1½ and 1 heart. Each jump adds one Shock. | No cure. Levels expire separately or clear when lightning strikes. |
+| ![](images/bulwark.png) **Bulwark** | [Guard](Brewing.md), armored vindicators, Regalia | 30s per level, 60s with Iron Vow | The next damaging hit deals 25%, 50% or 75% less damage. | One damaging hit spends all levels. A full block keeps them. |
+| ![](images/corroded.png) **Corroded** | [Etching](Brewing.md), witches, large slimes, magma cubes, Regalia | 6s per level | Lose 20% of your armor at I or 40% at II. Durability stays intact. | Drink milk or wait for each level to expire. |
+| ![](images/exposed.png) **Exposed** | Axe disables your shield, Bodkin Ring | 4s | The next direct hit deals 25% more damage. | Drink milk or avoid a hit for 4s. A direct hit spends it. |
+| ![](images/marks.png) **Curse marks** | Endermen, dragon breath | 60s from the last mark | Three marks apply Curse. | Drink milk to clear all marks, or avoid new marks for 60s. |
+| ![](images/curse.png) **Curse** | Three Curse marks | 60s per heart | Each level locks one heart of maximum health. | Each bucket of milk unlocks the oldest heart. Each heart also expires on its own. |
+| ![](images/cough.png) **Spore Cough** | Touch a bogged’s spore cloud | 4s plus 4s per second inside | You immediately lose the ability to sprint. | Leave the cloud and wait, or drink milk or honey. |
 
 **Afflicta 0.1.0-alpha.17 for Fabric 26.3** is a private preview. Servers running Afflicta check for the same version on every client. There is no public download yet.
 

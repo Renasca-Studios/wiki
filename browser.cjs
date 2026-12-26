@@ -281,7 +281,13 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.17');
   assert((await page.locator('article').innerText()).includes('25%, 50% or 75%'));
   assert.equal(await page.locator('.downloads').count(),0);
-  assert.equal(await page.locator('article img').count(),8);
+  const effects = page.locator('article table').first();
+  assert.equal(await effects.locator('tbody tr').count(),7);
+  assert.equal(await effects.locator('tbody img').count(),7);
+  assert.equal(await effects.locator('thead th').last().innerText(),'How to remove');
+  assert((await effects.innerText()).includes('Three marks apply Curse.'));
+  assert((await effects.innerText()).includes('No cure.'));
+  assert(await effects.locator('img').evaluateAll(images=>images.every(image=>image.complete && image.naturalWidth>0)));
   await page.locator('article a[href*="brewing"]').first().click();
   await page.waitForURL('**/afflicta/brewing/?mc=26.3');
   await shot('brewing');
