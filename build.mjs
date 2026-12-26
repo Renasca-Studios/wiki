@@ -24,7 +24,7 @@ const guides = [
   ['regalia', 'Regalia', 'Ring and amulet effects, loot locations and example builds.', ['Jewelry','Builds','Locations']],
   ['ascendant-armory', 'Ascendant Armory', 'How to add traits at an anvil and earn stars by using your gear.', ['Traits','Cores','Anvil-Mechanics','Practice','Trait-Synergies','Loot-Distribution','Tiers','Advancements']],
   ['afflicta', 'Afflicta', 'How to trigger chain lightning, lift a curse and brew potions.', ['Combat','Brewing','Mob-Attacks','Configuration','Developers']],
-  ['player-combat-evolved', 'Player Combat Evolved', 'Weapon attacks, dodging and how armor weight affects stamina.', []],
+  ['player-combat-evolved', 'Player Combat Evolved', 'Weapon attacks, bow accuracy and how armor weight affects dodges.', []],
   ['heartsight', 'Heartsight', 'How to read health bars and absorption on mobs and players.', []],
   ['warband', 'Warband', 'How mobs track you, call for help and break through defenses.', ['Squad-System','Siege-and-Repairs','Difficulty','Universal-Behaviors','Illager-War','Multiplayer']],
   ['dreambound', 'Dreambound', 'What you keep after death when you save at a bed or respawn anchor.', ['How-It-Works','Rules-and-Edge-Cases','Multiplayer']],
