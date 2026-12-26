@@ -79,6 +79,7 @@ for(const name of ['Blind Spot Ring','High Tide Amulet','Ore Press Ring','Ratche
   assert(!jewelry.some(piece=>piece.title===name),name);
 }
 assert(jewelry.some(piece=>piece.title==='Pestilence Ring' && piece.href.endsWith('#long-toss')));
+assert(!jewelry.some(item=>item.title==="Keystone Amulet"));
 const grindstone=read('docs/ascendant-armory/anvil-mechanics/index.html');
 assert(!/id="salvage"|Destroy item|refundPercent/.test(grindstone));
 assert(grindstone.includes('ordinary enchantments') && grindstone.includes('keeps your Armory traits'));
@@ -86,8 +87,8 @@ const optional=jewelry.filter(item=>item.text.includes('Requires Afflicta'));
 const baseItems=jewelry.filter(item=>!item.text.includes('Requires Afflicta'));
 const ringCount=baseItems.filter(item=>item.title.endsWith(' Ring')).length;
 assert.equal(ringCount,86);
-assert.equal(baseItems.length-ringCount,19);
-assert(read('docs/regalia/index.html').includes(ringCount+' rings and 19 amulets'));
+assert.equal(baseItems.length-ringCount,18);
+assert(read('docs/regalia/index.html').includes(ringCount+' rings and 18 amulets'));
 assert.equal(optional.filter(item=>item.title.endsWith(' Ring')).length,11);
 assert.equal(optional.filter(item=>item.title.endsWith(' Amulet')).length,2);
 console.log(pages.size+' pages, '+links+' internal links, images and search destinations. External hosts:', [...external].sort());

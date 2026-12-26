@@ -46,7 +46,7 @@ Fabric 26.3, Regalia 0.1.0-beta.20 private preview. Wear up to three different r
 | **Last Rites Ring** | Eat and drink twice as fast at half health or less. | - |
 | **Live Wire Ring** | Sneak and use a copper ingot on a solid block to power it for 1s. Sends a strength 15 signal. You keep the ingot. | 3s |
 | **Lodestone Ring** | Ore drops go straight into your inventory. Excess drops stay on the ground. | - |
-| **Long Arm Ring** | Place blocks and preview Keystone builds up to 2 blocks farther away. Mining and container reach stay the same. **Mine blocks 25% slower.** | - |
+| **Long Arm Ring** | Place blocks up to 2 blocks farther away. Mining and container reach stay the same. **Mine blocks 25% slower.** | - |
 | **Marrow Ring** | Prevents Wither. Existing Wither wears off normally. | - |
 | **Mercy Ring** | Healing yourself or an ally with food or a potion grants you 1 gold heart for 5s. The first natural heal within 4s of eating counts. | 8s |
 | **Milestone Ring** | Move 25% faster on dirt paths. | - |
@@ -108,7 +108,6 @@ Fabric 26.3, Regalia 0.1.0-beta.20 private preview. Wear up to three different r
 | **Harvest Moon Amulet** | Use a hoe to harvest a 3×3 patch of wheat, carrots, potatoes or beetroot. Pick at least 3 types for 1 extra of each, even with Replanting Crops. | 2s |
 | **Hollow Crown Amulet** | Above half health, each heart healed gives 2 gold hearts for 10s. All jewelry shares a cap of 5 gold hearts. | - |
 | **Iron Debt Amulet** | Gain 2 armor points. Replace each ring penalty with **25% more armor wear.** | - |
-| **Keystone Amulet** | Record up to 9 block placements and repeat them as a pattern. Rotate or mirror the preview before placing. Each copy uses your own blocks. | 1s |
 | **Mirror Shard Amulet** | Reflect 50% of damage blocked by your shield (max 3 hearts). **Each reflection costs 16 extra shield durability.** Unbreaking applies. Reflected damage cannot trigger other effects. | 12s |
 | **Quarry Heart Amulet** | Sneak to mine a 3×3 face of stone or deepslate. **Each extra block costs 2 pickaxe durability.** Skips ores and protected blocks. Stops before the pick breaks. | - |
 | **Recurve Amulet** | Fully drawn arrows bounce to two more enemies, up to 6 blocks per bounce. The first bounce deals ⅔ of the original damage and the second deals ⅓. Both carry tipped arrow effects. | 4s |

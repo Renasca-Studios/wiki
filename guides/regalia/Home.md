@@ -2,7 +2,7 @@
 
 [All rings and amulets](Jewelry.md) | [Example builds](Builds.md) | [Loot and trades (spoilers)](Locations.md)
 
-**Regalia 0.1.0-beta.20** for Fabric 26.3 includes 86 rings and 19 amulets. You can wear three different rings and one amulet from the start. Installing Afflicta adds [11 rings and 2 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta).
+**Regalia 0.1.0-beta.20** for Fabric 26.3 includes 86 rings and 18 amulets. You can wear three different rings and one amulet from the start. Installing Afflicta adds [11 rings and 2 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta).
 
 This guide covers the private beta.20 preview. The public download is beta.15. A server running beta.20 requires the same version on every client.
 
@@ -59,15 +59,13 @@ Since beta.6, Homeward follows your bed automatically. You no longer set a waypo
 
 ## Make an amulet
 
-Pick up an iron chain to learn both recipes. Use a **stonecutter** for Keystone or a **tripwire hook** for Grapnel. The two amulets are available only through crafting.
+Pick up an iron chain to unlock the **Grapnel Amulet** recipe. You can only get it by crafting.
 
 | Left | Center | Right |
 | --- | --- | --- |
 | Iron chain | | Iron chain |
-| Gold ingot | Stonecutter or tripwire hook | Gold ingot |
+| Gold ingot | Tripwire hook | Gold ingot |
 | | Diamond | |
-
-![Keystone recipe at a crafting table](https://renasca-studios.github.io/wiki/assets/regalia-beta2/keystone.png)
 
 ## Equip and swap
 

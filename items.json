@@ -209,11 +209,6 @@
     "penalty": true
   },
   {
-    "name": "Keystone Amulet",
-    "tag": "Building",
-    "image": "keystone.png"
-  },
-  {
     "name": "Kiln Ring",
     "tag": "Survival",
     "image": "kiln.png",

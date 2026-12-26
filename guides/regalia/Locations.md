@@ -49,7 +49,6 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Honeycomb Ring | Expert farmer, 18 emeralds |
 | Hourglass Ring | Master librarian, 32 emeralds |
 | Iron Debt Amulet | Warden (50%) |
-| Keystone Amulet | Craft with a stonecutter, two iron chains, two gold ingots and a diamond. |
 | Kiln Ring | Master weaponsmith, 28 emeralds |
 | Kindling Ring | Ruined portal |
 | Lamplighter Ring | Journeyman toolsmith, 16 emeralds |

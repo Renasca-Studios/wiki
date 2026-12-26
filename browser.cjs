@@ -42,7 +42,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.locator('#kind').selectOption('Amulet');
   assert.equal(await page.locator('.piece:visible').count(),2);
   await page.locator('#collection').selectOption('base');
-  assert.equal(await page.locator('.piece:visible').count(),19);
+  assert.equal(await page.locator('.piece:visible').count(),18);
   assert.equal(await page.locator('#tag').count(),0);
   const penalties=page.getByRole('checkbox',{name:'Penalties', exact:true});
   await penalties.check();

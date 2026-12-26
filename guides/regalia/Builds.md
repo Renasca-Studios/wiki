@@ -12,16 +12,9 @@ Set your spawn at home, lay a dirt path to the village and cut through the field
 
 ## Build a bridge
 
-**Keystone Amulet with Long Arm and Piton**
+**Grapnel Amulet with Long Arm and Piton**
 
-Record a short span of the railing. Long Arm lets you place blocks two blocks farther out, but mining is 25% slower. If you slip beside a wall, hold sneak to hang on with Piton for up to four seconds.
-
-1. Use paper on a block to start recording. Place up to nine blocks. To finish early, use the paper again.
-2. Use paper at the start of the next span to preview the copy. Sneak and use paper to rotate it. Use a compass to mirror it.
-3. Use paper at the same spot again to place it. Each block comes from your inventory. If the preview changes, confirm the new preview.
-4. Sneak and use a compass to clear the recording.
-
-Start with solid building blocks, slabs or stairs. Avoid liquids, falling blocks and containers. An obstructed or out-of-reach placement can stop a copy.
+Hook the opposite bank with a fishing rod. Sneak and reel in to pull yourself across a gap of up to 16 blocks. Long Arm gives you two extra blocks of placement reach as you build back toward the first bank. If you slip, hold sneak against the wall to hang on with Piton for up to four seconds. You still take fall damage.
 
 ## Guard a teammate
 
