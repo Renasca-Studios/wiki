@@ -119,7 +119,7 @@ Fabric 26.3, Regalia 1.0.0. Wear up to three different rings and one amulet. Dra
 | **Confluence Amulet** | Drink a potion to share its effects with everyone within 6 blocks, including enemies. Effects last twice as long. | - |
 | **Eye of the Rift Amulet** | Sneak and strike a target to swap places. Direct pearl hits also swap you. | 8s |
 | **Forgeheart Amulet** | Gain 10% attack damage per armor piece below half durability. **Taking hits wears armor twice as fast.** | - |
-| **Grapnel Amulet** | Sneak and reel in your fishing rod to pull yourself to the hooked block. Up to 16 blocks. Walls stop you. You still take fall damage. | 5s |
+| **Grapnel Amulet** | Reel in your fishing rod to pull yourself toward the hooked block. Walls stop you. You still take fall damage. | 5s |
 | **Harpoon Amulet** | Thrown tridents pierce enemies and pull them to the landing point. **Trident stabs deal half damage.** | - |
 | **Harvest Moon Amulet** | Use a hoe to harvest a 3×3 patch of wheat, carrots, potatoes or beetroot. Pick at least 3 types for 1 extra of each, even with Replanting Crops. | 2s |
 | **Hollow Crown Amulet** | Above half health, each heart healed gives 2 gold hearts for 10s. All jewelry shares a cap of 5 gold hearts. | - |

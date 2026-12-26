@@ -326,7 +326,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.locator('a.guide-link:has-text("Player Combat Evolved")').click();
   await page.waitForURL('**/player-combat-evolved/?mc=26.3');
   assert.equal(await page.locator('.downloads').count(),0);
-  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.27');
+  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.28');
   assert((await page.locator('article').innerText()).includes('2 blocks'));
   assert((await page.locator('article').innerText()).includes('Below 8'));
   assert((await page.locator('article').innerText()).includes('Early hits'));

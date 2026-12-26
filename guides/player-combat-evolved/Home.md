@@ -1,13 +1,13 @@
 # Player Combat Evolved
 
-**Private preview 0.1.0-alpha.27 for Fabric 26.3.** The server checks for the same version on every client before you join. There’s no public download yet.
+**Private preview 0.1.0-alpha.28 for Fabric 26.3.** The server checks for the same version on every client before you join. There’s no public download yet.
 
 ## Attacks
 
 | Action | What happens |
 | --- | --- |
 | Left-click with a sword | Swing immediately. Early hits deal reduced damage to one target. Wait for a full swing to sweep nearby targets, including animals. |
-| Hold right-click with a sword | Release when the meter fills to thrust at one target. It costs 15 stamina. |
+| Hold right-click with a sword | Release when the meter fills to lunge up to two blocks and thrust at one target. It costs 15 stamina. |
 | Hold right-click with an axe | Release at full charge to throw it for 25 stamina. Pick it up where it lands, or enchant it with Loyalty to bring it back. |
 | Crouch with a shield equipped | Raise the shield automatically. Each block costs 8 stamina. Below 8, the hit gets through and your shield drops for 0.8 seconds. |
 | Hold a fully drawn bow | After two seconds, holding the draw drains 10 stamina per second. At zero stamina you lower the bow. |
