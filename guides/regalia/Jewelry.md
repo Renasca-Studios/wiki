@@ -29,7 +29,7 @@ Fabric 26.3, Regalia 0.1.0-beta.20 private preview. Wear up to three different r
 | **Famine Ring** | Kills restore 1 heart. **You lose natural health regeneration.** | 4s |
 | **Featherweight Ring** | Hold sneak while falling to descend 60% slower for up to 3s. Once per fall. Release sneak to stop. Fall damage and mace smashes still use the full distance. | 15s |
 | **Fletching Ring** | Fully drawn arrows fly 35% faster. | - |
-| **Flint Ring** | Hitting a target at full health ignites it for 4s. | 4s |
+| **Flint Ring** | Hitting a burning enemy spreads fire to nearby enemies within 4 blocks. The fire lasts 4s. The cooldown starts only if the fire spreads. | 4s |
 | **Full Cup Ring** | Finish a meal at full hunger to gain 2 gold hearts for 10s. | 10s |
 | **Furrow Ring** | Sneak to plant up to 5 crops in a row. Spend one seed per crop. | - |
 | **Gilded Rim Ring** | Block a hit with a shield to gain 2 gold hearts for 6s. | 9s |
