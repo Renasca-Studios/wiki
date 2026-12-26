@@ -40,13 +40,13 @@ function showGuide(option,manual) {
   if(target!==location.pathname) {
     const href=inGame(target,option.value);
     if(manual) location.assign(href);
-    else location.replace(href);
+    else location.replace(href+location.hash);
     return;
   }
   picker.value=option.value;
   one('.release').textContent=version;
   one('.jar').href=jar;
-  one('.jar').title='Download '+version+' for Minecraft '+option.value;
+  one('.jar').title='Download '+(one('.jar').dataset.previous || version)+' for Minecraft '+option.value;
   one('.cf').href=cf;
   if(mr) one('.mr').href=mr;
 }

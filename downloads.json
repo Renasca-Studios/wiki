@@ -73,7 +73,8 @@
   },
   "10494998": {
     "curseforge": 10494998,
-    "jar": "https://edge.forgecdn.net/files/10494/998/tamekind-1.1.0-26.3.jar"
+    "jar": "https://edge.forgecdn.net/files/10494/998/tamekind-1.1.0-26.3.jar",
+    "previous": "1.1.0"
   },
   "10495008": {
     "curseforge": 10495008,
@@ -147,5 +148,20 @@
   "Z4wWHEdJ": {
     "curseforge": 10610550,
     "jar": "https://cdn.modrinth.com/data/mfB1SJlT/versions/Z4wWHEdJ/ascensioncores-1.6.5%2Bmc26.4.jar"
+  },
+  "t35UrohY": {
+    "curseforge": 10610341,
+    "jar": "https://cdn.modrinth.com/data/mfB1SJlT/versions/t35UrohY/ascensioncores-1.6.6%2Bmc26.3.jar",
+    "curseforgePrevious": "1.6.5"
+  },
+  "E6OfGqdA": {
+    "curseforge": 10521967,
+    "jar": "https://cdn.modrinth.com/data/HSL3ldh8/versions/E6OfGqdA/dreambound-26.3-1.2.4.jar",
+    "curseforgePrevious": "1.2.3"
+  },
+  "Z29Xq4Rd": {
+    "curseforge": 10609180,
+    "jar": "https://cdn.modrinth.com/data/d0onuC0a/versions/Z29Xq4Rd/warband-1.5.6%2B26.3.jar",
+    "curseforgePrevious": "1.5.5"
   }
 }

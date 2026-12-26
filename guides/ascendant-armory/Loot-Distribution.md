@@ -17,11 +17,7 @@ Core drops and traits on gear roll separately. Each successful core roll gives o
 
 - Each occupied hand or armor slot adds **0.25 percentage points** to the Ascension Core chance. A sword and helmet give a single 0.5% chance.
 - Even an unarmed enemy has a separate **0.4% chance** to drop one Chaos Core. Mob drops must be enabled.
-- With Warband, mobs at or above difficulty 0.45 can give an Ascension bonus. Squad members add another 0.4 percentage points. Leaders can also give a Chaos bonus. Farm suppression removes the Warband bonus.
-
-> **Private preview for Minecraft 26.3 (1.6.6)**
->
-> Only a player’s melee or projectile kill can earn Warband’s extra core rolls. Farm kills still have the ordinary Ascension and Chaos Core chances.
+- With Warband, a player’s melee or projectile kill on a mob at difficulty 0.45 or higher can earn a bonus Ascension Core roll. Squad members add another 0.4 percentage points. Leaders can also give a Chaos Core bonus. Farms keep the ordinary core chances.
 
 ## How rare is gear with three traits?
 

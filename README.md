@@ -26,6 +26,8 @@ The selector remembers the last manual choice in this browser. A link with `?mc=
 
 For browser tests, install Chromium with `npx playwright-core install chromium --only-shell` and run `npm run test:browser`. To check the deployment, run `npm run test:browser -- https://renasca-studios.github.io/wiki/`.
 
+While CurseForge reviews a file, keep the last approved file ID. If the new jar is on Modrinth, set `curseforgePrevious` to the version available on CurseForge. If both links still use the previous file, set `previous` to its version. Once approved, verify the new file, update the links and remove the fallback label and review notice.
+
 [Releases](releases.json) lists the latest documented file for each Minecraft version. Each entry contains a mod version, a map of game versions to download IDs, and optionally a shared older guide. The first entry uses the current guide. Store older instructions under `guides/<mod>/versions/<mod-version>/`. Warband 1.4.0 shares unchanged pages with 1.5.0. An empty file ID marks a pending download. Update [navigation](sections.mjs) when adding pages.
 
 For the [GitHub wiki](https://github.com/Renasca-Studios/wiki/wiki), clone `https://github.com/Renasca-Studios/wiki.wiki.git` next to this repository. Run `node mirror.mjs ../wiki.wiki` with a clean checkout. Review and push the generated pages to the wiki's master branch. The mirror covers current releases. Use the website for historical pages, search and interactive filters.

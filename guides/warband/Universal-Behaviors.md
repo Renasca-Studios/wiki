@@ -29,12 +29,10 @@ The strictest limit applies, with a two-block minimum. Glowing removes these pen
 - At 0.35, mobs can scatter from a swelling creeper, primed TNT, a primed sulfur cube or a Warden.
 - At 0.40, illagers, piglins and Drowned can open wooden doors and close them behind them.
 - If a hostile gets stuck in a stationary boat or minecart, it can dismount. It can damage the vehicle only if it's empty and `minecraft:mob_griefing` is on.
-- Crowding or trapping mobs no longer sends them after the nearest player. They can still get an escape boost, and farm loot limits still apply.
+- Crowded or trapped mobs can get an escape boost. Trapping them won’t make them target the nearest player.
 - Stranded diggers and creepers can try to breach walls. See [Siege and repairs](Siege-and-Repairs.md).
 
-> **Private preview for Minecraft 26.3 (1.5.6)**
->
-> [Farm checks](Multiplayer.md#fighting-near-a-teammate) can pause Warband’s bonuses. Trapped mobs keep their ordinary drops and XP.
+[Farm checks](Multiplayer.md#fighting-near-a-teammate) can pause Warband’s bonuses. Trapped mobs keep their ordinary drops and XP.
 
 ## Fighting as a group
 

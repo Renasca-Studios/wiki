@@ -10,8 +10,4 @@ At 0.60 a creeper that can't reach you can move up to a wall and light its fuse.
 
 ## Charged creepers
 
-Above 0.55, some creepers can spawn charged. Since 1.5.2 they spawn at full health without a lightning flash or fire. Lightning can still charge an ordinary creeper. In 1.5.5 the chance rises to about 30% at difficulty 1.0. Give a charged creeper extra room for its larger explosion.
-
-> **Private preview for Minecraft 26.3 (1.5.6)**
->
-> At maximum difficulty, 10% of eligible creepers spawn charged. Lightning and explosion damage stay the same.
+Above difficulty 0.55, creepers can spawn charged. At maximum difficulty, **10% of eligible creepers** spawn this way. They start at full health without a flash of lightning or fire. Lightning can still charge an ordinary creeper. Give a charged creeper extra room for its larger explosion.

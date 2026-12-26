@@ -2,7 +2,7 @@
 
 Run **`/warband intel`** to see which factions are hunting you. Heat measures how much attention you've drawn. A grudge belongs to a particular survivor.
 
-When a faction sends a war patrol or crusade, nearby players get a 12-minute break from its assaults. A crusade also delays the next crusade for 30 minutes. Personal bounties and heat stay separate.
+When a faction sends a war patrol or crusade, your group gets a 12-minute break from its assaults, even if you’re playing solo. A crusade also delays the next crusade for 30 minutes. Personal bounties and heat stay separate.
 
 ## Factions
 
@@ -16,17 +16,15 @@ When a faction sends a war patrol or crusade, nearby players get a 12-minute bre
 
 Kills in a faction's own territory draw more heat. Each gain gives you five minutes before that faction's heat starts falling by one point per minute. Logging out pauses the timer. Killing named members of a rival faction can also help. A rival patrol can intercept a revenge party or join a raid against the raiders.
 
-> **Private preview for Minecraft 26.3 (1.5.6)**
->
-> When rival illagers turn on each other, both melee hits and arrows can hurt their opponent. Squadmates and bystanders still have friendly-fire protection. Ash Banner raiders can set you on fire only when they deal damage.
->
-> Faction heat goes to the killer and anyone who damaged that illager in the previous 30 seconds. Those same players share the faction reset for killing a Warmarshal. Witnesses remember the killer, even on the first kill if a notable illager or a group of three saw it.
->
-> Every ten seconds, your group can face one new encounter. Crusades take priority, followed by revenge parties, bounty hunters and patrols. Even solo, a patrol gives you 12 minutes before the same faction can send a crusade.
->
-> A crusade with more than eight attackers splits into two squads approaching from different directions. The total number stays the same. Each squad waits six seconds between orders.
->
-> When a bounty hunter survives a killing blow, it gains Strength I for eight seconds.
+When rival illagers turn on each other, both melee hits and arrows can hurt their opponent. Squadmates and bystanders still have friendly-fire protection. Ash Banner raiders can set you on fire only when they deal damage.
+
+Faction heat goes to the killer and anyone who damaged that illager in the previous 30 seconds. Those same players share the faction reset for killing a Warmarshal. Witnesses remember the killer, even on the first kill if a notable illager or a group of three saw it.
+
+## Encounters
+
+Every ten seconds, your group can face one new encounter. Crusades take priority, followed by revenge parties, bounty hunters and patrols.
+
+A crusade with more than eight attackers splits into two squads approaching from different directions. The total number stays the same. Each squad waits six seconds between orders.
 
 ## Vindicators
 
@@ -51,11 +49,11 @@ If a named illager escapes, it can lead a patrol back to the site of the fight. 
 | Melee | Knockback resistance |
 | Explosions | Blast Protection chestplate |
 
-Nearby participants can share the consequences. Grudges survive player death. A Game Master can [clear a faction's records](Commands.md) for one player.
+Grudges survive player death. A Game Master can [clear a faction’s records](Commands.md) for one player.
 
 ## Bounty hunters
 
-High heat can bring a hunter carrying a crossbow and a sword. Watch for a weapon swap at close range, one revival, and a pause around corners. Hunters can reach high ground with wind charges or temporary pillars. The pillars expire.
+High heat can bring a bounty hunter carrying a crossbow and a sword. Watch for a switch to melee at close range and a pause at corners. A hunter can survive one killing blow and gain **Strength I for eight seconds**. Hunters reach high ground with wind charges or temporary pillars.
 
 Hunters drop emeralds and XP bottles, with a chance at a golden apple, diamond or ominous bottle. Patrol captains and Warmarshals can leave faction banners.
 

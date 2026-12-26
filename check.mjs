@@ -59,16 +59,49 @@ for(const origin of pages) {
   assert.equal(ids.length,new Set(ids).size,origin+' duplicate ids');
 }
 for(const item of entries) { verify(item.href,'/');verify(item.icon,'/'); }
-assert.equal(pages.size,146);
+assert.equal(pages.size,196);
 assert.equal(entries.filter(x=>x.latest && !x.href.includes('#')).length,68);
 assert(entries.every(x=>x.games.length));
-const privateResults=entries.filter(x=>x.text.includes('destroyExperienceOnDeath'));
-assert(privateResults.length>=2);
-for(const result of privateResults) assert.deepEqual(result.games,['26.3']);
+const xpRules=entries.filter(x=>x.text.includes('destroyExperienceOnDeath'));
+assert(xpRules.length>=2);
+for(const result of xpRules) assert.deepEqual(result.games,['26.3']);
+const releases=JSON.parse(read('releases.json'));
+const downloads=JSON.parse(read('downloads.json'));
+for(const [id,version,file,approved,older,file4] of [
+  ['ascendant-armory','1.6.6','t35UrohY',10610341,'1.6.5','Z4wWHEdJ'],
+  ['dreambound','1.2.4','E6OfGqdA',10521967,'1.2.3','t2Ertoe6'],
+  ['warband','1.5.6','Z29Xq4Rd',10609180,'1.5.5','DPrZXRlj'],
+  ['tamekind','1.1.1-alpha.2','10494998',10494998,'1.1.0','10495008'],
+  ['regalia','1.0.0','10610572',10610572,'beta.15']
+]) {
+  assert.deepEqual(releases[id][0],[version,{'26.3':file}],id);
+  const current=downloads[file];
+  assert.equal(current.curseforge,approved,id);
+  const pending=current.curseforgePrevious || current.previous;
+  const home=read('docs/'+id+'/index.html');
+  assert.equal(home.includes('CurseForge is reviewing'),Boolean(pending),id);
+  if(pending)assert.equal(pending,older,id);
+  for(const route of pages) {
+    if(!route.startsWith('/'+id+'/') || route.includes('/v/')) continue;
+    const page=read('docs'+route+'index.html');
+    assert(page.includes('data-games="26.3"') && page.includes('class="release">'+version+'<'),route);
+    assert(page.includes('class="jar" href="'+current.jar+'"'),route);
+    assert(page.includes('class="cf" href="https://www.curseforge.com/minecraft/mc-mods/'+id+'/files/'+approved+'"'),route);
+    if(pending)assert(page.includes('>CurseForge '+pending+' '),route);
+    if(current.previous)assert(page.includes('Download '+current.previous),route);
+    assert(!page.includes('data-preview-mc') && !page.includes('in private testing'),route);
+  }
+  if(file4){
+    assert.deepEqual(releases[id][1],[older,{'26.4.1':file4,'26.4':file4}],id);
+    const archive=read('docs/'+id+'/v/'+older+'/index.html');
+    assert(archive.includes('class="jar" href="'+downloads[file4].jar+'"'),id);
+    assert(!archive.includes('data-preview-mc') && !archive.includes('CurseForge is reviewing'),id);
+  }
+}
 for(const result of entries.filter(x=>x.text.includes('Private preview for Minecraft 26.3'))) {
   assert.deepEqual(result.games,['26.3'],result.href);
 }
-for(const versions of Object.values(JSON.parse(read('releases.json')))){
+for(const versions of Object.values(releases)){
   const games=versions.flatMap(([,files])=>Object.keys(files));
   assert.equal(games.length,new Set(games).size);
 }

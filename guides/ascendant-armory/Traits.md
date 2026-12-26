@@ -6,13 +6,11 @@ The tables show standard starting values at one star. Older gear, custom command
 
 ## Charge
 
-A hit that damages a target and leaves it alive adds charge. At **100**, the effect triggers and you keep the remainder. A standard one-star Frostbite gains 13 per hit, so hit eight slows the target and leaves 4 charge. Pinning only charges on critical shots.
+Hits that deal damage add charge, including killing blows. At **100**, the effect triggers on a surviving target and you keep the remainder. A standard one-star Frostbite gains 13 per hit, so the eighth hit slows the target and leaves 4 charge. Pinning only charges on critical shots.
 
-> **Private preview for Minecraft 26.3 (1.6.6)**
->
-> Killing hits also add charge. If a kill fills the meter, it shows **100/100** until your next qualifying hit leaves the target alive. You can save one activation and keep the excess charge from the hit that filled the meter. Pinning still requires a critical shot.
->
-> Heal Suppress lasts 80 game ticks. Pausing the world now pauses the effect.
+If a kill fills the meter, it shows **100/100** until the next qualifying hit leaves the target alive. You can save one activation and keep the excess charge from the hit that filled the meter.
+
+Heal Suppress lasts 80 game ticks. Pausing the world now pauses the effect.
 
 | Trait | Weapons | Charge per hit at 1 star | At 4 stars | Effect |
 | --- | --- | ---: | ---: | --- |
@@ -40,35 +38,29 @@ A hit that damages a target and leaves it alive adds charge. At **100**, the eff
 | Reach | Melee | Reach 0.2 blocks farther. |
 | Attack Speed | Melee | Gain 0.1 attack speed points. |
 | Chain Damage | Melee | Deal 2% more damage per consecutive prior hit on the same target, up to five stacks. |
-| Overcharge Damage | Ranged | In 1.6.5, deal 14% more damage on critical shots. |
+| Overcharge Damage | Ranged | Deal 14% more damage after holding a ready weapon for one extra second. |
+| Searing | Both | Deal 5% more damage to a target that’s already on fire. |
 
-> **Private preview for Minecraft 26.3 (1.6.6)**
->
-> **Searing** works on melee and ranged weapons. If the target was already burning when the hit landed, deal **5%, 10%, 15% or 20%** extra damage at one through four stars. Only hits against burning hostile mobs earn [practice](Practice.md) for Searing. A hit that starts a fire won’t qualify on its own.
->
-> **Chain Damage** starts over when you switch weapons or targets. Only hits with the trait build the streak.
->
-> **Overcharge Damage** applies when you hold a fully drawn bow, a ready trident or a loaded crossbow for **one extra second** before firing. Keep the same crossbow in the same hand. A critical hit alone no longer triggers Overcharge. From the start of a bow draw, that’s two seconds with an ordinary bow or 1.5 seconds with Regalia’s Quickstring.
->
-> With **Overcharge Damage** and **Critical Damage** at one star, an overcharged shot gets 14% extra damage. A critical shot gets 17.5%. A shot that does both gets **31.5%**.
+**Searing** adds **5%, 10%, 15% or 20%** damage at one through four stars. Only hits against burning hostile mobs earn [practice](Practice.md) for Searing. A hit that starts a fire won’t qualify on its own.
+
+**Chain Damage** starts over when you switch weapons or targets. Only hits with the trait build the streak.
+
+**Overcharge Damage** applies when you hold a fully drawn bow, a ready trident or a loaded crossbow for **one extra second** before firing. Keep the same crossbow in the same hand. A critical hit alone no longer triggers Overcharge. From the start of a bow draw, that’s two seconds with an ordinary bow or 1.5 seconds with Regalia’s Quickstring.
+
+With **Overcharge Damage** and **Critical Damage** at one star, an overcharged shot gets 14% extra damage. A critical shot gets 17.5%. A shot that does both gets **31.5%**.
 
 ## Armor
 
-> **Private preview for Minecraft 26.3 (1.6.6)**
->
-> **Emergency Healing** is gone from armor, loot and anvil offers. Existing gear converts on login, pickup or equip. You get **Low Health Guard** in the same slot. If you have it already, you get the first unused trait from Natural Regeneration, Melee Resistance, Max Health, Effect Resist and Sneak Guard, in that order.
->
-> Evasion and damage guards can’t protect you from the void or other damage that bypasses invulnerability.
->
-> You keep the stars, progress and relative strength of the roll. Other traits and the Ascendant lock stay intact. Regalia’s [Second Wind Ring](https://renasca-studios.github.io/wiki/regalia/jewelry/#second-wind) now offers the healing effect separately.
->
-> Stamina is now called Endurance. Existing gear keeps its rolls and stars. This trait affects hunger only. It leaves Combat Evolved’s stamina bar alone.
+**Upgrading older armor?** Emergency Healing becomes **Low Health Guard** on login, pickup or equip. If the armor already has Low Health Guard, it gets the first unused trait from Natural Regeneration, Melee Resistance, Max Health, Effect Resist and Sneak Guard, in that order.
+
+The replacement keeps its stars, progress and relative roll strength. Other traits and the Ascendant lock stay intact. For healing after a hit, try Regalia’s [Second Wind Ring](https://renasca-studios.github.io/wiki/regalia/jewelry/#second-wind).
+
+Evasion and damage guards can’t protect you from the void or other damage that bypasses invulnerability.
 
 | Trait | Effect at rank 1 |
 | --- | --- |
 | Evasion | A 1.25% chance to dodge all damage from a hit. |
 | Low Health Guard | If you have 35% HP or less **before** a hit, take 8.5% less damage. Combined cap of 60%. |
-| Emergency Healing | If you survive with 30% HP or less **after** a hit, recover 3.5% of max HP. All pieces share a 30-second cooldown. |
 | Sneak Guard | Take 7% less damage when sneaking. Combined cap of 50%. |
 | Standstill Guard | Take 10% less damage while standing still. Combined cap of 50%. |
 | Melee Resistance | Take 4% less melee damage. Combined cap of 50%. |
@@ -87,7 +79,7 @@ A hit that damages a target and leaves it alive adds charge. At **100**, the eff
 | Stealth | All four pools | Reduce detection range by 0.65 blocks. |
 | Repair Discount | All four pools | Reduce anvil repair costs by 10%. |
 | Natural Regeneration | Armor and tools | Recover 12.5% more HP from natural healing. |
-| Endurance (Stamina in 1.6.5) | Armor and tools | Raises the threshold for losing saturation or food from 4 to 4.4 exhaustion points. |
+| Endurance | Armor and tools | Raises the threshold for losing saturation or food from 4 to 4.4 exhaustion points. Older versions call this Stamina. |
 
 ## Curses
 

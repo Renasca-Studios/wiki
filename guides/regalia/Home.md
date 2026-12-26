@@ -4,7 +4,9 @@
 
 **Regalia 1.0.0** for Fabric 26.3 includes 100 rings and 25 amulets. You can wear three different rings and one amulet from the start. Installing Afflicta adds [15 rings and 5 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta).
 
-The 1.0.0 build is in private testing. The public download is beta.15.
+**CurseForge is reviewing 1.0.0.** This guide covers the submitted build. The [public download](https://www.curseforge.com/minecraft/mc-mods/regalia/files/10610572) is still beta.15.
+
+Upgrading from beta.15? Glass Heart becomes Blood Pact and Long Toss becomes Pestilence. Retired pieces stay in your inventory without an effect. Update both the server and your client together.
 
 With **Just Enough Items** installed, hover over a ring or amulet and press **R**. The **Found in** page lists loot locations, mob drops, trades and recipes for that piece. Craftable items still have a crafting grid. Afflicta jewelry appears only when Afflicta is installed.
 

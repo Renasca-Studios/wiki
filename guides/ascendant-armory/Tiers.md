@@ -1,6 +1,13 @@
-# Upgrading to 1.6.5
+# Upgrading to 1.6.6
 
 **Back up your world and configuration before updating.** Four- and five-trait gear converts permanently when you log in or pick it up. This includes unlocked items with four gold dots in 1.6.1. Install [matching files](Compatibility.md) on the server and every client.
+
+## Moving from 1.6.5
+
+- **Deadly Precision** becomes [Pursuit](Trait-Synergies.md). Your weapon keeps its traits, stars and Ascendant lock.
+- **Emergency Healing** becomes [Low Health Guard or another unused defensive trait](Traits.md#armor). The replacement keeps its stars, progress and relative roll strength.
+- **Stamina** now appears as [Endurance](Traits.md). The roll and stars stay the same.
+- The grindstone still disenchants gear. You can no longer salvage it for cores.
 
 ## What happens to five stars?
 
@@ -21,11 +28,7 @@ Four red dots mark the permanent lock. You can still train, repair and enchant t
 
 ## Example from an older world
 
-The chestplate below has four traits. After conversion, it keeps Low Health Guard, Emergency Healing and Effect Resist. Evasion has the fewest stars, so it disappears. The chestplate gains Reprisal for free.
-
-> **Private preview for Minecraft 26.3 (1.6.6)**
->
-> On this chestplate, [Emergency Healing](Traits.md#armor) becomes Natural Regeneration because the chestplate already has Low Health Guard. The two stars carry over. Weapons with Deadly Precision gain [Pursuit](Trait-Synergies.md) and keep their traits, stars and Ascendant lock.
+The chestplate below had four traits. Evasion has the fewest stars, so it disappears. Emergency Healing becomes Natural Regeneration because this chestplate already has Low Health Guard. It keeps its two stars. The chestplate also keeps Effect Resist and gains Reprisal for free.
 
 ![A chestplate before conversion with three stars on Low Health Guard, two on Emergency Healing, one on Evasion and four on Effect Resist](images/armor-ranks.png)
 
@@ -39,10 +42,10 @@ Unascended gear stays editable and keeps its rolls and practice. Previously inac
 
 ## If you played 1.6.0
 
-Matching pairs no longer deal extra damage automatically. The older tooltip below shows Cryoexecution from two traits alone. In 1.6.5, add a third trait and choose Cryoexecution at the anvil.
+Matching pairs no longer deal extra damage automatically. The older tooltip below shows Cryoexecution from two traits alone. In 1.6.6, add a third trait and choose Cryoexecution at the anvil.
 
 ![Older sword tooltip showing the automatic Cryoexecution bonus from Frostbite and Execution Damage](images/traits.png)
 
 ## Earlier versions
 
-Minecraft 26.1 through 26.2 still use Armory 1.5.1 and its old tier rules. When moving to 1.6.5, enchanting follows Minecraft’s usual rules even on plain gear. Old per-upgrade prices and enchantment limits have no effect. The first load updates the old default Ascension Core drop settings. [Review the new defaults](Configuration.md).
+Minecraft 26.1 through 26.2 still use Armory 1.5.1 and its old tier rules. When moving to 1.6.6, enchanting follows Minecraft’s usual rules even on plain gear. Old per-upgrade prices and enchantment limits have no effect. The first load updates the old default Ascension Core drop settings. [Review the new defaults](Configuration.md).

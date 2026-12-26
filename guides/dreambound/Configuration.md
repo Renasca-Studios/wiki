@@ -17,14 +17,13 @@ Use `true` or `false` for switches. Missing keys use these defaults.
 | `containerAwareMatching` | `true` | [Check contents separately](Rules-and-Edge-Cases.md#shulker-boxes-and-bundles) in shulkers and bundles. |
 | `restoreExperience` | `true` | Keep the lower of saved and current XP before losses. |
 | `experienceLossPercent` | `0` | Drop this percentage of otherwise protected XP, from 0 to 100. |
+| `destroyExperienceOnDeath` | `false` | Erase all XP on death, even without a checkpoint. Graves and orbs receive none. |
 | `notifySnapshotSaved` | `true` | Confirm each save in chat. |
 | `notifyRespawnRestore` | `true` | Confirm recovery on respawn. |
 
-> **Private preview for Minecraft 26.3 (1.2.4)**
->
-> `destroyExperienceOnDeath` defaults to `false`. Set it to `true` to erase all XP on death, with or without a checkpoint. No XP reaches graves or drops as orbs. This overrides `restoreExperience` and `experienceLossPercent`. Minecraft’s `keep_inventory` rule still takes priority.
->
-> Goobers uses `destroyExperienceOnDeath=true` and `clearSnapshotOnRespawn=false`. Players lose all XP and can reuse their gear checkpoints.
+With `destroyExperienceOnDeath=true`, Dreambound ignores `restoreExperience` and `experienceLossPercent`. Minecraft’s `keep_inventory` rule still takes priority.
+
+Goobers uses `destroyExperienceOnDeath=true` and `clearSnapshotOnRespawn=false`. Players lose all XP and can reuse their gear checkpoints.
 
 | Other mods | Default | Effect |
 | --- | --- | --- |

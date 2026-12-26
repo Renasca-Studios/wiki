@@ -314,7 +314,8 @@ function versionPicker(g,all,file) {
     const cf = id ? 'https://www.curseforge.com/minecraft/mc-mods/'+g.id+(item.curseforge ? '/files/'+item.curseforge : '/files/all') : '';
     const mr = id && id!==String(item.curseforge) ? g.download+'/version/'+id : '';
     const target = url(edition,edition.sources.has(file)?file:'Home');
-    return {game,version:edition.version,cf,mr,jar:item?.jar||'',target,selected:game===g.games[0]};
+    return {game,version:edition.version,cf,mr,jar:item?.jar||'',previous:item?.previous,
+      cfPrevious:item?.curseforgePrevious || item?.previous,target,selected:game===g.games[0]};
   }));
   const current=choices.find(c=>c.selected);
   const options = choices.map(c=>`<option value="${c.game}" data-target="${c.target}" data-cf="${c.cf}" data-mr="${c.mr}" data-jar="${c.jar}" data-version="${c.version}"${c.selected?' selected':''}>${c.game}</option>`);
@@ -322,8 +323,8 @@ function versionPicker(g,all,file) {
     `<select aria-label="Minecraft version" id="minecraft">${options.join('')}</select>`;
   const platform=(id,label)=>current[id] ? `<a class="${id}" href="${current[id]}">${label} ${icon('external')}</a>` : '';
   const links=current.jar ? `<div class="downloads">
-    <a class="jar" href="${current.jar}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download ${esc(downloads[g.downloads[current.game]]?.previous || ".jar")}</a>
-    <div>${platform('mr','Modrinth')}${platform('cf','CurseForge')}</div></div>` : '';
+    <a class="jar" href="${current.jar}"${current.previous ? ' data-previous="'+esc(current.previous)+'"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download ${esc(current.previous || ".jar")}</a>
+    <div>${platform('mr','Modrinth')}${platform('cf', current.cfPrevious ? 'CurseForge '+esc(current.cfPrevious) : 'CurseForge')}</div></div>` : '';
   return `<div class="editions" data-games="${g.games.join(',')}"><label>Minecraft ${control}</label><div class="version">Mod version <span class="release">${g.version}</span></div>${links}</div>`;
 }
 
