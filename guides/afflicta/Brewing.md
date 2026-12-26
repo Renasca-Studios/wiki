@@ -11,9 +11,11 @@ Start with water bottles and nether wart in a fueled brewing stand. Once you hav
 
 The red **Curse (01:00)** line shows what drinking the bottle does. Hold Shift for the recipe.
 
-Drink **Dragon’s Breath** to lock one of your hearts for 60 seconds. To curse a mob or another player, put the bottle in the bottom of a brewing stand and add gunpowder above it. Skip the water bottle and nether wart.
+Drinking **Dragon’s Breath** locks your missing health for a minute. Drinking at full health uses the bottle and leaves you unharmed. To throw it, put the bottle in the bottom of a brewing stand and add gunpowder above it.
 
-A splash, lingering dose or tipped arrow locks one heart on each target it hits. The dragon’s own breath still deals damage and keeps locking a heart every second you stay in it.
+A splash or lingering potion locks existing wounds without dealing damage. A tipped arrow deals its usual damage first, then locks all missing health. Milk releases every lock without healing.
+
+**Against the Wither**, wait for its arrow shield. Splash it with Curse. At 120 HP out of 300, its maximum drops to 120. It’s above half health again, so arrows can hit until it drops back to half its current maximum or the lock expires.
 
 ## Splash potions and arrows
 

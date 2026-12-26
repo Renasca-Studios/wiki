@@ -8,7 +8,7 @@ For Minecraft 26.3, use Java 25, Fabric Loader 0.20.1 or later and Fabric API. P
 
 ```groovy
 dependencies {
-    implementation files('libs/afflicta-0.1.0-beta.2+26.3.jar')
+    implementation files('libs/afflicta-0.1.0-beta.3+26.3.jar')
 }
 ```
 
@@ -43,11 +43,13 @@ Use the API to apply a dose so the timer, immunity and visual cue agree. Levels 
 | `bulwark(target, levels)` | Protect against one damaging hit, up to level III. |
 | `corrode(attacker, target, levels)` | Reduce effective armor. For an environmental source, pass the target twice. |
 | `expose(target)` | Open a four-second window for the next direct hit. |
-| `curse(target)` | Lock one heart for 60 seconds on a mob or player. |
+| `curse(target)` | Call after damage. Locks exactly the missing HP for 60 seconds. Existing locks retain their deadlines. Full health, Endermen, the Ender Dragon and Curse immunity prevent new locks. |
 | `sporeContact(player)` | Call every tick a ServerPlayer touches spores. Stop on exit. |
 | `level(target, effect)` | Read the displayed level or zero. |
 | `cleanse(target, effect)` | Clear the effect and its timers. Shock and Overloaded reject cleansing. |
 | `libraryOnly()` | Check whether built-in sources are disabled. |
+
+Curse stores a separate HP amount and deadline for each wound. The level rounds locked hearts up for display only. Use the target's current maximum for healing checks. Milk removes every lock without healing. The original `Blights.lockHeart(target)` entry point follows the same rules.
 
 The `Effect` constants are `SHOCK`, `OVERLOADED`, `BULWARK`, `CORRODED`, `EXPOSED`, `CURSE` and `SPORE_SICKNESS`. Use `effect.holder()` to look up an effect for display.
 

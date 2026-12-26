@@ -20,7 +20,7 @@ At the same distance, a chicken has a shorter bar than a zombie, and an iron gol
 
 Bars shrink as the target moves away. Long names scale down to fit. If the name needs the whole line, the HP number moves beside the bar. When text gets too small to read, only the bars remain. Moving closer brings the names, HP and effect icons back.
 
-With Afflicta, **purple on the right** shows how much maximum health Curse has locked on mobs and players. Even at full available health the purple section stays visible. The player below has healed all 14 available HP. Milk unlocks one of the three purple hearts, leaving an empty heart to heal.
+With Afflicta, **purple on the right** shows how much maximum health Curse has locked on mobs and players. Even at full available health the purple section stays visible. The player below has healed all 14 available HP. Milk unlocks all three purple hearts and leaves them empty until the player heals.
 
 ![A player at 14 HP has purple across the last three hearts of the overhead bar. The local player has three cracked purple hearts on the right of the HUD.](images/curse.png)
 

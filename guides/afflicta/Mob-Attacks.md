@@ -2,13 +2,13 @@
 
 ## Curse
 
-A hostile Enderman leaves a purple cloud where it stood when it teleports. Step clear of that spot for three seconds. The cloud reaches 1½ blocks from the center. You can only collect Dragon’s Breath from the dragon.
+**Curse locks missing health.** If an attack leaves you at 7 of 10 hearts, those three empty hearts turn purple for a minute. You can still lose health, but you can’t heal past seven. A new wound has its own timer. Drink milk to unlock every heart at once, then eat or use a healing potion.
 
-The Ender Dragon’s breath still deals its usual damage. Both kinds of cloud lock **one heart on contact** and one more every second you stay inside. Overlapping clouds share the same timer. Leave the breath completely and stepping back in locks another heart immediately.
+A hostile **Enderman** leaves a purple cloud where it stood for three seconds. Step inside and it deals one heart of magic damage, then locks your missing health. It hits again every second you stay inside. Overlapping Enderman clouds share the same timer.
 
-Each heart unlocks after 60 seconds. A bucket of milk unlocks the oldest one early. It comes back empty, so you still need to heal.
+The **Ender Dragon’s breath** locks missing health after its usual damage. Only the dragon’s breath can be collected in a glass bottle. Endermen and the dragon ignore Curse and each other’s breath.
 
-Look for cracked purple hearts on the right of your health row. Gold absorption hearts stay separate. [Heartsight](https://renasca-studios.github.io/wiki/heartsight/) shows the locked part of a player or mob’s health bar in purple.
+[Heartsight](https://renasca-studios.github.io/wiki/heartsight/) shows locked health on the right of a mob or player's health bar. Gold absorption hearts stay separate.
 
 ## Spore Sickness
 

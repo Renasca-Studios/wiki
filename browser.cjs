@@ -317,14 +317,15 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.locator('a.card:has-text("Afflicta")').click();
   await page.waitForURL('**/afflicta/?mc=26.3');
   await shot('afflicta');
-  assert.equal(await page.locator('.release').innerText(),'0.1.0-beta.2');
+  assert.equal(await page.locator('.release').innerText(),'0.1.0-beta.3');
   assert((await page.locator('article').innerText()).includes('25%, 50% or 75%'));
   assert.equal(await page.locator('.downloads').count(),0);
   const effects = page.locator('article table').first();
   assert.equal(await effects.locator('tbody tr').count(),7);
   assert.equal(await effects.locator('tbody img').count(),7);
   assert.equal(await effects.locator('thead th').last().innerText(),'How to remove');
-  assert((await effects.innerText()).includes('Enderman and dragon clouds'));
+  assert((await effects.innerText()).includes('Locks missing health after damage.'));
+  assert((await effects.innerText()).includes('Milk unlocks all hearts.'));
   assert((await effects.innerText()).includes('No cure.'));
   assert((await effects.innerText()).includes('Overloaded'));
   assert.doesNotMatch(await effects.innerText(),/\b(?:Regalia|jewelry|rings?|amulets?|Iron Vow|Bodkin)\b/i);

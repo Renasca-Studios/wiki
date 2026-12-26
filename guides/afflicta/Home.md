@@ -7,10 +7,10 @@
 | ![](images/bulwark.png) **Bulwark** | [Guard](Brewing.md), armored vindicators | 30s per level | The next damaging hit deals 25%, 50% or 75% less damage. | One damaging hit spends all levels. A full block keeps them. |
 | ![](images/corroded.png) **Corroded** | [Etching](Brewing.md), witches, large slimes, magma cubes | 6s per level | Lose 25% of your armor at I or 50% at II. Durability stays intact. | Drink milk or wait for each level to expire. |
 | ![](images/exposed.png) **Exposed** | An axe disables your shield | 4s | The next direct hit deals 25% more damage. | The next direct hit spends it. It expires after 4s. |
-| ![](images/curse.png) **Curse** | [Enderman and dragon clouds](Mob-Attacks.md), [Dragon’s Breath and Curse potions](Brewing.md) or tipped arrows | 60s per heart | Each level locks one heart on a player or mob. Breath clouds apply it on contact and every second inside. | Each bucket of milk unlocks the oldest heart. Each heart also expires on its own. |
+| ![](images/curse.png) **Curse** | [Breath clouds](Mob-Attacks.md), [Dragon’s Breath, potions and tipped arrows](Brewing.md) | 60s per wound | Locks missing health after damage. Full health leaves nothing to lock. | Milk unlocks all hearts. You still have to heal. |
 | ![](images/cough.png) **Spore Sickness** | Touch a bogged’s spore cloud | 8s / 16s / 32s outside | You can’t sprint. The sickness reaches II after 2s in the cloud and III after 4s. | Leave the cloud and wait, or drink milk or honey. |
 
-**Afflicta 0.1.0-beta.2 for Fabric 26.3** is a private preview. Servers running Afflicta check for the same version on every client. There is no public download yet.
+**Afflicta 0.1.0-beta.3 for Fabric 26.3** is a private preview. Servers running Afflicta check for the same version on every client. There is no public download yet.
 
 **Lightning range** is 4 blocks per jump, or 8 from a target underwater. Guardians and elder guardians are immune. Rain has no effect.
 
