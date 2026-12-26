@@ -2,7 +2,7 @@
 
 Sleep in a regular bed with 10 arrows. Find 54 more and split them between your hotbar and inventory. If you die carrying all 64, Dreambound protects the 10 you saved. **The other 54 drop where you died or go to a compatible grave.**
 
-[Get 1.2.4 on Modrinth](https://modrinth.com/mod/dreambound/version/E6OfGqdA). CurseForge is reviewing this release. Its download still points to 1.2.3.
+Download **1.2.4** for Fabric 26.3 on [Modrinth](https://modrinth.com/mod/dreambound/version/E6OfGqdA) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dreambound/files/10620930).
 
 - Finish sleeping or bind a charged respawn anchor to save your gear and XP. A straw bed lets you camp without replacing that save.
 - Run `/dreambound preview` to check your last save. You can move saved gear between slots. Sleep again after renaming, enchanting or upgrading it.

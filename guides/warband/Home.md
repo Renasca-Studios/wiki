@@ -2,7 +2,7 @@
 
 If a patrol sees you duck behind a wall, keep moving. The squad can search that spot for 12 seconds and pass the sighting to a nearby group. Each pursuer still needs a clear view to pick you up again.
 
-[Get 1.5.6 on Modrinth](https://modrinth.com/mod/warband/version/Z29Xq4Rd). CurseForge is reviewing this release. Its download still points to 1.5.5.
+Download **1.5.6** for Fabric 26.3 on [Modrinth](https://modrinth.com/mod/warband/version/Z29Xq4Rd) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/warband/files/10620901).
 
 Watch for [smoke and angry particles](Universal-Behaviors.md) above a mob. Search and detection still have sounds, but the action bar stays clear during a chase. Raid warnings and faction messages still appear.
 

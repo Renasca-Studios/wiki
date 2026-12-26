@@ -2,7 +2,7 @@
 
 A sword with **Frostbite** slows enemies. Add **Execution Damage** and you’ll have the option to finish the sword with [Cryoexecution](Trait-Synergies.md), dealing up to 21% more damage to slowed targets. You choose the final effect once you have three traits.
 
-[Get 1.6.6 on Modrinth](https://modrinth.com/mod/ascendant-armory/version/t35UrohY). CurseForge is reviewing this release. Its download still points to 1.6.5.
+Download **1.6.6** for Fabric 26.3 on [Modrinth](https://modrinth.com/mod/ascendant-armory/version/t35UrohY) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ascendant-armory/files/10620880).
 
 Install **Armory 1.6.6** on the server and every client running Minecraft 26.3. [Back up older gear](Tiers.md) before updating. Four- and five-trait items keep three traits and lock in an Ascendant effect.
 

@@ -73,8 +73,7 @@
   },
   "10494998": {
     "curseforge": 10494998,
-    "jar": "https://edge.forgecdn.net/files/10494/998/tamekind-1.1.0-26.3.jar",
-    "previous": "1.1.0"
+    "jar": "https://edge.forgecdn.net/files/10494/998/tamekind-1.1.0-26.3.jar"
   },
   "10495008": {
     "curseforge": 10495008,
@@ -122,8 +121,7 @@
   },
   "10610572": {
     "curseforge": 10610572,
-    "jar": "https://edge.forgecdn.net/files/10610/572/regalia-0.1.0-beta.15-26.3.jar",
-    "previous": "beta.15"
+    "jar": "https://edge.forgecdn.net/files/10610/572/regalia-0.1.0-beta.15-26.3.jar"
   },
   "G05mCz9H": {
     "curseforge": 10605865,
@@ -150,18 +148,23 @@
     "jar": "https://cdn.modrinth.com/data/mfB1SJlT/versions/Z4wWHEdJ/ascensioncores-1.6.5%2Bmc26.4.jar"
   },
   "t35UrohY": {
-    "curseforge": 10610341,
-    "jar": "https://cdn.modrinth.com/data/mfB1SJlT/versions/t35UrohY/ascensioncores-1.6.6%2Bmc26.3.jar",
-    "curseforgePrevious": "1.6.5"
+    "curseforge": 10620880,
+    "jar": "https://cdn.modrinth.com/data/mfB1SJlT/versions/t35UrohY/ascensioncores-1.6.6%2Bmc26.3.jar"
   },
   "E6OfGqdA": {
-    "curseforge": 10521967,
-    "jar": "https://cdn.modrinth.com/data/HSL3ldh8/versions/E6OfGqdA/dreambound-26.3-1.2.4.jar",
-    "curseforgePrevious": "1.2.3"
+    "curseforge": 10620930,
+    "jar": "https://cdn.modrinth.com/data/HSL3ldh8/versions/E6OfGqdA/dreambound-26.3-1.2.4.jar"
   },
   "Z29Xq4Rd": {
-    "curseforge": 10609180,
-    "jar": "https://cdn.modrinth.com/data/d0onuC0a/versions/Z29Xq4Rd/warband-1.5.6%2B26.3.jar",
-    "curseforgePrevious": "1.5.5"
+    "curseforge": 10620901,
+    "jar": "https://cdn.modrinth.com/data/d0onuC0a/versions/Z29Xq4Rd/warband-1.5.6%2B26.3.jar"
+  },
+  "10620965": {
+    "curseforge": 10620965,
+    "jar": "https://edge.forgecdn.net/files/10620/965/tamekind-1.1.1-alpha.2-26.3.jar"
+  },
+  "10620974": {
+    "curseforge": 10620974,
+    "jar": "https://edge.forgecdn.net/files/10620/974/regalia-1.0.0-26.3.jar"
   }
 }

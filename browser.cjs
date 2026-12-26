@@ -160,14 +160,15 @@ srv.listen(0,'127.0.0.1',async()=>{
   await selectVersion('#minecraft','26.3','/ascendant-armory/');
   const preview=page.locator('blockquote[data-preview-mc="26.3"]');
   const guideText=()=>page.locator('article').innerText();
-  async function fileLinks(version,file,cf,previous){
+  async function fileLinks(version,file,cf){
     assert.equal(await page.locator('.release').innerText(),version);
     assert.equal(await preview.count(),0);
     assert((await page.locator('.jar').getAttribute('href')).includes(file));
     assert((await page.locator('.cf').getAttribute('href')).endsWith('/files/'+cf));
-    if(previous)assert((await page.locator('.cf').innerText()).includes(previous));
+    assert.equal((await page.locator('.cf').innerText()).trim(),'CurseForge');
+    assert(!(await guideText()).includes('CurseForge is reviewing'));
   }
-  await fileLinks('1.6.6','t35UrohY',10610341,'1.6.5');
+  await fileLinks('1.6.6','t35UrohY',10620880);
   await selectVersion('#minecraft','26.4','/ascendant-armory/v/1.6.5/');
   await fileLinks('1.6.5','Z4wWHEdJ',10610550);
   await selectVersion('#minecraft','26.3','/ascendant-armory/');
@@ -185,7 +186,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await selectVersion('#minecraft','26.3','/ascendant-armory/traits/');
   await page.goto(root+'warband/');
   assert.equal(await page.locator('#minecraft').inputValue(),'26.3');
-  await fileLinks('1.5.6','Z29Xq4Rd',10609180,'1.5.5');
+  await fileLinks('1.5.6','Z29Xq4Rd',10620901);
   assert((await guideText()).includes('equally likely'));
   await selectVersion('#minecraft','26.4.1','/warband/v/1.5.5/');
   await fileLinks('1.5.5','DPrZXRlj',10610304);
@@ -207,9 +208,9 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert.equal(await page.locator('.release').innerText(),'1.5.0');
   await page.goto(root+'tamekind/?mc=26.3');
   assert.equal(await page.locator('#minecraft').inputValue(),'26.3');
-  await fileLinks('1.1.1-alpha.2','tamekind-1.1.0-26.3.jar',10494998,'1.1.0');
-  assert((await page.locator('.jar').innerText()).includes('1.1.0'));
-  assert((await page.locator('.jar').getAttribute('title')).includes('1.1.0'));
+  await fileLinks('1.1.1-alpha.2','tamekind-1.1.1-alpha.2-26.3.jar',10620965);
+  assert((await page.locator('.jar').innerText()).includes('Download .jar'));
+  assert((await page.locator('.jar').getAttribute('title')).includes('1.1.1-alpha.2'));
   await selectVersion('#minecraft','26.4.1','/tamekind/v/1.1.0/');
   assert.equal(await page.locator('#minecraft').inputValue(),'26.4.1');
   assert((await page.locator('.cf').getAttribute('href')).endsWith('10495008'));
@@ -220,7 +221,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await selectVersion('#minecraft','26.4','/tamekind/v/1.1.0/how-it-works/');
   assert((await guideText()).includes('Teach a dinner bell'));
   await page.goto(root+'dreambound/?mc=26.3');
-  await fileLinks('1.2.4','E6OfGqdA',10521967,'1.2.3');
+  await fileLinks('1.2.4','E6OfGqdA',10620930);
   assert((await page.locator('.mr').getAttribute('href')).endsWith('E6OfGqdA'));
   await page.locator('article a[href*="#xp"]').click();
   await page.waitForURL('**/dreambound/rules-and-edge-cases/?mc=26.3#xp');
@@ -260,7 +261,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   for (const word of ['100 rings and 25 amulets','15 rings and 5 amulets','config/regalia.properties','disabledItems','afflictaJewelryEnabled']) {
     assert((await page.locator('article').innerText()).includes(word),word);
   }
-  await fileLinks('1.0.0','regalia-0.1.0-beta.15-26.3.jar',10610572,'beta.15');
+  await fileLinks('1.0.0','regalia-1.0.0-26.3.jar',10620974);
   assert.equal(await page.locator('.editions strong').innerText(),'26.3');
   await page.goto(root+'regalia/jewelry/?mc=26.3');
   for (const [id,words] of Object.entries({

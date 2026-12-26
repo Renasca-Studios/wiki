@@ -2,7 +2,7 @@
 
 Watch a herd graze. One adult can stand guard while the others eat. When it spots danger, nearby animals may freeze, back away or run. Young animals look for adults when separated.
 
-**CurseForge is reviewing 1.1.1-alpha.2.** This guide covers the submitted build. The [public download](https://www.curseforge.com/minecraft/mc-mods/tamekind/files/10494998) is still 1.1.0.
+[Download 1.1.1-alpha.2 for Fabric 26.3 on CurseForge](https://www.curseforge.com/minecraft/mc-mods/tamekind/files/10620965).
 
 Trust lasts 10 minutes, then fades over 10 minutes. Feeding a mount earns 40 minutes of trust that fades over another 40. A puff of smoke tells you when the animal stops trusting you enough to follow.
 
