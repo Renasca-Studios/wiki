@@ -8,7 +8,7 @@ In **1.5.5**, [Vindicators](Illager-War.md#vindicators) close in with their axes
 
 > **Private preview for Minecraft 26.3 (1.5.6)**
 >
-> When Warband arms a [zombie bruiser](Zombies-and-Drowned.md), swords and axes are equally likely. [Rival factions](Illager-War.md#factions) can hurt each other in ambushes and raids. Nearby onlookers stay out of the feud. [Trapped mobs](Multiplayer.md#fighting-near-a-teammate) keep their normal loot and XP.
+> When Warband arms a [zombie bruiser](Zombies-and-Drowned.md), swords and axes are equally likely. [Rival factions](Illager-War.md#factions) can hurt each other in ambushes and raids. Nearby onlookers stay out of the feud. [Trapped mobs](Multiplayer.md#fighting-near-a-teammate) keep their normal loot and XP. [Crusades](Illager-War.md#factions) larger than eight approach in two squads. Only the server needs Warband.
 
 ## In a fight
 

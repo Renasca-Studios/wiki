@@ -1,6 +1,6 @@
 # All rings and amulets
 
-Fabric 26.3, Regalia 0.1.0-beta.19 private preview. Wear up to three different rings and one amulet. Drawbacks are in **bold**. A dash means the item has no separate cooldown.
+Fabric 26.3, Regalia 0.1.0-beta.20 private preview. Wear up to three different rings and one amulet. Drawbacks are in **bold**. A dash means the item has no separate cooldown.
 
 [Rings](#rings) | [Amulets](#amulets) | [Afflicta](#afflicta) | [Where to find them](Locations.md)
 
@@ -8,15 +8,15 @@ Fabric 26.3, Regalia 0.1.0-beta.19 private preview. Wear up to three different r
 
 | Item | Effect | Cooldown |
 | --- | --- | ---: |
-| **Adrenaline Ring** | Kills grant Speed I for 3s. | 8s |
+| **Adrenaline Ring** | Kills grant Speed II for 3s. | 8s |
 | **Afterimage Ring** | Double-tap sneak to return to your position 3s ago. **Gain Slowness II for 3s on return.** Only position changes. Requires a safe destination in the same dimension. | 60s |
+| **Antivenom Ring** | Prevents Poison. Existing Poison wears off normally. | - |
 | **Arrowcatch Ring** | Block an ordinary arrow to keep it, including a player’s recoverable arrow. Infinity arrows and Multishot copies give nothing. | - |
 | **Ballast Ring** | Hold jump underwater to surface twice as fast. | - |
-| **Barbed Wire Ring** | Every third hit pins the target for 1s. | 5s |
-| **Bell Metal Ring** | Hits that cost you 3 hearts knock nearby enemies back 5 blocks. | 8s |
+| **Barbed Wire Ring** | Every third direct hit pins the target for 1s. Sweep damage doesn’t count. | 5s |
+| **Bell Metal Ring** | Lose at least 3 hearts to one hit to knock back enemies within 5 blocks. | 8s |
 | **Bellows Ring** | Nearby furnaces smelt twice as fast. | - |
 | **Bitter Root Ring** | Eating clears one harmful effect. With Afflicta, removing Shock clears its buildup and removing Corrosion restores your armor. **Food restores half as much hunger.** | 10s |
-| **Blind Spot Ring** | Mobs lose track of you for 2s after you teleport. | 12s |
 | **Blood Price Ring** | Sprint without spending hunger. **Natural healing stops while sprinting.** | - |
 | **Canary Ring** | Your pick chirps and flashes if the block you aim at touches lava. | - |
 | **Cloudburst Ring** | Every fourth hit lifts the target for 2s. | 6s |
@@ -34,53 +34,48 @@ Fabric 26.3, Regalia 0.1.0-beta.19 private preview. Wear up to three different r
 | **Full Cup Ring** | Finish a meal at full hunger to gain 2 gold hearts for 10s. | 10s |
 | **Furrow Ring** | Sneak to plant up to 5 crops in a row. Spend one seed per crop. | - |
 | **Gilded Rim Ring** | Block a hit with a shield to gain 2 gold hearts for 6s. | 9s |
-| **Glass Vein Ring** | Heal half a heart every 4s while standing still. | - |
+| **Glass Vein Ring** | Stand still to heal half a heart every 3s, or every 5s in combat. | - |
 | **Hedgehog Ring** | Melee attackers take 1 heart of thorn damage. | 3s |
-| **Hemlock Ring** | Hits slow targets with a harmful effect for 2s. | 5s |
+| **Hemlock Ring** | Hits deal 10% more damage per distinct harmful effect on the target. | - |
 | **Homeward Ring** | An ordinary compass points to your respawn bed. The needle spins if the bed is missing or in another dimension. Lodestone and recovery compasses keep their own targets. | - |
 | **Honeycomb Ring** | Eating restores 1 heart over 4s. Honey restores 2. | 8s |
-| **Hourglass Ring** | Hunger drains half as fast. **Eating takes twice as long.** | - |
-| **Keel Ring** | Prevents Levitation. Existing Levitation wears off normally. | - |
+| **Hourglass Ring** | Activity costs half as much hunger. Natural healing still costs the usual amount. **Eating takes twice as long.** | - |
 | **Kiln Ring** | Iron, gold and copper ores drop ingots. Copper keeps its normal yield. **Lose the extra drops from Fortune.** Iron Debt, Blood Pact or Unbroken Seal restores the Fortune bonus. | - |
-| **Kindling Ring** | Hitting a burning enemy extends the fire by 2s. | - |
+| **Kindling Ring** | Hits extend a burning target’s fire by 2s, up to 8s remaining. Longer burns stay unchanged. | - |
 | **Lamplighter Ring** | Use a pickaxe on a wall to place a torch from your inventory. | - |
 | **Last Rites Ring** | Eat and drink twice as fast at half health or less. | - |
 | **Live Wire Ring** | Sneak and use a copper ingot on a solid block to power it for 1s. Sends a strength 15 signal. You keep the ingot. | 3s |
 | **Lodestone Ring** | Ore drops go straight into your inventory. Excess drops stay on the ground. | - |
 | **Long Arm Ring** | Place blocks and preview Keystone builds up to 2 blocks farther away. Mining and container reach stay the same. **Mine blocks 25% slower.** | - |
-| **Long Toss Ring** | Throw splash potions twice as far. No change to splash radius or potency. | - |
-| **Mercy Ring** | Heal yourself or an ally with food or a potion to gain 1 gold heart for 5s. | 8s |
+| **Marrow Ring** | Prevents Wither. Existing Wither wears off normally. | - |
+| **Mercy Ring** | Healing yourself or an ally with food or a potion grants you 1 gold heart for 5s. The first natural heal within 4s of eating counts. | 8s |
 | **Milestone Ring** | Move 25% faster on dirt paths. | - |
 | **Milkstone Ring** | Milk clears harmful effects and leaves helpful ones intact. | - |
 | **Moonstone Ring** | Sneak on landing to reduce fall or pearl damage by up to 3 hearts. **Each activation costs 1 drumstick.** | 20s |
 | **Nine Lives Ring** | Survive a fatal hit at half a heart. | 120s |
 | **Open Hand Ring** | Melee attacks recharge 15% faster with an empty offhand. | - |
-| **Ore Press Ring** | Pack every 9 pieces of raw iron, gold or copper into a block. Works with a full inventory if the blocks and leftover ore fit. | - |
-| **Pale Thorn Ring** | Dropping below half health slows nearby enemies for 3s. | 10s |
+| **Pale Thorn Ring** | Taking more than half your max health in one hit gives enemies within 5 blocks Slowness II for 3s. The cooldown starts only if an enemy is affected. | 10s |
 | **Penance Ring** | Blocking a hit with a shield heals 2 hearts. **Other healing is halved.** | 16s |
+| **Pestilence Ring** | Killing an enemy spreads its harmful effects to enemies within 6 blocks for their remaining duration. | - |
 | **Piton Ring** | Hold sneak against a wall to hang on for up to 4s. Once per jump. Fall damage still counts the full drop. | - |
-| **Quick Pulse Ring** | Regaining health grants Speed I for 10s. | - |
+| **Quick Pulse Ring** | Regaining health grants Speed I for 5s. | 6s |
 | **Quick Sip Ring** | Drink potions in 0.4s. **Potions you drink last 25% less time.** Last Rites cannot shorten this further. | - |
-| **Quickdraw Ring** | Switch to the fastest tool on your hotbar while mining. | - |
+| **Quickdraw Ring** | Switch to the fastest tool on your hotbar while mining. Sneak to keep your selected tool. | - |
 | **Quickstring Ring** | Fully draw a bow in 0.5s instead of 1s. **Your arrows drop twice as fast.** | - |
-| **Ratchet Ring** | Sneak and use a stick to rotate pistons, observers and dispensers in place. | - |
 | **Red Thread Ring** | If a hit leaves you at half health or less, hit back within 3s to recover half the damage. Strike the same attacker. Only lost red hearts count. Recover up to 2 hearts. | 12s |
 | **Riposte Ring** | Block a melee hit. Strike back within 3s for 1 extra heart of damage. | 10s |
-| **Salvager Ring** | Recover material when a tool breaks. | - |
-| **Scaffold Ring** | Sneak and place a block on top of a ledge to build underneath it. | - |
+| **Salt Ring** | Prevents Mining Fatigue. Existing Mining Fatigue wears off normally. | - |
 | **Second Helping Ring** | Meals and healing splashes restore 1 more heart after 2s. | 8s |
-| **Second Thoughts Ring** | Sneak and tap a block with an empty hand to undo your last placement within 5s. | - |
 | **Second Wind Ring** | Survive a hit with 30% health or less to heal 20% of your maximum health. | 30s |
 | **Shed Skin Ring** | Gain 2 gold hearts for 6s when a harmful effect ends. | 12s |
-| **Shepherd’s Crook Ring** | Hold breeding food to lead up to 6 matching animals from 16 blocks away. | - |
+| **Shepherd’s Crook Ring** | Leash an animal to lead the rest of its herd within 16 blocks, including babies. | - |
 | **Skipping Stone Ring** | Thrown tridents bounce to an enemy within 6 blocks. One bounce before Loyalty returns the trident. | 6s |
 | **Slack Line Ring** | Automatically reel in bites. | - |
 | **Sleight of Hand Ring** | Emptying a hotbar slot refills it from matching stacks in your inventory. | - |
 | **Snakebite Ring** | A melee hit deals 1 extra heart of damage. **You get Poison for 3s.** | 6s |
+| **Snowdrop Ring** | Prevents Slowness. Existing Slowness wears off normally. | - |
 | **Snowshoe Ring** | Walk on powder snow and move freely through cobwebs. | - |
 | **Soft Landing Ring** | You never trample farmland. | - |
-| **Soft Step Ring** | While sneaking, you can get twice as close before mobs notice you. Does not break an existing pursuit or silence vibrations. | - |
-| **Spare String Ring** | Tools stop working at 1 durability instead of breaking. | - |
 | **Sparrow Ring** | Kills load one arrow into an empty crossbow you’re holding. | 6s |
 | **Split Reed Ring** | Once per target, hit an enemy behind it for up to 5 hearts. A killing blow counts. Sweeps and missed follow-ups don’t use up the effect. **You can’t land critical hits.** | 5s |
 | **Spool Ring** | Sneak and place redstone dust to lay up to 15 in a straight line. Uses one dust per block from your hand. Stops at gaps and obstacles. | - |
@@ -88,16 +83,15 @@ Fabric 26.3, Regalia 0.1.0-beta.19 private preview. Wear up to three different r
 | **Stillness Ring** | Walking and sprinting make no sculk vibrations. | - |
 | **Surefoot Ring** | Step up one-block ledges without jumping. Only on foot. Sneak to stop at ledges. | - |
 | **Tailwind Ring** | Sprint jumps are one block higher. | - |
-| **Tide Bell Ring** | When your air runs out, you and all players within 8 blocks get a full breath. | 60s |
+| **Tide Bell Ring** | If you or an ally within 8 blocks has under 2s of air left, refill your air and everyone’s within 8 blocks. | 60s |
 | **Torchshot Ring** | Shoot an arrow to place a torch from your offhand where it lands. Only on a valid, permitted surface. A missed shot keeps the torch. | - |
 | **Undercurrent Ring** | Reel a hooked target to your feet. Your next melee hit on it within 4s deals 2 extra hearts. | 10s |
 | **Undertow Ring** | Swim 30% faster with both hands empty. | - |
-| **Updraft Ring** | Jump while gliding to trade speed for height. | - |
-| **Vault Ring** | Sprint and jump to vault over a mob or player. Requires headroom and a clear landing. Cannot vault bosses. | 4s |
+| **Vault Ring** | Sprint and jump over a group, another player or a low obstacle. Land to gain Speed II for 4s. | 4s |
 | **Voltmeter Ring** | Look at redstone dust or a comparator to see its signal strength. | - |
 | **Wick Ring** | Automatically place a torch from your inventory in darkness. | 5s |
 | **Widow’s Kiss Ring** | Every third hit deals extra damage equal to 10% of the target’s missing health. | 1s |
-| **Wildfire Ring** | Melee hits set enemies on fire for 4s. **You burn for 2s too.** | 4s |
+| **Wildfire Ring** | Melee hits set enemies on fire for 4s. **You burn for 2s if the target catches fire.** | 4s |
 | **Woodpecker Ring** | Sneak with an axe to chop up to 8 logs in a vertical line. One durability per log. Stops at a gap or a protected block. | - |
 | **Wormhole Ring** | Sneak to pull item drops within 8 blocks toward you. Only pulls items you can pick up. Solid blocks stop them. | - |
 
@@ -109,17 +103,16 @@ Fabric 26.3, Regalia 0.1.0-beta.19 private preview. Wear up to three different r
 | **Blood Pact Amulet** | Replace each ring penalty with 10% more attack damage and **1 fewer maximum heart**. | - |
 | **Cinder Star Amulet** | Blast a target in 3 hits, or 1 if burning. Puts out the fire. | 5s |
 | **Eye of the Rift Amulet** | Sneak and strike a target to swap places. Direct pearl hits also swap you. | 8s |
-| **Forgeheart Amulet** | Armor absorbs 25% more damage but **wears out twice as fast**. | - |
+| **Forgeheart Amulet** | Gain 10% attack damage per armor piece below half durability. **Taking hits wears armor twice as fast.** | - |
 | **Grapnel Amulet** | Sneak and reel in your fishing rod to pull yourself to the hooked block. Up to 16 blocks. Walls stop you. You still take fall damage. | 5s |
-| **Harvest Moon Amulet** | Use a hoe to harvest a 3×3 patch. Pick 3 or more crop types for 1 extra of each. | 2s |
-| **High Tide Amulet** | Swim through the air in rain for 5s. Land to recharge. | - |
+| **Harvest Moon Amulet** | Use a hoe to harvest a 3×3 patch of wheat, carrots, potatoes or beetroot. Pick at least 3 types for 1 extra of each, even with Replanting Crops. | 2s |
 | **Hollow Crown Amulet** | Above half health, each heart healed gives 2 gold hearts for 10s. All jewelry shares a cap of 5 gold hearts. | - |
 | **Iron Debt Amulet** | Gain 2 armor points. Replace each ring penalty with **25% more armor wear.** | - |
 | **Keystone Amulet** | Record up to 9 block placements and repeat them as a pattern. Rotate or mirror the preview before placing. Each copy uses your own blocks. | 1s |
 | **Mirror Shard Amulet** | Reflect 50% of damage blocked by your shield (max 3 hearts). **Each reflection costs 16 extra shield durability.** Unbreaking applies. Reflected damage cannot trigger other effects. | 12s |
 | **Quarry Heart Amulet** | Sneak to mine a 3×3 face of stone or deepslate. **Each extra block costs 2 pickaxe durability.** Skips ores and protected blocks. Stops before the pick breaks. | - |
 | **Recurve Amulet** | Fully drawn arrows bounce to two more enemies, up to 6 blocks per bounce. The first bounce deals ⅔ of the original damage and the second deals ⅓. Both carry tipped arrow effects. | 4s |
-| **Saint’s Bell Amulet** | Share half your healing with the most injured ally within 12 blocks, up to 1 heart. If no ally needs it, recover that share yourself after 4s, up to half a heart. | 4s |
+| **Saint’s Bell Amulet** | Share half your first second of healing with the most injured ally within 12 blocks, up to 1 heart. If no ally needs it, recover the share yourself after 4s, up to half a heart. | 4s |
 | **Twin Fangs Amulet** | Alternate melee and ranged hits to deal 50% more damage. Your first hit and repeated hits of the same type deal normal damage. | - |
 | **Unbroken Seal Amulet** | Gain 2 max hearts. Replace each ring penalty with **20% slower movement**. | - |
 | **Wayfire Amulet** | Link two campfires with a blaze rod. Throw a pearl into one to travel to the other, even outside simulation distance. One route up to 512 blocks in the same dimension. Both fires must be lit and the exit clear. Normal pearl damage applies. | 60s |
@@ -128,19 +121,20 @@ Fabric 26.3, Regalia 0.1.0-beta.19 private preview. Wear up to three different r
 
 ## Afflicta
 
-These ten rings and two amulets require [Afflicta](https://renasca-studios.github.io/wiki/afflicta/). Use Afflicta 0.1.0-alpha.16 with Regalia 0.1.0-beta.19.
+These eleven rings and two amulets require [Afflicta](https://renasca-studios.github.io/wiki/afflicta/). Use Afflicta 0.1.0-alpha.17 with Regalia 0.1.0-beta.20.
 
 | Item | Effect | Cooldown |
 | --- | --- | ---: |
 | **Arc Gap Ring** | Block a hit to give enemies within 4 blocks 1 level of Shock. Your own Shock stays unchanged. **Each pulse costs 2 extra shield durability.** | 3s |
 | **Bodkin Ring** | Fully drawn arrows inflict Exposed for 4s. | 8s |
-| **Caustic Ring** | Taking melee damage corrodes enemies within 3 blocks for 6s. | 10s |
-| **Copper Coil Ring** | Midair hits add 2 levels of Shock. | 2s |
+| **Caustic Ring** | Taking damage applies Corroded II to enemies within 6 blocks for 6s. | - |
+| **Copper Coil Ring** | Melee hits landed in midair and projectiles fired in midair add 2 levels of Shock. Landing before impact is fine. | 2s |
+| **Enamel Ring** | Prevents new levels of Corroded. Existing levels wear off normally. | - |
 | **Ground Wire Ring** | Hits add 1 level of Shock. | 3s |
-| **Last Bastion Ring** | When your shield breaks or gets disabled, knock back enemies within 4 blocks and gain Bulwark III for 8s. | - |
-| **Rampart Ring** | Block a hit with a shield to gain 1 level of Bulwark for 8s. | 2s |
+| **Last Bastion Ring** | When your shield breaks or gets disabled, knock back enemies within 4 blocks and gain Bulwark III for 30s. | - |
+| **Rampart Ring** | Block a hit with a shield to gain 1 level of Bulwark for 30s. | 2s |
 | **Thunderbolt Ring** | Thrown tridents call down a bolt for 2 extra hearts. Other enemies within 3 blocks gain 1 level of Shock. | 10s |
 | **Unhexed Ring** | Prevents new Curse marks. Existing marks and locked hearts expire normally. | - |
-| **Verdigris Ring** | Axe hits apply Corroded for 6s. | 5s |
-| **Iron Vow Amulet** | Your Bulwark lasts twice as long and also protects the nearest ally within 8 blocks. Only the higher level applies. | - |
+| **Verdigris Ring** | Axe hits on armored targets apply Corroded for 6s. | 5s |
+| **Iron Vow Amulet** | Your Bulwark lasts 60s per level and protects your nearest teammate within 8 blocks. The next hit spends only the stronger set of levels. Ties spend the target’s levels. | - |
 | **Stormglass Amulet** | Sprint 12 blocks to charge your next 3 direct hits. Each adds 1 level of Shock. Chain lightning pulls enemies toward the first target. Use all 3 hits before recharging. | 6s |

@@ -17,7 +17,7 @@ Armory’s Shock is now [Enfeeble](Traits.md#charge). It still applies Weakness 
 
 For example, a sword with Cryoexecution keeps Frostbite and Execution Damage even if they each have only one star. The highest-ranked remaining trait takes the last spot.
 
-Four red dots mark the permanent lock. You can still train, repair and enchant the gear. You can no longer reroll or donate its traits. [Salvage](Anvil-Mechanics.md#salvage) counts your active traits and preserves any existing fourth credit on converted gear.
+Four red dots mark the permanent lock. You can still train, repair and enchant the gear. You can no longer reroll or donate its traits.
 
 ## Example from an older world
 
@@ -25,7 +25,7 @@ The chestplate below has four traits. After conversion, it keeps Low Health Guar
 
 > **Private preview for Minecraft 26.3 (1.6.6)**
 >
-> On this chestplate, [Emergency Healing](Traits.md#armor) becomes Natural Regeneration because the chestplate already has Low Health Guard. The two stars carry over.
+> On this chestplate, [Emergency Healing](Traits.md#armor) becomes Natural Regeneration because the chestplate already has Low Health Guard. The two stars carry over. Weapons with Deadly Precision gain [Pursuit](Trait-Synergies.md) and keep their traits, stars and Ascendant lock.
 
 ![A chestplate before conversion with three stars on Low Health Guard, two on Emergency Healing, one on Evasion and four on Effect Resist](images/armor-ranks.png)
 

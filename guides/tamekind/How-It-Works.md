@@ -8,7 +8,7 @@ Walk or crouch to approach without startling animals. A sprint aimed within 1.5 
 
 A lookout that spots danger turns toward it and gives a pitched call with a brief particle above its head. Nearby animals of the same species can respond even if only the lookout saw the threat. Solid cover blocks direct sight.
 
-> **Private preview for Minecraft 26.3 (1.1.1-alpha.1)**
+> **Private preview for Minecraft 26.3 (1.1.1-alpha.2)**
 >
 > | Watch for | What happens |
 > | --- | --- |
@@ -18,8 +18,11 @@ A lookout that spots danger turns toward it and gives a pitched call with a brie
 > | Horses, donkeys and mules | They travel together as one herd. |
 > | Young animals near predators | Adults can step between their young and the threat. |
 > | Alarms | A cow can warn a flock of sheep within 16 blocks. A sheep must see the predator itself to pass on the warning. |
+> | Repeated kills | Adults must see both the victim and the killer. After three kills they can face the threat for up to half a second before running. Further kills during the alarm won’t keep them still. |
+> | Passive trust | A calm animal bonds with the closest player it can see within eight blocks. An owned animal only bonds with its owner. |
+> | Riding | At 20% trust a mount gains 3% of its base speed. At full trust it gains 15%. Dismounting removes the bonus. |
 >
-> Bell training and empty-hand cattle calls only apply to the public release. Use wheat or a lead to guide cows in this preview. Feeding trust no longer spreads through walls, floors or fences.
+> Bell training and empty-hand cattle calls only apply to the public release. Use wheat or a lead to guide cows in this preview. Feeding trust no longer spreads through walls, floors or fences. When a herd stampedes, only animals fleeing together add force. Several collisions in one tick give you one combined shove.
 
 ### Find the new interactions
 

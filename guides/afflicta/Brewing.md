@@ -4,8 +4,7 @@ Start with water bottles and nether wart in a fueled brewing stand. Once you hav
 
 | Ingredient | Potion | What it does |
 | --- | --- | --- |
-| Turtle scute | Guard | Drink for Bulwark II (50%) or splash for Bulwark I (25%). The next damaging hit spends it. Unused levels expire after 8s. |
-| Lightning rod | Grounding | Clear Shock and prevent new Shock and chain lightning jumps for 30 seconds. |
+| Turtle scute | Guard | Drink for Bulwark II (50%) or splash for Bulwark I (25%). The next damaging hit spends it. Unused levels expire after 30s. |
 | Slimeball | Etching | Apply one level of Corroded. Throw this one at an enemy. |
 
 ## Splash potions and arrows
@@ -16,7 +15,7 @@ Start with water bottles and nether wart in a fueled brewing stand. Once you hav
 
 ## Which bottle should I bring?
 
-**Ocean monument**. Drink Grounding before you swim into view of the guardians. If a teammate starts sparking, splash them with Grounding before another beam hits. [Lightning](Combat.md#chain-lightning) strikes as soon as they reach Shock III.
+**Ocean monument**. A guardian beam adds two levels of Shock. Get behind a wall before a second guardian can finish charging.
 
 **Armored enemies**. Throw Etching before you attack. Corroded I lowers 20 armor points to 16. Corroded II lowers them to 12. The effect leaves health and equipment durability intact. Each level lasts six seconds from the hit that applied it. Milk clears both at once.
 

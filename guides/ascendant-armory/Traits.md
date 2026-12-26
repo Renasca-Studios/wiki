@@ -11,6 +11,8 @@ A hit that damages a target and leaves it alive adds charge. At **100**, the eff
 > **Private preview for Minecraft 26.3 (1.6.6)**
 >
 > Killing hits also add charge. If a kill fills the meter, it shows **100/100** until your next qualifying hit leaves the target alive. You can save one activation and keep the excess charge from the hit that filled the meter. Pinning still requires a critical shot.
+>
+> Heal Suppress lasts 80 game ticks. Pausing the world now pauses the effect.
 
 | Trait | Weapons | Charge per hit at 1 star | At 4 stars | Effect |
 | --- | --- | ---: | ---: | --- |
@@ -42,9 +44,13 @@ A hit that damages a target and leaves it alive adds charge. At **100**, the eff
 
 > **Private preview for Minecraft 26.3 (1.6.6)**
 >
-> **Overcharge Damage** applies when you hold a fully drawn bow, a ready trident or a loaded crossbow for **one extra second** before firing. Keep the same crossbow in the same hand. A critical hit alone no longer triggers Overcharge.
+> **Searing** works on melee and ranged weapons. If the target was already burning when the hit landed, deal **5%, 10%, 15% or 20%** extra damage at one through four stars. Only hits against burning hostile mobs earn [practice](Practice.md) for Searing. A hit that starts a fire won’t qualify on its own.
 >
-> With both traits at their standard one-star values, an overcharged shot gets 14% extra damage. A critical shot gets 17.5%. A shot that does both gets **31.5%**.
+> **Chain Damage** starts over when you switch weapons or targets. Only hits with the trait build the streak.
+>
+> **Overcharge Damage** applies when you hold a fully drawn bow, a ready trident or a loaded crossbow for **one extra second** before firing. Keep the same crossbow in the same hand. A critical hit alone no longer triggers Overcharge. From the start of a bow draw, that’s two seconds with an ordinary bow or 1.5 seconds with Regalia’s Quickstring.
+>
+> With **Overcharge Damage** and **Critical Damage** at one star, an overcharged shot gets 14% extra damage. A critical shot gets 17.5%. A shot that does both gets **31.5%**.
 
 ## Armor
 
@@ -52,7 +58,11 @@ A hit that damages a target and leaves it alive adds charge. At **100**, the eff
 >
 > **Emergency Healing** is gone from armor, loot and anvil offers. Existing gear converts on login, pickup or equip. You get **Low Health Guard** in the same slot. If you have it already, you get the first unused trait from Natural Regeneration, Melee Resistance, Max Health, Effect Resist and Sneak Guard, in that order.
 >
+> Evasion and damage guards can’t protect you from the void or other damage that bypasses invulnerability.
+>
 > You keep the stars, progress and relative strength of the roll. Other traits and the Ascendant lock stay intact. Regalia’s [Second Wind Ring](https://renasca-studios.github.io/wiki/regalia/jewelry/#second-wind) now offers the healing effect separately.
+>
+> Stamina is now called Endurance. Existing gear keeps its rolls and stars. This trait affects hunger only. It leaves Combat Evolved’s stamina bar alone.
 
 | Trait | Effect at rank 1 |
 | --- | --- |
@@ -77,7 +87,7 @@ A hit that damages a target and leaves it alive adds charge. At **100**, the eff
 | Stealth | All four pools | Reduce detection range by 0.65 blocks. |
 | Repair Discount | All four pools | Reduce anvil repair costs by 10%. |
 | Natural Regeneration | Armor and tools | Recover 12.5% more HP from natural healing. |
-| Stamina | Armor and tools | Gain 0.4 stamina points before exertion increases hunger. |
+| Endurance (Stamina in 1.6.5) | Armor and tools | Raises the threshold for losing saturation or food from 4 to 4.4 exhaustion points. |
 
 ## Curses
 

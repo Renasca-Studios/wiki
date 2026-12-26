@@ -8,7 +8,9 @@ A sword with **Frostbite** slows enemies. Add **Execution Damage** and you’ll 
 >
 > Killing hits [build charge](Traits.md#charge). If a kill fills the meter, the effect waits for a target that survives. For [Overcharge Damage](Traits.md#weapons), hold a ready ranged weapon for one extra second before firing.
 >
-> This preview drops [Artifacts support](Compatibility.md#other-integrations). Equipped artifacts no longer grant Armory bonuses.
+> [Searing](Traits.md#weapons) adds 5% damage per star against targets already on fire. Only hits on burning hostiles train it. [Deadly Precision](Trait-Synergies.md) becomes Pursuit. Equipped artifacts no longer grant Armory bonuses.
+>
+> Servers require **Armory 1.6.6** on every client. The [grindstone](Anvil-Mechanics.md#disenchant-your-gear) keeps your gear and traits. There’s no longer an option to destroy equipment for cores.
 >
 > **Emergency Healing** becomes [Low Health Guard or another unused trait](Traits.md#armor). You keep your stars and progress. For healing after a hit, look for Regalia’s [Second Wind Ring](https://renasca-studios.github.io/wiki/regalia/jewelry/#second-wind).
 
@@ -25,7 +27,7 @@ A sword with **Frostbite** slows enemies. Add **Execution Damage** and you’ll 
 - **Add another trait.** Gear can hold up to three. Each positive trait can reach [four stars](Practice.md), even if it’s the only one.
 - **Replace just one.** A [Chaos Core](Anvil-Mechanics.md#reroll) lets you pick which trait goes. The others keep their stars.
 - **Make it Ascendant.** At three traits, [spend one Ascension Core and 12 levels](Anvil-Mechanics.md#make-it-ascendant) for a permanent effect. This locks all three traits. They can still earn stars.
-- **Disenchant your gear.** Take the regular grindstone output to keep the item and its traits. [Salvage](Anvil-Mechanics.md#salvage) destroys it for a refund.
+- **Disenchant your gear.** Take the [grindstone output](Anvil-Mechanics.md#disenchant-your-gear) to keep the item and its traits.
 
 ## Read the inventory dots
 

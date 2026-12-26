@@ -9,13 +9,14 @@ At three traits, [use one more Ascension Core at an anvil](Anvil-Mechanics.md#ma
 | Cryoexecution | Weapon with Frostbite and Execution Damage | +9–21% damage against slowed targets |
 | Plague Doctor | Weapon with Venom and Heal Suppress | +9–21% damage against poisoned targets |
 | Stormbreaker | Weapon with Enfeeble and Wither | +9–21% damage against weakened targets |
-| Deadly Precision | Critical Chance and Critical Damage with Player Combat Evolved | Restore 8 stamina when a melee critical hit deals damage. |
 | Overflow | Weapon with Life Steal | Excess healing from Life Steal grants up to 1–3 HP of absorption for 8 seconds |
 | Pursuit | Any weapon | +4–10% damage against targets below half health |
 | Reprisal | Armor or a supported artifact | Hostile mobs that hit you get Slowness I for 2–5 seconds |
 | Tempo | Mining tool | Mine with the right tool to gain Haste I for 2–5 seconds |
 
 > **Private preview for Minecraft 26.3 (1.6.6)**
+>
+> Weapons with Deadly Precision keep their traits, stars and Ascendant lock. Their final effect becomes **Pursuit**, which rewards hitting targets below half health. **Tempo** still grants Haste when you mine a replacement block at the same spot.
 >
 > Reprisal requires armor. [Artifacts](Compatibility.md#other-integrations) no longer grant Armory effects.
 
@@ -27,7 +28,7 @@ Overflow cannot stack with other absorption. Wearing several pieces with Reprisa
 
 ## Do I need to train before choosing?
 
-No. Add up the [stars](Practice.md) on all three traits to check your effect’s strength. Each trait can earn up to four stars, for a total of twelve. Deadly Precision always restores 8 stamina.
+No. Add up the [stars](Practice.md) on all three traits to check your effect’s strength. Each trait can earn up to four stars, for a total of twelve.
 
 | Total stars | Cryoexecution, Plague Doctor or Stormbreaker | Overflow limit | Pursuit | Reprisal or Tempo |
 | ---: | ---: | ---: | ---: | ---: |

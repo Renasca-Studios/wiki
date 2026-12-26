@@ -109,9 +109,11 @@
 <p>The flags <code>respectLeashedAnimals</code>, <code>respectMountedAnimals</code>, <code>respectNamedAnimals</code>, <code>respectBreedingAnimals</code> and <code>respectTamedAnimals</code> default to true. They prevent Tamekind movement goals from starting and interrupt a current movement goal when its animal becomes exempt. Tamed mounts such as horses, llamas and camels count too. Feeding and trust can still work for these animals.</p>
 <p>In 1.1.0, <code>breedingCrowdControlEnabled</code> checks the number of same-species animals nearby when an ordinary feed would begin breeding. The chance of refusing increases between <code>breedingCrowdSoftLimit</code> and <code>breedingCrowdHardLimit</code>. Refusal leaves the food with the player. Growth and pet healing remain available.</p>
 <blockquote data-preview-mc="26.3">
-<p><strong>Private preview for Minecraft 26.3 (1.1.1-alpha.1)</strong></p>
+<p><strong>Private preview for Minecraft 26.3 (1.1.1-alpha.2)</strong></p>
 <p>New configs have no breeding limit. With <code>breedingCrowdControlEnabled=true</code>, animals in the same pen count toward <code>breedingCrowdHardLimit</code> (24 by default) within <code>breedingCrowdRadius</code> (6 blocks). The soft limit is ignored. Breeding no longer fails at random.</p>
 <p>Nest visits, wallowing and searches for grass use <code>dailyRhythmEnabled</code> and <code>grazeSearchRadius</code> (5 blocks). A hen can return to a nest she remembers within <code>herdSearchRadius</code>. Only animals fleeing together add force to a stampede. Simultaneous collisions give each target one combined shove.</p>
+<p><code>calmerBreedingTrustThreshold</code> no longer affects riding speed. Passive trust requires sight and uses <code>idleBondRadius</code> (8 blocks) and <code>idleBondTickInterval</code> (600 ticks).</p>
+<p>With <code>territorialRetaliationEnabled</code>, adults count only kills they see. By default, three kills with no more than five minutes between them trigger a warning of up to 10 ticks. <code>cullVengeanceTicks</code> controls how long animals remember that warning (two minutes by default). More kills refresh the memory without extending the pause.</p>
 </blockquote>
 <p>Both grass consumption and crop trampling require the <code>minecraft:mob_griefing</code> game rule. You can disable this rule and still see animals grazing.</p>
 <h3 id="performance">Performance</h3>

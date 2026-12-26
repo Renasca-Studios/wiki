@@ -21,6 +21,12 @@ Kills in a faction's own territory draw more heat. Each gain gives you five minu
 > When rival illagers turn on each other, both melee hits and arrows can hurt their opponent. Squadmates and bystanders still have friendly-fire protection. Ash Banner raiders can set you on fire only when they deal damage.
 >
 > Faction heat goes to the killer and anyone who damaged that illager in the previous 30 seconds. Those same players share the faction reset for killing a Warmarshal. Witnesses remember the killer, even on the first kill if a notable illager or a group of three saw it.
+>
+> Every ten seconds, your group can face one new encounter. Crusades take priority, followed by revenge parties, bounty hunters and patrols. Even solo, a patrol gives you 12 minutes before the same faction can send a crusade.
+>
+> A crusade with more than eight attackers splits into two squads approaching from different directions. The total number stays the same. Each squad waits six seconds between orders.
+>
+> When a bounty hunter survives a killing blow, it gains Strength I for eight seconds.
 
 ## Vindicators
 

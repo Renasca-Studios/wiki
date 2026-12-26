@@ -44,25 +44,10 @@ Put a three-trait item on the left and an **Ascension Core** on the right. You c
 
 Four red clusters flash as the item becomes Ascendant. Four red dots on the icon mark the locked item. You can still earn stars, repair it, enchant it and use a grindstone. Chaos Cores and trait donations no longer work.
 
-## Disenchant without losing the item
+## Disenchant your gear
 
-Take the **regular grindstone output** to remove removable enchantments. You keep the item, its traits and training. A grindstone cannot remove a curse trait or undo an Ascendant choice.
+Use a grindstone to remove ordinary enchantments. Take the output to keep the item, its traits and their progress. The grindstone leaves curse traits and your Ascendant choice in place.
 
-## Salvage
-
-**Salvage destroys the entire item**, including its enchantments and traits.
-
-1. Put the gear alone in either grindstone slot.
-2. Select **Salvage...** to review the refund.
-3. Choose **Cancel** to keep the item or **Destroy item** to accept. Make room for any returned cores first.
-
-| Traits | Ascension Cores returned by default | Survival XP points |
-| ---: | ---: | ---: |
-| 1 | 0 | 27 |
-| 2 | 1 | 55 |
-| 3 | 1 | 82 |
-| 4 (older gear only) | 2 | 110 |
-
-Found and added traits count equally. A sword you found with two traits gives the same reward as one you upgraded twice. Stars, rerolls and the Ascendant effect add no extra credit.
-
-You can salvage at level zero. Each trait is worth 55 XP before the refund. You receive half the total, rounded down. Creative players receive no XP. [Converted gear](Tiers.md) keeps its fourth credit if it had one.
+> **Private preview for Minecraft 26.3 (1.6.6)**
+>
+> Armory removes salvage and its settings. The grindstone works as it does in vanilla. Disenchanting still gives the usual enchantment XP and keeps your Armory traits.

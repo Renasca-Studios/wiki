@@ -7,15 +7,16 @@
   <button type="button" class="search" aria-label="Search the wiki"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button>
   <nav aria-label="Community"><a href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a><a href="https://github.com/Renasca-Studios/wiki" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></nav>
 </div></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide" id="content"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/heartsight.png" alt=""><a href="/wiki/heartsight/">Heartsight</a></div>
-        <div class="editions" data-games="26.3"><label>Minecraft <strong>26.3</strong></label><span class="release">0.1.0-alpha.6</span></div>
+        <div class="editions" data-games="26.3"><label>Minecraft <strong>26.3</strong></label><span class="release">0.1.0-alpha.7</span></div>
         <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
         <nav id="sections" aria-label="Heartsight guide"><a aria-current="page" href="/wiki/heartsight/">Getting started</a></nav></aside><article><h1 id="heartsight">Heartsight</h1>
 <p>See how much health a mob or another player has left. A bar appears above their head when they take damage or gain absorption.</p>
 <p><img src="/wiki/heartsight/images/absorption.png" alt="A cow has 6 health and 4 absorption. A pig has 10 health and 5 absorption. A sheep has 4 health and Bulwark II." loading="lazy"></p>
 <h2 id="reading-the-bars">Reading the bars</h2>
 <p>The <strong>red bar</strong> shows health. Two HP equal one heart. The <strong>gold bar</strong> above it shows absorption, the extra HP that take damage first.</p>
-<p>The pig started with <strong>10 +8</strong>. After a hit for 3 damage, it still has 10 HP and the gold number reads <strong>+5</strong>. Both bars use the same scale. If absorption fills the bar, the number still shows the full amount.</p>
-<p>Icons above the bar show up to six active effects. A small <strong>2</strong> on an icon means level II. Boss bars keep their own colors and divisions.</p>
+<p>The pig started with <strong>10 +8</strong>. After a hit for 3 damage, it still has 10 HP and the gold number reads <strong>+5</strong>. Both bars use the same scale. A plus sign inside a full gold strip means absorption exceeds maximum health. The number shows the full amount.</p>
+<p>Icons above the bar show up to six active effects. Harmful effects and movement effects come first. A small <strong>2</strong> on an icon means level II. A <strong>+2</strong> beside the icons means two more effects are active. Boss bars keep their own colors and divisions.</p>
+<p>Aim at an enemy with a harmful effect like Slowness or Afflicta’s Corroded to see the bar even at full health. Look away and healthy targets fade out again.</p>
 <h2 id="distance-and-curse">Distance and Curse</h2>
 <p>At the same distance, a chicken has a shorter bar than a zombie, and an iron golem has a longer one. Maximum HP sets the width. A hit changes the red fill. Absorption adds a gold strip without stretching the bar.</p>
 <p>Bars shrink as the target moves away. Long names scale down to fit. If the name needs the whole line, the HP number moves beside the bar. When text gets too small to read, only the bars remain. Moving closer brings the names, HP and effect icons back.</p>
@@ -23,14 +24,14 @@
 <p><img src="/wiki/heartsight/images/curse.png" alt="A player at 14 HP has purple across the last three hearts of the overhead bar. The local player has three cracked purple hearts on the right of the HUD." loading="lazy"></p>
 <h2 id="why-did-a-bar-disappear">Why did a bar disappear?</h2>
 <ul>
-<li>At full health with no absorption or locked hearts, the bar fades out in about three quarters of a second.</li>
+<li>At full health with no absorption or locked hearts, the bar fades out in about three quarters of a second unless you’re aiming at a target with a harmful effect.</li>
 <li>Bars only appear within 32 blocks and in clear view. Sneaking players, invisible targets and players hidden by team settings stay hidden.</li>
-<li>In a crowd, up to 12 bars appear at once. Nearby targets get priority. If two bars overlap, one moves up or disappears until there is room.</li>
+<li>In a crowd, up to 12 bars appear at once. The target under your crosshair gets first choice, followed by your most recent attacker and then the closest targets. If two bars overlap, one moves up or disappears until there is room.</li>
 <li>You see your own health on the hotbar. Spectators see no overhead bars.</li>
 </ul>
 <h2 id="multiplayer">Multiplayer</h2>
-<p>Install Heartsight and Fabric API on your client to see the bars. Adding the same build to the server lets you see mob absorption and effect icons that Minecraft can otherwise leave out. Friends without Heartsight can still join.</p>
-<p>In <strong>alpha.6</strong>, the server sends effect icons only for visible targets within 32 blocks. If someone crouches, turns invisible or disappears behind cover, their icons clear that same tick. Team rules that hide a player’s name also hide their icons.</p>
+<p>Install Heartsight and Fabric API on your client to see the bars. If the server runs <strong>Heartsight alpha.7</strong>, you must have the same version to join. Servers with Heartsight can send mob absorption and effects that Minecraft sometimes leaves out.</p>
+<p>Use <strong>alpha.7</strong> on both sides to share short-lived effects and the overflow count. The server sends icons only for visible targets within 32 blocks. If someone crouches, turns invisible or disappears behind cover, their icons clear that same tick. Team rules that hide a player’s name also hide their icons.</p>
 <p>Earlier builds were called <strong>Lifelines</strong>. Replace the old jar when you update. Both names use the same mod ID.</p>
 <p><strong>Alpha for Fabric 26.3.</strong> This build has no settings screen or configuration file yet. There is no public download.</p>
 </article></main>

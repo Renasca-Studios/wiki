@@ -18,7 +18,7 @@ At **Shock III**, lightning strikes immediately. Each jump picks the nearest vis
 | First jump | 1½ hearts |
 | Second jump | 1 heart |
 
-Each enemy can be hit once per chain. Jumps deal damage without adding Shock. They skip calm animals and anyone protected by [Grounding](Brewing.md). Direct hits can still affect your pets. Other players can be struck when PvP and team rules allow it.
+Each enemy can be hit once per chain. Jumps deal damage without adding Shock. They skip calm animals. Direct hits can still affect your pets. Other players can be struck when PvP and team rules allow it.
 
 The first target loses all three levels. **Overloaded** flashes for a second. A hit during that second can already start a new chain.
 
@@ -36,15 +36,19 @@ A shield alone grants no **Bulwark**. Drink a [Potion of Guard](Brewing.md) for 
 | II | 50% |
 | III | 75% |
 
-Each level expires separately after eight seconds. The next damaging hit spends all your levels at once. Fully blocking a hit keeps them, even against an axe.
+Each level expires separately after 30 seconds. The next damaging hit spends all your levels at once. Fully blocking a hit keeps them, even against an axe.
 
 With Regalia’s [**Rampart Ring**](https://renasca-studios.github.io/wiki/regalia/jewelry/#rampart) equipped, blocking a hit grants one level. You can keep your shield raised. The ring takes two seconds to recharge.
 
 With the [**Arc Gap Ring**](https://renasca-studios.github.io/wiki/regalia/jewelry/#arc-gap), blocking a hit adds one level of Shock to visible enemies within four blocks. You can keep blocking, even if you have no Shock yourself. Your own Shock stays unchanged. Each pulse costs two extra shield durability in total and takes three seconds to recharge. Unbreaking applies.
 
-If your shield breaks or gets disabled, [**Last Bastion**](https://renasca-studios.github.io/wiki/regalia/jewelry/#last-bastion) knocks back enemies within four blocks and gives you Bulwark III for eight seconds. The ring has no cooldown.
+If your shield breaks or gets disabled, [**Last Bastion**](https://renasca-studios.github.io/wiki/regalia/jewelry/#last-bastion) knocks back enemies within four blocks and gives you Bulwark III for 30 seconds. The ring has no cooldown.
 
-With **Iron Vow**, each level lasts 16 seconds. Your nearest teammate within eight blocks can use your Bulwark. The stronger defense pays for the hit. If both levels match, the player taking the hit spends theirs.
+With **Iron Vow**, each level lasts 60 seconds. Your nearest teammate within eight blocks can use your Bulwark. The stronger defense pays for the hit. If both levels match, the player taking the hit spends theirs.
+
+## Corroded
+
+[Etching](Brewing.md) takes away 20% of a target’s armor per level, up to 40%. With Regalia’s **Caustic Ring**, taking damage applies both levels at once to enemies within six blocks. Each level lasts six seconds. Caustic has no cooldown.
 
 ## Axes and Exposed
 

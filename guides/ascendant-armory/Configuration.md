@@ -17,8 +17,6 @@ Armory ignores old per-upgrade prices and enchantment limits. Adding or replacin
 | `maxLevel` | 3 | Maximum trait count for new gear, from 1 to 3. Set to 3 to allow the final Ascendant upgrade at an anvil. |
 | `showInventoryLevelMarkers` | true | Show trait dots on item icons. Set to `false` on the client and restart to hide them. |
 | `playAnvilFeedback` | true | Extra anvil sounds and messages |
-| `enableSalvage` | true | Enable [grindstone salvage](Anvil-Mechanics.md#salvage) |
-| `salvageRefundPercent` | 0.5 | Cores returned per trait, rounded down. XP refunds stay fixed. |
 | `chaosGambleMode` | false | Vary the base strength of Chaos replacements |
 
 With gambling on, each replacement has a 25% chance of the weakest value, a 25% chance to exceed the strongest normal value and a 50% chance to land within the usual range.

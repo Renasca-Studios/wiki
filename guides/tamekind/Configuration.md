@@ -58,11 +58,15 @@ The flags `respectLeashedAnimals`, `respectMountedAnimals`, `respectNamedAnimals
 
 In 1.1.0, `breedingCrowdControlEnabled` checks the number of same-species animals nearby when an ordinary feed would begin breeding. The chance of refusing increases between `breedingCrowdSoftLimit` and `breedingCrowdHardLimit`. Refusal leaves the food with the player. Growth and pet healing remain available.
 
-> **Private preview for Minecraft 26.3 (1.1.1-alpha.1)**
+> **Private preview for Minecraft 26.3 (1.1.1-alpha.2)**
 >
 > New configs have no breeding limit. With `breedingCrowdControlEnabled=true`, animals in the same pen count toward `breedingCrowdHardLimit` (24 by default) within `breedingCrowdRadius` (6 blocks). The soft limit is ignored. Breeding no longer fails at random.
 >
 > Nest visits, wallowing and searches for grass use `dailyRhythmEnabled` and `grazeSearchRadius` (5 blocks). A hen can return to a nest she remembers within `herdSearchRadius`. Only animals fleeing together add force to a stampede. Simultaneous collisions give each target one combined shove.
+>
+> `calmerBreedingTrustThreshold` no longer affects riding speed. Passive trust requires sight and uses `idleBondRadius` (8 blocks) and `idleBondTickInterval` (600 ticks).
+>
+> With `territorialRetaliationEnabled`, adults count only kills they see. By default, three kills with no more than five minutes between them trigger a warning of up to 10 ticks. `cullVengeanceTicks` controls how long animals remember that warning (two minutes by default). More kills refresh the memory without extending the pause.
 
 Both grass consumption and crop trampling require the `minecraft:mob_griefing` game rule. You can disable this rule and still see animals grazing.
 

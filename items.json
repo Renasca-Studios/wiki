@@ -16,6 +16,11 @@
     "penalty": true
   },
   {
+    "name": "Antivenom Ring",
+    "tag": "Venom",
+    "image": "antivenom.png"
+  },
+  {
     "name": "Arrowcatch Ring",
     "tag": "Guard",
     "image": "arrowcatch.png"
@@ -45,11 +50,6 @@
     "tag": "Healing",
     "image": "bitter_root.png",
     "penalty": true
-  },
-  {
-    "name": "Blind Spot Ring",
-    "tag": "Blink",
-    "image": "blind_spot.png"
   },
   {
     "name": "Blood Pact Amulet",
@@ -187,11 +187,6 @@
     "image": "hemlock.png"
   },
   {
-    "name": "High Tide Amulet",
-    "tag": "Diving",
-    "image": "high_tide.png"
-  },
-  {
     "name": "Hollow Crown Amulet",
     "tag": "Blood",
     "image": "hollow_crown.png"
@@ -212,11 +207,6 @@
     "tag": "Guard",
     "image": "iron_debt.png",
     "penalty": true
-  },
-  {
-    "name": "Keel Ring",
-    "tag": "Guard",
-    "image": "keel.png"
   },
   {
     "name": "Keystone Amulet",
@@ -261,9 +251,9 @@
     "penalty": true
   },
   {
-    "name": "Long Toss Ring",
-    "tag": "Brewing",
-    "image": "long_toss.png"
+    "name": "Marrow Ring",
+    "tag": "Curse",
+    "image": "marrow.png"
   },
   {
     "name": "Mercy Ring",
@@ -303,11 +293,6 @@
     "image": "open_hand.png"
   },
   {
-    "name": "Ore Press Ring",
-    "tag": "Mining",
-    "image": "ore_press.png"
-  },
-  {
     "name": "Pale Thorn Ring",
     "tag": "Blood",
     "image": "pale_thorn.png"
@@ -317,6 +302,11 @@
     "tag": "Curse",
     "image": "penance.png",
     "penalty": true
+  },
+  {
+    "name": "Pestilence Ring",
+    "tag": "Venom",
+    "image": "long_toss.png"
   },
   {
     "name": "Piton Ring",
@@ -352,11 +342,6 @@
     "penalty": true
   },
   {
-    "name": "Ratchet Ring",
-    "tag": "Redstone",
-    "image": "ratchet.png"
-  },
-  {
     "name": "Recurve Amulet",
     "tag": "Volley",
     "image": "recurve.png"
@@ -377,24 +362,14 @@
     "image": "saints_bell.png"
   },
   {
-    "name": "Salvager Ring",
-    "tag": "Mining",
-    "image": "salvager.png"
-  },
-  {
-    "name": "Scaffold Ring",
-    "tag": "Building",
-    "image": "scaffold.png"
+    "name": "Salt Ring",
+    "tag": "Diving",
+    "image": "salt.png"
   },
   {
     "name": "Second Helping Ring",
     "tag": "Healing",
     "image": "second_helping.png"
-  },
-  {
-    "name": "Second Thoughts Ring",
-    "tag": "Building",
-    "image": "second_thoughts.png"
   },
   {
     "name": "Second Wind Ring",
@@ -433,6 +408,11 @@
     "penalty": true
   },
   {
+    "name": "Snowdrop Ring",
+    "tag": "Travel",
+    "image": "snowdrop.png"
+  },
+  {
     "name": "Snowshoe Ring",
     "tag": "Travel",
     "image": "snowshoe.png"
@@ -441,16 +421,6 @@
     "name": "Soft Landing Ring",
     "tag": "Farming",
     "image": "soft_landing.png"
-  },
-  {
-    "name": "Soft Step Ring",
-    "tag": "Survival",
-    "image": "soft_step.png"
-  },
-  {
-    "name": "Spare String Ring",
-    "tag": "Survival",
-    "image": "spare_string.png"
   },
   {
     "name": "Sparrow Ring",
@@ -523,11 +493,6 @@
     "name": "Undertow Ring",
     "tag": "Diving",
     "image": "undertow.png"
-  },
-  {
-    "name": "Updraft Ring",
-    "tag": "Travel",
-    "image": "updraft.png"
   },
   {
     "name": "Vault Ring",
@@ -604,6 +569,12 @@
     "name": "Copper Coil Ring",
     "tag": "Storm",
     "image": "copper_coil.png",
+    "requires": "Afflicta"
+  },
+  {
+    "name": "Enamel Ring",
+    "tag": "Guard",
+    "image": "enamel.png",
     "requires": "Afflicta"
   },
   {

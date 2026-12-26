@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Stars &amp; practice | Ascendant Armory | Renasca Wiki</title><meta name="description" content="Choose traits at the anvil and earn stars by using your gear.">
-    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css?v=8d72ed9ea6">
+    <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css?v=8d72ed9ea6"><style>main:not(:has(#minecraft option[value="26.3"]:checked)) [data-preview-mc="26.3"]{display:none}</style>
     <script defer src="/wiki/assets/wiki.js?v=a529d00aa5"></script>
     </head><body><a class="skip" href="#content">Skip to content</a><header><div class="top">
   <a class="brand" href="/wiki/"><img width="34" height="34" alt="" src="/wiki/assets/renasca.webp">Renasca <span>Wiki</span></a>
@@ -14,7 +14,7 @@
         <nav id="sections" aria-label="Ascendant Armory guide"><a  href="/wiki/ascendant-armory/">Getting started</a><details><summary>Upgrading gear</summary><a  href="/wiki/ascendant-armory/cores/">Core recipes</a><a  href="/wiki/ascendant-armory/anvil-mechanics/">Anvil &amp; salvage</a><a  href="/wiki/ascendant-armory/loot-distribution/">Loot distribution</a><a  href="/wiki/ascendant-armory/tiers/">Older gear</a></details><details open><summary>Traits &amp; training</summary><a  href="/wiki/ascendant-armory/traits/">Traits</a><a aria-current="page" href="/wiki/ascendant-armory/practice/">Stars &amp; practice</a><a  href="/wiki/ascendant-armory/trait-synergies/">Ascendant effects</a><a  href="/wiki/ascendant-armory/advancements/">Advancements</a></details><details><summary>Setup &amp; commands</summary><a  href="/wiki/ascendant-armory/commands/">Commands</a><a  href="/wiki/ascendant-armory/configuration/">Configuration</a><a  href="/wiki/ascendant-armory/compatibility/">Compatibility</a></details></nav></aside><article><h1 id="stars-and-practice">Stars and practice</h1>
 <p><strong>✦✦✦ Frostbite</strong> means Frostbite is rank three. On a sword, <strong>33/150</strong> means you’ve landed 33 of the 150 hits needed for the fourth star. Hold <strong>Shift</strong> for effects, charge and training instructions, or use <code>/ascensioncores practice</code> with the item in your main hand for the full chat report.</p>
 <h2 id="does-practice-split-between-traits">Does practice split between traits?</h2>
-<p>Every qualifying action gives <strong>one use to each positive trait</strong> on the item. A single sword hit can train three traits at once. This costs no XP. Curses never train. At four stars the bar disappears.</p>
+<p>Every qualifying action gives <strong>one use to each eligible trait</strong> on the item. A single sword hit can train three traits at once. This costs no XP. Curses never train. At four stars the bar disappears.</p>
 <table>
 <thead>
 <tr>
@@ -61,7 +61,14 @@
 </tr>
 </tbody>
 </table>
-<p>Weapon and armor practice each have a 10-tick cooldown. Mining the same spot again within five minutes normally earns no practice. A fresh vein counts block by block.</p>
+<p>In the public 1.6.5 release, weapon and armor practice each have a 10-tick cooldown. Mining the same spot again within five minutes normally earns no practice. A fresh vein counts block by block.</p>
+<blockquote data-preview-mc="26.3">
+<p><strong>Private preview for Minecraft 26.3 (1.6.6)</strong></p>
+<p><strong>Survival and Adventure</strong> both count. You must deal damage to a hostile mob with active AI or break a block you’re allowed to mine. Hitting an ally earns nothing.</p>
+<p>Each successful attack or projectile can train a weapon once. A sweep or piercing arrow through several enemies still counts once per trait. Two separate arrows can both count even if they land on the same tick. Armor keeps its 10-tick cooldown.</p>
+<p><strong>Searing</strong> only trains on targets already burning. Your other eligible traits can train on the same hit.</p>
+<p>The five-minute mining limit tracks each miner separately. <a href="/wiki/ascendant-armory/trait-synergies/">Tempo</a> still grants Haste on a valid repeat break.</p>
+</blockquote>
 <h2 id="when-should-i-add-another-trait">When should I add another trait?</h2>
 <p>A sword’s first trait can reach four stars on its own after 300 qualifying hits. Adding another trait early lets it start training sooner. If the first trait has <strong>40/50</strong> hits when you add the second, ten more hits earn the first trait its second star and bring the new trait to <strong>10/50</strong>.</p>
 <h2 id="how-much-stronger-is-a-star">How much stronger is a star?</h2>

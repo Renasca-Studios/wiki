@@ -33,19 +33,24 @@ srv.listen(0,'127.0.0.1',async()=>{
   await shot('result');
   assert.equal(await page.locator('.piece').count(),JSON.parse(fs.readFileSync('items.json','utf8')).length);
   await page.goto(root+'regalia/jewelry/?collection=afflicta');
-  assert.equal(await page.locator('.piece:visible').count(),12);
+  assert.equal(await page.locator('.piece:visible').count(),13);
   await page.locator('#kind').selectOption('Ring');
-  assert.equal(await page.locator('.piece:visible').count(),10);
+  assert.equal(await page.locator('.piece:visible').count(),11);
   assert(await page.locator('#rampart').isVisible());
+  assert(await page.locator('#enamel').isVisible());
+  assert(await page.locator('#antivenom').isHidden());
   await page.locator('#kind').selectOption('Amulet');
   assert.equal(await page.locator('.piece:visible').count(),2);
   await page.locator('#collection').selectOption('base');
-  assert.equal(await page.locator('.piece:visible').count(),20);
+  assert.equal(await page.locator('.piece:visible').count(),19);
   assert.equal(await page.locator('#tag').count(),0);
   const penalties=page.getByRole('checkbox',{name:'Penalties', exact:true});
   await penalties.check();
   assert.equal(await page.locator('#kind').inputValue(),'Amulet');
   assert.equal(await page.locator('.piece:visible').count(),7);
+  for (const id of ['forgeheart','iron-debt','unbroken-seal','glass-heart','quarry-heart','mirror-shard','witchglass']) {
+    assert(await page.locator('#'+id+' p strong').isVisible(),id);
+  }
   for (const name of ['Blood Pact','Iron Debt','Unbroken Seal']) {
     const trade=page.locator('.piece:visible').filter({hasText:name});
     assert((await trade.innerText()).includes('Replace each ring penalty'));
@@ -119,6 +124,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert.equal(await preview.count(),3);
   assert((await preview.first().innerText()).includes('100/100'));
   assert((await preview.nth(1).innerText()).includes('31.5%'));
+  assert((await preview.nth(1).innerText()).includes('5%, 10%, 15% or 20%'));
   assert((await preview.last().innerText()).includes('Emergency Healing'));
   await page.locator('#minecraft').selectOption('26.4.1');
   assert.equal(await page.locator('[data-preview-mc]:visible').count(),0);
@@ -152,14 +158,14 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.goto(root+'tamekind/?mc=26.3');
   assert.equal(await page.locator('#minecraft').inputValue(),'26.3');
   assert.equal(await page.locator('.release').innerText(),'1.1.0');
-  assert((await preview.innerText()).includes('1.1.1-alpha.1'));
+  assert((await preview.innerText()).includes('1.1.1-alpha.2'));
   assert((await page.locator('.cf').getAttribute('href')).endsWith('10494998'));
   await selectVersion('#minecraft','26.4.1','/tamekind/');
   assert(await preview.isHidden());
   assert.equal(await page.locator('#minecraft').inputValue(),'26.4.1');
   assert((await page.locator('.cf').getAttribute('href')).endsWith('10495008'));
   await page.goto(root+'tamekind/how-it-works/?mc=26.3');
-  assert.equal(await preview.locator('tbody tr').count(),6);
+  assert.equal(await preview.locator('tbody tr').count(),9);
   await shot('tamekind');
   await page.goto(root+'dreambound/?mc=26.3');
   assert.equal(await page.locator('.release').innerText(),'1.2.3');
@@ -195,13 +201,35 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.waitForURL('**/culltag/v/1.1.2/?mc=26.2');
   assert.equal(await page.locator('.release').innerText(),'1.1.2');
   await page.goto(root+'regalia/');
-  assert.equal(await page.locator('.release').innerText(),'0.1.0-beta.19');
+  assert.equal(await page.locator('.release').innerText(),'0.1.0-beta.20');
   assert((await page.locator('article').innerText()).includes('Found in'));
   assert((await page.locator('.jar').getAttribute('href')).endsWith('regalia-0.1.0-beta.15-26.3.jar'));
   assert.equal(await page.locator('.editions strong').innerText(),'26.3');
   await page.goto(root+'regalia/jewelry/?mc=26.3');
-  for (const [id, words] of Object.entries({'blood-price':'Natural healing stops',kiln:'normal yield','split-reed':'up to 5 hearts','hollow-crown':'cap of 5',keel:'Prevents Levitation','arc-gap':'2 extra shield durability'})) {
+  for (const [id,words] of Object.entries({
+    'long-toss': 'Pestilence Ring',
+    hemlock: '10% more damage per distinct harmful effect',
+    'pale-thorn': 'more than half your max health in one hit',
+    forgeheart: 'below half durability',
+    caustic: 'Corroded II'
+  })) assert((await page.locator('#'+id).innerText()).includes(words),id);
+  for (const [id, words] of Object.entries({'blood-price':'Natural healing stops',kiln:'normal yield','split-reed':'up to 5 hearts','hollow-crown':'cap of 5','arc-gap':'2 extra shield durability'})) {
     assert((await page.locator('#'+id).innerText()).includes(words),id);
+  }
+  assert.equal(await page.locator('#keel').count(),0);
+  for (const [id,effect,source] of [
+    ['salt','Mining Fatigue','Buried treasure'],
+    ['marrow','Wither','Ruined portal'],
+    ['antivenom','Poison','Desert pyramid'],
+    ['snowdrop','Slowness','Snowy village house chest'],
+    ['enamel','Corroded','Expert armorer, 20 emeralds']
+  ]) {
+    const item=page.locator('#'+id), description=await item.innerText();
+    assert(description.includes(effect) && !description.includes('Cooldown'),id);
+    assert(!await item.locator('details').evaluate(el=>el.open));
+    await item.locator('summary').click();
+    assert((await item.innerText()).includes(source),id);
+    await item.locator('img').evaluate(img=>img.decode());
   }
   assert.equal(await page.locator('#bracer,#firefly,#flashpoint,#glazier,#honey-veil,#mosaic,#pocket-lever,#orchard').count(),0);
   assert((await page.locator('#second-wind').innerText()).includes('20% of your maximum health'));
@@ -225,10 +253,11 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.locator('a.card:has-text("Player Combat Evolved")').click();
   await page.waitForURL('**/player-combat-evolved/?mc=26.3');
   assert.equal(await page.locator('.downloads').count(),0);
-  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.26');
+  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.27');
   assert((await page.locator('article').innerText()).includes('2 blocks'));
   assert((await page.locator('article').innerText()).includes('Below 8'));
   assert((await page.locator('article').innerText()).includes('Early hits'));
+  assert((await page.locator('article').innerText()).includes('Multishot keeps its usual fan'));
   await page.goto(root+'?mc=26.3');
   await page.locator('a.card:has-text("Heartsight")').click();
   await page.waitForURL('**/heartsight/?mc=26.3');
@@ -236,7 +265,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.goto(root+'lifelines/?mc=26.3#multiplayer');
   await page.waitForURL('**/heartsight/?mc=26.3#multiplayer');
   await page.evaluate(()=>window.scrollTo(0,0));
-  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.6');
+  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.7');
   assert((await page.locator('article').innerText()).includes('same tick'));
   assert.equal(await page.locator('.downloads').count(),0);
   assert.equal(await page.locator('article img').count(),2);
@@ -252,11 +281,11 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.17');
   assert((await page.locator('article').innerText()).includes('25%, 50% or 75%'));
   assert.equal(await page.locator('.downloads').count(),0);
-  assert.equal(await page.locator('article img').count(),9);
+  assert.equal(await page.locator('article img').count(),8);
   await page.locator('article a[href*="brewing"]').first().click();
   await page.waitForURL('**/afflicta/brewing/?mc=26.3');
   await shot('brewing');
-  assert((await page.locator('article').innerText()).includes('Lightning rod'));
+  assert((await page.locator('article').innerText()).includes('Turtle scute'));
   await page.keyboard.press('/');
   await page.locator('dialog input').fill('Spore Cough');
   await page.waitForSelector('.results a[href*="afflicta/mob-attacks"]');

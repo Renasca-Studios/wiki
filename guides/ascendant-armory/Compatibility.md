@@ -19,7 +19,6 @@ The 26.4 jar includes Renasca’s unofficial port of Pufferfish’s Attributes. 
 
 - **[JEI](https://modrinth.com/mod/jei)** shows recipes, anvil examples and trait ranges. Install [MezzConfig](https://modrinth.com/mod/mezzconfig) with JEI.
 - **[Dreambound](https://modrinth.com/mod/dreambound)** 1.2.3 protects saved gear when you move it, earn stars or spend charge. Sleep again after adding or replacing a trait or choosing an Ascendant effect to save the changed item.
-- **[Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks)** works alongside [grindstone confirmation](Anvil-Mechanics.md#salvage). Scrolling and dragging cannot confirm salvage.
 - **[Warband](https://modrinth.com/mod/warband)** can raise [core drop rates](Loot-Distribution.md) on tougher mobs.
 
 ## Other integrations
@@ -35,6 +34,8 @@ Check the other mod’s supported Minecraft versions before installing.
 | Hostile Mobs Improve Over Time | Improved mobs can give a core bonus based on the player’s difficulty score. |
 
 > **Private preview for Minecraft 26.3 (1.6.6)**
+>
+> Servers using Armory 1.6.6 check your installed version before you join. If you have a different version or Armory is missing, install the same version as the server.
 >
 > **Artifacts support ends in this preview.** You can’t use cores on artifacts. Equipped artifacts no longer contribute traits or Ascendant effects. The table above describes the public release.
 

@@ -2,7 +2,7 @@
 
 ## Curse
 
-A cracking purple heart means you gained a mark. Every three marks lock one heart of maximum health for a minute. Each lock has its own timer. If you start with ten hearts, up to nine can be locked at once. Your last heart always stays available.
+A cracking purple heart means you gained a mark. Three marks apply Curse. Each level locks one heart of maximum health for a minute. Each lock has its own timer. If you start with ten hearts, up to nine can be locked at once. Your last heart always stays available.
 
 Each lock appears as a cracked purple heart at the right of your health row. Gold absorption hearts stay separate. [Heartsight](https://renasca-studios.github.io/wiki/heartsight/) also shows the locked portion on other players' health bars.
 
@@ -21,15 +21,15 @@ Partial marks fade one minute after the latest mark. **Milk** clears the partial
 
 ## Spore Cough
 
-When a bogged’s arrow hits a block, it can leave a spore cloud for six seconds. Move more than two blocks from the impact. Two seconds in the same cloud cause Spore Cough, even if you step out and back in. Shear the bogged to stop new clouds.
+When a bogged’s arrow hits a block, it can leave a spore cloud for six seconds. Move more than two blocks from the impact. Touch the cloud and you lose the ability to sprint immediately. Shear the bogged to stop new clouds.
 
-Spore Cough stops you sprinting for 24 seconds. Drink **milk or honey** to sprint again immediately. You get ten seconds of immunity after the cough ends.
+Spore Cough starts at 4 seconds. Each second you stay in the cloud adds 4 seconds. Leave after 5 seconds and the cough lasts another 24. Overlapping clouds count once. Drink **milk or honey** to sprint again immediately. You get ten seconds of immunity after the cough ends.
 
 ## Other attacks
 
 | Mob | What changes | Counter |
 | --- | --- | --- |
-| Guardian or elder guardian | A beam adds two levels of Shock. Even one existing level lets the beam trigger [chain lightning](Combat.md#chain-lightning). | Break line of sight or use [Grounding](Brewing.md). |
+| Guardian or elder guardian | A beam adds two levels of Shock. Even one existing level lets the beam trigger [chain lightning](Combat.md#chain-lightning). | Break line of sight. |
 | Witch | Against an armored player, each throw has a 50% chance to become Etching. A hit adds one level of Corroded. Against unarmored players, witches use their usual potions. | Watch for green bubbles and move away from the splash. |
 | Large slime or magma cube | A hit corrodes armor. | Wait six seconds per level or drink milk. |
-| Armored vindicator | Gains one level of Bulwark the first time it takes damage. | Its next hit taken deals 25% less damage. Use a quick hit first or wait eight seconds. |
+| Armored vindicator | Gains one level of Bulwark the first time it takes damage. | Its next hit taken deals 25% less damage. Use a quick hit first or wait 30 seconds. |

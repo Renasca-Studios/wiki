@@ -2,7 +2,7 @@
 
 **Spoilers ahead.** The [item list](Jewelry.md) gives you the effects without these locations.
 
-In the private beta.19 preview, you can look up a single piece in **Just Enough Items**. Hover over it, press **R** and open **Found in**. The source descriptions are available in English and Spanish.
+In the private beta.20 preview, you can look up a single piece in **Just Enough Items**. Hover over it, press **R** and open **Found in**. The source descriptions are available in English and Spanish.
 
 See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets. Check the [drop chances](#how-rewards-work) for which kills need player credit. Looting does not change the listed chances. Villager prices are in emeralds before demand and discounts. Jewelry offers can vary between villagers.
 
@@ -11,13 +11,13 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Adder’s Heart Amulet | Raid witch |
 | Adrenaline Ring | Pillager outpost or pillager captain (5%) |
 | Afterimage Ring | End city |
+| Antivenom Ring | Desert pyramid |
 | Arrowcatch Ring | Trial vault or skeleton (0.5%) |
 | Ballast Ring | Buried treasure |
 | Barbed Wire Ring | Mineshaft |
 | Bell Metal Ring | Expert armorer, 20 emeralds |
 | Bellows Ring | Nether fortress |
 | Bitter Root Ring | Expert cleric, 22 emeralds |
-| Blind Spot Ring | Ancient city |
 | Blood Pact Amulet | Elder Guardian |
 | Blood Price Ring | End city |
 | Canary Ring | Mineshaft |
@@ -44,13 +44,11 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Harvest Moon Amulet | Raid victory |
 | Hedgehog Ring | Trial chamber |
 | Hemlock Ring | Jungle temple |
-| High Tide Amulet | Elder Guardian |
 | Hollow Crown Amulet | Wither |
 | Homeward Ring | Craft with a compass and four copper ingots. Also available from an expert cartographer, 24 emeralds. |
 | Honeycomb Ring | Expert farmer, 18 emeralds |
 | Hourglass Ring | Master librarian, 32 emeralds |
 | Iron Debt Amulet | Warden (50%) |
-| Keel Ring | Shulker (3%) |
 | Keystone Amulet | Craft with a stonecutter, two iron chains, two gold ingots and a diamond. |
 | Kiln Ring | Master weaponsmith, 28 emeralds |
 | Kindling Ring | Ruined portal |
@@ -59,7 +57,7 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Live Wire Ring | Jungle temple |
 | Lodestone Ring | Bastion |
 | Long Arm Ring | Expert mason, 24 emeralds |
-| Long Toss Ring | Witch drop |
+| Marrow Ring | Ruined portal |
 | Mercy Ring | Village temple |
 | Milestone Ring | Craft with leather. Also available from a journeyman mason, 16 emeralds. |
 | Milkstone Ring | Master farmer, 24 emeralds |
@@ -67,24 +65,21 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Moonstone Ring | Stronghold altar |
 | Nine Lives Ring | Woodland mansion |
 | Open Hand Ring | Bastion |
-| Ore Press Ring | Mineshaft |
 | Pale Thorn Ring | Ancient city |
 | Penance Ring | Stronghold altar |
+| Pestilence Ring | Witch drop |
 | Piton Ring | Expert toolsmith, 22 emeralds |
 | Quarry Heart Amulet | Ominous vault |
 | Quick Pulse Ring | Village temple |
 | Quick Sip Ring | Igloo basement |
 | Quickdraw Ring | Craft with an iron ingot and four copper ingots. |
 | Quickstring Ring | Expert fletcher, 24 emeralds |
-| Ratchet Ring | Ancient city |
 | Recurve Amulet | Raid victory |
 | Red Thread Ring | Stronghold library |
 | Riposte Ring | Trial vault or vindicator (3%) |
 | Saint’s Bell Amulet | Evoker |
-| Salvager Ring | Mineshaft |
-| Scaffold Ring | Craft with bamboo and four copper ingots. |
+| Salt Ring | Buried treasure |
 | Second Helping Ring | Stronghold storeroom |
-| Second Thoughts Ring | Mineshaft |
 | Second Wind Ring | Normal trial vault |
 | Shed Skin Ring | Buried treasure |
 | Shepherd’s Crook Ring | Journeyman shepherd, 16 emeralds |
@@ -92,10 +87,9 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Slack Line Ring | Craft with string. Also available from a journeyman fisherman, 16 emeralds. |
 | Sleight of Hand Ring | Master toolsmith, 28 emeralds |
 | Snakebite Ring | Jungle temple |
+| Snowdrop Ring | Snowy village house chest (8%) |
 | Snowshoe Ring | Craft with rabbit hide and four copper ingots. |
 | Soft Landing Ring | Craft with a feather. Also available from a taiga village. |
-| Soft Step Ring | Ancient city |
-| Spare String Ring | Master fletcher, 30 emeralds |
 | Sparrow Ring | Trial chamber |
 | Split Reed Ring | Jungle temple |
 | Spool Ring | Expert toolsmith, 20 emeralds |
@@ -109,7 +103,6 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Unbroken Seal Amulet | Warden (50%) |
 | Undercurrent Ring | Ocean ruin |
 | Undertow Ring | Shipwreck |
-| Updraft Ring | End city |
 | Vault Ring | Trial chamber |
 | Voltmeter Ring | Craft with redstone dust. Also available from a jungle temple. |
 | Wayfire Amulet | Wither |
@@ -123,7 +116,7 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 
 ## Afflicta
 
-These pieces join the loot pools when Afflicta is installed.
+Installing Afflicta adds these pieces to loot and villager trades.
 
 | Item | Source |
 | --- | --- |
@@ -131,6 +124,7 @@ These pieces join the loot pools when Afflicta is installed.
 | Bodkin Ring | Pillager outpost |
 | Caustic Ring | Kill a witch inside a swamp hut outside a raid (8% extra roll). |
 | Copper Coil Ring | Ominous trial vault |
+| Enamel Ring | Expert armorer, 20 emeralds |
 | Ground Wire Ring | Trial chamber |
 | Last Bastion Ring | Ancient city chest |
 | Rampart Ring | Bastion |
@@ -156,7 +150,6 @@ Each successful roll adds one piece alongside the normal reward. Pieces from the
 | Vindicator | 3% | Riposte on a player kill |
 | Skeleton | 0.5% | Arrowcatch on a player kill |
 | Stray | 1% | Fletching on a player kill |
-| Shulker | 3% | Keel on a player kill |
 | Wither skeleton | 1% | Player kill credit required |
 | Witch outside a raid | 2% | Player kill credit required |
 | Witch inside a swamp hut with Afflicta | 8% | Extra chance for Caustic on a player kill outside raids |
@@ -166,7 +159,7 @@ Each successful roll adds one piece alongside the normal reward. Pieces from the
 | Warden | 100% | One amulet, either Iron Debt or Unbroken Seal, with equal odds |
 | Wither, Ender Dragon | 100% | Normal death loot |
 
-The End city pool covers treasure rooms outside the ship. Stronghold altars use corridor chests and storerooms use crossing chests. Trial chamber loot includes corridors, entrances, supplies, intersections and intersection barrels. All three shipwreck chest types qualify. Village loot appears in temples, plains houses and taiga houses.
+The End city pool covers treasure rooms outside the ship. Stronghold altars use corridor chests and storerooms use crossing chests. Trial chamber loot includes corridors, entrances, supplies, intersections and intersection barrels. All three shipwreck chest types qualify. Village loot appears in temples and in plains, taiga and snowy village houses.
 
 ## Raids
 
@@ -174,4 +167,4 @@ On victory, each player awarded Hero of the Village gets one amulet. Harvest Moo
 
 ## Villagers
 
-When a villager generates trades at a listed rank, they have a one-in-three chance to sell a ring alongside their regular offers. An Expert toolsmith picks between Spool and Piton. Each jewelry offer stocks one ring per restock. Prices above are base emerald costs before discounts or demand.
+When a villager generates trades at a listed rank, they have a one-in-three chance to sell a ring alongside their regular offers. An expert toolsmith picks between Spool and Piton. With Afflicta installed, an expert armorer picks between Bell Metal and Enamel. Each jewelry offer stocks one ring per restock. Prices above are base emerald costs before discounts or demand.

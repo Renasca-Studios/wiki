@@ -11,7 +11,7 @@
         <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
         <nav id="sections" aria-label="Afflicta guide"><a  href="/wiki/afflicta/">Getting started</a><details open><summary>Survival</summary><a  href="/wiki/afflicta/combat/">Combat</a><a  href="/wiki/afflicta/brewing/">Brewing</a><a aria-current="page" href="/wiki/afflicta/mob-attacks/">Mob attacks</a></details><a  href="/wiki/afflicta/configuration/">Configuration</a></nav></aside><article><h1 id="mob-attacks">Mob attacks</h1>
 <h2 id="curse">Curse</h2>
-<p>A cracking purple heart means you gained a mark. Every three marks lock one heart of maximum health for a minute. Each lock has its own timer. If you start with ten hearts, up to nine can be locked at once. Your last heart always stays available.</p>
+<p>A cracking purple heart means you gained a mark. Three marks apply Curse. Each level locks one heart of maximum health for a minute. Each lock has its own timer. If you start with ten hearts, up to nine can be locked at once. Your last heart always stays available.</p>
 <p>Each lock appears as a cracked purple heart at the right of your health row. Gold absorption hearts stay separate. <a href="https://renasca-studios.github.io/wiki/heartsight/">Heartsight</a> also shows the locked portion on other players' health bars.</p>
 <p><strong>Endermen</strong> get one chance per damaging swing to add a mark. Block or dodge to prevent it.</p>
 <table>
@@ -43,8 +43,8 @@
 <p><strong>Ender Dragon</strong> breath adds two marks the first time each cloud damages you. Stepping into another cloud can lock a heart.</p>
 <p>Partial marks fade one minute after the latest mark. <strong>Milk</strong> clears the partial marks and unlocks the oldest locked heart. The heart returns empty, so you still need to heal.</p>
 <h2 id="spore-cough">Spore Cough</h2>
-<p>When a bogged’s arrow hits a block, it can leave a spore cloud for six seconds. Move more than two blocks from the impact. Two seconds in the same cloud cause Spore Cough, even if you step out and back in. Shear the bogged to stop new clouds.</p>
-<p>Spore Cough stops you sprinting for 24 seconds. Drink <strong>milk or honey</strong> to sprint again immediately. You get ten seconds of immunity after the cough ends.</p>
+<p>When a bogged’s arrow hits a block, it can leave a spore cloud for six seconds. Move more than two blocks from the impact. Touch the cloud and you lose the ability to sprint immediately. Shear the bogged to stop new clouds.</p>
+<p>Spore Cough starts at 4 seconds. Each second you stay in the cloud adds 4 seconds. Leave after 5 seconds and the cough lasts another 24. Overlapping clouds count once. Drink <strong>milk or honey</strong> to sprint again immediately. You get ten seconds of immunity after the cough ends.</p>
 <h2 id="other-attacks">Other attacks</h2>
 <table>
 <thead>
@@ -58,7 +58,7 @@
 <tr>
 <td>Guardian or elder guardian</td>
 <td>A beam adds two levels of Shock. Even one existing level lets the beam trigger <a href="/wiki/afflicta/combat/#chain-lightning">chain lightning</a>.</td>
-<td>Break line of sight or use <a href="/wiki/afflicta/brewing/">Grounding</a>.</td>
+<td>Break line of sight.</td>
 </tr>
 <tr>
 <td>Witch</td>
@@ -73,7 +73,7 @@
 <tr>
 <td>Armored vindicator</td>
 <td>Gains one level of Bulwark the first time it takes damage.</td>
-<td>Its next hit taken deals 25% less damage. Use a quick hit first or wait eight seconds.</td>
+<td>Its next hit taken deals 25% less damage. Use a quick hit first or wait 30 seconds.</td>
 </tr>
 </tbody>
 </table>
