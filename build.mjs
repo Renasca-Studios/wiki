@@ -21,24 +21,24 @@ const md = new MarkdownIt({html: false, linkify: false});
 const esc = md.utils.escapeHtml;
 const base = '/wiki/';
 const guides = [
-  ['regalia', 'Regalia', 'Mix rings and amulets for your next trip, from a mining run to a raid.', ['Jewelry','Builds','Locations']],
-  ['ascendant-armory', 'Ascendant Armory', 'Choose traits at the anvil and earn stars by using your gear.', ['Traits','Cores','Anvil-Mechanics','Practice','Trait-Synergies','Loot-Distribution','Tiers','Advancements']],
-  ['afflicta', 'Afflicta', 'Chain lightning between enemies, break a curse and brew antidotes.', ['Combat','Brewing','Mob-Attacks','Configuration','Developers']],
-  ['player-combat-evolved', 'Player Combat Evolved', 'Charge a sword thrust, throw an axe and dodge in armor.', []],
-  ['heartsight', 'Heartsight', 'Read health, absorption and active effects above mobs and players.', []],
-  ['warband', 'Warband', 'Learn how mobs track you, call for help and break through defenses.', ['Squad-System','Siege-and-Repairs','Difficulty','Universal-Behaviors','Illager-War','Multiplayer']],
-  ['dreambound', 'Dreambound', 'See what sleeping saves and what drops when you die.', ['How-It-Works','Rules-and-Edge-Cases','Multiplayer']],
-  ['tamekind', 'Tamekind', 'Read herd behavior, approach animals and build trust.', ['How-It-Works','Datapack-Tags','Mod-Compatibility']],
-  ['culltag', 'CullTag', 'Find out when walls hide a name tag and how to set up your server.', ['How-It-Works','Configuration','Commands']]
+  ['regalia', 'Regalia', 'Ring and amulet effects, loot locations and example builds.', ['Jewelry','Builds','Locations']],
+  ['ascendant-armory', 'Ascendant Armory', 'How to add traits at an anvil and earn stars by using your gear.', ['Traits','Cores','Anvil-Mechanics','Practice','Trait-Synergies','Loot-Distribution','Tiers','Advancements']],
+  ['afflicta', 'Afflicta', 'How to trigger chain lightning, lift a curse and brew potions.', ['Combat','Brewing','Mob-Attacks','Configuration','Developers']],
+  ['player-combat-evolved', 'Player Combat Evolved', 'Weapon attacks, dodging and how armor weight affects stamina.', []],
+  ['heartsight', 'Heartsight', 'How to read health bars and absorption on mobs and players.', []],
+  ['warband', 'Warband', 'How mobs track you, call for help and break through defenses.', ['Squad-System','Siege-and-Repairs','Difficulty','Universal-Behaviors','Illager-War','Multiplayer']],
+  ['dreambound', 'Dreambound', 'What you keep after death when you save at a bed or respawn anchor.', ['How-It-Works','Rules-and-Edge-Cases','Multiplayer']],
+  ['tamekind', 'Tamekind', 'How animals react to danger and how to earn their trust.', ['How-It-Works','Datapack-Tags','Mod-Compatibility']],
+  ['culltag', 'CullTag', 'When walls hide name tags and how to set the viewing distance.', ['How-It-Works','Configuration','Commands']]
 ].map(([id,title,summary,order]) => {
   const info = {id,title,summary,order};
-  info.icon = id === 'player-combat-evolved' ? 'renasca.webp' : id + (['regalia','tamekind','afflicta','heartsight'].includes(id) ? '.png' : '.webp');
+  info.icon = id === 'player-combat-evolved' ? 'renasca.svg' : id + (['regalia','tamekind','afflicta','heartsight'].includes(id) ? '.png' : '.webp');
   info.download = id === 'tamekind' ? 'https://www.curseforge.com/minecraft/mc-mods/tamekind'
     : 'https://modrinth.com/mod/' + (id === 'regalia' ? 'regalia-jewelry' : id);
   return info;
 });
 const labels = {
-  'Anvil-Mechanics':'Anvil & salvage', 'Cores':'Core recipes', 'Practice':'Stars & practice',
+  'Anvil-Mechanics':'Anvil & grindstone', 'Cores':'Core recipes', 'Practice':'Stars & practice',
   'Jewelry':'Rings & amulets', 'Builds':'Example builds', 'Locations':'Loot & trades',
   'Tiers':'Older gear', 'Trait-Synergies':'Ascendant effects', 'Datapack-Tags':'Data pack tags',
   'Illager-War':'Illager war', 'Home':'Getting started', 'How-It-Works':'How it works',
@@ -50,7 +50,7 @@ const downloads = JSON.parse(read('downloads.json'));
 const revision = name=>createHash('sha256').update(read('static/'+name)).digest('hex').slice(0,10);
 const cssVersion = revision('wiki.css'), scriptVersion = revision('wiki.js');
 const label = (key,g) => g?.version==='1.5.1' && g.id==='ascendant-armory' &&
-  ({'Trait-Synergies':'Trait synergies','Tiers':'Tiers'})[key] ||
+  ({'Anvil-Mechanics':'Anvil & salvage','Trait-Synergies':'Trait synergies','Tiers':'Tiers'})[key] ||
   labels[key] || key.replaceAll('-', ' ').replace(/ [A-Z]/g,m=>m.toLowerCase());
 const url = (g,key='Home') => (g.root || base + g.id + '/') + (key === 'Home' ? '' : key.toLowerCase() + '/');
 const icons = {
@@ -63,9 +63,15 @@ const icons = {
 };
 const icon = name => `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="${icons[name]}"/></svg>`;
 const art = (g) => `<img class="mod-icon" src="${base}assets/${g.icon}" alt="">`;
+const searchButton = `<button type="button" class="search" aria-label="Search the wiki" aria-haspopup="dialog" aria-keyshortcuts="/">${icon('search')}<span>Search guides and items</span><kbd>/</kbd></button>`;
+const homeHeader = `<header><nav class="top" aria-label="Main">
+  <a href="https://renasca-studios.github.io/">Studio</a>
+  <a href="${base}" aria-label="Renasca Wiki home"><img width="52" height="52" alt="" src="${base}assets/renasca.svg"></a>
+  <a class="discord" href="https://discord.gg/rJez3V6mTR">Discord ${icon('external')}</a>
+</nav></header>`;
 const header = `<header><div class="top">
-  <a class="brand" href="${base}"><img width="34" height="34" alt="" src="${base}assets/renasca.webp">Renasca <span>Wiki</span></a>
-  <button type="button" class="search" aria-label="Search the wiki">${icon('search')}<span>Search guides and items</span><kbd>/</kbd></button>
+  <a class="brand" href="${base}"><img width="34" height="34" alt="" src="${base}assets/renasca.svg">Renasca <span>Wiki</span></a>
+  ${searchButton}
   <nav aria-label="Community"><a href="https://discord.gg/rJez3V6mTR">Discord ${icon('external')}</a><a href="https://github.com/Renasca-Studios/wiki">GitHub ${icon('external')}</a></nav>
 </div></header>`;
 const search = `<dialog aria-label="Search guides and items"><div class="query">${icon('search')}<input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search">${icon('close')}</button></div><div class="results"></div></dialog>`;
@@ -75,9 +81,9 @@ function layout(title, description, body, home=false) {
   const styles = [...previews].map(game=>`main:not(:has(#minecraft option[value="${game}"]:checked)) [data-preview-mc="${game}"]{display:none}`).join('');
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
     <title>${esc(title)} | Renasca Wiki</title><meta name="description" content="${esc(description)}">
-    <link rel="icon" href="${base}assets/renasca.webp"><link rel="stylesheet" href="${base}assets/wiki.css?v=${cssVersion}">${styles ? '<style>'+styles+'</style>' : ''}
-    <script defer src="${base}assets/wiki.js?v=${scriptVersion}"></script>${home ? '<script defer src="/wiki/assets/landscape.js"></script>' : ''}
-    </head><body><a class="skip" href="#content">Skip to content</a>${header}${search}${body}
+    <link rel="icon" href="${base}assets/renasca.svg"><link rel="stylesheet" href="${base}assets/wiki.css?v=${cssVersion}">${styles ? '<style>'+styles+'</style>' : ''}
+    <script defer src="${base}assets/wiki.js?v=${scriptVersion}"></script>
+    </head><body${home ? ' class="landing"' : ''}><a class="skip" href="#content">Skip to content</a>${home ? homeHeader : header}${search}${body}
     <footer><span>Renasca Studios</span><a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0">Modpack license ${icon('external')}</a></footer></body></html>`;
 }
 const index = [];
@@ -284,7 +290,7 @@ for(const guide of guides) {
   }
 }
 const games=new Set();
-const cards=guides.map(g=>{
+const guideList=[...guides].sort((a,b)=>a.title.localeCompare(b.title,"en")).map(g=>{
   const choices={};
   releases[g.id].forEach(([version,downloads],i)=>{
     for(const game of Object.keys(downloads)){
@@ -292,10 +298,25 @@ const cards=guides.map(g=>{
       choices[game]=[version,url(g)+(i?'v/'+version+'/':'')];
     }
   });
-  return `<a class="card" href="${url(g)}" data-choices="${esc(JSON.stringify(choices))}">${art(g)}<div><h2>${g.title}<small></small></h2><p>${esc(g.summary)}</p></div>${icon('arrow')}</a>`;
+  return `<li><a class="guide-link" href="${url(g)}" data-choices="${esc(JSON.stringify(choices))}">
+    <span class="guide-title">${g.title}<small></small></span><span>${esc(g.summary)}</span>${icon('arrow')}
+  </a></li>`;
 }).join('');
 const gameOptions=[...games].sort((a,b)=>b.localeCompare(a,'en',{numeric:true})).map(v=>`<option>${v}</option>`).join('');
-const home=`<main class="home" id="content"><section class="hero"><canvas aria-hidden="true"></canvas><div><h1>Renasca Wiki</h1><p>Player guides for our Minecraft mods.</p></div></section><div class="filter-games"><label>Minecraft <select id="game-filter"><option value="">All versions</option>${gameOptions}</select></label></div><section class="cards" aria-label="Mod guides">${cards}</section></main>`;
+const home=`<main class="home" id="content">
+  <section class="hero">
+    <img src="${base}assets/market.webp" alt="" fetchpriority="high">
+    <h1>Renasca Wiki</h1>
+    ${searchButton}
+  </section>
+  <section class="directory" aria-labelledby="guides">
+    <div class="filter-games">
+      <h2 id="guides">Mod guides</h2>
+      <label>Minecraft <select id="game-filter"><option value="">All versions</option>${gameOptions}</select></label>
+    </div>
+    <ul>${guideList}</ul>
+  </section>
+</main>`;
 write('docs/index.html',layout('Minecraft mod guides','Guides, recipes and builds for Minecraft mods from Renasca Studios.',home,true));
 write('docs/search.json',JSON.stringify(index));
 console.log(guides.length+' mods, '+index.length+' search results');

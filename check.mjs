@@ -16,6 +16,7 @@ function verify(href, origin) {
     external.add(u.hostname);
     return;
   }
+  if (href==='https://renasca-studios.github.io/') return;
   assert(u.pathname.startsWith('/wiki/'),href);
   const file=path.join(root,decodeURIComponent(u.pathname.slice(6)),u.pathname.endsWith('/')?'index.html':'');
   assert(fs.existsSync(file),origin+' missing '+file);

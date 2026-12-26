@@ -1,0 +1,14 @@
+<svg width="512" height="512" viewBox="104 104 304 304" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>Renasca Studios</title>
+<path d="M256,120 L244,175 L262,220 L240,270 L258,330 L256,392 L197,300 L170,205 Z" fill="#4a4a52"/>
+<path d="M256,120 L244,175 L170,205 Z" fill="#5b5b64"/>
+<path d="M197,300 L258,330 L256,392 Z" fill="#34343a"/>
+<g stroke="#202024" stroke-width="2" stroke-linecap="round">
+<line x1="244" y1="175" x2="205" y2="195"/>
+<line x1="240" y1="270" x2="208" y2="255"/>
+</g>
+
+<path d="M256,120 L244,175 L262,220 L240,270 L258,330 L256,392 L315,300 L342,205 Z" fill="#ff7a45"/>
+<path d="M256,120 L244,175 L342,205 Z" fill="#ffb35c"/>
+<path d="M315,300 L258,330 L256,392 Z" fill="#e8542e"/>
+</svg>

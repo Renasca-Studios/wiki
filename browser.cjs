@@ -6,7 +6,7 @@ const srv=http.createServer((req,res)=>{
  if(!name || name.endsWith('/')) name+='index.html';
  const file=path.resolve(doc,name);
  if(!req.url.startsWith('/wiki/')||!file.startsWith(doc+path.sep)||!fs.existsSync(file)){res.writeHead(404);res.end();return}
- const mime=({'.woff2':'font/woff2','.css':'text/css','.js':'text/javascript','.json':'application/json','.html':'text/html; charset=utf-8','.gif':'image/gif','.png':'image/png','.webp':'image/webp'})[path.extname(file)];
+ const mime=({'.woff2':'font/woff2','.ttf':'font/ttf','.svg':'image/svg+xml','.css':'text/css','.js':'text/javascript','.json':'application/json','.html':'text/html; charset=utf-8','.gif':'image/gif','.png':'image/png','.webp':'image/webp'})[path.extname(file)];
  if(!mime){res.writeHead(404);res.end();return}
  res.setHeader('Content-Type',mime);
  res.end(fs.readFileSync(file));
@@ -23,8 +23,18 @@ srv.listen(0,'127.0.0.1',async()=>{
   page.on('response',r=>{if(r.status()>=400)errors.push(r.url())});
   await page.goto(root);
   const shot=async k=>{await page.waitForTimeout(280);assert(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth))};
+  await page.evaluate(()=>document.fonts.ready);
   await shot('main');
-  assert.equal(await page.locator('.card').count(),9);
+  assert(await page.evaluate(()=>document.fonts.check('550 24px Cinzel') && document.fonts.check('500 16px Manrope')));
+  assert.equal(await page.locator('.top a').first().getAttribute('href'),'https://renasca-studios.github.io/');
+  assert(await page.locator('.top a.discord').isVisible());
+  assert(await page.locator('.hero img').evaluate(img=>img.naturalWidth>0));
+  if(process.env.WIKI_SCREENSHOTS) await page.screenshot({path:`.preview/wiki-${width}.png`,fullPage:true});
+  await page.locator('.hero .search').click();
+  assert(await page.locator('dialog input').evaluate(el=>el===document.activeElement));
+  await page.keyboard.press('Escape');
+  assert(await page.locator('dialog').isHidden());
+  assert.equal(await page.locator('.guide-link').count(),9);
   await page.keyboard.press('/');
   await page.locator('dialog input').fill('Exile');
   await page.waitForSelector('.results a');
@@ -117,11 +127,10 @@ srv.listen(0,'127.0.0.1',async()=>{
     await page.waitForLoadState('load');
   }
   await page.goto(root);
-  assert(await page.evaluate(()=>document.fonts.check('650 24px "Pixelify Sans"')));
-  assert.equal(await page.locator('.top nav a').first().getAttribute('target'),'_blank');
+  assert.equal(await page.locator('.top a.discord').getAttribute('target'),'_blank');
   await selectVersion('#game-filter','26.2','/wiki/');
-  assert.equal(await page.locator('.card:visible').count(),5);
-  await page.locator('a.card:has-text("Ascendant Armory")').click();
+  assert.equal(await page.locator('.guide-link:visible').count(),5);
+  await page.locator('a.guide-link:has-text("Ascendant Armory")').click();
   await page.waitForURL('**/ascendant-armory/v/1.5.1/?mc=26.2');
   assert.equal(await page.locator('.release').innerText(),'1.5.1');
   assert((await page.locator('.mr').getAttribute('href')).endsWith('vk4nCWeq'));
@@ -285,11 +294,11 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.goto(root);
   assert.equal(await page.locator('#game-filter').inputValue(),'26.1');
   await page.locator('#game-filter').selectOption('');
-  assert.equal(await page.locator('.card:visible').count(),9);
+  assert.equal(await page.locator('.guide-link:visible').count(),9);
   await page.reload();
   assert.equal(await page.locator('#game-filter').inputValue(),'');
   await page.locator('#game-filter').selectOption('26.3');
-  await page.locator('a.card:has-text("Player Combat Evolved")').click();
+  await page.locator('a.guide-link:has-text("Player Combat Evolved")').click();
   await page.waitForURL('**/player-combat-evolved/?mc=26.3');
   assert.equal(await page.locator('.downloads').count(),0);
   assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.27');
@@ -298,7 +307,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert((await page.locator('article').innerText()).includes('Early hits'));
   assert((await page.locator('article').innerText()).includes('Multishot keeps its usual fan'));
   await page.goto(root+'?mc=26.3');
-  await page.locator('a.card:has-text("Heartsight")').click();
+  await page.locator('a.guide-link:has-text("Heartsight")').click();
   await page.waitForURL('**/heartsight/?mc=26.3');
   await shot('heartsight');
   await page.goto(root+'lifelines/?mc=26.3#multiplayer');
@@ -314,7 +323,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.waitForSelector('.results a[href*="heartsight/"]');
   await page.keyboard.press('Escape');
   await page.goto(root+'?mc=26.3');
-  await page.locator('a.card:has-text("Afflicta")').click();
+  await page.locator('a.guide-link:has-text("Afflicta")').click();
   await page.waitForURL('**/afflicta/?mc=26.3');
   await shot('afflicta');
   assert.equal(await page.locator('.release').innerText(),'0.1.0-beta.3');
@@ -341,8 +350,8 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.waitForSelector('.results a[href*="afflicta/mob-attacks"]');
   await page.keyboard.press('Escape');
   await page.goto(root+'?mc=26.4.1');
-  assert.equal(await page.locator('a.card:visible:has-text("Afflicta")').count(),0);
-  assert.equal(await page.locator('a.card:visible:has-text("Heartsight")').count(),0);
+  assert.equal(await page.locator('a.guide-link:visible:has-text("Afflicta")').count(),0);
+  assert.equal(await page.locator('a.guide-link:visible:has-text("Heartsight")').count(),0);
   assert.deepEqual(errors,[]);
   console.log(width,'passed');
  }

@@ -30,6 +30,6 @@ For browser tests, install Chromium with `npx playwright-core install chromium -
 
 For the [GitHub wiki](https://github.com/Renasca-Studios/wiki/wiki), clone `https://github.com/Renasca-Studios/wiki.wiki.git` next to this repository. Run `node mirror.mjs ../wiki.wiki` with a clean checkout. Review and push the generated pages to the wiki's master branch. The mirror covers current releases. Use the website for historical pages, search and interactive filters.
 
-The hero and header use [Pixelify Sans](https://fonts.google.com/specimen/Pixelify+Sans) under the [SIL Open Font License](docs/assets/pixelify-LICENSE.txt).
+The landing page uses [Cinzel](static/fonts/Cinzel-LICENSE.txt) and [Manrope](static/fonts/Manrope-LICENSE.txt). Item tooltips use [Pixelify Sans](docs/assets/pixelify-LICENSE.txt). All three fonts use the SIL Open Font License.
 
 © Renasca Studios. [Modpack permissions](https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0) apply to official mod jars.

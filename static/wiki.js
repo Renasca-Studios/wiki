@@ -18,15 +18,15 @@ const inGame = (href,game) => {
   return target.href;
 };
 let game = '';
-function showCards(value) {
+function showGuides(value) {
   game=value;
   gameFilter.value=game;
-  for(const card of document.querySelectorAll('.card')){
-    const choices=JSON.parse(card.dataset.choices);
+  for(const link of document.querySelectorAll('.guide-link')){
+    const choices=JSON.parse(link.dataset.choices);
     const choice=choices[game];
-    card.hidden=Boolean(game && !choice);
-    card.href=inGame((choice || Object.values(choices)[0])[1],game);
-    card.querySelector('small').textContent=choice?.[0] || '';
+    link.parentElement.hidden=Boolean(game && !choice);
+    link.href=inGame((choice || Object.values(choices)[0])[1],game);
+    link.querySelector('small').textContent=choice?.[0] || '';
   }
 }
 function showGuide(option,manual) {
@@ -46,7 +46,7 @@ function showGuide(option,manual) {
 }
 function updateLinks() {
   for(const anchor of document.querySelectorAll('a[href]')){
-    if(anchor.origin!==location.origin || !anchor.pathname.startsWith('/wiki/') || anchor.closest('.card'))continue;
+    if(anchor.origin!==location.origin || !anchor.pathname.startsWith('/wiki/') || anchor.closest('.guide-link'))continue;
     anchor.href=inGame(anchor.href,game);
   }
 }
@@ -56,7 +56,7 @@ function applyVersion(){
   const requested=explicit || saved;
   const archive=location.pathname.includes('/v/');
   if(gameFilter){
-    showCards([...gameFilter.options].some(o=>o.value===requested) ? requested : '');
+    showGuides([...gameFilter.options].some(o=>o.value===requested) ? requested : '');
   } else if(picker){
     const options=[...picker.options];
     const preferred=options.find(o=>o.value===requested);
@@ -73,7 +73,7 @@ function chooseVersion(event){
   game=event.target.value;
   remember(game);
   if(picker)showGuide(picker.selectedOptions[0],true);
-  else showCards(game);
+  else showGuides(game);
   history.replaceState(null,'',inGame(location.href,game));
   updateLinks();
 }
