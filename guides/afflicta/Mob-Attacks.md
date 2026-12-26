@@ -4,7 +4,7 @@
 
 A hostile Enderman leaves a purple cloud where it stood when it teleports. Step clear of that spot for three seconds. The cloud reaches 1½ blocks from the center. You can only collect Dragon’s Breath from the dragon.
 
-The Ender Dragon’s breath still deals its usual damage. Both kinds of cloud lock one heart on first contact. Walking back into the same cloud won’t cost a second heart. A different cloud can lock another.
+The Ender Dragon’s breath still deals its usual damage. Both kinds of cloud lock **one heart on contact** and one more every second you stay inside. Overlapping clouds share the same timer. Leave the breath completely and stepping back in locks another heart immediately.
 
 Each heart unlocks after 60 seconds. A bucket of milk unlocks the oldest one early. It comes back empty, so you still need to heal.
 

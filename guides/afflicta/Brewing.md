@@ -9,9 +9,11 @@ Start with water bottles and nether wart in a fueled brewing stand. Once you hav
 
 ## Curse
 
+The red **Curse (01:00)** line shows what drinking the bottle does. Hold Shift for the recipe.
+
 Drink **Dragon’s Breath** to lock one of your hearts for 60 seconds. To curse a mob or another player, put the bottle in the bottom of a brewing stand and add gunpowder above it. Skip the water bottle and nether wart.
 
-A splash, lingering dose or tipped arrow locks one heart on each target it hits. The dragon’s breath attacks lock one heart per cloud and still deal their usual damage.
+A splash, lingering dose or tipped arrow locks one heart on each target it hits. The dragon’s own breath still deals damage and keeps locking a heart every second you stay in it.
 
 ## Splash potions and arrows
 

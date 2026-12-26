@@ -317,7 +317,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.locator('a.card:has-text("Afflicta")').click();
   await page.waitForURL('**/afflicta/?mc=26.3');
   await shot('afflicta');
-  assert.equal(await page.locator('.release').innerText(),'0.1.0-beta.1');
+  assert.equal(await page.locator('.release').innerText(),'0.1.0-beta.2');
   assert((await page.locator('article').innerText()).includes('25%, 50% or 75%'));
   assert.equal(await page.locator('.downloads').count(),0);
   const effects = page.locator('article table').first();

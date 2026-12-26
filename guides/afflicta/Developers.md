@@ -8,7 +8,7 @@ For Minecraft 26.3, use Java 25, Fabric Loader 0.20.1 or later and Fabric API. P
 
 ```groovy
 dependencies {
-    implementation files('libs/afflicta-0.1.0-beta.1+26.3.jar')
+    implementation files('libs/afflicta-0.1.0-beta.2+26.3.jar')
 }
 ```
 
