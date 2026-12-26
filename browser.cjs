@@ -22,7 +22,17 @@ srv.listen(0,'127.0.0.1',async()=>{
   page.on('pageerror',e=>errors.push(e.message));
   page.on('response',r=>{if(r.status()>=400)errors.push(r.url())});
   await page.goto(root);
-  const shot=async k=>{await page.waitForTimeout(280);assert(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth))};
+  const shot=async k=>{
+    await page.evaluate(()=>document.fonts.ready);
+    await page.waitForTimeout(280);
+    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth), k+' overflows at '+width);
+    assert(await page.locator('.top').evaluate(header=>{
+      const [studio,mark,controls]=[...header.children].map(el=>el.getBoundingClientRect());
+      return Math.abs((mark.left+mark.right-innerWidth)/2)<1 && studio.right<=mark.left && controls.left>=mark.right;
+    }), k+' header at '+width);
+    assert(await page.locator('.top a.discord').isVisible());
+    if(process.env.WIKI_SCREENSHOTS && k!=='main') await page.screenshot({path:`.preview/${k}-${width}.png`});
+  };
   await page.evaluate(()=>document.fonts.ready);
   await shot('main');
   assert(await page.evaluate(()=>document.fonts.check('550 24px Cinzel') && document.fonts.check('500 16px Manrope')));
@@ -43,6 +53,10 @@ srv.listen(0,'127.0.0.1',async()=>{
   await shot('result');
   assert.equal(await page.locator('.piece').count(),JSON.parse(fs.readFileSync('items.json','utf8')).length);
   await page.goto(root+'regalia/jewelry/?collection=afflicta');
+  await shot('catalog');
+  await page.locator('.top .search').click();
+  assert(await page.locator('dialog input').evaluate(el=>el===document.activeElement));
+  await page.keyboard.press('Escape');
   assert.equal(await page.locator('.piece:visible').count(),20);
   await page.locator('#kind').selectOption('Ring');
   assert.equal(await page.locator('.piece:visible').count(),15);
@@ -107,6 +121,8 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert.match(await visibleTip.locator('strong').innerText(),/32 extra shield durability/);
   assert.equal(await visibleTip.locator('.recharge').innerText(),'Cooldown 12s');
   await shot('builds');
+  const tooltip=await visibleTip.boundingBox(), slot=await mirror.boundingBox();
+  assert(tooltip.y+tooltip.height<slot.y || tooltip.y>slot.y+slot.height,'Item tooltip covers its slot');
   await page.keyboard.press('Escape');
   assert.equal(await visibleTip.count(),0);
   await page.mouse.move(4,4);
@@ -128,6 +144,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   }
   await page.goto(root);
   assert.equal(await page.locator('.top a.discord').getAttribute('target'),'_blank');
+  assert.equal(await page.locator('.top .studio').getAttribute('target'),'_blank');
   await selectVersion('#game-filter','26.2','/wiki/');
   assert.equal(await page.locator('.guide-link:visible').count(),5);
   await page.locator('a.guide-link:has-text("Ascendant Armory")').click();
@@ -287,6 +304,14 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert.equal(new URL(page.url()).searchParams.get('mc'),'26.3');
   assert(!new URL(page.url()).searchParams.has('penalties'));
   await page.goto(root+'regalia/locations/?mc=26.3');
+  await shot('locations');
+  assert.equal(await page.locator('.item-link img').count(),145);
+  const firstItem=new URL(await page.locator('.item-link').first().getAttribute('href'));
+  assert.equal(firstItem.hash,'#adders-heart');
+  assert.equal(firstItem.searchParams.get('mc'),'26.3');
+  await page.evaluate(()=>window.scrollTo(0,1500));
+  assert.equal((await page.locator('header').boundingBox()).y,0);
+  assert(await page.locator('.top a.discord').isVisible());
   assert((await page.locator('article').innerText()).includes('Brushing replaces the usual find'));
   assert((await page.locator('article').innerText()).includes('With Afflicta, Iron Vow joins the pool (20% each)'));
   await page.goto(root+'warband/siege-and-repairs/?mc=26.3');

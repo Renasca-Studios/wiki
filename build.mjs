@@ -11,7 +11,7 @@ const write = (file, text) => {
   if(file.endsWith('.html')) {
     text=text.replace(/<a\b[^>]*\bhref="https?:\/\/[^"]+"[^>]*>/g,tag=>{
       const href=tag.match(/href="([^"]+)"/)[1];
-      if(new URL(href).origin==='https://renasca-studios.github.io') return tag;
+      if(href.startsWith('https://renasca-studios.github.io/wiki/')) return tag;
       return tag.slice(0,-1)+' target="_blank" rel="noopener noreferrer">';
     });
   }
@@ -56,7 +56,7 @@ const url = (g,key='Home') => (g.root || base + g.id + '/') + (key === 'Home' ? 
 const icons = {
   arrow:'M4 12h16m-7-7 7 7-7 7',
   search:'M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6',
-  external:'M14 4h6v6m0-6L10 14m0-9H5v14h14v-5',
+  external:'M3 21 21 3M4.5 3H21v16.5',
   menu:'M4 6h16M4 12h16M4 18h16',
   close:'m6 6 12 12m0-12L6 18',
   book:'M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14'
@@ -64,16 +64,27 @@ const icons = {
 const icon = name => `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="${icons[name]}"/></svg>`;
 const art = (g) => `<img class="mod-icon" src="${base}assets/${g.icon}" alt="">`;
 const searchButton = `<button type="button" class="search" aria-label="Search the wiki" aria-haspopup="dialog" aria-keyshortcuts="/">${icon('search')}<span>Search guides and items</span><kbd>/</kbd></button>`;
-const homeHeader = `<header><nav class="top" aria-label="Main">
-  <a href="https://renasca-studios.github.io/">Studio</a>
-  <a href="${base}" aria-label="Renasca Wiki home"><img width="52" height="52" alt="" src="${base}assets/renasca.svg"></a>
-  <a class="discord" href="https://discord.gg/rJez3V6mTR">Discord ${icon('external')}</a>
-</nav></header>`;
-const header = `<header><div class="top">
-  <a class="brand" href="${base}"><img width="34" height="34" alt="" src="${base}assets/renasca.svg">Renasca <span>Wiki</span></a>
-  ${searchButton}
-  <nav aria-label="Community"><a href="https://discord.gg/rJez3V6mTR">Discord ${icon('external')}</a><a href="https://github.com/Renasca-Studios/wiki">GitHub ${icon('external')}</a></nav>
-</div></header>`;
+const studio = 'https://renasca-studios.github.io/';
+const discord = 'https://discord.gg/rJez3V6mTR';
+function header(home) {
+  return `<header><nav class="top" aria-label="Main">
+    <a class="studio" href="${studio}"><span>Renasca Studios</span>${icon('external')}</a>
+    <a class="mark" href="${base}" aria-label="Renasca Wiki home"><img width="58" height="58" alt="" src="${base}assets/renasca.svg"></a>
+    <div>${home ? '' : searchButton}<a class="discord" href="${discord}">Discord ${icon('external')}</a></div>
+  </nav></header>`;
+}
+const footer = `<footer><div class="measure">
+  <a class="signature" href="${studio}"><img width="47" height="47" alt="" src="${base}assets/renasca.svg"> Renasca Studios</a>
+  <div>
+    <a href="${base}">Wiki</a>
+    <a href="${discord}">Discord</a>
+    <a href="https://modrinth.com/organization/renasca">Modrinth</a>
+    <a href="https://github.com/Renasca-Studios/wiki">GitHub</a>
+    <a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0">Modpack license</a>
+  </div>
+  <p>© 2026 Renasca Studios. Buried Kingdom scenes captured with Complementary Reimagined.</p>
+  <p>Independent Minecraft mods. Unaffiliated with Mojang or Microsoft.</p>
+</div></footer>`;
 const search = `<dialog aria-label="Search guides and items"><div class="query">${icon('search')}<input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search">${icon('close')}</button></div><div class="results"></div></dialog>`;
 function layout(title, description, body, home=false) {
   // A public guide can span several game versions while a server preview only runs on one.
@@ -83,11 +94,14 @@ function layout(title, description, body, home=false) {
     <title>${esc(title)} | Renasca Wiki</title><meta name="description" content="${esc(description)}">
     <link rel="icon" href="${base}assets/renasca.svg"><link rel="stylesheet" href="${base}assets/wiki.css?v=${cssVersion}">${styles ? '<style>'+styles+'</style>' : ''}
     <script defer src="${base}assets/wiki.js?v=${scriptVersion}"></script>
-    </head><body${home ? ' class="landing"' : ''}><a class="skip" href="#content">Skip to content</a>${home ? homeHeader : header}${search}${body}
-    <footer><span>Renasca Studios</span><a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0">Modpack license ${icon('external')}</a></footer></body></html>`;
+    </head><body${home ? ' class="landing"' : ''}><a class="skip" href="#content">Skip to content</a>${header(home)}${search}${body}
+    ${footer}</body></html>`;
 }
 const index = [];
 const entries = JSON.parse(read('items.json'));
+const byName = new Map(entries.map(item=>[item.name,item]));
+const itemId = image=>image.slice(0,-4).replaceAll('_','-');
+
 function jewelryRows(text) {
   return text.split('\n').filter(line=>line.startsWith('| **')).map(line=>{
     const [,raw,desc,time] = line.split('|').map(s=>s.trim());
@@ -95,18 +109,18 @@ function jewelryRows(text) {
   });
 }
 function catalog(text) {
-  const byName = new Map(entries.map(x=>[x.name,x]));
+  const unused = new Map(byName);
   const locations = new Map(read('guides/regalia/Locations.md').split('\n').map(line=>line.split('|').slice(1,3).map(s=>s.trim())));
   let count = 0;
   const rows = [];
   for(const {name,desc,time} of jewelryRows(text)) {
     const {image,tag,requires,penalty=false} = byName.get(name);
-    if (!byName.delete(name)) throw Error('Duplicate item '+name);
+    if (!unused.delete(name)) throw Error('Duplicate item '+name);
     const collection = requires ? requires.toLowerCase() : 'base';
     const requirement = requires ? 'Requires '+requires : '';
     const type = name.endsWith(' Ring') ? 'Ring' : 'Amulet';
     if (penalty !== desc.includes('**')) throw Error('Jewelry penalty mismatch: '+name);
-    const id = image.slice(0,-4).replaceAll('_','-');
+    const id = itemId(image);
     const img = base+'assets/jewelry/'+image;
     if (!locations.has(name)) throw Error('Missing source for '+name);
     index.push({title:name, group:'Regalia', text:[desc.replaceAll('**',''),requirement].filter(Boolean).join(' '), icon:img, href:base+'regalia/jewelry/#'+id, games:Object.keys(releases.regalia[0][1]),latest:true});
@@ -117,7 +131,7 @@ function catalog(text) {
       <details><summary>Where to find it</summary>${esc(locations.get(name))}</details></div></li>`);
     count++;
   }
-  if(byName.size || count!==entries.length) throw Error('Incomplete catalog: '+[...byName.keys()].join(', '));
+  if(unused.size || count!==entries.length) throw Error('Incomplete catalog: '+[...unused.keys()].join(', '));
   return `<h1>Rings &amp; amulets</h1><p>Wear up to three different rings and one amulet. Open a location only when you want a hint.</p>
     <div class="filters"><input aria-label="Filter by name or effect" type="search" placeholder="Find a name or effect">
     <select aria-label="Collection" id="collection"><option value="">All collections</option><option value="base">Regalia only</option><option value="afflicta">Requires Afflicta</option></select>
@@ -129,7 +143,6 @@ function catalog(text) {
 // Keep the GitHub wiki's plain text and sprites usable without JavaScript.
 // On the site, each illustrated section becomes a row of four equipment slots.
 function exampleBuilds(g,tokens) {
-  const art = new Map(entries.map(item=>[item.name,item]));
   const jewelry = new Map(jewelryRows(read(g.sources.get('Jewelry'))).map(item=>[item.name,item]));
   const starts = tokens.flatMap((t,i)=>t.type==='heading_open'?[i]:[]);
   return starts.map((start,i)=>{
@@ -143,12 +156,12 @@ function exampleBuilds(g,tokens) {
     if(pieces.length!==4 || new Set(pieces.map(p=>p.content)).size!==4)
       throw Error('Expected four different items for '+name);
     const slots=pieces.map((piece,n)=>{
-      const item=art.get(piece.content);
+      const item=byName.get(piece.content);
       const type=n?'Ring':'Amulet';
       if(!item?.name.endsWith(' '+type) || !piece.attrGet('src').endsWith('/'+item.image))
         throw Error('Wrong '+type+' or sprite for '+name+': '+piece.content);
       const {desc,time}=jewelry.get(item.name);
-      const href=url(g,'Jewelry')+'#'+item.image.slice(0,-4).replaceAll('_','-');
+      const href=url(g,'Jewelry')+'#'+itemId(item.image);
       const tip='tooltip-'+id+'-'+n;
       return `<a class="gear-slot" href="${esc(href)}" aria-label="${esc(item.name)}" aria-describedby="${tip}">
         <img src="${base}assets/jewelry/${item.image}" width="48" height="48" alt="">
@@ -156,7 +169,7 @@ function exampleBuilds(g,tokens) {
           <b>${esc(item.name)}</b><span>${md.renderInline(desc)}</span>${time==='-'?'':'<span class="recharge">Cooldown '+esc(time)+'</span>'}
         </span></a>`;
     }).join('');
-    const addon=pieces.some(p=>art.get(p.content).requires);
+    const addon=pieces.some(p=>byName.get(p.content).requires);
     return `<section class="gear-build" id="${id}">
       <div class="gear-copy"><${tag}>${esc(name)}</${tag}>${addon?'<small>Requires Afflicta</small>':''}
         <p>${md.renderInline(phrase.content)}</p></div>
@@ -164,11 +177,43 @@ function exampleBuilds(g,tokens) {
   }).join('\n');
 }
 
+// Wide tables keep real headers. In narrow columns, the website repeats the
+// heading beside each value so a player can follow a row without scrolling.
+function prepareTable(g, file, table) {
+  const headings=[];
+  let cell=0;
+  for (let i=0;i<table.length;i++) {
+    const token=table[i];
+    if (token.type==='th_open') {
+      token.attrSet('scope','col');
+      headings.push(table[i+1].content);
+    }
+    if (token.type==='tr_open') cell=0;
+    if (token.type!=='td_open') continue;
+    token.attrSet('data-field',headings[cell]);
+    const value=table[i+1];
+    if (cell===0 && g.id==='regalia' && file==='Locations' && byName.has(value.content)) {
+      const {image}=byName.get(value.content);
+      const href=url(g,'Jewelry')+'#'+itemId(image);
+      const src=base+'assets/jewelry/'+image;
+      value.children=md.parseInline(`[![](${src}) ${value.content}](${href})`,{})[0].children;
+      value.children[0].attrSet('class','item-link');
+      value.children[1].attrSet('width','32');
+      value.children[1].attrSet('height','32');
+    }
+    cell++;
+  }
+  if (headings.length>2) table[0].attrSet('class','wide');
+}
 function render(g, file, raw) {
   const slugs = new GithubSlugger();
   const tokens = md.parse(raw,{});
   const previews = [];
   for (let i=0;i<tokens.length;i++){
+    if(tokens[i].type==='table_open'){
+      const end=tokens.findIndex((token,n)=>n>i && token.type==='table_close');
+      prepareTable(g,file,tokens.slice(i,end));
+    }
     if(tokens[i].type==='blockquote_open'){
       const preview=/^\*\*Private preview for Minecraft ([\d.]+) /.exec(tokens[i+2]?.content || '');
       if(preview){
@@ -180,6 +225,14 @@ function render(g, file, raw) {
     }
     if(tokens[i].type==='heading_open') tokens[i].attrSet('id',slugs.slug(tokens[i+1].content.replace(/[*`]/g,'')));
     for (const t of tokens[i].children || []) {
+      if (t.type==='text') {
+        // Keep archived Markdown intact and style link groups like the studio site.
+        if (/^ [|·] $/.test(t.content) && tokens[i].children.some(c=>c.type==='link_open')) {
+          t.content=' ';
+          if (tokens[i-1].type==='paragraph_open') tokens[i-1].attrSet('class','related');
+        }
+        t.content=t.content.replaceAll(' — ', ', ');
+      }
       if (t.type==='link_open'){
         const link=t.attrGet('href');
         if(!link || /^(#|https?:|mailto:|\/)/.test(link))continue;
@@ -192,11 +245,12 @@ function render(g, file, raw) {
       }
       if(t.type==='image'){
         const src=t.attrGet('src');
-        if(!src.startsWith('https://'))t.attrSet('src',url(g)+src.replace(/^\.\//,''));
+        if(src.startsWith(studio+'wiki/')) t.attrSet('src',src.slice(studio.length-1));
+        else if(!src.startsWith('/') && !src.startsWith('https://'))t.attrSet('src',url(g)+src.replace(/^\.\//,''));
         if (g.id==='afflicta' && src.endsWith('.png')) {
           t.attrSet('width','24');
           t.attrSet('height','24');
-          t.attrSet('style','image-rendering:pixelated;display:inline-block;vertical-align:middle;margin:0 4px 0 0;border-radius:0');
+          t.attrSet('class','effect-icon');
         }
         t.attrSet('loading','lazy');
       }
@@ -270,7 +324,7 @@ function versionPicker(g,all,file) {
   const links=current.jar ? `<div class="downloads">
     <a class="jar" href="${current.jar}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download ${esc(downloads[g.downloads[current.game]]?.previous || ".jar")}</a>
     <div>${platform('mr','Modrinth')}${platform('cf','CurseForge')}</div></div>` : '';
-  return `<div class="editions" data-games="${g.games.join(',')}"><label>Minecraft ${control}</label><span class="release">${g.version}</span>${links}</div>`;
+  return `<div class="editions" data-games="${g.games.join(',')}"><label>Minecraft ${control}</label><div class="version">Mod version <span class="release">${g.version}</span></div>${links}</div>`;
 }
 
 for(const guide of guides) {
@@ -284,7 +338,7 @@ for(const guide of guides) {
         <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections">${icon('menu')} Guide pages</button>
         <nav id="sections" aria-label="${g.title} guide">${links}</nav></aside>`;
       const title=(file==='Home'?g.title:label(file,g)+' | '+g.title)+(g.latest?'':' '+g.version);
-      const inner=`<main class="guide" id="content">${side}<article>${page}</article></main>`;
+      const inner=`<main class="guide measure">${side}<article id="content" tabindex="-1">${page}</article></main>`;
       write('docs/'+url(g,file).slice(base.length)+'index.html',layout(title,g.latest?g.summary:`${g.title} ${g.version} for Minecraft ${g.games.join(', ')}`,inner));
     }
   }
@@ -309,7 +363,7 @@ const home=`<main class="home" id="content">
     <h1>Renasca Wiki</h1>
     ${searchButton}
   </section>
-  <section class="directory" aria-labelledby="guides">
+  <section class="directory measure" aria-labelledby="guides">
     <div class="filter-games">
       <h2 id="guides">Mod guides</h2>
       <label>Minecraft <select id="game-filter"><option value="">All versions</option>${gameOptions}</select></label>

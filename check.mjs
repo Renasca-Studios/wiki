@@ -48,9 +48,11 @@ for(const origin of pages) {
     assert.equal(html.includes('class="mr" href="https://modrinth.com/'),!origin.startsWith('/tamekind/'),origin);
   }
   for(const [a,href] of html.matchAll(/<a\b[^>]*href="(https?:[^"]+)"[^>]*>/g)) {
-    const external = new URL(href).origin !== 'https://renasca-studios.github.io';
+    const external = !href.startsWith('https://renasca-studios.github.io/wiki/');
     assert.equal(a.includes('target="_blank" rel="noopener noreferrer"'),external,a);
   }
+  assert(html.includes('class="studio" href="https://renasca-studios.github.io/"'),origin);
+  assert(html.includes('class="signature"') && html.includes('Modpack license'),origin);
   if (origin!=='/')assert.equal((html.match(/aria-current="page"/g)||[]).length,1,origin);
   assert(!/D:\\|C:\\Users\\|127\.0\.0\.1|localhost:|\.work\/|WIKILINK|BUILDSLINK|LISTLINK/i.test(html),origin);
   const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map(x=>x[1]);

@@ -1,4 +1,10 @@
 const one = selector => document.querySelector(selector);
+const header = one('header');
+function syncHeader() {
+  header.classList.toggle('scrolled', window.scrollY > 55);
+}
+syncHeader();
+window.addEventListener('scroll',syncHeader,{passive:true});
 const picker = one('#minecraft');
 const gameFilter = one('#game-filter');
 const preference='renasca.minecraft';
@@ -223,16 +229,21 @@ if (one('.gear-slots')) {
     const left = box.left + (box.width - tip.offsetWidth) / 2;
     const above = box.top - tip.offsetHeight - 12;
     tip.style.left = Math.min(innerWidth - tip.offsetWidth - 16, Math.max(16, left))+'px';
-    tip.style.top = (above >= one('header').offsetHeight + 10 ? above : box.bottom + 12)+'px';
+    tip.style.top = (above >= header.offsetHeight + 10 ? above : box.bottom + 12)+'px';
   }
+  // The pixel font can finish loading after the first hover and change line breaks.
+  const tipSize = new ResizeObserver(positionTip);
   function hideTip() {
+    tipSize.disconnect();
     if (active) active.querySelector('.gear-tip').hidden = true;
     active = tapped = null;
   }
   function showTip(slot) {
     if (active !== slot) hideTip();
     active = slot;
-    slot.querySelector('.gear-tip').hidden = false;
+    const tip = slot.querySelector('.gear-tip');
+    tip.hidden = false;
+    tipSize.observe(tip);
     positionTip();
   }
   for (const slot of document.querySelectorAll('.gear-slot')) {
