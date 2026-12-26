@@ -42,16 +42,25 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.locator('#collection').selectOption('base');
   assert.equal(await page.locator('.piece:visible').count(),20);
   assert.equal(await page.locator('#tag').count(),0);
-  const penalties=page.getByRole('checkbox',{name:'Rings with penalties'});
+  const penalties=page.getByRole('checkbox',{name:'Penalties', exact:true});
   await penalties.check();
-  assert.equal(await page.locator('#kind').inputValue(),'Ring');
+  assert.equal(await page.locator('#kind').inputValue(),'Amulet');
+  assert.equal(await page.locator('.piece:visible').count(),7);
+  for (const name of ['Blood Pact','Iron Debt','Unbroken Seal']) {
+    const trade=page.locator('.piece:visible').filter({hasText:name});
+    assert((await trade.innerText()).includes('Replace each ring penalty'));
+  }
+  assert(await page.locator('#forgeheart').isVisible());
+  assert(await page.locator('#iron-vow').isHidden());
+  await page.locator('#kind').selectOption('Ring');
   assert.equal(await page.locator('.piece:visible').count(),15);
   assert(await page.locator('#kiln').isVisible());
   assert((await page.locator('#quickstring').innerText()).includes('0.5s'));
-  assert(await page.locator('#keel').isHidden());
+  assert(await page.locator('#salt').isHidden());
+  await page.locator('#kind').selectOption('');
   await page.locator('#collection').selectOption('');
-  assert.equal(await page.locator('.piece:visible').count(),16);
-  assert.equal(await page.locator('.piece[data-type="Amulet"]:visible').count(),0);
+  assert.equal(await page.locator('.piece:visible').count(),23);
+  assert.equal(await page.locator('.piece[data-type="Amulet"]:visible').count(),7);
   await page.locator('#collection').selectOption('afflicta');
   assert.equal(await page.locator('.piece:visible').count(),1);
   assert(await page.locator('#arc-gap').isVisible());
@@ -59,8 +68,8 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert(await penalties.isChecked());
   assert.equal(await page.locator('.piece:visible').count(),1);
   await page.locator('#kind').selectOption('Amulet');
-  assert(!(await penalties.isChecked()));
-  assert.equal(await page.locator('.piece:visible').count(),2);
+  assert(await penalties.isChecked());
+  assert.equal(await page.locator('.piece:visible').count(),0);
   await page.locator('.count button').click();
   await page.locator('.filters input[type=search]').fill('sprint 15%');
   await page.locator('.piece:visible summary').first().click();
@@ -200,7 +209,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   const bastion=await page.locator('#last-bastion').innerText();
   assert(bastion.includes('Bulwark III') && !bastion.includes('Cooldown'));
   await page.goto(root+'regalia/jewelry/?penalties=1&mc=26.3');
-  assert.equal(await page.locator('.piece:visible').count(),16);
+  assert.equal(await page.locator('.piece:visible').count(),23);
   await page.locator('.count button').click();
   assert.equal(new URL(page.url()).searchParams.get('mc'),'26.3');
   assert(!new URL(page.url()).searchParams.has('penalties'));
@@ -240,10 +249,10 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.locator('a.card:has-text("Afflicta")').click();
   await page.waitForURL('**/afflicta/?mc=26.3');
   await shot('afflicta');
-  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.16');
-  assert((await page.locator('article').innerText()).includes('three trident hits'));
+  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.17');
+  assert((await page.locator('article').innerText()).includes('25%, 50% or 75%'));
   assert.equal(await page.locator('.downloads').count(),0);
-  assert.equal(await page.locator('article img').count(),6);
+  assert.equal(await page.locator('article img').count(),9);
   await page.locator('article a[href*="brewing"]').first().click();
   await page.waitForURL('**/afflicta/brewing/?mc=26.3');
   await shot('brewing');

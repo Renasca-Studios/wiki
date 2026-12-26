@@ -1,13 +1,13 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Combat | Afflicta | Renasca Wiki</title><meta name="description" content="Chain lightning between enemies, break a curse and brew antidotes.">
     <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css?v=8d72ed9ea6">
-    <script defer src="/wiki/assets/wiki.js?v=caf1aaca9d"></script>
+    <script defer src="/wiki/assets/wiki.js?v=a529d00aa5"></script>
     </head><body><a class="skip" href="#content">Skip to content</a><header><div class="top">
   <a class="brand" href="/wiki/"><img width="34" height="34" alt="" src="/wiki/assets/renasca.webp">Renasca <span>Wiki</span></a>
   <button type="button" class="search" aria-label="Search the wiki"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button>
   <nav aria-label="Community"><a href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a><a href="https://github.com/Renasca-Studios/wiki" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></nav>
 </div></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide" id="content"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/afflicta.png" alt=""><a href="/wiki/afflicta/">Afflicta</a></div>
-        <div class="editions" data-games="26.3"><label>Minecraft <strong>26.3</strong></label><span class="release">0.1.0-alpha.16</span></div>
+        <div class="editions" data-games="26.3"><label>Minecraft <strong>26.3</strong></label><span class="release">0.1.0-alpha.17</span></div>
         <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
         <nav id="sections" aria-label="Afflicta guide"><a  href="/wiki/afflicta/">Getting started</a><details open><summary>Survival</summary><a aria-current="page" href="/wiki/afflicta/combat/">Combat</a><a  href="/wiki/afflicta/brewing/">Brewing</a><a  href="/wiki/afflicta/mob-attacks/">Mob attacks</a></details><a  href="/wiki/afflicta/configuration/">Configuration</a></nav></aside><article><h1 id="combat">Combat</h1>
 <p>In multiplayer, offensive effects follow the server’s PvP and friendly fire rules. Two players without teams can affect each other when PvP is on. They don’t share team defenses.</p>
@@ -40,6 +40,7 @@
 </table>
 <p>Each enemy can be hit once per chain. Jumps deal damage without adding Shock. They skip calm animals and anyone protected by <a href="/wiki/afflicta/brewing/">Grounding</a>. Direct hits can still affect your pets. Other players can be struck when PvP and team rules allow it.</p>
 <p>The first target loses all three levels. <strong>Overloaded</strong> flashes for a second. A hit during that second can already start a new chain.</p>
+<p>With Regalia’s <strong>Copper Coil Ring</strong>, a melee hit while airborne adds two levels of Shock. For projectiles, the moment you fire counts. Jump, shoot and land before the arrow hits and you still get both levels. Jumping after the shot won’t work. Copper Coil recharges in two seconds.</p>
 <p>With Regalia’s <strong>Thunderbolt Ring</strong>, a direct hit from a thrown trident deals two extra hearts and adds one level of Shock to other enemies within three blocks. The ring recharges in ten seconds.</p>
 <h2 id="shields-and-bulwark">Shields and Bulwark</h2>
 <p>A shield alone grants no <strong>Bulwark</strong>. Drink a <a href="/wiki/afflicta/brewing/">Potion of Guard</a> for two levels or use a splash potion for one.</p>
@@ -53,22 +54,24 @@
 <tbody>
 <tr>
 <td>I</td>
-<td>5%</td>
+<td>25%</td>
 </tr>
 <tr>
 <td>II</td>
-<td>9%</td>
+<td>50%</td>
 </tr>
 <tr>
 <td>III</td>
-<td>12%</td>
+<td>75%</td>
 </tr>
 </tbody>
 </table>
-<p>Each level lasts eight seconds. With Regalia’s <a href="https://renasca-studios.github.io/wiki/regalia/jewelry/#rampart"><strong>Rampart Ring</strong></a> equipped, blocking a hit grants one level. You can keep your shield raised. The ring takes two seconds to recharge.</p>
+<p>Each level expires separately after eight seconds. The next damaging hit spends all your levels at once. Fully blocking a hit keeps them, even against an axe.</p>
+<p>With Regalia’s <a href="https://renasca-studios.github.io/wiki/regalia/jewelry/#rampart"><strong>Rampart Ring</strong></a> equipped, blocking a hit grants one level. You can keep your shield raised. The ring takes two seconds to recharge.</p>
 <p>With the <a href="https://renasca-studios.github.io/wiki/regalia/jewelry/#arc-gap"><strong>Arc Gap Ring</strong></a>, blocking a hit adds one level of Shock to visible enemies within four blocks. You can keep blocking, even if you have no Shock yourself. Your own Shock stays unchanged. Each pulse costs two extra shield durability in total and takes three seconds to recharge. Unbreaking applies.</p>
 <p>If your shield breaks or gets disabled, <a href="https://renasca-studios.github.io/wiki/regalia/jewelry/#last-bastion"><strong>Last Bastion</strong></a> knocks back enemies within four blocks and gives you Bulwark III for eight seconds. The ring has no cooldown.</p>
+<p>With <strong>Iron Vow</strong>, each level lasts 16 seconds. Your nearest teammate within eight blocks can use your Bulwark. The stronger defense pays for the hit. If both levels match, the player taking the hit spends theirs.</p>
 <h2 id="axes-and-exposed">Axes and Exposed</h2>
-<p>A fully charged axe hit strips one level of Bulwark. Disable a player's shield with that swing and an orange cracked shield appears above them. The next direct hit within four seconds deals 25% more damage after armor and Resistance. This works even on unarmored targets. The icon shatters when that hit lands. Fully blocked hits and damage over time leave the opening intact.</p>
+<p>Disable a player's shield with a fully charged axe swing and an orange cracked shield appears above them. A fully drawn bow shot with Regalia’s <strong>Bodkin Ring</strong> also inflicts Exposed. The next direct hit within four seconds deals 25% more damage after armor and Resistance. This works even on unarmored targets. The icon shatters when that hit lands. Fully blocked hits and damage over time leave the opening intact.</p>
 </article></main>
     <footer><span>Renasca Studios</span><a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0" target="_blank" rel="noopener noreferrer">Modpack license <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5v14h14v-5"/></svg></a></footer></body></html>

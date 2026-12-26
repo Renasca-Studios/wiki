@@ -4,7 +4,7 @@ Start with water bottles and nether wart in a fueled brewing stand. Once you hav
 
 | Ingredient | Potion | What it does |
 | --- | --- | --- |
-| Turtle scute | Guard | Drink for two levels of Bulwark. Splash for one level per target. |
+| Turtle scute | Guard | Drink for Bulwark II (50%) or splash for Bulwark I (25%). The next damaging hit spends it. Unused levels expire after 8s. |
 | Lightning rod | Grounding | Clear Shock and prevent new Shock and chain lightning jumps for 30 seconds. |
 | Slimeball | Etching | Apply one level of Corroded. Throw this one at an enemy. |
 

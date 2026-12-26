@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Rings &amp; amulets | Regalia | Renasca Wiki</title><meta name="description" content="Mix rings and amulets for your next trip, from a mining run to a raid.">
     <link rel="icon" href="/wiki/assets/renasca.webp"><link rel="stylesheet" href="/wiki/assets/wiki.css?v=8d72ed9ea6">
-    <script defer src="/wiki/assets/wiki.js?v=caf1aaca9d"></script>
+    <script defer src="/wiki/assets/wiki.js?v=a529d00aa5"></script>
     </head><body><a class="skip" href="#content">Skip to content</a><header><div class="top">
   <a class="brand" href="/wiki/"><img width="34" height="34" alt="" src="/wiki/assets/renasca.webp">Renasca <span>Wiki</span></a>
   <button type="button" class="search" aria-label="Search the wiki"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button>
@@ -15,7 +15,7 @@
     <div class="filters"><input aria-label="Filter by name or effect" type="search" placeholder="Find a name or effect">
     <select aria-label="Collection" id="collection"><option value="">All collections</option><option value="base">Regalia only</option><option value="afflicta">Requires Afflicta</option></select>
     <select aria-label="Jewelry type" id="kind"><option value="">All jewelry</option><option value="Ring">Rings</option><option value="Amulet">Amulets</option></select>
-    <label><input type="checkbox" id="penalties"> Rings with penalties</label></div>
+    <label><input type="checkbox" id="penalties"> Penalties</label></div>
     <div class="count"><output aria-live="polite">124 items</output><button type="button">Reset filters</button></div><ul class="catalog"><li class="piece" id="adrenaline" data-type="Ring" data-collection="base">
       <img src="/wiki/assets/jewelry/adrenaline.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#adrenaline">Adrenaline Ring</a></h3><p>Kills grant Speed I for 3s.</p>
@@ -388,7 +388,7 @@
       <img src="/wiki/assets/jewelry/adders_heart.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#adders-heart">Adder’s Heart Amulet</a></h3><p>Poison heals you instead of hurting you, up to 1 heart every 6s.</p>
       <div class="meta"><span>Venom</span><span>Cooldown 6s</span></div>
-      <details><summary>Where to find it</summary>Raid witch</details></div></li><li class="piece" id="glass-heart" data-type="Amulet" data-collection="base">
+      <details><summary>Where to find it</summary>Raid witch</details></div></li><li class="piece" id="glass-heart" data-type="Amulet" data-penalty data-collection="base">
       <img src="/wiki/assets/jewelry/glass_heart.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#glass-heart">Blood Pact Amulet</a></h3><p>Replace each ring penalty with 10% more attack damage and <strong>1 fewer maximum heart</strong>.</p>
       <div class="meta"><span>Blood</span></div>
@@ -400,9 +400,9 @@
       <img src="/wiki/assets/jewelry/eye_of_the_rift.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#eye-of-the-rift">Eye of the Rift Amulet</a></h3><p>Sneak and strike a target to swap places. Direct pearl hits also swap you.</p>
       <div class="meta"><span>Blink</span><span>Cooldown 8s</span></div>
-      <details><summary>Where to find it</summary>Ender Dragon</details></div></li><li class="piece" id="forgeheart" data-type="Amulet" data-collection="base">
+      <details><summary>Where to find it</summary>Ender Dragon</details></div></li><li class="piece" id="forgeheart" data-type="Amulet" data-penalty data-collection="base">
       <img src="/wiki/assets/jewelry/forgeheart.png" alt="" width="48" height="48" loading="lazy">
-      <div><h3><a href="#forgeheart">Forgeheart Amulet</a></h3><p>Armor absorbs 25% more damage but wears out twice as fast.</p>
+      <div><h3><a href="#forgeheart">Forgeheart Amulet</a></h3><p>Armor absorbs 25% more damage but <strong>wears out twice as fast</strong>.</p>
       <div class="meta"><span>Guard</span></div>
       <details><summary>Where to find it</summary>Wither</details></div></li><li class="piece" id="grapnel" data-type="Amulet" data-collection="base">
       <img src="/wiki/assets/jewelry/grapnel.png" alt="" width="48" height="48" loading="lazy">
@@ -420,7 +420,7 @@
       <img src="/wiki/assets/jewelry/hollow_crown.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#hollow-crown">Hollow Crown Amulet</a></h3><p>Above half health, each heart healed gives 2 gold hearts for 10s. All jewelry shares a cap of 5 gold hearts.</p>
       <div class="meta"><span>Blood</span></div>
-      <details><summary>Where to find it</summary>Wither</details></div></li><li class="piece" id="iron-debt" data-type="Amulet" data-collection="base">
+      <details><summary>Where to find it</summary>Wither</details></div></li><li class="piece" id="iron-debt" data-type="Amulet" data-penalty data-collection="base">
       <img src="/wiki/assets/jewelry/iron_debt.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#iron-debt">Iron Debt Amulet</a></h3><p>Gain 2 armor points. Replace each ring penalty with <strong>25% more armor wear.</strong></p>
       <div class="meta"><span>Guard</span></div>
@@ -428,11 +428,11 @@
       <img src="/wiki/assets/jewelry/keystone.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#keystone">Keystone Amulet</a></h3><p>Record up to 9 block placements and repeat them as a pattern. Rotate or mirror the preview before placing. Each copy uses your own blocks.</p>
       <div class="meta"><span>Building</span><span>Cooldown 1s</span></div>
-      <details><summary>Where to find it</summary>Craft with a stonecutter, two iron chains, two gold ingots and a diamond.</details></div></li><li class="piece" id="mirror-shard" data-type="Amulet" data-collection="base">
+      <details><summary>Where to find it</summary>Craft with a stonecutter, two iron chains, two gold ingots and a diamond.</details></div></li><li class="piece" id="mirror-shard" data-type="Amulet" data-penalty data-collection="base">
       <img src="/wiki/assets/jewelry/mirror_shard.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#mirror-shard">Mirror Shard Amulet</a></h3><p>Reflect 50% of damage blocked by your shield (max 3 hearts). <strong>Each reflection costs 16 extra shield durability.</strong> Unbreaking applies. Reflected damage cannot trigger other effects.</p>
       <div class="meta"><span>Guard</span><span>Cooldown 12s</span></div>
-      <details><summary>Where to find it</summary>Elder Guardian</details></div></li><li class="piece" id="quarry-heart" data-type="Amulet" data-collection="base">
+      <details><summary>Where to find it</summary>Elder Guardian</details></div></li><li class="piece" id="quarry-heart" data-type="Amulet" data-penalty data-collection="base">
       <img src="/wiki/assets/jewelry/quarry_heart.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#quarry-heart">Quarry Heart Amulet</a></h3><p>Sneak to mine a 3×3 face of stone or deepslate. <strong>Each extra block costs 2 pickaxe durability.</strong> Skips ores and protected blocks. Stops before the pick breaks.</p>
       <div class="meta"><span>Mining</span></div>
@@ -448,9 +448,9 @@
       <img src="/wiki/assets/jewelry/twin_fangs.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#twin-fangs">Twin Fangs Amulet</a></h3><p>Alternate melee and ranged hits to deal 50% more damage. Your first hit and repeated hits of the same type deal normal damage.</p>
       <div class="meta"><span>Volley</span></div>
-      <details><summary>Where to find it</summary>Raid victory</details></div></li><li class="piece" id="unbroken-seal" data-type="Amulet" data-collection="base">
+      <details><summary>Where to find it</summary>Raid victory</details></div></li><li class="piece" id="unbroken-seal" data-type="Amulet" data-penalty data-collection="base">
       <img src="/wiki/assets/jewelry/unbroken_seal.png" alt="" width="48" height="48" loading="lazy">
-      <div><h3><a href="#unbroken-seal">Unbroken Seal Amulet</a></h3><p>Gain 2 max hearts. Replace each ring penalty with 20% slower movement.</p>
+      <div><h3><a href="#unbroken-seal">Unbroken Seal Amulet</a></h3><p>Gain 2 max hearts. Replace each ring penalty with <strong>20% slower movement</strong>.</p>
       <div class="meta"><span>Curse</span></div>
       <details><summary>Where to find it</summary>Warden (50%)</details></div></li><li class="piece" id="wayfire" data-type="Amulet" data-collection="base">
       <img src="/wiki/assets/jewelry/wayfire.png" alt="" width="48" height="48" loading="lazy">
@@ -460,7 +460,7 @@
       <img src="/wiki/assets/jewelry/windrunner.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#windrunner">Windrunner Amulet</a></h3><p>Sprint through a crowd to knock others aside. Each empty armor slot adds 6% sprint speed. Sprint 6 blocks to start a 1s charge. Speed is passive, up to 24%.</p>
       <div class="meta"><span>Travel</span><span>Cooldown 6s</span></div>
-      <details><summary>Where to find it</summary>Ominous trial</details></div></li><li class="piece" id="witchglass" data-type="Amulet" data-collection="base">
+      <details><summary>Where to find it</summary>Ominous trial</details></div></li><li class="piece" id="witchglass" data-type="Amulet" data-penalty data-collection="base">
       <img src="/wiki/assets/jewelry/witchglass.png" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#witchglass">Witchglass Amulet</a></h3><p>Potions you drink last twice as long. <strong>Drinking a timed potion ends the previous one</strong>, even after reconnecting. A stronger splash of the same effect stays active. Instant potions and food are unaffected.</p>
       <div class="meta"><span>Brewing</span></div>

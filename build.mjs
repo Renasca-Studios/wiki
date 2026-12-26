@@ -96,7 +96,7 @@ function catalog(text) {
     const collection = requires ? requires.toLowerCase() : 'base';
     const requirement = requires ? 'Requires '+requires : '';
     const type = name.endsWith(' Ring') ? 'Ring' : 'Amulet';
-    if (penalty !== (type==='Ring' && desc.includes('**'))) throw Error('Ring penalty mismatch: '+name);
+    if (penalty !== desc.includes('**')) throw Error('Jewelry penalty mismatch: '+name);
     const id = image.slice(0,-4).replaceAll('_','-');
     const img = base+'assets/jewelry/'+image;
     if (!locations.has(name)) throw Error('Missing source for '+name);
@@ -113,7 +113,7 @@ function catalog(text) {
     <div class="filters"><input aria-label="Filter by name or effect" type="search" placeholder="Find a name or effect">
     <select aria-label="Collection" id="collection"><option value="">All collections</option><option value="base">Regalia only</option><option value="afflicta">Requires Afflicta</option></select>
     <select aria-label="Jewelry type" id="kind"><option value="">All jewelry</option><option value="Ring">Rings</option><option value="Amulet">Amulets</option></select>
-    <label><input type="checkbox" id="penalties"> Rings with penalties</label></div>
+    <label><input type="checkbox" id="penalties"> Penalties</label></div>
     <div class="count"><output aria-live="polite">${count} items</output><button type="button">Reset filters</button></div><ul class="catalog">${rows.join('')}</ul>`;
 }
 

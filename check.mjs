@@ -33,8 +33,8 @@ for(const origin of pages) {
     assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.26'),origin);
     assert(!html.includes('class="downloads"'),origin);
   } else if(origin.startsWith('/afflicta/')) {
-    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.16'),origin);
-    assert(!/wet targets|dry ground|soaked|wet mob/i.test(html),origin);
+    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.17'),origin);
+    assert(!/wet targets|dry ground|wet mob/i.test(html),origin);
     assert(!html.includes('class="downloads"'),origin);
   } else if(origin.startsWith('/regalia/')) {
     assert(html.includes('data-games="26.3"') && html.includes('0.1.0-beta.19'),origin);

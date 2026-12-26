@@ -16,8 +16,10 @@ This stops the [extra mob attacks](Mob-Attacks.md). Vanilla attacks still deal d
 
 ## Optional mods
 
-Afflicta works on its own. For this preview, pair **Afflicta alpha.16** with **Regalia beta.19** and Trinkets Updated 4.2.1. Existing Rainmaker rings become [Thunderbolt Rings](Combat.md#chain-lightning).
+Afflicta works on its own. For this preview, pair **Afflicta alpha.17** with **Regalia beta.20** and Trinkets Updated 4.2.1. Existing Rainmaker rings become [Thunderbolt Rings](Combat.md#chain-lightning).
 
 With a **Bitter Root Ring**, eating clears one harmful effect every ten seconds. Clearing Shock removes its buildup. Clearing Corrosion restores the armor points it took away. Food restores half as much hunger while you wear the ring.
+
+The **Enamel Ring** blocks new levels of Corroded while worn. It has no cooldown. Milk still clears existing levels.
 
 The particle artwork ships with the mod. Your Minecraft particle setting controls how much you see.

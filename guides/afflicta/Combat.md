@@ -22,6 +22,8 @@ Each enemy can be hit once per chain. Jumps deal damage without adding Shock. Th
 
 The first target loses all three levels. **Overloaded** flashes for a second. A hit during that second can already start a new chain.
 
+With Regalia’s **Copper Coil Ring**, a melee hit while airborne adds two levels of Shock. For projectiles, the moment you fire counts. Jump, shoot and land before the arrow hits and you still get both levels. Jumping after the shot won’t work. Copper Coil recharges in two seconds.
+
 With Regalia’s **Thunderbolt Ring**, a direct hit from a thrown trident deals two extra hearts and adds one level of Shock to other enemies within three blocks. The ring recharges in ten seconds.
 
 ## Shields and Bulwark
@@ -30,16 +32,20 @@ A shield alone grants no **Bulwark**. Drink a [Potion of Guard](Brewing.md) for 
 
 | Level | Damage reduction |
 | --- | --- |
-| I | 5% |
-| II | 9% |
-| III | 12% |
+| I | 25% |
+| II | 50% |
+| III | 75% |
 
-Each level lasts eight seconds. With Regalia’s [**Rampart Ring**](https://renasca-studios.github.io/wiki/regalia/jewelry/#rampart) equipped, blocking a hit grants one level. You can keep your shield raised. The ring takes two seconds to recharge.
+Each level expires separately after eight seconds. The next damaging hit spends all your levels at once. Fully blocking a hit keeps them, even against an axe.
+
+With Regalia’s [**Rampart Ring**](https://renasca-studios.github.io/wiki/regalia/jewelry/#rampart) equipped, blocking a hit grants one level. You can keep your shield raised. The ring takes two seconds to recharge.
 
 With the [**Arc Gap Ring**](https://renasca-studios.github.io/wiki/regalia/jewelry/#arc-gap), blocking a hit adds one level of Shock to visible enemies within four blocks. You can keep blocking, even if you have no Shock yourself. Your own Shock stays unchanged. Each pulse costs two extra shield durability in total and takes three seconds to recharge. Unbreaking applies.
 
 If your shield breaks or gets disabled, [**Last Bastion**](https://renasca-studios.github.io/wiki/regalia/jewelry/#last-bastion) knocks back enemies within four blocks and gives you Bulwark III for eight seconds. The ring has no cooldown.
 
+With **Iron Vow**, each level lasts 16 seconds. Your nearest teammate within eight blocks can use your Bulwark. The stronger defense pays for the hit. If both levels match, the player taking the hit spends theirs.
+
 ## Axes and Exposed
 
-A fully charged axe hit strips one level of Bulwark. Disable a player's shield with that swing and an orange cracked shield appears above them. The next direct hit within four seconds deals 25% more damage after armor and Resistance. This works even on unarmored targets. The icon shatters when that hit lands. Fully blocked hits and damage over time leave the opening intact.
+Disable a player's shield with a fully charged axe swing and an orange cracked shield appears above them. A fully drawn bow shot with Regalia’s **Bodkin Ring** also inflicts Exposed. The next direct hit within four seconds deals 25% more damage after armor and Resistance. This works even on unarmored targets. The icon shatters when that hit lands. Fully blocked hits and damage over time leave the opening intact.

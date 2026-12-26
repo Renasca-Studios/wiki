@@ -177,11 +177,7 @@ if(one('.catalog')){
   const penalties=one('#penalties');
   penalties.checked=new URL(location.href).searchParams.get('penalties')==='1';
   const count=one('output');
-  function update(event){
-    if(kind.value==='Amulet' && penalties.checked){
-      if(event?.target===penalties) kind.value='Ring';
-      else penalties.checked=false;
-    }
+  function update(){
     let n=0;
     const words = normalize(filter.value).trim().split(/\s+/);
     for (const piece of pieces){

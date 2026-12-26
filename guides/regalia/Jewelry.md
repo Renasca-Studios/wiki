@@ -109,7 +109,7 @@ Fabric 26.3, Regalia 0.1.0-beta.19 private preview. Wear up to three different r
 | **Blood Pact Amulet** | Replace each ring penalty with 10% more attack damage and **1 fewer maximum heart**. | - |
 | **Cinder Star Amulet** | Blast a target in 3 hits, or 1 if burning. Puts out the fire. | 5s |
 | **Eye of the Rift Amulet** | Sneak and strike a target to swap places. Direct pearl hits also swap you. | 8s |
-| **Forgeheart Amulet** | Armor absorbs 25% more damage but wears out twice as fast. | - |
+| **Forgeheart Amulet** | Armor absorbs 25% more damage but **wears out twice as fast**. | - |
 | **Grapnel Amulet** | Sneak and reel in your fishing rod to pull yourself to the hooked block. Up to 16 blocks. Walls stop you. You still take fall damage. | 5s |
 | **Harvest Moon Amulet** | Use a hoe to harvest a 3×3 patch. Pick 3 or more crop types for 1 extra of each. | 2s |
 | **High Tide Amulet** | Swim through the air in rain for 5s. Land to recharge. | - |
@@ -121,7 +121,7 @@ Fabric 26.3, Regalia 0.1.0-beta.19 private preview. Wear up to three different r
 | **Recurve Amulet** | Fully drawn arrows bounce to two more enemies, up to 6 blocks per bounce. The first bounce deals ⅔ of the original damage and the second deals ⅓. Both carry tipped arrow effects. | 4s |
 | **Saint’s Bell Amulet** | Share half your healing with the most injured ally within 12 blocks, up to 1 heart. If no ally needs it, recover that share yourself after 4s, up to half a heart. | 4s |
 | **Twin Fangs Amulet** | Alternate melee and ranged hits to deal 50% more damage. Your first hit and repeated hits of the same type deal normal damage. | - |
-| **Unbroken Seal Amulet** | Gain 2 max hearts. Replace each ring penalty with 20% slower movement. | - |
+| **Unbroken Seal Amulet** | Gain 2 max hearts. Replace each ring penalty with **20% slower movement**. | - |
 | **Wayfire Amulet** | Link two campfires with a blaze rod. Throw a pearl into one to travel to the other, even outside simulation distance. One route up to 512 blocks in the same dimension. Both fires must be lit and the exit clear. Normal pearl damage applies. | 60s |
 | **Windrunner Amulet** | Sprint through a crowd to knock others aside. Each empty armor slot adds 6% sprint speed. Sprint 6 blocks to start a 1s charge. Speed is passive, up to 24%. | 6s |
 | **Witchglass Amulet** | Potions you drink last twice as long. **Drinking a timed potion ends the previous one**, even after reconnecting. A stronger splash of the same effect stays active. Instant potions and food are unaffected. | - |

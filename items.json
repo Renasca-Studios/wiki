@@ -54,7 +54,8 @@
   {
     "name": "Blood Pact Amulet",
     "tag": "Blood",
-    "image": "glass_heart.png"
+    "image": "glass_heart.png",
+    "penalty": true
   },
   {
     "name": "Blood Price Ring",
@@ -142,7 +143,8 @@
   {
     "name": "Forgeheart Amulet",
     "tag": "Guard",
-    "image": "forgeheart.png"
+    "image": "forgeheart.png",
+    "penalty": true
   },
   {
     "name": "Full Cup Ring",
@@ -208,7 +210,8 @@
   {
     "name": "Iron Debt Amulet",
     "tag": "Guard",
-    "image": "iron_debt.png"
+    "image": "iron_debt.png",
+    "penalty": true
   },
   {
     "name": "Keel Ring",
@@ -280,7 +283,8 @@
   {
     "name": "Mirror Shard Amulet",
     "tag": "Guard",
-    "image": "mirror_shard.png"
+    "image": "mirror_shard.png",
+    "penalty": true
   },
   {
     "name": "Moonstone Ring",
@@ -322,7 +326,8 @@
   {
     "name": "Quarry Heart Amulet",
     "tag": "Mining",
-    "image": "quarry_heart.png"
+    "image": "quarry_heart.png",
+    "penalty": true
   },
   {
     "name": "Quick Pulse Ring",
@@ -506,7 +511,8 @@
   {
     "name": "Unbroken Seal Amulet",
     "tag": "Curse",
-    "image": "unbroken_seal.png"
+    "image": "unbroken_seal.png",
+    "penalty": true
   },
   {
     "name": "Undercurrent Ring",
@@ -562,7 +568,8 @@
   {
     "name": "Witchglass Amulet",
     "tag": "Brewing",
-    "image": "witchglass.png"
+    "image": "witchglass.png",
+    "penalty": true
   },
   {
     "name": "Woodpecker Ring",

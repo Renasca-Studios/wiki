@@ -32,4 +32,4 @@ Spore Cough stops you sprinting for 24 seconds. Drink **milk or honey** to sprin
 | Guardian or elder guardian | A beam adds two levels of Shock. Even one existing level lets the beam trigger [chain lightning](Combat.md#chain-lightning). | Break line of sight or use [Grounding](Brewing.md). |
 | Witch | Against an armored player, each throw has a 50% chance to become Etching. A hit adds one level of Corroded. Against unarmored players, witches use their usual potions. | Watch for green bubbles and move away from the splash. |
 | Large slime or magma cube | A hit corrodes armor. | Wait six seconds per level or drink milk. |
-| Armored vindicator | Gains one level of Bulwark the first time it takes damage. | Remove one level with a fully charged axe hit. |
+| Armored vindicator | Gains one level of Bulwark the first time it takes damage. | Its next hit taken deals 25% less damage. Use a quick hit first or wait eight seconds. |
