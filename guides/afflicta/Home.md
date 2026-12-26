@@ -8,7 +8,7 @@
 | ![](images/exposed.png) **Exposed** | Axe disables your shield, Bodkin Ring | 4s | The next direct hit deals 25% more damage. | The next direct hit spends it. It expires after 4s. |
 | ![](images/marks.png) **Curse marks** | Endermen, dragon breath | 60s from the last mark | Three marks apply Curse. | Drink milk to clear all marks, or avoid new marks for 60s. |
 | ![](images/curse.png) **Curse** | Three Curse marks | 60s per heart | Each level locks one heart of maximum health. | Each bucket of milk unlocks the oldest heart. Each heart also expires on its own. |
-| ![](images/cough.png) **Spore Cough** | Touch a bogged’s spore cloud | 4s per level outside | You lose sprint immediately. After 4s in the cloud, level III adds Poison I. | Leave the cloud to lose one level every 4s. Milk or honey clears the cough. |
+| ![](images/cough.png) **Spore Cough** | Touch a bogged’s spore cloud | 8s / 16s / 32s outside | You can’t sprint. The cough reaches II after 2s in the cloud and III after 4s. | Leave the cloud and wait, or drink milk or honey. |
 
 **Afflicta 0.1.0-alpha.17 for Fabric 26.3** is a private preview. Servers running Afflicta check for the same version on every client. There is no public download yet.
 
