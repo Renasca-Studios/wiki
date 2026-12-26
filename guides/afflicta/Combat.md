@@ -10,7 +10,7 @@ Rain and splash water bottles do not affect Shock. Swimming changes jump range o
 
 ### Chain lightning
 
-At **Shock III**, lightning strikes immediately. Each jump picks the nearest visible enemy within **4 blocks** of the last target, or **8 blocks** if that target is underwater. Each jump checks the range again. Guardians and elder guardians can inflict Shock but cannot receive it or take a chain hit.
+At **Shock III**, you become **Overloaded**. Sparks gather and you hear a rising crackle. You have **one second** to move. The bolt strikes wherever you are when the warning ends. Each jump picks the nearest visible enemy within **4 blocks** of the last target, or **8 blocks** if that target is underwater. Each jump checks the range again. Guardians and elder guardians can inflict Shock but cannot receive it or take a chain hit.
 
 | Target | Magic damage before defenses |
 | --- | ---: |
@@ -18,9 +18,9 @@ At **Shock III**, lightning strikes immediately. Each jump picks the nearest vis
 | First jump | 1½ hearts |
 | Second jump | 1 heart |
 
-Each jump gives its target one level of Shock. If the target was already at II, it reaches III and calls down another bolt. Each enemy can trigger one bolt per chain reaction. Jumps skip calm animals. Direct hits can still affect your pets. Other players can be struck when PvP and team rules allow it.
+Each jump gives its target one level of Shock. If the target was already at II, it reaches III and gets its own one-second warning before the next bolt. Each enemy can trigger one bolt per chain reaction. Jumps skip calm animals. Direct hits can still affect your pets. Other players can be struck when PvP and team rules allow it.
 
-Shock itself deals no damage and cannot be cleansed. The strike spends all three levels. The next hit can start building Shock immediately.
+Shock and Overloaded cannot be cleansed. Neither deals damage on its own. All three levels are spent when the warning starts. The next hit can start building Shock immediately.
 
 With Regalia’s **Copper Coil Ring**, a melee hit while airborne adds two levels of Shock. For projectiles, the moment you fire counts. Jump, shoot and land before the arrow hits and you still get both levels. Jumping after the shot won’t work. Copper Coil recharges in two seconds.
 

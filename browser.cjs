@@ -58,13 +58,13 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert(await page.locator('#forgeheart').isVisible());
   assert(await page.locator('#iron-vow').isHidden());
   await page.locator('#kind').selectOption('Ring');
-  assert.equal(await page.locator('.piece:visible').count(),15);
+  assert.equal(await page.locator('.piece:visible').count(),14);
   assert(await page.locator('#kiln').isVisible());
   assert((await page.locator('#quickstring').innerText()).includes('0.5s'));
   assert(await page.locator('#salt').isHidden());
   await page.locator('#kind').selectOption('');
   await page.locator('#collection').selectOption('');
-  assert.equal(await page.locator('.piece:visible').count(),23);
+  assert.equal(await page.locator('.piece:visible').count(),22);
   assert.equal(await page.locator('.piece[data-type="Amulet"]:visible').count(),7);
   await page.locator('#collection').selectOption('afflicta');
   assert.equal(await page.locator('.piece:visible').count(),1);
@@ -213,7 +213,7 @@ srv.listen(0,'127.0.0.1',async()=>{
     forgeheart: 'below half durability',
     caustic: 'Corroded II'
   })) assert((await page.locator('#'+id).innerText()).includes(words),id);
-  for (const [id, words] of Object.entries({'blood-price':'Natural healing stops',kiln:'normal yield','split-reed':'up to 5 hearts','hollow-crown':'cap of 5','arc-gap':'2 extra shield durability'})) {
+  for (const [id, words] of Object.entries({'blood-price':'Natural healing stops',kiln:'normal yield','mirror-shard':'32 extra shield durability','hollow-crown':'cap of 5','arc-gap':'2 extra shield durability'})) {
     assert((await page.locator('#'+id).innerText()).includes(words),id);
   }
   assert.equal(await page.locator('#keel').count(),0);
@@ -231,13 +231,13 @@ srv.listen(0,'127.0.0.1',async()=>{
     assert((await item.innerText()).includes(source),id);
     await item.locator('img').evaluate(img=>img.decode());
   }
-  assert.equal(await page.locator('#bracer,#firefly,#flashpoint,#glazier,#honey-veil,#mosaic,#pocket-lever,#orchard').count(),0);
+  assert.equal(await page.locator('#split-reed,#deep-pockets,#voltmeter,#keystone,#bracer,#firefly,#flashpoint,#glazier,#honey-veil,#mosaic,#pocket-lever,#orchard').count(),0);
   assert((await page.locator('#second-wind').innerText()).includes('20% of your maximum health'));
   assert((await page.locator('#glass-heart').innerText()).includes('Blood Pact Amulet'));
   const bastion=await page.locator('#last-bastion').innerText();
   assert(bastion.includes('Bulwark III') && !bastion.includes('Cooldown'));
   await page.goto(root+'regalia/jewelry/?penalties=1&mc=26.3');
-  assert.equal(await page.locator('.piece:visible').count(),23);
+  assert.equal(await page.locator('.piece:visible').count(),22);
   await page.locator('.count button').click();
   assert.equal(new URL(page.url()).searchParams.get('mc'),'26.3');
   assert(!new URL(page.url()).searchParams.has('penalties'));
@@ -282,11 +282,12 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert((await page.locator('article').innerText()).includes('25%, 50% or 75%'));
   assert.equal(await page.locator('.downloads').count(),0);
   const effects = page.locator('article table').first();
-  assert.equal(await effects.locator('tbody tr').count(),7);
-  assert.equal(await effects.locator('tbody img').count(),7);
+  assert.equal(await effects.locator('tbody tr').count(),8);
+  assert.equal(await effects.locator('tbody img').count(),8);
   assert.equal(await effects.locator('thead th').last().innerText(),'How to remove');
   assert((await effects.innerText()).includes('Three marks apply Curse.'));
   assert((await effects.innerText()).includes('No cure.'));
+  assert((await effects.innerText()).includes('Overloaded'));
   assert(await effects.locator('img').evaluateAll(images=>images.every(image=>image.complete && image.naturalWidth>0)));
   await page.locator('article a[href*="brewing"]').first().click();
   await page.waitForURL('**/afflicta/brewing/?mc=26.3');

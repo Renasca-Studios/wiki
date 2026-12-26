@@ -23,7 +23,6 @@ Fabric 26.3, Regalia 0.1.0-beta.20 private preview. Wear up to three different r
 | **Cold Ash Ring** | Catching fire grants Fire Resistance for 4s. | 25s |
 | **Counterweight Ring** | Walk at full speed while drawing a bow or loading a crossbow. | - |
 | **Cutpurse Ring** | Get your pearl back if you land a melee kill within 3s of teleporting with it. | 12s |
-| **Deep Pockets Ring** | Attract XP orbs from 12 blocks away. | - |
 | **Double Hook Ring** | Reel in within 0.5s of a bite to catch an extra fish. Only fish catches qualify. No extra treasure or XP. | - |
 | **Exile Ring** | Sprint 15% faster. **Lose 2 max hearts.** | - |
 | **Fair Wind Ring** | Steer straight for 4s to sail 30% faster. Sharp turns reset the bonus. | - |
@@ -77,7 +76,6 @@ Fabric 26.3, Regalia 0.1.0-beta.20 private preview. Wear up to three different r
 | **Snowshoe Ring** | Walk on powder snow and move freely through cobwebs. | - |
 | **Soft Landing Ring** | You never trample farmland. | - |
 | **Sparrow Ring** | Kills load one arrow into an empty crossbow you’re holding. | 6s |
-| **Split Reed Ring** | Once per target, hit an enemy behind it for up to 5 hearts. A killing blow counts. Sweeps and missed follow-ups don’t use up the effect. **You can’t land critical hits.** | 5s |
 | **Spool Ring** | Sneak and place redstone dust to lay up to 15 in a straight line. Uses one dust per block from your hand. Stops at gaps and obstacles. | - |
 | **Static Ring** | Midair hits arc to one nearby enemy, or two in rain. | 6s |
 | **Stillness Ring** | Walking and sprinting make no sculk vibrations. | - |
@@ -88,7 +86,6 @@ Fabric 26.3, Regalia 0.1.0-beta.20 private preview. Wear up to three different r
 | **Undercurrent Ring** | Reel a hooked target to your feet. Your next melee hit on it within 4s deals 2 extra hearts. | 10s |
 | **Undertow Ring** | Swim 30% faster with both hands empty. | - |
 | **Vault Ring** | Sprint and jump over a group, another player or a low obstacle. Land to gain Speed II for 4s. | 4s |
-| **Voltmeter Ring** | Look at redstone dust or a comparator to see its signal strength. | - |
 | **Wick Ring** | Automatically place a torch from your inventory in darkness. | 5s |
 | **Widow’s Kiss Ring** | Every third hit deals extra damage equal to 10% of the target’s missing health. | 1s |
 | **Wildfire Ring** | Melee hits set enemies on fire for 4s. **You burn for 2s if the target catches fire.** | 4s |
@@ -108,7 +105,7 @@ Fabric 26.3, Regalia 0.1.0-beta.20 private preview. Wear up to three different r
 | **Harvest Moon Amulet** | Use a hoe to harvest a 3×3 patch of wheat, carrots, potatoes or beetroot. Pick at least 3 types for 1 extra of each, even with Replanting Crops. | 2s |
 | **Hollow Crown Amulet** | Above half health, each heart healed gives 2 gold hearts for 10s. All jewelry shares a cap of 5 gold hearts. | - |
 | **Iron Debt Amulet** | Gain 2 armor points. Replace each ring penalty with **25% more armor wear.** | - |
-| **Mirror Shard Amulet** | Reflect 50% of damage blocked by your shield (max 3 hearts). **Each reflection costs 16 extra shield durability.** Unbreaking applies. Reflected damage cannot trigger other effects. | 12s |
+| **Mirror Shard Amulet** | Reflect 50% of damage blocked by your shield (max 3 hearts). **Each reflection costs 32 extra shield durability.** Unbreaking applies. Reflected damage cannot trigger other effects. | 12s |
 | **Quarry Heart Amulet** | Sneak to mine a 3×3 face of stone or deepslate. **Each extra block costs 2 pickaxe durability.** Skips ores and protected blocks. Stops before the pick breaks. | - |
 | **Recurve Amulet** | Fully drawn arrows bounce to two more enemies, up to 6 blocks per bounce. The first bounce deals ⅔ of the original damage and the second deals ⅓. Both carry tipped arrow effects. | 4s |
 | **Saint’s Bell Amulet** | Share half your first second of healing with the most injured ally within 12 blocks, up to 1 heart. If no ally needs it, recover the share yourself after 4s, up to half a heart. | 4s |

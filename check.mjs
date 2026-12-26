@@ -72,9 +72,9 @@ for(const versions of Object.values(JSON.parse(read('releases.json')))){
 const jewelry=entries.filter(item=>item.href.includes('/jewelry/#'));
 const catalog=JSON.parse(read('items.json'));
 assert.deepEqual(jewelry.map(i=>i.title).sort(),catalog.map(i=>i.name).sort());
-assert.equal(catalog.filter(i=>i.penalty && i.name.endsWith(' Ring')).length,16);
+assert.equal(catalog.filter(i=>i.penalty && i.name.endsWith(' Ring')).length,15);
 assert.equal(catalog.filter(i=>i.penalty && i.name.endsWith(' Amulet')).length,7);
-for(const name of ['Blind Spot Ring','High Tide Amulet','Ore Press Ring','Ratchet Ring','Salvager Ring',
+for(const name of ['Deep Pockets Ring','Split Reed Ring','Voltmeter Ring','Blind Spot Ring','High Tide Amulet','Ore Press Ring','Ratchet Ring','Salvager Ring',
                    'Scaffold Ring','Second Thoughts Ring','Soft Step Ring','Spare String Ring','Updraft Ring','Long Toss Ring']) {
   assert(!jewelry.some(piece=>piece.title===name),name);
 }
@@ -86,7 +86,7 @@ assert(grindstone.includes('ordinary enchantments') && grindstone.includes('keep
 const optional=jewelry.filter(item=>item.text.includes('Requires Afflicta'));
 const baseItems=jewelry.filter(item=>!item.text.includes('Requires Afflicta'));
 const ringCount=baseItems.filter(item=>item.title.endsWith(' Ring')).length;
-assert.equal(ringCount,86);
+assert.equal(ringCount,83);
 assert.equal(baseItems.length-ringCount,18);
 assert(read('docs/regalia/index.html').includes(ringCount+' rings and 18 amulets'));
 assert.equal(optional.filter(item=>item.title.endsWith(' Ring')).length,11);

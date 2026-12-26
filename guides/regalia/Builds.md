@@ -8,7 +8,7 @@ These are starting points. Each ring works on its own. Swap one when the next tr
 
 **Homeward, Milestone, Soft Landing.** Leave the amulet slot empty.
 
-Set your spawn at home, lay a dirt path to the village and cut through the fields on the way back. Carry an ordinary compass to find your bed. These rings all use copper. Swap Soft Landing for Voltmeter when you start wiring the farm.
+Set your spawn at home, lay a dirt path to the village and cut through the fields on the way back. Carry an ordinary compass to find your bed. These rings all use copper.
 
 ## Build a bridge
 
@@ -30,7 +30,7 @@ Jump and throw a trident to add Copper Coil’s two levels of Shock to the tride
 
 Block an arrow as the first shot lands. Arrowcatch lets you keep an ordinary arrow. Gilded Rim can give you two temporary hearts and Penance can heal two hearts. These effects recharge separately. Penance halves healing from other sources, so letting the fight move past your shield is risky.
 
-Mirror Shard reflects half the blocked damage, up to three hearts. Each reflection costs another 16 shield durability before Unbreaking. Bring a spare for a long fight.
+Mirror Shard reflects half the blocked damage, up to three hearts. Each reflection costs another 32 shield durability before Unbreaking. Bring a spare for a long fight.
 
 With Afflicta, swap Arrowcatch for **Arc Gap** to shock nearby enemies when you block. Three pulses can trigger lightning. Each pulse costs two extra shield durability even if it hits a whole crowd. Swap Mirror Shard for [Iron Debt](#choose-your-penalty) if you’d rather wear down your armor.
 

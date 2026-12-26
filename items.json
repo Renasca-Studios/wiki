@@ -94,11 +94,6 @@
     "image": "cutpurse.png"
   },
   {
-    "name": "Deep Pockets Ring",
-    "tag": "Mining",
-    "image": "deep_pockets.png"
-  },
-  {
     "name": "Double Hook Ring",
     "tag": "Fishing",
     "image": "double_hook.png"
@@ -423,12 +418,6 @@
     "image": "sparrow.png"
   },
   {
-    "name": "Split Reed Ring",
-    "tag": "Volley",
-    "image": "split_reed.png",
-    "penalty": true
-  },
-  {
     "name": "Spool Ring",
     "tag": "Redstone",
     "image": "spool.png"
@@ -493,11 +482,6 @@
     "name": "Vault Ring",
     "tag": "Travel",
     "image": "vault.png"
-  },
-  {
-    "name": "Voltmeter Ring",
-    "tag": "Redstone",
-    "image": "voltmeter.png"
   },
   {
     "name": "Wayfire Amulet",

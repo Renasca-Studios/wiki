@@ -26,7 +26,6 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Cold Ash Ring | Ruined portal |
 | Counterweight Ring | Stronghold storeroom |
 | Cutpurse Ring | End city |
-| Deep Pockets Ring | Buried treasure |
 | Double Hook Ring | Fishing treasure |
 | Exile Ring | End ship |
 | Eye of the Rift Amulet | Ender Dragon |
@@ -90,7 +89,6 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Snowshoe Ring | Craft with rabbit hide and four copper ingots. |
 | Soft Landing Ring | Craft with a feather. Also available from a taiga village. |
 | Sparrow Ring | Trial chamber |
-| Split Reed Ring | Jungle temple |
 | Spool Ring | Expert toolsmith, 20 emeralds |
 | Static Ring | Ocean ruin |
 | Stillness Ring | Ancient city |
@@ -103,7 +101,6 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Undercurrent Ring | Ocean ruin |
 | Undertow Ring | Shipwreck |
 | Vault Ring | Trial chamber |
-| Voltmeter Ring | Craft with redstone dust. Also available from a jungle temple. |
 | Wayfire Amulet | Wither |
 | Wick Ring | Craft with a torch and four copper ingots. |
 | Widow’s Kiss Ring | Mineshaft |
@@ -154,7 +151,7 @@ Each successful roll adds one piece alongside the normal reward. Pieces from the
 | Witch inside a swamp hut with Afflicta | 8% | Extra chance for Caustic on a player kill outside raids |
 | Raid witch | 25% | Player kill credit required |
 | Evoker | 10% | Player kill credit required |
-| Elder guardian | 40% | Normal death loot |
+| Elder guardian | 100% | One piece per kill. Mirror Shard, Blood Pact and Tide Bell have equal chances. With Afflicta, Iron Vow joins the pool and each piece has a 25% chance. |
 | Warden | 100% | One amulet, either Iron Debt or Unbroken Seal, with equal odds |
 | Wither, Ender Dragon | 100% | Normal death loot |
 

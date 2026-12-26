@@ -2,7 +2,7 @@
 
 [All rings and amulets](Jewelry.md) | [Example builds](Builds.md) | [Loot and trades (spoilers)](Locations.md)
 
-**Regalia 0.1.0-beta.20** for Fabric 26.3 includes 86 rings and 18 amulets. You can wear three different rings and one amulet from the start. Installing Afflicta adds [11 rings and 2 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta).
+**Regalia 0.1.0-beta.20** for Fabric 26.3 includes 83 rings and 18 amulets. You can wear three different rings and one amulet from the start. Installing Afflicta adds [11 rings and 2 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta).
 
 This guide covers the private beta.20 preview. The public download is beta.15. A server running beta.20 requires the same version on every client.
 
@@ -44,7 +44,6 @@ Pick up a copper ingot to unlock the recipes. Put four ingots on a crafting tabl
 | --- | --- | --- |
 | Feather | Soft Landing | Jump over your crops without trampling the field. |
 | Compass | Homeward | Equip the ring and carry another ordinary compass. The needle points to your respawn bed. |
-| Redstone dust | Voltmeter | Look at redstone dust or a comparator to read its signal. |
 | Leather | Milestone | Sprint down a dirt path, then step onto grass to feel the difference. |
 | String | Slack Line | Cast once. The ring reels in a bite if you don’t do it yourself. |
 | Torch | Wick | Carry torches into a dark cave. The ring places one when you reach dark ground. |
