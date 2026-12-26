@@ -17,6 +17,6 @@ Start with water bottles and nether wart in a fueled brewing stand. Once you hav
 
 **Ocean monument**. A guardian beam adds two levels of Shock. Get behind a wall before a second guardian can finish charging.
 
-**Armored enemies**. Throw Etching before you attack. Corroded I lowers 20 armor points to 16. Corroded II lowers them to 12. The effect leaves health and equipment durability intact. Each level lasts six seconds from the hit that applied it. Milk clears both at once.
+**Armored enemies**. Throw Etching before you attack. Corroded I lowers 20 armor points to 15. Corroded II lowers them to 10. The effect leaves health and equipment durability intact. Each level lasts six seconds from the hit that applied it. Milk clears both at once.
 
 **Trident fights**. Splash an armored target with Etching before your first jab. Corroded reduces their armor for six seconds. Each fully charged jab adds one level of Shock.

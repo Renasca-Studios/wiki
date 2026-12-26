@@ -56,7 +56,7 @@ Fabric 26.3, Regalia 0.1.0-beta.20 private preview. Wear up to three different r
 | **Open Hand Ring** | Melee attacks recharge 15% faster with an empty offhand. | - |
 | **Pale Thorn Ring** | Taking more than half your max health in one hit gives enemies within 5 blocks Slowness II for 3s. The cooldown starts only if an enemy is affected. | 10s |
 | **Penance Ring** | Blocking a hit with a shield heals 2 hearts. **Other healing is halved.** | 16s |
-| **Pestilence Ring** | Killing an enemy spreads its harmful effects to enemies within 6 blocks for their remaining duration. | - |
+| **Pestilence Ring** | Killing an enemy spreads its harmful effects to enemies within 6 blocks for their remaining duration. Shock stays on its original target. | - |
 | **Piton Ring** | Hold sneak against a wall to hang on for up to 4s. Once per jump. Fall damage still counts the full drop. | - |
 | **Quick Pulse Ring** | Regaining health grants Speed I for 5s. | 6s |
 | **Quick Sip Ring** | Drink potions in 0.4s. **Potions you drink last 25% less time.** Last Rites cannot shorten this further. | - |

@@ -23,7 +23,15 @@ Partial marks fade one minute after the latest mark. **Milk** clears the partial
 
 When a bogged’s arrow hits a block, it can leave a spore cloud for six seconds. Move more than two blocks from the impact. Touch the cloud and you lose the ability to sprint immediately. Shear the bogged to stop new clouds.
 
-Spore Cough starts at 4 seconds. Each second you stay in the cloud adds 4 seconds. Leave after 5 seconds and the cough lasts another 24. Overlapping clouds count once. Drink **milk or honey** to sprint again immediately. You get ten seconds of immunity after the cough ends.
+| Time in the cloud | Level | What happens |
+| --- | --- | --- |
+| On contact | I | You can walk and jump, but you can’t sprint. |
+| 2 seconds | II | You’ll need 8 seconds outside to recover. |
+| 4 seconds | III | The cloud gives you Poison I for 4 seconds and refreshes it while you stay inside. |
+
+Step outside and you lose one level every 4 seconds. Leave at III and you can sprint again after 12 seconds. **Poison** runs on its own timer. Overlapping clouds count once.
+
+**Milk or honey** clears Spore Cough. You get ten seconds of immunity after the cough ends.
 
 ## Other attacks
 

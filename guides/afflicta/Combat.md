@@ -6,11 +6,11 @@ In multiplayer, offensive effects follow the server’s PvP and friendly fire ru
 
 A thrown trident or a fully charged jab adds one level of **Shock** when it deals damage. Each level lasts eight seconds on players and mobs. Land a third hit before the first level expires.
 
-Rain, swimming and splash water bottles have no effect on Shock. If you take two hits five seconds apart, the first level expires three seconds after the second hit. The second level has five seconds left.
+Rain and splash water bottles do not affect Shock. Swimming changes jump range only. If you take two hits five seconds apart, the first level expires three seconds after the second hit. The second level has five seconds left.
 
 ### Chain lightning
 
-At **Shock III**, lightning strikes immediately. Each jump picks the nearest visible enemy within four blocks of the last target.
+At **Shock III**, lightning strikes immediately. Each jump picks the nearest visible enemy within **4 blocks** of the last target, or **8 blocks** if that target is underwater. Each jump checks the range again. Guardians and elder guardians can inflict Shock but cannot receive it or take a chain hit.
 
 | Target | Magic damage before defenses |
 | --- | ---: |
@@ -48,8 +48,8 @@ With **Iron Vow**, each level lasts 60 seconds. Your nearest teammate within eig
 
 ## Corroded
 
-[Etching](Brewing.md) takes away 20% of a target’s armor per level, up to 40%. With Regalia’s **Caustic Ring**, taking damage applies both levels at once to enemies within six blocks. Each level lasts six seconds. Caustic has no cooldown.
+[Etching](Brewing.md) takes away 25% of a target’s armor per level, up to 50%. With Regalia’s **Caustic Ring**, taking damage applies both levels at once to enemies within six blocks. Each level lasts six seconds. Caustic has no cooldown.
 
 ## Axes and Exposed
 
-Disable a player's shield with a fully charged axe swing and an orange cracked shield appears above them. A fully drawn bow shot with Regalia’s **Bodkin Ring** also inflicts Exposed. The next direct hit within four seconds deals 25% more damage after armor and Resistance. This works even on unarmored targets. The icon shatters when that hit lands. Fully blocked hits and damage over time leave the opening intact.
+Disable a player's shield with a fully charged axe swing and an orange cracked shield appears above them. A fully drawn bow shot with Regalia’s **Bodkin Ring** also inflicts Exposed. The next direct hit within four seconds deals 25% more damage after armor and Resistance. This works even on unarmored targets. The icon shatters when that hit lands. Fully blocked hits, damage over time and milk leave the opening intact.
