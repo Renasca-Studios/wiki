@@ -17,10 +17,14 @@ You start at level 0. Each level gives one point. The first level takes 100 char
 | Activity | Character XP |
 | --- | ---: |
 | Kill a hostile mob | 2 |
-| Harvest 20 mature crops | 10 |
+| Break 20 mature crops, including cocoa and nether wart | 10 |
 | Discover a biome after your starting biome | 40 |
-| Complete a qualifying trial | 100 |
-| Help defeat a qualifying boss | 100 |
+| Complete your first trial in each trial chamber | 100 |
+| Help defeat a Wither, Ender Dragon, Warden or elder guardian | 100 |
+
+A trial chamber awards XP once per player, even if you clear several spawners. A standalone trial spawner counts as its own chamber.
+
+Each boss victory awards the full 100 XP to every credited player. You can deal damage, block the boss’s attack or heal a teammate fighting it. Only the first discovery grants the extra trait point.
 
 ### Trait Tome
 
