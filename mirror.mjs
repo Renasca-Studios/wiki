@@ -10,16 +10,21 @@ assert.equal(git('remote','get-url','origin'),'https://github.com/Renasca-Studio
 assert.equal(git('status','--porcelain'),'','Review existing wiki edits first.');
 const site='https://renasca-studios.github.io/wiki/';
 const wiki='https://github.com/Renasca-Studios/wiki/wiki/';
-const mods=['regalia','ascendant-armory','afflicta','traits-and-tomes','player-combat-evolved','heartsight','warband','dreambound','tamekind','culltag'];
+const mods=['regalia','afflicta','traits-and-tomes','player-combat-evolved','heartsight','warband','dreambound','culltag','ascendant-armory','tamekind'];
 const home=['# Renasca Wiki','',`[Search the website](${site}) | [Browse every ring and amulet](${site}regalia/jewelry/)`,''];
 const sidebar=[`[All guides](${wiki})`,''];
 for(const mod of mods){
+  if(mod==='ascendant-armory'){
+    home.push('## Older mods','');
+    sidebar.push('','**Older mods**','');
+  }
   const dir=path.join('guides',mod);
   const read=name=>fs.readFileSync(path.join(dir,name),'utf8').replaceAll('\r\n','\n').trim();
   const title=read('Home.md').split('\n')[0].replace(/^# /,'').trim();
   const slug=file=>mod+(file==='Home.md'?'':'-'+file.slice(0,-3).toLowerCase());
   sidebar.push(`- [${title}](${wiki}${mod})`);
-  home.push(`## [${title}](${wiki}${mod})`,'');
+  const heading=['ascendant-armory','tamekind'].includes(mod)?'###':'##';
+  home.push(`${heading} [${title}](${wiki}${mod})`,'');
   const pageList=[];
   for(const file of fs.readdirSync(dir).filter(f=>f.endsWith('.md'))){
     const content=read(file).replace(/\]\(([^)\n]+)\)/g,(_,target)=>{
@@ -39,4 +44,4 @@ for(const mod of mods){
 }
 for(const [file,lines] of [['Home',home],['_Sidebar',sidebar]])fs.writeFileSync(path.join(root,file+'.md'),lines.join('\n').trim()+'\n');
 
-fs.writeFileSync(path.join(root,'lifelines.md'),'# Heartsight\n\n[Open the Heartsight guide]('+wiki+'heartsight).\n');
+fs.writeFileSync(path.join(root,'lifelines.md'),'# Heartwatch\n\n[Open the Heartwatch guide]('+wiki+'heartsight).\n');

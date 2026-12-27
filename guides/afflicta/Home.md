@@ -1,4 +1,6 @@
-# Afflicta
+# Boons & Blights
+
+A shield can stop a blow, but it won’t clear Shock. Use this table to see what hit you, how long it lasts and what you can do about it.
 
 | Effect | Source | Duration | What happens | How to remove |
 | --- | --- | --- | --- | --- |
@@ -10,11 +12,11 @@
 | ![](images/curse.png) **Curse** | [Breath clouds](Mob-Attacks.md), [Dragon’s Breath, potions and tipped arrows](Brewing.md) | 60s per wound | Locks missing health after damage. Full health leaves nothing to lock. | Milk unlocks all hearts. You still have to heal. |
 | ![](images/cough.png) **Spore Sickness** | Touch a bogged’s spore cloud | 8s / 16s / 32s outside | You can’t sprint. The sickness reaches II after 2s in the cloud and III after 4s. | Leave the cloud and wait, or drink milk or honey. |
 
-**Afflicta 0.1.0-beta.4 for Fabric 26.3** is a private preview. Servers running Afflicta check for the same version on every client. There is no public download yet.
+**Boons & Blights 0.1.0-beta.4 for Fabric 26.3** is a private preview. Servers running Boons & Blights check for the same version on every client. There is no public download yet.
 
 **Lightning range** is 4 blocks per jump, or 8 from a target underwater. Guardians and elder guardians are immune. Rain has no effect.
 
-If you also play with Regalia, [browse its Afflicta collection](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta) for rings and amulets that change how these effects work.
+If you also play with Regalia, [browse its Boons & Blights collection](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta) for rings and amulets that change how these effects work.
 
 ## Try it yourself
 

@@ -1,6 +1,6 @@
 # Configuration
 
-Afflicta requires **Minecraft Java 26.3**, Java 25, Fabric Loader 0.20.1 or newer and Fabric API. Install the same build on the server and every client. In singleplayer, install it in your client profile. Back up the world before trying a beta build.
+Boons & Blights requires **Minecraft Java 26.3**, Java 25, Fabric Loader 0.20.1 or newer and Fabric API. Install the same build on the server and every client. In singleplayer, install it in your client profile. Back up the world before trying a beta build.
 
 ## Turn off mob abilities
 
@@ -12,7 +12,7 @@ mobEffectsEnabled=false
 
 Restart the server or Minecraft. Set the value back to `true` to restore the default.
 
-This stops the [extra mob attacks](Mob-Attacks.md). Vanilla attacks still deal damage and existing effects expire normally. Players can still brew potions, build Shock and gain Bulwark from Guard. Other mods can still apply Afflicta effects.
+This stops the [extra mob attacks](Mob-Attacks.md). Vanilla attacks still deal damage and existing effects expire normally. Players can still brew potions, build Shock and gain Bulwark from Guard. Other mods can still apply Boons & Blights effects.
 
 ## Library mode
 

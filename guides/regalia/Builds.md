@@ -38,7 +38,7 @@ Block to share Bulwark with a teammate within eight blocks.
 
 ![Iron Vow Amulet](https://renasca-studios.github.io/wiki/assets/jewelry/iron_vow.png) Iron Vow / ![Rampart Ring](https://renasca-studios.github.io/wiki/assets/jewelry/rampart.png) Rampart / ![Last Bastion Ring](https://renasca-studios.github.io/wiki/assets/jewelry/last_bastion.png) Last Bastion / ![Arc Gap Ring](https://renasca-studios.github.io/wiki/assets/jewelry/arc_gap.png) Arc Gap
 
-Requires Afflicta.
+Requires Boons & Blights.
 
 ## First settlement
 

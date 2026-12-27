@@ -21,7 +21,7 @@ Heal Suppress lasts 80 game ticks. Pausing the world now pauses the effect.
 | Heal Suppress | Both | 11 | 27.5 | Halves healing for 4 seconds |
 | Pinning | Ranged, critical shots only | 11 | 27.5 | Slowness VII for 2 seconds |
 
-**Enfeeble** used to be called Shock. It still applies vanilla Weakness and pairs with Wither for [Stormbreaker](Trait-Synergies.md). Afflicta’s [Shock](https://renasca-studios.github.io/wiki/afflicta/combat/) is a separate effect.
+**Enfeeble** used to be called Shock. It still applies vanilla Weakness and pairs with Wither for [Stormbreaker](Trait-Synergies.md). Boons & Blights’s [Shock](https://renasca-studios.github.io/wiki/afflicta/combat/) is a separate effect.
 
 ## Weapons
 

@@ -2,7 +2,7 @@
 
 Fabric 26.3, Regalia 1.0.0. Wear up to three different rings and one amulet. Drawbacks are in **bold**. A dash means the item has no separate cooldown.
 
-[Rings](#rings) | [Amulets](#amulets) | [Afflicta](#afflicta) | [Where to find them](Locations.md)
+[Rings](#rings) | [Amulets](#amulets) | [Boons & Blights](#afflicta) | [Where to find them](Locations.md)
 
 ## Rings
 
@@ -16,7 +16,7 @@ Fabric 26.3, Regalia 1.0.0. Wear up to three different rings and one amulet. Dra
 | **Barbed Wire Ring** | Every third direct hit pins the target for 1s. Sweep damage doesn’t count. | 5s |
 | **Bell Metal Ring** | Lose at least 3 hearts to one hit to knock back enemies within 5 blocks. | 8s |
 | **Bellows Ring** | Nearby furnaces smelt twice as fast. | - |
-| **Bitter Root Ring** | Eating clears one harmful effect. With Afflicta, Corroded can be cleared. Shock cannot. **Food restores half as much hunger.** | 10s |
+| **Bitter Root Ring** | Eating clears one harmful effect. With Boons & Blights, Corroded can be cleared. Shock cannot. **Food restores half as much hunger.** | 10s |
 | **Blood Price Ring** | Sprint without spending hunger. **Natural healing stops while sprinting.** | - |
 | **Canary Ring** | Your pick chirps and flashes if the block you aim at touches lava. | - |
 | **Cloudburst Ring** | Every fourth hit lifts the target for 2s. | 6s |
@@ -139,9 +139,9 @@ Fabric 26.3, Regalia 1.0.0. Wear up to three different rings and one amulet. Dra
 | **Windrunner Amulet** | Sprint through a crowd to knock others aside. Each empty armor slot adds 6% sprint speed. Sprint 6 blocks to start a 1s charge. Speed is passive, up to 24%. | 6s |
 | **Witchglass Amulet** | Potions you drink last twice as long. **Drinking a timed potion ends the previous one**, even after reconnecting. A stronger splash of the same effect stays active. Instant potions and food are unaffected. | - |
 
-## Afflicta
+## Boons & Blights
 
-These 15 rings and 5 amulets require [Afflicta](https://renasca-studios.github.io/wiki/afflicta/) 0.1.0-beta.1 or later.
+These 15 rings and 5 amulets require [Boons & Blights](https://renasca-studios.github.io/wiki/afflicta/) 0.1.0-beta.1 or later.
 
 | Item | Effect | Cooldown |
 | --- | --- | ---: |

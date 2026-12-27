@@ -1,16 +1,16 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Player Combat Evolved | Renasca Wiki</title><meta name="description" content="Weapon attacks, bow accuracy and how armor weight affects dodges.">
-    <link rel="icon" href="/wiki/assets/renasca.svg"><link rel="stylesheet" href="/wiki/assets/wiki.css?v=c91605e301">
+    <link rel="icon" href="/wiki/assets/renasca.svg"><link rel="stylesheet" href="/wiki/assets/wiki.css?v=f49c435e67">
     <script defer src="/wiki/assets/wiki.js?v=d7930ff34f"></script>
     </head><body><a class="skip" href="#content">Skip to content</a><header><nav class="top" aria-label="Main">
     <a class="studio" href="https://renasca-studios.github.io/" target="_blank" rel="noopener noreferrer"><span>Renasca Studios</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 21 21 3M4.5 3H21v16.5"/></svg></a>
     <a class="mark" href="/wiki/" aria-label="Renasca Wiki home"><img width="58" height="58" alt="" src="/wiki/assets/renasca.svg"></a>
     <div><button type="button" class="search" aria-label="Search the wiki" aria-haspopup="dialog" aria-keyshortcuts="/"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button><a class="discord" href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 21 21 3M4.5 3H21v16.5"/></svg></a></div>
-  </nav></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide measure"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/renasca.svg" alt=""><a href="/wiki/player-combat-evolved/">Player Combat Evolved</a></div>
-        <div class="editions" data-games="26.3"><label>Minecraft <strong>26.3</strong></label><div class="version">Mod version <span class="release">0.1.0-alpha.33</span></div></div>
+  </nav></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide measure"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/combat.svg" alt=""><a href="/wiki/player-combat-evolved/">Player Combat Evolved</a></div>
+        <div class="editions" data-games="26.3"><label>Minecraft <strong>26.3</strong></label><div class="version">Mod version <span class="release">0.1.0-alpha.34</span></div></div>
         <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
         <nav id="sections" aria-label="Player Combat Evolved guide"><a aria-current="page" href="/wiki/player-combat-evolved/">Getting started</a></nav></aside><article id="content" tabindex="-1"><h1 id="player-combat-evolved">Player Combat Evolved</h1>
-<p><strong>Private preview 0.1.0-alpha.33 for Fabric 26.3.</strong> The server checks for the same version on every client before you join. There’s no public download yet.</p>
+<p><strong>Private preview 0.1.0-alpha.34 for Fabric 26.3.</strong> The server checks for the same version on every client before you join. There’s no public download yet.</p>
 <h2 id="attacks">Attacks</h2>
 <table>
 <thead>
@@ -26,7 +26,7 @@
 </tr>
 <tr>
 <td data-field="Action">Hold right-click with a sword</td>
-<td data-field="What happens">Release when the meter fills to lunge up to two blocks and thrust at one target.</td>
+<td data-field="What happens">Release when the meter fills to thrust through enemies in a line.</td>
 </tr>
 <tr>
 <td data-field="Action">Hold right-click with an axe</td>
@@ -49,9 +49,10 @@
 <h2 id="when-should-i-release">When should I release?</h2>
 <p>Sword thrusts and axe throws take <strong>0.6 seconds</strong> to charge once your swing recovers. Release right-click when the two halves below the crosshair form a solid gold diamond. You can hold the charge as long as you like. A short tap won’t launch an attack.</p>
 <p>After you let go, the server decides whether the attack lands. If its reply is delayed, your weapon stays raised for at most one attack animation.</p>
-<p><strong>If the diamond overlaps the vanilla attack indicator</strong>, set <code>cueOffset=23</code> in <code>config/footwork-client.properties</code> and restart Minecraft. Neofactum 1.3.1 already uses this setting. The mod defaults to 15 and accepts 8 to 60. Higher values move the diamond down.</p>
+<p><strong>If the diamond overlaps the vanilla attack indicator</strong>, set <code>cueOffset=23</code> in <code>config/footwork-client.properties</code> and restart Minecraft. The mod defaults to 15 and accepts 8 to 60. Higher values move the diamond down.</p>
 <h2 id="why-didnt-i-move">Why didn’t I move?</h2>
-<p>On level ground, a full thrust moves you up to <strong>2 blocks</strong> over three ticks in the direction you’re looking. It stops before the target or a wall. Jumping, swimming and releasing early all prevent the lunge. You can still take damage while lunging.</p>
+<p>A full thrust moves you <strong>2 blocks</strong> over three ticks. You pass through players and mobs, hitting each target once. Your blade reaches four blocks from where you released. Solid blocks stop the lunge. You can still hit a target in midair, but you need to be on the ground to dash.</p>
+<p><strong>Lunging I</strong> extends the dash by one block. <strong>Lunging II</strong> adds two blocks. Use an enchanting table or apply an enchanted book at an anvil.</p>
 <p>Hit or miss, the normal attack meter starts refilling <strong>three ticks (0.15 seconds)</strong> after release, as the sword retracts. Clicking early still deals reduced damage without a sweep. If you switch weapons during a charge, the new weapon starts its own charge.</p>
 <h2 id="dodging">Dodging</h2>
 <p>Look for <strong>Dodge</strong> under <strong>Controls → Key Binds → Player Combat Evolved</strong>. Hold a direction and dodge to roll. With no direction held, you take a shorter step back. You can attack or raise your shield once the movement ends, even while the next dodge is on cooldown.</p>
@@ -86,6 +87,34 @@
 </tr>
 </tbody>
 </table>
+<p>A full diamond set weighs <strong>10</strong> and netherite weighs <strong>12</strong>. Both are heavy. A diamond chestplate and leggings with leather boots and a leather helmet weigh 7, which puts you in medium armor.</p>
+<table>
+<thead>
+<tr>
+<th scope="col">Gear</th>
+<th style="text-align:right" scope="col">Extra exhaustion from movement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-field="Gear">No armor</td>
+<td style="text-align:right" data-field="Extra exhaustion from movement">−25%</td>
+</tr>
+<tr>
+<td data-field="Gear">Light</td>
+<td style="text-align:right" data-field="Extra exhaustion from movement">−10%</td>
+</tr>
+<tr>
+<td data-field="Gear">Medium</td>
+<td style="text-align:right" data-field="Extra exhaustion from movement">Normal</td>
+</tr>
+<tr>
+<td data-field="Gear">Heavy</td>
+<td style="text-align:right" data-field="Extra exhaustion from movement">+20%</td>
+</tr>
+</tbody>
+</table>
+<p>These changes apply to movement. Dodges use the costs in the table above.</p>
 <p>By default, four exhaustion costs one point of saturation, or half a hunger icon once saturation runs out. Chestplates and leggings add more weight than helmets and boots of the same material. Hover over the weight above your offhand slot to see your total.</p>
 </article></main>
     <footer><div class="measure">

@@ -2,13 +2,13 @@
 
 [All rings and amulets](Jewelry.md) | [Example builds](Builds.md) | [Loot and trades (spoilers)](Locations.md)
 
-**Regalia 1.0.0** for Fabric 26.3 includes 100 rings and 25 amulets. You can wear three different rings and one amulet from the start. Installing Afflicta adds [15 rings and 5 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta).
+**Regalia 1.0.0** for Fabric 26.3 includes 100 rings and 25 amulets. You can wear three different rings and one amulet from the start. Installing Boons & Blights adds [15 rings and 5 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta).
 
 [Download 1.0.0 for Fabric 26.3 on CurseForge](https://www.curseforge.com/minecraft/mc-mods/regalia/files/10620974).
 
 **Private preview for Minecraft 26.3 (Regalia 1.0.1).** The jewelry slots move when you open the recipe book so you can change equipment while you craft. Install the same version on both sides.
 
-With **Just Enough Items** installed, hover over a ring or amulet and press **R**. The **Found in** page lists loot locations, mob drops, trades and recipes for that piece. Craftable items still have a crafting grid. Afflicta jewelry appears only when Afflicta is installed.
+With **Just Enough Items** installed, hover over a ring or amulet and press **R**. The **Found in** page lists loot locations, mob drops, trades and recipes for that piece. Craftable items still have a crafting grid. Boons & Blights jewelry appears only when Boons & Blights is installed.
 
 ![Rings and pendant on a player](https://renasca-studios.github.io/wiki/assets/regalia-beta14/jewelry.png)
 
@@ -65,12 +65,12 @@ Edit `config/regalia.properties` and restart the game or server. In multiplayer,
 | Setting | Default | What it does |
 | --- | --- | --- |
 | `disabledItems` | Empty | Disables individual pieces. Separate their English names or item IDs with commas. |
-| `afflictaJewelryEnabled` | `true` | Set to `false` to disable all 20 Afflicta pieces while keeping Afflicta’s effects. |
+| `afflictaJewelryEnabled` | `true` | Set to `false` to disable all 20 Boons & Blights pieces while keeping Boons & Blights’s effects. |
 
 For example, `disabledItems=Homeward Ring,Quick Sip Ring` disables those two rings. Disabled pieces stay in your inventory and lose their effects. They stop appearing in loot, recipes and new trades. Existing trades show as out of stock.
 
 ## Install
 
-Use Minecraft Java 26.3, Java 25, Fabric Loader 0.20.1 or later, [Fabric API](https://modrinth.com/mod/fabric-api) and [Trinkets Updated 4.2.1](https://modrinth.com/mod/trinkets-updated/version/lVR1OKgV). Install the same version of Regalia and its dependencies on the client and server. For the optional collection, use [Afflicta](https://renasca-studios.github.io/wiki/afflicta/) 0.1.0-beta.1 or later.
+Use Minecraft Java 26.3, Java 25, Fabric Loader 0.20.1 or later, [Fabric API](https://modrinth.com/mod/fabric-api) and [Trinkets Updated 4.2.1](https://modrinth.com/mod/trinkets-updated/version/lVR1OKgV). Install the same version of Regalia and its dependencies on the client and server. For the optional collection, use [Boons & Blights](https://renasca-studios.github.io/wiki/afflicta/) 0.1.0-beta.1 or later.
 
 [Discord](https://discord.gg/rJez3V6mTR) | [Modpack permission](https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0)

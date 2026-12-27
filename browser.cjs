@@ -47,6 +47,9 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.keyboard.press('Escape');
   assert(await page.locator('dialog').isHidden());
   assert.equal(await page.locator('.guide-link').count(),10);
+  assert.equal(await page.locator('#older .guide-link').count(),2);
+  await page.waitForFunction(()=>[...document.querySelectorAll('.guide-icon')].filter(i=>i.naturalWidth>0).length===10);
+  assert.equal(await page.locator('a.guide-link:has-text("Heartwatch")').count(),1);
   await page.keyboard.press('/');
   await page.locator('dialog input').fill('Exile');
   await page.waitForSelector('.results a');
@@ -349,7 +352,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert.equal((await page.locator('header').boundingBox()).y,0);
   assert(await page.locator('.top a.discord').isVisible());
   assert((await page.locator('article').innerText()).includes('Brushing replaces the usual find'));
-  assert((await page.locator('article').innerText()).includes('With Afflicta, Iron Vow joins the pool (20% each)'));
+  assert((await page.locator('article').innerText()).includes('With Boons & Blights, Iron Vow joins the pool (20% each)'));
   await page.goto(root+'warband/siege-and-repairs/?mc=26.3');
   await selectVersion('#minecraft','26.1','/warband/v/1.4.0/');
   await page.goto(root);
@@ -370,7 +373,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.locator('a.guide-link:has-text("Player Combat Evolved")').click();
   await page.waitForURL('**/player-combat-evolved/?mc=26.3');
   assert.equal(await page.locator('.downloads').count(),0);
-  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.33');
+  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.34');
   assert((await page.locator('article').innerText()).includes('2 blocks'));
   const combatArticle = await page.locator('article').innerText();
   assert(!/stamina/i.test(combatArticle));
@@ -379,7 +382,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert((await page.locator('article').innerText()).includes('Early hits'));
   assert((await page.locator('article').innerText()).includes('Multishot keeps its usual fan'));
   await page.goto(root+'?mc=26.3');
-  await page.locator('a.guide-link:has-text("Heartsight")').click();
+  await page.locator('a.guide-link:has-text("Heartwatch")').click();
   await page.waitForURL('**/heartsight/?mc=26.3');
   await shot('heartsight');
   await page.goto(root+'lifelines/?mc=26.3#multiplayer');
@@ -395,7 +398,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.waitForSelector('.results a[href*="heartsight/"]');
   await page.keyboard.press('Escape');
   await page.goto(root+'?mc=26.3');
-  await page.locator('a.guide-link:has-text("Afflicta")').click();
+  await page.locator('a.guide-link:has-text("Boons & Blights")').click();
   await page.waitForURL('**/afflicta/?mc=26.3');
   await shot('afflicta');
   assert.equal(await page.locator('.release').innerText(),'0.1.0-beta.4');
@@ -422,9 +425,9 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.waitForSelector('.results a[href*="afflicta/mob-attacks"]');
   await page.keyboard.press('Escape');
   await page.goto(root+'?mc=26.4.1');
-  assert.equal(await page.locator('a.guide-link:visible:has-text("Afflicta")').count(),0);
+  assert.equal(await page.locator('a.guide-link:visible:has-text("Boons & Blights")').count(),0);
   assert.equal(await page.locator('a.guide-link:visible:has-text("Regalia")').count(),0);
-  assert.equal(await page.locator('a.guide-link:visible:has-text("Heartsight")').count(),0);
+  assert.equal(await page.locator('a.guide-link:visible:has-text("Heartwatch")').count(),0);
   assert.deepEqual(errors,[]);
   console.log(width,'passed');
  }

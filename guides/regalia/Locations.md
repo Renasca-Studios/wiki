@@ -134,9 +134,9 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Woodpecker Ring | Woodland mansion |
 | Wormhole Ring | End ship |
 
-## Afflicta
+## Boons & Blights
 
-Installing Afflicta adds these pieces to loot and villager trades.
+Installing Boons & Blights adds these pieces to loot and villager trades.
 
 | Item | Source |
 | --- | --- |
@@ -168,11 +168,11 @@ A successful roll adds one piece to the normal loot. **Brushing replaces the usu
 | Source | Chance | When to look |
 | --- | ---: | --- |
 | Structure chests | 8% | Once per chest, including abandoned camps and ancient city ice boxes. Exceptions below. |
-| Village armorer, weaponsmith, desert house or savanna house | 4% | Per chest. The armorer requires Afflicta. |
+| Village armorer, weaponsmith, desert house or savanna house | 4% | Per chest. The armorer requires Boons & Blights. |
 | Village butcher, cartographer, fisher, fletcher, mason, shepherd, tannery or toolsmith | 2% | Per chest, independent of trades |
-| Desert pyramid or desert well | 5% | Per suspicious sand block. Wells require Afflicta. |
+| Desert pyramid or desert well | 5% | Per suspicious sand block. Wells require Boons & Blights. |
 | Ocean ruins | 4% | Per suspicious sand block in warm ruins or suspicious gravel block in cold ruins |
-| Trail ruins, common loot | 2% | Per suspicious gravel block, with Afflicta |
+| Trail ruins, common loot | 2% | Per suspicious gravel block, with Boons & Blights |
 | Trail ruins, rare loot | 8% | Per suspicious gravel block |
 | End ship | 25% | Each treasure chest aboard the ship |
 | Trial vault | 20% | Each normal vault unlock |
@@ -187,10 +187,10 @@ A successful roll adds one piece to the normal loot. **Brushing replaces the usu
 | Cave spider | 1% | Webshot on a player kill |
 | Wither skeleton | 1% | Player kill credit required |
 | Witch outside a raid | 2% | Player kill credit required |
-| Witch inside a swamp hut with Afflicta | 8% | Extra chance for Caustic on a player kill outside raids |
+| Witch inside a swamp hut with Boons & Blights | 8% | Extra chance for Caustic on a player kill outside raids |
 | Raid witch | 25% | Player kill credit required |
 | Evoker | 10% | Player kill credit required |
-| Elder guardian | 100% | One of Mirror Shard, Blood Pact, Tide Bell or Confluence (25% each). With Afflicta, Iron Vow joins the pool (20% each). |
+| Elder guardian | 100% | One of Mirror Shard, Blood Pact, Tide Bell or Confluence (25% each). With Boons & Blights, Iron Vow joins the pool (20% each). |
 | Warden | 100% | One amulet, either Iron Debt or Unbroken Seal, with equal odds |
 | Wither, Ender Dragon | 100% | Normal death loot |
 
@@ -202,4 +202,4 @@ On victory, each player awarded Hero of the Village gets one amulet. Harvest Moo
 
 ## Villagers
 
-When a villager generates trades at a listed rank, they have a one-in-three chance to sell a ring alongside their regular offers. An expert toolsmith picks between Spool and Piton. With Afflicta installed, an expert armorer picks between Bell Metal and Enamel. Each jewelry offer stocks one ring per restock. Prices above are base emerald costs before discounts or demand.
+When a villager generates trades at a listed rank, they have a one-in-three chance to sell a ring alongside their regular offers. An expert toolsmith picks between Spool and Piton. With Boons & Blights installed, an expert armorer picks between Bell Metal and Enamel. Each jewelry offer stocks one ring per restock. Prices above are base emerald costs before discounts or demand.

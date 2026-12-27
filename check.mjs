@@ -31,11 +31,11 @@ for(const origin of pages) {
     assert(!html.includes('class="downloads"') && !html.includes('modrinth.com/mod/heartsight'),origin);
     assert(html.includes('images/absorption.png') && html.includes('images/curse.png'),origin);
   } else if(origin.startsWith('/traits-and-tomes/')) {
-    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.1'),origin);
+    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.2'),origin);
     assert(!html.includes('class="downloads"') && !html.includes('modrinth.com/mod/traits-and-tomes'),origin);
     for(const trait of ['Vitality', 'Reach', 'Deadeye', 'Kinship', 'Breach', 'Aegis']) assert(html.includes(trait),origin);
   } else if(origin.startsWith('/player-combat-evolved/')) {
-    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.33'),origin);
+    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.34'),origin);
     assert(html.includes('cueOffset=23') && html.includes('config/footwork-client.properties'),origin);
     assert(!html.includes('class="downloads"'),origin);
   } else if(origin.startsWith('/afflicta/')) {
@@ -153,8 +153,8 @@ assert(!jewelry.some(item=>item.title==="Keystone Amulet"));
 const grindstone=read('docs/ascendant-armory/anvil-mechanics/index.html');
 assert(!/id="salvage"|Destroy item|refundPercent/.test(grindstone));
 assert(grindstone.includes('ordinary enchantments') && grindstone.includes('keeps your Armory traits'));
-const optional=jewelry.filter(item=>item.text.includes('Requires Afflicta'));
-const baseItems=jewelry.filter(item=>!item.text.includes('Requires Afflicta'));
+const optional=jewelry.filter(item=>item.text.includes('Requires Boons & Blights'));
+const baseItems=jewelry.filter(item=>!item.text.includes('Requires Boons & Blights'));
 const ringCount=baseItems.filter(item=>item.title.endsWith(' Ring')).length;
 assert.equal(ringCount,100);
 for(const item of baseItems) assert.deepEqual(item.games,['26.3'],item.title);

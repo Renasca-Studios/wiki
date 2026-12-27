@@ -2,7 +2,7 @@
 
 Press **J** to spend points on your character. You keep your ranks, discoveries and progress when you die or change gear.
 
-**Private preview 0.1.0-alpha.1 for Fabric 26.3.** Each client needs the same version as the server, Fabric API and Pufferfish’s Attributes.
+**Private preview 0.1.0-alpha.2 for Fabric 26.3.** Each client needs the same version as the server, Fabric API and Pufferfish’s Attributes.
 
 ![The traits screen at level zero with eight starting traits and the Reset Tome button.](images/traits-menu.png)
 

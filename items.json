@@ -655,125 +655,125 @@
     "name": "Arc Gap Ring",
     "tag": "Storm",
     "image": "arc_gap.png",
-    "requires": "Afflicta",
+    "requires": "Boons & Blights",
     "penalty": true
   },
   {
     "name": "Bodkin Ring",
     "tag": "Volley",
     "image": "bodkin.png",
-    "requires": "Afflicta"
+    "requires": "Boons & Blights"
   },
   {
     "name": "Caustic Ring",
     "tag": "Venom",
     "image": "caustic.png",
-    "requires": "Afflicta"
+    "requires": "Boons & Blights"
   },
   {
     "name": "Copper Coil Ring",
     "tag": "Storm",
     "image": "copper_coil.png",
-    "requires": "Afflicta"
+    "requires": "Boons & Blights"
   },
   {
     "name": "Enamel Ring",
     "tag": "Guard",
     "image": "enamel.png",
-    "requires": "Afflicta"
+    "requires": "Boons & Blights"
   },
   {
     "name": "Fault Line Ring",
     "tag": "Melee",
     "image": "fault_line.png",
-    "requires": "Afflicta"
+    "requires": "Boons & Blights"
   },
   {
     "name": "Fulminate Ring",
     "tag": "Storm",
     "image": "fulminate.png",
-    "requires": "Afflicta",
+    "requires": "Boons & Blights",
     "penalty": true
   },
   {
     "name": "Ground Wire Ring",
     "tag": "Storm",
     "image": "ground_wire.png",
-    "requires": "Afflicta"
+    "requires": "Boons & Blights"
   },
   {
     "name": "Last Bastion Ring",
     "tag": "Guard",
     "image": "last_bastion.png",
-    "requires": "Afflicta"
+    "requires": "Boons & Blights"
   },
   {
     "name": "Rally Ring",
     "tag": "Guard",
     "image": "rally.png",
-    "requires": "Afflicta"
+    "requires": "Boons & Blights"
   },
   {
     "name": "Rampart Ring",
     "tag": "Guard",
     "image": "rampart.png",
-    "requires": "Afflicta"
+    "requires": "Boons & Blights"
   },
   {
     "name": "Scour Ring",
     "tag": "Venom",
     "image": "scour.png",
-    "requires": "Afflicta"
+    "requires": "Boons & Blights"
   },
   {
     "name": "Thunderbolt Ring",
     "tag": "Storm",
     "image": "rainmaker.png",
-    "requires": "Afflicta"
+    "requires": "Boons & Blights"
   },
   {
     "name": "Unhexed Ring",
     "tag": "Curse",
     "image": "unhexed.png",
-    "requires": "Afflicta"
+    "requires": "Boons & Blights"
   },
   {
     "name": "Verdigris Ring",
     "tag": "Venom",
     "image": "verdigris.png",
-    "requires": "Afflicta"
+    "requires": "Boons & Blights"
   },
   {
     "name": "Conduit Amulet",
     "tag": "Storm",
     "image": "conduit.png",
-    "requires": "Afflicta",
+    "requires": "Boons & Blights",
     "penalty": true
   },
   {
     "name": "Iron Choir Amulet",
     "tag": "Guard",
     "image": "iron_choir.png",
-    "requires": "Afflicta",
+    "requires": "Boons & Blights",
     "penalty": true
   },
   {
     "name": "Iron Scales Amulet",
     "tag": "Venom",
     "image": "iron_scales.png",
-    "requires": "Afflicta",
+    "requires": "Boons & Blights",
     "penalty": true
   },
   {
     "name": "Iron Vow Amulet",
     "tag": "Guard",
     "image": "iron_vow.png",
-    "requires": "Afflicta"
+    "requires": "Boons & Blights"
   },
   {
     "name": "Stormglass Amulet",
     "tag": "Storm",
     "image": "stormglass.png",
-    "requires": "Afflicta"
+    "requires": "Boons & Blights"
   }
 ]

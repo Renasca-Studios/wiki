@@ -1,4 +1,4 @@
-# Using Afflicta as a library
+# Using Boons & Blights as a library
 
 Call `AfflictaApi` on the server thread. The server owns the levels, timers and damage. The same jar on each client supplies the icons, particles, sounds and health display.
 
@@ -12,11 +12,11 @@ dependencies {
 }
 ```
 
-Add `"status_plus": ">=0.1.0-beta.1"` inside `depends` in your `fabric.mod.json`. Install Afflicta separately on both sides. Keep its classes out of your jar. Clients must match the server's exact Afflicta version.
+Add `"status_plus": ">=0.1.0-beta.1"` inside `depends` in your `fabric.mod.json`. Install Boons & Blights separately on both sides. Keep its classes out of your jar. Clients must match the server's exact Boons & Blights version.
 
 ## Choose the sources
 
-In `config/status_plus.properties`, set `libraryOnly=true` and restart the game or dedicated server. This turns off Afflicta's own sources, including weapon hits, mob abilities, lightning, brewing and drinking Dragon's Breath. Integrations can still grant effects. Existing timers continue to run.
+In `config/status_plus.properties`, set `libraryOnly=true` and restart the game or dedicated server. This turns off Boons & Blights's own sources, including weapon hits, mob abilities, lightning, brewing and drinking Dragon's Breath. Integrations can still grant effects. Existing timers continue to run.
 
 Leave `libraryOnly=false` and set `mobEffectsEnabled=false` to disable only the extra mob abilities. Both switches belong to the server. Their defaults are `false` and `true` respectively.
 
@@ -53,4 +53,4 @@ Curse stores a separate HP amount and deadline for each wound. The API returns 1
 
 The `Effect` constants are `SHOCK`, `OVERLOADED`, `BULWARK`, `CORRODED`, `EXPOSED`, `CURSE` and `SPORE_SICKNESS`. Use `effect.holder()` to look up an effect for display.
 
-For optional integration, check `FabricLoader.getInstance().isModLoaded("status_plus")` before calling a separate class that imports Afflicta. Test your mod with the jar absent as well as in library mode.
+For optional integration, check `FabricLoader.getInstance().isModLoaded("status_plus")` before calling a separate class that imports Boons & Blights. Test your mod with the jar absent as well as in library mode.

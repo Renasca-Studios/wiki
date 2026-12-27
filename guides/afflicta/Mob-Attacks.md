@@ -8,7 +8,7 @@ A hostile **Enderman** leaves a purple cloud where it stood for three seconds. S
 
 The **Ender Dragon’s breath** locks missing health after its usual damage. Only the dragon’s breath can be collected in a glass bottle. Endermen and the dragon ignore Curse and each other’s breath.
 
-[Heartsight](https://renasca-studios.github.io/wiki/heartsight/) shows locked health on the right of a mob or player's health bar. Gold absorption hearts stay separate.
+[Heartwatch](https://renasca-studios.github.io/wiki/heartsight/) shows locked health on the right of a mob or player's health bar. Gold absorption hearts stay separate.
 
 ## Spore Sickness
 

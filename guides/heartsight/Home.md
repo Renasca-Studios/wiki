@@ -1,4 +1,4 @@
-# Heartsight
+# Heartwatch
 
 See how much health a mob or another player has left. A bar appears above their head when they take damage or gain absorption.
 
@@ -12,7 +12,7 @@ The pig started with **10 +8**. After a hit for 3 damage, it still has 10 HP and
 
 Icons above the bar show up to six active effects. Harmful effects and movement effects come first. A small **2** on an icon means level II. A **+2** beside the icons means two more effects are active. Boss bars keep their own colors and divisions.
 
-Aim at an enemy with a harmful effect like Slowness or Afflicta’s Corroded to see the bar even at full health. Look away and healthy targets fade out again.
+Aim at an enemy with a harmful effect like Slowness or Boons & Blights’s Corroded to see the bar even at full health. Look away and healthy targets fade out again.
 
 ## Distance and Curse
 
@@ -20,7 +20,7 @@ At the same distance, a chicken has a shorter bar than a zombie, and an iron gol
 
 Bars shrink as the target moves away. Long names scale down to fit. If the name needs the whole line, the HP number moves beside the bar. When text gets too small to read, only the bars remain. Moving closer brings the names, HP and effect icons back.
 
-With Afflicta, **purple on the right** shows how much maximum health Curse has locked on mobs and players. Even at full available health the purple section stays visible. The player below has healed all 14 available HP. Milk unlocks all three purple hearts and leaves them empty until the player heals.
+With Boons & Blights, **purple on the right** shows how much maximum health Curse has locked on mobs and players. Even at full available health the purple section stays visible. The player below has healed all 14 available HP. Milk unlocks all three purple hearts and leaves them empty until the player heals.
 
 ![A player at 14 HP has purple across the last three hearts of the overhead bar. The local player has three cracked purple hearts on the right of the HUD.](images/curse.png)
 
@@ -33,7 +33,7 @@ With Afflicta, **purple on the right** shows how much maximum health Curse has l
 
 ## Multiplayer
 
-Install Heartsight and Fabric API on your client to see the bars. If the server runs **Heartsight alpha.8**, you must have the same version to join. Servers with Heartsight can send mob absorption and effects that Minecraft sometimes leaves out.
+Install Heartwatch and Fabric API on your client to see the bars. If the server runs **Heartwatch alpha.8**, you must have the same version to join. Servers with Heartwatch can send mob absorption and effects that Minecraft sometimes leaves out.
 
 Use **alpha.8** on both sides to share short-lived effects and the overflow count. The server sends icons only for visible targets within 32 blocks. If someone crouches, turns invisible or disappears behind cover, their icons clear that same tick. Team rules that hide a player’s name also hide their icons.
 
@@ -45,7 +45,7 @@ Use **alpha.8** on both sides to share short-lived effects and the overflow coun
 
 Open `config/heartsight.properties` after the first launch. Change any six-digit RGB value and restart Minecraft. Each player can use a different palette. Delete the file to restore all defaults on the next launch.
 
-The frame, empty space and end caps apply to ordinary and boss bars. White leaves effect icons in their original colors. For health and boss bars, remove a `.highlight` line to let Heartsight derive the top edge from its fill.
+The frame, empty space and end caps apply to ordinary and boss bars. White leaves effect icons in their original colors. For health and boss bars, remove a `.highlight` line to let Heartwatch derive the top edge from its fill.
 
 | Setting | Default | Changes |
 | --- | --- | --- |

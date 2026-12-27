@@ -21,19 +21,19 @@ const md = new MarkdownIt({html: false, linkify: false});
 const esc = md.utils.escapeHtml;
 const base = '/wiki/';
 const guides = [
-  ['regalia', 'Regalia', 'Ring and amulet effects, loot locations and example builds.', ['Jewelry','Builds','Locations']],
+  ['regalia', 'Regalia: Rings & Amulets', 'Ring and amulet effects, loot locations and example builds.', ['Jewelry','Builds','Locations']],
   ['ascendant-armory', 'Ascendant Armory', 'How to add traits at an anvil and earn stars by using your gear.', ['Traits','Cores','Anvil-Mechanics','Practice','Trait-Synergies','Loot-Distribution','Tiers','Advancements']],
-  ['afflicta', 'Afflicta', 'How to trigger chain lightning, lift a curse and brew potions.', ['Combat','Brewing','Mob-Attacks','Configuration','Developers']],
+  ['afflicta', 'Boons & Blights', 'What each status effect does, where it comes from and how to clear it.', ['Combat','Brewing','Mob-Attacks','Configuration','Developers']],
   ['traits-and-tomes', 'Traits & Tomes', 'How to earn points, unlock traits and reset your ranks.', []],
   ['player-combat-evolved', 'Player Combat Evolved', 'Weapon attacks, bow accuracy and how armor weight affects dodges.', []],
-  ['heartsight', 'Heartsight', 'How to read health bars and absorption on mobs and players.', []],
+  ['heartsight', 'Heartwatch', 'Health, absorption and cursed hearts above players and mobs.', []],
   ['warband', 'Warband', 'How mobs track you, call for help and break through defenses.', ['Squad-System','Siege-and-Repairs','Difficulty','Universal-Behaviors','Illager-War','Multiplayer']],
   ['dreambound', 'Dreambound', 'What you keep after death when you save at a bed or respawn anchor.', ['How-It-Works','Rules-and-Edge-Cases','Multiplayer']],
   ['tamekind', 'Tamekind', 'How animals react to danger and how to earn their trust.', ['How-It-Works','Datapack-Tags','Mod-Compatibility']],
   ['culltag', 'CullTag', 'When walls hide name tags and how to set the viewing distance.', ['How-It-Works','Configuration','Commands']]
 ].map(([id,title,summary,order]) => {
   const info = {id,title,summary,order};
-  info.icon = ['player-combat-evolved','traits-and-tomes'].includes(id) ? 'renasca.svg' : id + (['regalia','tamekind','afflicta','heartsight'].includes(id) ? '.png' : '.webp');
+  info.icon = id === 'player-combat-evolved' ? 'combat.svg' : id === 'traits-and-tomes' ? 'tome.png' : id + (['regalia','tamekind','afflicta','heartsight'].includes(id) ? '.png' : '.webp');
   info.download = id === 'tamekind' ? 'https://www.curseforge.com/minecraft/mc-mods/tamekind'
     : 'https://modrinth.com/mod/' + (id === 'regalia' ? 'regalia-jewelry' : id);
   return info;
@@ -117,7 +117,8 @@ function catalog(text) {
   for(const {name,desc,time} of jewelryRows(text)) {
     const {image,tag,requires,penalty=false} = byName.get(name);
     if (!unused.delete(name)) throw Error('Duplicate item '+name);
-    const collection = requires ? requires.toLowerCase() : 'base';
+    // Collection URLs are stable when a mod changes its display name.
+    const collection = requires === 'Boons & Blights' ? 'afflicta' : requires?.toLowerCase() ?? 'base';
     const requirement = requires ? 'Requires '+requires : '';
     const type = name.endsWith(' Ring') ? 'Ring' : 'Amulet';
     if (penalty !== desc.includes('**')) throw Error('Jewelry penalty mismatch: '+name);
@@ -135,7 +136,7 @@ function catalog(text) {
   if(unused.size || count!==entries.length) throw Error('Incomplete catalog: '+[...unused.keys()].join(', '));
   return `<h1>Rings &amp; amulets</h1><p>Wear up to three different rings and one amulet. Open a location only when you want a hint.</p>
     <div class="filters"><input aria-label="Filter by name or effect" type="search" placeholder="Find a name or effect">
-    <select aria-label="Collection" id="collection"><option value="">All collections</option><option value="base">Regalia only</option><option value="afflicta">Requires Afflicta</option></select>
+    <select aria-label="Collection" id="collection"><option value="">All collections</option><option value="base">Regalia only</option><option value="afflicta">Requires Boons &amp; Blights</option></select>
     <select aria-label="Jewelry type" id="kind"><option value="">All jewelry</option><option value="Ring">Rings</option><option value="Amulet">Amulets</option></select>
     <label><input type="checkbox" id="penalties"> Penalties</label></div>
     <div class="count"><output aria-live="polite">${count} items</output><button type="button">Reset filters</button></div><ul class="catalog">${rows.join('')}</ul>`;
@@ -172,7 +173,7 @@ function exampleBuilds(g,tokens) {
     }).join('');
     const addon=pieces.some(p=>byName.get(p.content).requires);
     return `<section class="gear-build" id="${id}">
-      <div class="gear-copy"><${tag}>${esc(name)}</${tag}>${addon?'<small>Requires Afflicta</small>':''}
+      <div class="gear-copy"><${tag}>${esc(name)}</${tag}>${addon?'<small>Requires Boons &amp; Blights</small>':''}
         <p>${md.renderInline(phrase.content)}</p></div>
       <div role="group" class="gear-slots" aria-label="${esc(name)}">${slots}</div></section>`;
   }).join('\n');
@@ -278,10 +279,10 @@ function render(g, file, raw) {
 
 fs.mkdirSync('docs',{recursive:true});
 write('docs/.nojekyll','');
-write('docs/lifelines/index.html', '<!doctype html><meta charset="utf-8"><title>Heartsight</title>' +
+write('docs/lifelines/index.html', '<!doctype html><meta charset="utf-8"><title>Heartwatch</title>' +
   '<meta http-equiv="refresh" content="0;url=../heartsight/">' +
   '<script>location.replace("../heartsight/"+location.search+location.hash)</script>' +
-  '<a href="../heartsight/">Read the Heartsight guide</a>');
+  '<a href="../heartsight/">Read the Heartwatch guide</a>');
 fs.cpSync('static','docs/assets',{recursive:true});
 const font = 'node_modules/@fontsource-variable/pixelify-sans/';
 fs.copyFileSync(font+'files/pixelify-sans-latin-wght-normal.woff2','docs/assets/pixelify.woff2');
@@ -372,7 +373,8 @@ for(const [id,version] of Object.entries(formerGuides)) {
   }
 }
 const games=new Set();
-const guideList=[...guides].sort((a,b)=>a.title.localeCompare(b.title,"en")).map(g=>{
+const older=new Set(['ascendant-armory', 'tamekind']);
+const guideList=archived=>guides.filter(g=>older.has(g.id)===archived).sort((a,b)=>a.title.localeCompare(b.title,"en")).map(g=>{
   const choices={};
   releases[g.id].forEach(([version,downloads],i)=>{
     for(const game of Object.keys(downloads)){
@@ -381,9 +383,11 @@ const guideList=[...guides].sort((a,b)=>a.title.localeCompare(b.title,"en")).map
     }
   });
   return `<li><a class="guide-link" href="${url(g)}" data-choices="${esc(JSON.stringify(choices))}">
-    <span class="guide-title">${g.title}<small></small></span><span>${esc(g.summary)}</span>${icon('arrow')}
+    <img class="guide-icon" src="${base}assets/${g.icon}" alt="" width="52" height="52">
+    <span class="guide-title">${esc(g.title)}<small></small></span><span>${esc(g.summary)}</span>${icon('arrow')}
   </a></li>`;
 }).join('');
+const activeList=guideList(false), olderList=guideList(true);
 const gameOptions=[...games].sort((a,b)=>b.localeCompare(a,'en',{numeric:true})).map(v=>`<option>${v}</option>`).join('');
 const home=`<main class="home" id="content">
   <section class="hero">
@@ -396,7 +400,11 @@ const home=`<main class="home" id="content">
       <h2 id="guides">Mod guides</h2>
       <label>Minecraft <select id="game-filter"><option value="">All versions</option>${gameOptions}</select></label>
     </div>
-    <ul>${guideList}</ul>
+    <ul>${activeList}</ul>
+    <section id="older" aria-labelledby="old-guides">
+      <h2 id="old-guides">Older mods</h2>
+      <ul>${olderList}</ul>
+    </section>
   </section>
 </main>`;
 write('docs/index.html',layout('Minecraft mod guides','Guides, recipes and builds for Minecraft mods from Renasca Studios.',home,true));
