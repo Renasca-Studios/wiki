@@ -1,6 +1,6 @@
 # Configuration
 
-Boons & Blights requires **Minecraft Java 26.3**, Java 25, Fabric Loader 0.20.1 or newer and Fabric API. Install the same build on the server and every client. In singleplayer, install it in your client profile. Back up the world before trying a beta build.
+Boons & Blights requires **Minecraft Java 26.3 or 26.4.1**, Java 25, Fabric Loader 0.20.1 or newer and Fabric API. Install the same build on the server and every client. In singleplayer, install it in your client profile. Back up the world before trying a beta build.
 
 ## Turn off mob abilities
 

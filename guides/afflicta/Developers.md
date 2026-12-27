@@ -4,7 +4,7 @@ Call `AfflictaApi` on the server thread. The server owns the levels, timers and 
 
 ## Add the dependency
 
-For Minecraft 26.3, use Java 25, Fabric Loader 0.20.1 or later and Fabric API. Place your copy of the preview jar in your project’s `libs` directory. Add this dependency to `build.gradle` in a 26.3 Fabric Loom project.
+Use the jar that matches your project. For 26.4.1, use `afflicta-0.1.0-beta.6+26.4.jar`. The example below uses the 26.3 jar. Use Java 25, Fabric Loader 0.20.1 or later and Fabric API. Place your copy of the preview jar in your project’s `libs` directory. Add this dependency to `build.gradle` in a 26.3 Fabric Loom project.
 
 ```groovy
 dependencies {

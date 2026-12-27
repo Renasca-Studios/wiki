@@ -385,7 +385,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   }
   await page.goto(root);
   await page.locator('a.guide-link:has-text("Player Combat Evolved")').click();
-  await page.waitForURL('**/player-combat-evolved/?mc=26.3');
+  await page.waitForURL('**/player-combat-evolved/v/0.1.0-alpha.35/?mc=26.3');
   assert.equal(await page.locator('.downloads').count(),0);
   assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.35');
   assert((await page.locator('article').innerText()).includes('Jab through lined-up targets'));
@@ -397,10 +397,10 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert((await page.locator('article').innerText()).includes('Multishot keeps its usual fan'));
   await page.goto(root+'?mc=26.3');
   await page.locator('a.guide-link:has-text("Heartwatch")').click();
-  await page.waitForURL('**/heartsight/?mc=26.3');
+  await page.waitForURL('**/heartsight/v/0.1.0-alpha.8/?mc=26.3');
   await shot('heartsight');
   await page.goto(root+'lifelines/?mc=26.3#multiplayer');
-  await page.waitForURL('**/heartsight/?mc=26.3#multiplayer');
+  await page.waitForURL('**/heartsight/v/0.1.0-alpha.8/?mc=26.3#multiplayer');
   await page.evaluate(()=>window.scrollTo(0,0));
   assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.8');
   assert((await page.locator('article').innerText()).includes('same tick'));
@@ -441,9 +441,21 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.waitForSelector('.results a[href*="afflicta/mob-attacks"]');
   await page.keyboard.press('Escape');
   await page.goto(root+'?mc=26.4.1');
-  assert.equal(await page.locator('a.guide-link:visible:has-text("Boons & Blights")').count(),0);
+  assert.equal(await page.locator('a.guide-link:visible:has-text("Boons & Blights")').count(),1);
   assert.equal(await page.locator('a.guide-link:visible:has-text("Regalia")').count(),0);
-  assert.equal(await page.locator('a.guide-link:visible:has-text("Heartwatch")').count(),0);
+  assert.equal(await page.locator('a.guide-link:visible:has-text("Heartwatch")').count(),1);
+  for(const [slug,release,term] of [
+    ['player-combat-evolved','0.1.0-alpha.36','splash or lingering potion'],
+    ['heartsight','0.1.0-alpha.10','health.frozen'],
+    ['traits-and-tomes','0.1.0-alpha.3','26.4.1'],
+    ['afflicta','0.1.0-beta.6','26.4.1']
+  ]) {
+    await page.goto(root+slug+'/?mc=26.4.1');
+    assert.equal(await page.locator('.release').innerText(),release);
+    assert.equal(await page.locator('#minecraft').inputValue(),'26.4.1');
+    assert((await page.locator('article').innerText()).includes(term),slug);
+    assert.equal(await page.locator('.downloads').count(),0);
+  }
   assert.deepEqual(errors,[]);
   console.log(width,'passed');
  }

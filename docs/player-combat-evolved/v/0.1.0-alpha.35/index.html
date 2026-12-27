@@ -1,0 +1,130 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Player Combat Evolved 0.1.0-alpha.35 | Renasca Wiki</title><meta name="description" content="Player Combat Evolved 0.1.0-alpha.35 for Minecraft 26.3">
+    <link rel="icon" href="/wiki/assets/renasca.svg"><link rel="stylesheet" href="/wiki/assets/wiki.css?v=f49c435e67">
+    <script defer src="/wiki/assets/wiki.js?v=d7930ff34f"></script>
+    </head><body><a class="skip" href="#content">Skip to content</a><header><nav class="top" aria-label="Main">
+    <a class="studio" href="https://renasca-studios.github.io/" target="_blank" rel="noopener noreferrer"><span>Renasca Studios</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 21 21 3M4.5 3H21v16.5"/></svg></a>
+    <a class="mark" href="/wiki/" aria-label="Renasca Wiki home"><img width="58" height="58" alt="" src="/wiki/assets/renasca.svg"></a>
+    <div><button type="button" class="search" aria-label="Search the wiki" aria-haspopup="dialog" aria-keyshortcuts="/"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button><a class="discord" href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 21 21 3M4.5 3H21v16.5"/></svg></a></div>
+  </nav></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide measure"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/combat.svg" alt=""><a href="/wiki/player-combat-evolved/v/0.1.0-alpha.35/">Player Combat Evolved</a></div>
+        <div class="editions" data-games="26.3"><label>Minecraft <select aria-label="Minecraft version" id="minecraft"><option value="26.4.1" data-target="/wiki/player-combat-evolved/" data-cf="" data-mr="" data-jar="" data-version="0.1.0-alpha.36">26.4.1</option><option value="26.3" data-target="/wiki/player-combat-evolved/v/0.1.0-alpha.35/" data-cf="" data-mr="" data-jar="" data-version="0.1.0-alpha.35" selected>26.3</option></select></label><div class="version">Mod version <span class="release">0.1.0-alpha.35</span></div></div>
+        <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
+        <nav id="sections" aria-label="Player Combat Evolved guide"><a aria-current="page" href="/wiki/player-combat-evolved/v/0.1.0-alpha.35/">Getting started</a></nav></aside><article id="content" tabindex="-1"><h1 id="player-combat-evolved">Player Combat Evolved</h1>
+<p><strong>Private preview 0.1.0-alpha.35 for Fabric 26.3.</strong> The server checks for the same version on every client before you join. There’s no public download yet.</p>
+<h2 id="attacks">Attacks</h2>
+<table>
+<thead>
+<tr>
+<th scope="col">Action</th>
+<th scope="col">What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-field="Action">Left-click with a sword</td>
+<td data-field="What happens">Swing immediately. Early hits deal reduced damage to one target. Wait for a full swing to sweep nearby targets, including animals.</td>
+</tr>
+<tr>
+<td data-field="Action">Right-click with a shield in your offhand</td>
+<td data-field="What happens">Block. Crouching alone leaves your shield down.</td>
+</tr>
+<tr>
+<td data-field="Action">Hold right-click with an axe and an empty offhand</td>
+<td data-field="What happens">Release after 0.6 seconds to throw. Pick up the axe where it lands, or use Loyalty to bring it back. Changing slots cancels the throw.</td>
+</tr>
+<tr>
+<td data-field="Action">Left-click with a spear</td>
+<td data-field="What happens">Jab through lined-up targets. You can keep sprinting as you jab.</td>
+</tr>
+<tr>
+<td data-field="Action">Hold right-click with a spear</td>
+<td data-field="What happens">Charge as usual. An offhand shield takes priority.</td>
+</tr>
+<tr>
+<td data-field="Action">Hold a fully drawn bow</td>
+<td data-field="What happens">You can hold the shot as long as you want. Accuracy starts dropping two seconds after full draw.</td>
+</tr>
+</tbody>
+</table>
+<p>The circle around your aim shows where the arrow can land. Drawing the bow tightens it. Crouching on the ground halves the spread. In midair the circle widens, even if you hold crouch.</p>
+<p>A crossbow shows a small circle while loading and when loaded. Bolts have no random spread. Multishot keeps its usual fan and arrows still drop over distance.</p>
+<p>A sword can hit a mob’s legs through a low opening even when its head is behind a wall. A full swing checks each nearby target separately. The sweep can catch another mob through the gap while a solid wall shields the one beside it.</p>
+<p>Watch where you swing. A sweep can hit your own pets, and thrown axes and tridents can strike them too. Attacks and snowball knockback against other players follow the server’s PvP and friendly fire rules.</p>
+<h2 id="critical-hits">Critical hits</h2>
+<p>A fully recovered hit with a sword, axe or melee trident has a <strong>5%</strong> chance to crit. Jumping won’t guarantee one. Only the primary target of a sweep can take critical damage.</p>
+<p>With <a href="https://renasca-studios.github.io/wiki/traits-and-tomes/discoveries/">Traits &amp; Tomes</a>, your first melee crit unlocks <strong>Keen Edge</strong>. Spend a point to add two percentage points to your chance, up to 25% at rank ten.</p>
+<h2 id="dodging">Dodging</h2>
+<p>Look for <strong>Dodge</strong> under <strong>Controls → Key Binds → Player Combat Evolved</strong>. Hold a direction and dodge to roll. With no direction held, you take a shorter step back. You can attack or raise your shield once the movement ends, even while the next dodge is on cooldown.</p>
+<p>The arrow refills while you recover and disappears when you can dodge again. A successful dodge costs exhaustion. Pressing Dodge during recovery costs nothing.</p>
+<table class="wide">
+<thead>
+<tr>
+<th scope="col">Armor weight</th>
+<th scope="col">Roll distance</th>
+<th scope="col">Exhaustion</th>
+<th scope="col">Recovery</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-field="Armor weight">Light, up to 4</td>
+<td data-field="Roll distance">4 blocks</td>
+<td data-field="Exhaustion">1</td>
+<td data-field="Recovery">0.8 seconds</td>
+</tr>
+<tr>
+<td data-field="Armor weight">Medium, over 4 to 8</td>
+<td data-field="Roll distance">3½ blocks</td>
+<td data-field="Exhaustion">2</td>
+<td data-field="Recovery">1.2 seconds</td>
+</tr>
+<tr>
+<td data-field="Armor weight">Heavy, over 8</td>
+<td data-field="Roll distance">3 blocks</td>
+<td data-field="Exhaustion">3</td>
+<td data-field="Recovery">1.6 seconds</td>
+</tr>
+</tbody>
+</table>
+<p>A full diamond set weighs <strong>10</strong> and netherite weighs <strong>12</strong>. Both are heavy. A diamond chestplate and leggings with leather boots and a leather helmet weigh 7, which puts you in medium armor.</p>
+<table>
+<thead>
+<tr>
+<th scope="col">Gear</th>
+<th style="text-align:right" scope="col">Extra exhaustion from movement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-field="Gear">No armor</td>
+<td style="text-align:right" data-field="Extra exhaustion from movement">−25%</td>
+</tr>
+<tr>
+<td data-field="Gear">Light</td>
+<td style="text-align:right" data-field="Extra exhaustion from movement">−10%</td>
+</tr>
+<tr>
+<td data-field="Gear">Medium</td>
+<td style="text-align:right" data-field="Extra exhaustion from movement">Normal</td>
+</tr>
+<tr>
+<td data-field="Gear">Heavy</td>
+<td style="text-align:right" data-field="Extra exhaustion from movement">+20%</td>
+</tr>
+</tbody>
+</table>
+<p>These changes apply to movement. Dodges use the costs in the table above.</p>
+<p>By default, four exhaustion costs one point of saturation, or half a hunger icon once saturation runs out. Chestplates and leggings add more weight than helmets and boots of the same material. Hover over the weight above your offhand slot to see your total.</p>
+</article></main>
+    <footer><div class="measure">
+  <a class="signature" href="https://renasca-studios.github.io/" target="_blank" rel="noopener noreferrer"><img width="47" height="47" alt="" src="/wiki/assets/renasca.svg"> Renasca Studios</a>
+  <div>
+    <a href="/wiki/">Wiki</a>
+    <a href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord</a>
+    <a href="https://modrinth.com/organization/renasca" target="_blank" rel="noopener noreferrer">Modrinth</a>
+    <a href="https://github.com/Renasca-Studios/wiki" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0" target="_blank" rel="noopener noreferrer">Modpack license</a>
+  </div>
+  <p>© 2026 Renasca Studios. Buried Kingdom scenes captured with Complementary Reimagined.</p>
+  <p>Independent Minecraft mods. Unaffiliated with Mojang or Microsoft.</p>
+</div></footer></body></html>

@@ -12,7 +12,7 @@ A shield can stop a blow, but it won’t clear Shock. Use this table to see what
 | ![](images/curse.png) **Curse** | [Breath clouds](Mob-Attacks.md), [Dragon’s Breath, potions and tipped arrows](Brewing.md) | 60s after the last application | Locks missing health after damage. Full health leaves nothing to lock. | Milk unlocks all hearts. You still have to heal. |
 | ![](images/cough.png) **Spore Sickness** | Touch a bogged’s spore cloud | 8s / 16s / 32s outside | You can’t sprint. The sickness reaches II after 2s in the cloud and III after 4s. | Leave the cloud and wait, or drink milk or honey. |
 
-**Boons & Blights 0.1.0-beta.6 for Fabric 26.3** is a private preview. Servers running Boons & Blights check for the same version on every client. There is no public download yet.
+**Boons & Blights 0.1.0-beta.6 for Fabric 26.3 and 26.4.1** is a private preview. Servers running Boons & Blights check for the same version on every client. There is no public download yet.
 
 **Lightning range** is 4 blocks per jump, or 8 from a target underwater. Guardians and elder guardians are immune. Rain has no effect.
 

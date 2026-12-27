@@ -1,0 +1,237 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Heartwatch 0.1.0-alpha.8 | Renasca Wiki</title><meta name="description" content="Heartwatch 0.1.0-alpha.8 for Minecraft 26.3">
+    <link rel="icon" href="/wiki/assets/renasca.svg"><link rel="stylesheet" href="/wiki/assets/wiki.css?v=f49c435e67">
+    <script defer src="/wiki/assets/wiki.js?v=d7930ff34f"></script>
+    </head><body><a class="skip" href="#content">Skip to content</a><header><nav class="top" aria-label="Main">
+    <a class="studio" href="https://renasca-studios.github.io/" target="_blank" rel="noopener noreferrer"><span>Renasca Studios</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 21 21 3M4.5 3H21v16.5"/></svg></a>
+    <a class="mark" href="/wiki/" aria-label="Renasca Wiki home"><img width="58" height="58" alt="" src="/wiki/assets/renasca.svg"></a>
+    <div><button type="button" class="search" aria-label="Search the wiki" aria-haspopup="dialog" aria-keyshortcuts="/"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button><a class="discord" href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 21 21 3M4.5 3H21v16.5"/></svg></a></div>
+  </nav></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide measure"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/heartsight.png" alt=""><a href="/wiki/heartsight/v/0.1.0-alpha.8/">Heartwatch</a></div>
+        <div class="editions" data-games="26.3"><label>Minecraft <select aria-label="Minecraft version" id="minecraft"><option value="26.4.1" data-target="/wiki/heartsight/" data-cf="" data-mr="" data-jar="" data-version="0.1.0-alpha.10">26.4.1</option><option value="26.3" data-target="/wiki/heartsight/v/0.1.0-alpha.8/" data-cf="" data-mr="" data-jar="" data-version="0.1.0-alpha.8" selected>26.3</option></select></label><div class="version">Mod version <span class="release">0.1.0-alpha.8</span></div></div>
+        <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
+        <nav id="sections" aria-label="Heartwatch guide"><a aria-current="page" href="/wiki/heartsight/v/0.1.0-alpha.8/">Getting started</a></nav></aside><article id="content" tabindex="-1"><h1 id="heartwatch">Heartwatch</h1>
+<p>See how much health a mob or another player has left. A bar appears above their head when they take damage or gain absorption.</p>
+<p><img src="/wiki/heartsight/v/0.1.0-alpha.8/images/absorption.png" alt="A cow has 6 health and 4 absorption. A pig has 10 health and 5 absorption. A sheep has 4 health and Bulwark II." loading="lazy"></p>
+<h2 id="reading-the-bars">Reading the bars</h2>
+<p>The <strong>red bar</strong> shows health. Two HP equal one heart. The <strong>gold bar</strong> above it shows absorption, the extra HP that take damage first.</p>
+<p>The pig started with <strong>10 +8</strong>. After a hit for 3 damage, it still has 10 HP and the gold number reads <strong>+5</strong>. Both bars use the same scale. A plus sign inside a full gold strip means absorption exceeds maximum health. The number shows the full amount.</p>
+<p>Icons above the bar show up to six active effects. Harmful effects and movement effects come first. A small <strong>2</strong> on an icon means level II. A <strong>+2</strong> beside the icons means two more effects are active. Boss bars keep their own colors and divisions.</p>
+<p>Aim at an enemy with a harmful effect like Slowness or Boons &amp; Blights’s Corroded to see the bar even at full health. Look away and healthy targets fade out again.</p>
+<h2 id="distance-and-curse">Distance and Curse</h2>
+<p>At the same distance, a chicken has a shorter bar than a zombie, and an iron golem has a longer one. Maximum HP sets the width. A hit changes the red fill. Absorption adds a gold strip without stretching the bar.</p>
+<p>Bars shrink as the target moves away. Long names scale down to fit. If the name needs the whole line, the HP number moves beside the bar. When text gets too small to read, only the bars remain. Moving closer brings the names, HP and effect icons back.</p>
+<p>With Boons &amp; Blights, <strong>purple on the right</strong> shows how much maximum health Curse has locked on mobs and players. Even at full available health the purple section stays visible. The player below has healed all 14 available HP. Milk unlocks all three purple hearts and leaves them empty until the player heals.</p>
+<p><img src="/wiki/heartsight/v/0.1.0-alpha.8/images/curse.png" alt="A player at 14 HP has purple across the last three hearts of the overhead bar. The local player has three cracked purple hearts on the right of the HUD." loading="lazy"></p>
+<h2 id="why-did-a-bar-disappear">Why did a bar disappear?</h2>
+<ul>
+<li>At full health with no absorption or locked hearts, the bar fades out in about three quarters of a second unless you’re aiming at a target with a harmful effect.</li>
+<li>Bars only appear within 32 blocks and in clear view. Sneaking players, invisible targets and players hidden by team settings stay hidden.</li>
+<li>In a crowd, up to 12 bars appear at once. The target under your crosshair gets first choice, followed by your most recent attacker and then the closest targets. If two bars overlap, one moves up or disappears until there is room.</li>
+<li>You see your own health on the hotbar. Spectators see no overhead bars.</li>
+</ul>
+<h2 id="multiplayer">Multiplayer</h2>
+<p>Install Heartwatch and Fabric API on your client to see the bars. If the server runs <strong>Heartwatch alpha.8</strong>, you must have the same version to join. Servers with Heartwatch can send mob absorption and effects that Minecraft sometimes leaves out.</p>
+<p>Use <strong>alpha.8</strong> on both sides to share short-lived effects and the overflow count. The server sends icons only for visible targets within 32 blocks. If someone crouches, turns invisible or disappears behind cover, their icons clear that same tick. Team rules that hide a player’s name also hide their icons.</p>
+<p><strong>Alpha for Fabric 26.3.</strong> There is no public download yet.</p>
+<h2 id="client-colors">Client colors</h2>
+<p>Open <code>config/heartsight.properties</code> after the first launch. Change any six-digit RGB value and restart Minecraft. Each player can use a different palette. Delete the file to restore all defaults on the next launch.</p>
+<p>The frame, empty space and end caps apply to ordinary and boss bars. White leaves effect icons in their original colors. For health and boss bars, remove a <code>.highlight</code> line to let Heartwatch derive the top edge from its fill.</p>
+<table class="wide">
+<thead>
+<tr>
+<th scope="col">Setting</th>
+<th scope="col">Default</th>
+<th scope="col">Changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-field="Setting"><code>frame</code></td>
+<td data-field="Default"><code>#1C1620</code></td>
+<td data-field="Changes">Bar border</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>empty</code></td>
+<td data-field="Default"><code>#483036</code></td>
+<td data-field="Changes">Missing health</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>ends</code></td>
+<td data-field="Default"><code>#C39D6E</code></td>
+<td data-field="Changes">End caps</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>health</code></td>
+<td data-field="Default"><code>#E45249</code></td>
+<td data-field="Changes">Current health</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>health.highlight</code></td>
+<td data-field="Default"><code>#FD7B79</code></td>
+<td data-field="Changes">Top edge of current health</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>health.distant</code></td>
+<td data-field="Default"><code>#F36954</code></td>
+<td data-field="Changes">Current health at a distance</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>curse</code></td>
+<td data-field="Default"><code>#994EE0</code></td>
+<td data-field="Changes">Locked health</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>curse.highlight</code></td>
+<td data-field="Default"><code>#D7A7FF</code></td>
+<td data-field="Changes">Top edge of locked health</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>absorption.frame</code></td>
+<td data-field="Default"><code>#211525</code></td>
+<td data-field="Changes">Absorption border</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>absorption.highlight</code></td>
+<td data-field="Default"><code>#FFEB94</code></td>
+<td data-field="Changes">Top edge of absorption</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>absorption</code></td>
+<td data-field="Default"><code>#F9AF25</code></td>
+<td data-field="Changes">Absorption fill</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>absorption.edge</code></td>
+<td data-field="Default"><code>#FFF4C2</code></td>
+<td data-field="Changes">Leading edge of absorption</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>absorption.plus</code></td>
+<td data-field="Default"><code>#FFDF65</code></td>
+<td data-field="Changes">Overflow plus sign</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>text.name</code></td>
+<td data-field="Default"><code>#FFF4DC</code></td>
+<td data-field="Changes">Mob name</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>text.hp</code></td>
+<td data-field="Default"><code>#FFD5C3</code></td>
+<td data-field="Changes">Remaining HP</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>text.absorption</code></td>
+<td data-field="Default"><code>#FFCE54</code></td>
+<td data-field="Changes">Extra HP</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>text.effectLevel</code></td>
+<td data-field="Default"><code>#FFFFFF</code></td>
+<td data-field="Changes">Effect level</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>text.extraEffects</code></td>
+<td data-field="Default"><code>#FFFFFF</code></td>
+<td data-field="Changes">Number of hidden effects</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>effects.tint</code></td>
+<td data-field="Default"><code>#FFFFFF</code></td>
+<td data-field="Changes">Effect icon tint</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>boss.name</code></td>
+<td data-field="Default"><code>#FFFFFF</code></td>
+<td data-field="Changes">Boss name</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>boss.divider</code></td>
+<td data-field="Default"><code>#1C1620</code></td>
+<td data-field="Changes">Boss bar divisions</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>boss.pink</code></td>
+<td data-field="Default"><code>#F57FAB</code></td>
+<td data-field="Changes">Pink boss bar</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>boss.pink.highlight</code></td>
+<td data-field="Default"><code>#FD7FBB</code></td>
+<td data-field="Changes">Top edge of pink boss bar</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>boss.blue</code></td>
+<td data-field="Default"><code>#67ADFF</code></td>
+<td data-field="Changes">Blue boss bar</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>boss.blue.highlight</code></td>
+<td data-field="Default"><code>#7FBDFF</code></td>
+<td data-field="Changes">Top edge of blue boss bar</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>boss.green</code></td>
+<td data-field="Default"><code>#6ACE73</code></td>
+<td data-field="Changes">Green boss bar</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>boss.green.highlight</code></td>
+<td data-field="Default"><code>#7BFF7B</code></td>
+<td data-field="Changes">Top edge of green boss bar</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>boss.yellow</code></td>
+<td data-field="Default"><code>#FFCC55</code></td>
+<td data-field="Changes">Yellow boss bar</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>boss.yellow.highlight</code></td>
+<td data-field="Default"><code>#FFFD7D</code></td>
+<td data-field="Changes">Top edge of yellow boss bar</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>boss.purple</code></td>
+<td data-field="Default"><code>#AD72FF</code></td>
+<td data-field="Changes">Purple boss bar</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>boss.purple.highlight</code></td>
+<td data-field="Default"><code>#BD7BFF</code></td>
+<td data-field="Changes">Top edge of purple boss bar</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>boss.red</code></td>
+<td data-field="Default"><code>#E34B46</code></td>
+<td data-field="Changes">Red boss bar</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>boss.red.highlight</code></td>
+<td data-field="Default"><code>#FB7B7F</code></td>
+<td data-field="Changes">Top edge of red boss bar</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>boss.white</code></td>
+<td data-field="Default"><code>#EDE3CE</code></td>
+<td data-field="Changes">White boss bar</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>boss.white.highlight</code></td>
+<td data-field="Default"><code>#FDFBFF</code></td>
+<td data-field="Changes">Top edge of white boss bar</td>
+</tr>
+</tbody>
+</table>
+</article></main>
+    <footer><div class="measure">
+  <a class="signature" href="https://renasca-studios.github.io/" target="_blank" rel="noopener noreferrer"><img width="47" height="47" alt="" src="/wiki/assets/renasca.svg"> Renasca Studios</a>
+  <div>
+    <a href="/wiki/">Wiki</a>
+    <a href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord</a>
+    <a href="https://modrinth.com/organization/renasca" target="_blank" rel="noopener noreferrer">Modrinth</a>
+    <a href="https://github.com/Renasca-Studios/wiki" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0" target="_blank" rel="noopener noreferrer">Modpack license</a>
+  </div>
+  <p>© 2026 Renasca Studios. Buried Kingdom scenes captured with Complementary Reimagined.</p>
+  <p>Independent Minecraft mods. Unaffiliated with Mojang or Microsoft.</p>
+</div></footer></body></html>

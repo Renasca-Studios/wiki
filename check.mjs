@@ -27,11 +27,13 @@ for(const origin of pages) {
   const html=read(path.join(root,origin,'index.html'));
   for(const [,link] of html.matchAll(/(?:href|src|data-target|data-mr|data-cf|data-jar)="([^"]+)"/g)) verify(link, origin);
   if(origin.startsWith('/heartsight/')) {
-    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.8'),origin);
+    const previous=origin.includes('/v/');
+    assert(html.includes(previous ? 'data-games="26.3"' : 'data-games="26.4.1"'),origin);
+    assert(html.includes('class="release">'+(previous ? '0.1.0-alpha.8' : '0.1.0-alpha.10')+'<'),origin);
     assert(!html.includes('class="downloads"') && !html.includes('modrinth.com/mod/heartsight'),origin);
     assert(html.includes('images/absorption.png') && html.includes('images/curse.png'),origin);
   } else if(origin.startsWith('/traits-and-tomes/')) {
-    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.3'),origin);
+    assert(html.includes('data-games="26.4.1,26.3"') && html.includes('0.1.0-alpha.3'),origin);
     assert(!html.includes('class="downloads"') && !html.includes('modrinth.com/mod/traits-and-tomes'),origin);
     const pages = {
       'starting-traits': ['Vitality', 'Reach', 'Deadeye', 'icon-vitality.png', 'Vaulting'],
@@ -44,11 +46,13 @@ for(const origin of pages) {
     for(const term of pages[page] || ['traits-menu.png', ...Object.keys(pages)])
       assert(html.includes(term), origin+' missing '+term);
   } else if(origin.startsWith('/player-combat-evolved/')) {
-    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.35'),origin);
+    const previous=origin.includes('/v/');
+    assert(html.includes(previous ? 'data-games="26.3"' : 'data-games="26.4.1"'),origin);
+    assert(html.includes('class="release">'+(previous ? '0.1.0-alpha.35' : '0.1.0-alpha.36')+'<'),origin);
     assert(html.includes('Keen Edge') && html.includes('empty offhand') && !html.includes('cueOffset'),origin);
     assert(!html.includes('class="downloads"'),origin);
   } else if(origin.startsWith('/afflicta/')) {
-    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-beta.6'),origin);
+    assert(html.includes('data-games="26.4.1,26.3"') && html.includes('0.1.0-beta.6'),origin);
     assert(!/wet targets|dry ground|wet mob/i.test(html),origin);
     assert(!html.includes('class="downloads"'),origin);
   } else if(origin.startsWith('/regalia/')) {
@@ -73,7 +77,7 @@ for(const origin of pages) {
   assert.equal(ids.length,new Set(ids).size,origin+' duplicate ids');
 }
 for(const item of entries) { verify(item.href,'/');verify(item.icon,'/'); }
-assert.equal(pages.size,152);
+assert.equal(pages.size,154);
 assert.equal(entries.filter(x=>x.latest && !x.href.includes('#')).length,74);
 assert(entries.every(x=>x.games.length));
 const xpRules=entries.filter(x=>x.text.includes('destroyExperienceOnDeath'));

@@ -8,6 +8,8 @@ See how much health a mob or another player has left. A bar appears above their 
 
 The **red bar** shows health. Two HP equal one heart. The **gold bar** above it shows absorption, the extra HP that take damage first.
 
+Wither turns the health bar dark gray. A fully frozen target has a blue bar. If both apply, Wither takes priority.
+
 The pig started with **10 +8**. After a hit for 3 damage, it still has 10 HP and the gold number reads **+5**. Both bars use the same scale. A plus sign inside a full gold strip means absorption exceeds maximum health. The number shows the full amount.
 
 Icons above the bar show up to six active effects. Harmful effects and movement effects come first. A small **2** on an icon means level II. A **+2** beside the icons means two more effects are active. Boss bars keep their own colors and divisions.
@@ -33,12 +35,12 @@ With Boons & Blights, **purple on the right** shows how much maximum health Curs
 
 ## Multiplayer
 
-Install Heartwatch and Fabric API on your client to see the bars. If the server runs **Heartwatch alpha.8**, you must have the same version to join. Servers with Heartwatch can send mob absorption and effects that Minecraft sometimes leaves out.
+Install Heartwatch and Fabric API on your client to see the bars. If the server runs **Heartwatch alpha.10**, you must have the same version to join. Servers with Heartwatch can send mob absorption and effects that Minecraft sometimes leaves out.
 
-Use **alpha.8** on both sides to share short-lived effects and the overflow count. The server sends icons only for visible targets within 32 blocks. If someone crouches, turns invisible or disappears behind cover, their icons clear that same tick. Team rules that hide a player’s name also hide their icons.
+Use **alpha.10** on both sides to share short-lived effects and the overflow count. The server sends icons only for visible targets within 32 blocks. If someone crouches, turns invisible or disappears behind cover, their icons clear that same tick. Team rules that hide a player’s name also hide their icons.
 
 
-**Alpha for Fabric 26.3.** There is no public download yet.
+**Alpha for Fabric 26.4.1.** There is no public download yet.
 
 ## Client colors
 
@@ -54,6 +56,8 @@ The frame, empty space and end caps apply to ordinary and boss bars. White leave
 | `ends` | `#C39D6E` | End caps |
 | `health` | `#E45249` | Current health |
 | `health.highlight` | `#FD7B79` | Top edge of current health |
+| `health.wither` | `#393949` | Health during Wither |
+| `health.frozen` | `#58C5FA` | Health while fully frozen |
 | `health.distant` | `#F36954` | Current health at a distance |
 | `curse` | `#994EE0` | Locked health |
 | `curse.highlight` | `#D7A7FF` | Top edge of locked health |

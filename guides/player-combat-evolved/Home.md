@@ -1,6 +1,6 @@
 # Player Combat Evolved
 
-**Private preview 0.1.0-alpha.35 for Fabric 26.3.** The server checks for the same version on every client before you join. There’s no public download yet.
+**Private preview 0.1.0-alpha.36 for Fabric 26.4.1.** The server checks for the same version on every client before you join. There’s no public download yet.
 
 ## Attacks
 
@@ -11,6 +11,7 @@
 | Hold right-click with an axe and an empty offhand | Release after 0.6 seconds to throw. Pick up the axe where it lands, or use Loyalty to bring it back. Changing slots cancels the throw. |
 | Left-click with a spear | Jab through lined-up targets. You can keep sprinting as you jab. |
 | Hold right-click with a spear | Charge as usual. An offhand shield takes priority. |
+| Throw a splash or lingering potion | Tap right-click for a normal throw. Hold for half a second and release for a faster, flatter throw that travels farther. |
 | Hold a fully drawn bow | You can hold the shot as long as you want. Accuracy starts dropping two seconds after full draw. |
 
 The circle around your aim shows where the arrow can land. Drawing the bow tightens it. Crouching on the ground halves the spread. In midair the circle widens, even if you hold crouch.
