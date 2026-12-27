@@ -1,0 +1,88 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Configuration | Traits &amp; Tomes | Renasca Wiki</title><meta name="description" content="How to earn points, unlock traits and reset your ranks.">
+    <link rel="icon" href="/wiki/assets/renasca.svg"><link rel="stylesheet" href="/wiki/assets/wiki.css?v=f49c435e67">
+    <script defer src="/wiki/assets/wiki.js?v=d7930ff34f"></script>
+    </head><body><a class="skip" href="#content">Skip to content</a><header><nav class="top" aria-label="Main">
+    <a class="studio" href="https://renasca-studios.github.io/" target="_blank" rel="noopener noreferrer"><span>Renasca Studios</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 21 21 3M4.5 3H21v16.5"/></svg></a>
+    <a class="mark" href="/wiki/" aria-label="Renasca Wiki home"><img width="58" height="58" alt="" src="/wiki/assets/renasca.svg"></a>
+    <div><button type="button" class="search" aria-label="Search the wiki" aria-haspopup="dialog" aria-keyshortcuts="/"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button><a class="discord" href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 21 21 3M4.5 3H21v16.5"/></svg></a></div>
+  </nav></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide measure"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/tome.png" alt=""><a href="/wiki/traits-and-tomes/">Traits & Tomes</a></div>
+        <div class="editions" data-games="26.3"><label>Minecraft <strong>26.3</strong></label><div class="version">Mod version <span class="release">0.1.0-alpha.2</span></div></div>
+        <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
+        <nav id="sections" aria-label="Traits & Tomes guide"><a  href="/wiki/traits-and-tomes/">Getting started</a><a  href="/wiki/traits-and-tomes/leveling/">Leveling and XP</a><a  href="/wiki/traits-and-tomes/starting-traits/">Starting traits</a><a  href="/wiki/traits-and-tomes/discoveries/">Discoveries</a><a  href="/wiki/traits-and-tomes/tomes/">Tomes</a><a aria-current="page" href="/wiki/traits-and-tomes/configuration/">Configuration</a></nav></aside><article id="content" tabindex="-1"><h1 id="configuration">Configuration</h1>
+<p>Edit <code>config/traits_and_tomes.properties</code> and restart the server or local game.</p>
+<table class="wide">
+<thead>
+<tr>
+<th scope="col">Setting</th>
+<th style="text-align:right" scope="col">Default</th>
+<th scope="col">What it changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-field="Setting"><code>maxLevel</code></td>
+<td style="text-align:right" data-field="Default">50</td>
+<td data-field="What it changes">Set to 0 for unlimited levels. XP costs keep increasing.</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>firstLevelXp</code></td>
+<td style="text-align:right" data-field="Default">100</td>
+<td data-field="What it changes">XP for level one, minimum 1</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>additionalXpPerLevel</code></td>
+<td style="text-align:right" data-field="Default">25</td>
+<td data-field="What it changes">Extra XP required for each level</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>traitTomeChance</code></td>
+<td style="text-align:right" data-field="Default">0.01</td>
+<td data-field="What it changes">Chance per eligible chest, from 0 to 1</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>resetTomeChance</code></td>
+<td style="text-align:right" data-field="Default">0.004</td>
+<td data-field="What it changes">Chance per eligible kill, from 0 to 1</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>xp.hostile</code></td>
+<td style="text-align:right" data-field="Default">2</td>
+<td data-field="What it changes">XP per qualifying kill</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>xp.crop</code></td>
+<td style="text-align:right" data-field="Default">10</td>
+<td data-field="What it changes">XP per 20 mature crops</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>xp.biome</code></td>
+<td style="text-align:right" data-field="Default">40</td>
+<td data-field="What it changes">XP per new biome</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>xp.trial</code></td>
+<td style="text-align:right" data-field="Default">100</td>
+<td data-field="What it changes">XP per qualifying trial</td>
+</tr>
+<tr>
+<td data-field="Setting"><code>xp.boss</code></td>
+<td style="text-align:right" data-field="Default">100</td>
+<td data-field="What it changes">XP per qualifying boss victory</td>
+</tr>
+</tbody>
+</table>
+<p>Set a reward to 0 to disable that source of character XP.</p>
+</article></main>
+    <footer><div class="measure">
+  <a class="signature" href="https://renasca-studios.github.io/" target="_blank" rel="noopener noreferrer"><img width="47" height="47" alt="" src="/wiki/assets/renasca.svg"> Renasca Studios</a>
+  <div>
+    <a href="/wiki/">Wiki</a>
+    <a href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord</a>
+    <a href="https://modrinth.com/organization/renasca" target="_blank" rel="noopener noreferrer">Modrinth</a>
+    <a href="https://github.com/Renasca-Studios/wiki" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0" target="_blank" rel="noopener noreferrer">Modpack license</a>
+  </div>
+  <p>© 2026 Renasca Studios. Buried Kingdom scenes captured with Complementary Reimagined.</p>
+  <p>Independent Minecraft mods. Unaffiliated with Mojang or Microsoft.</p>
+</div></footer></body></html>

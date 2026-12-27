@@ -365,10 +365,24 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.locator('a.guide-link:has-text("Traits & Tomes")').click();
   await page.waitForURL('**/traits-and-tomes/?mc=26.3');
   await page.waitForSelector('article img[src*="traits-menu.png"]');
-  assert.equal(await page.locator('article table').nth(1).locator('tbody tr').count(),8);
-  assert.equal(await page.locator('article table').nth(2).locator('tbody tr').count(),8);
-  assert.equal(await page.locator('article table').nth(3).locator('tbody tr').count(),6);
   await shot('traits-and-tomes');
+  for (const [name, slug, counts, icons] of [
+    ['Starting traits','starting-traits',[8],8],
+    ['Discoveries','discoveries',[8,6],14],
+    ['Tomes','tomes',[2],2],
+    ['Leveling and XP','leveling',[5,5],0],
+    ['Configuration','configuration',[10],0]
+  ]) {
+    await page.getByRole('article').getByRole('link',{name,exact:true}).click();
+    await page.waitForURL('**/traits-and-tomes/'+slug+'/?mc=26.3');
+    const tables = page.locator('article table');
+    assert.equal(await tables.count(),counts.length);
+    for(const [i, count] of counts.entries())
+      assert.equal(await tables.nth(i).locator('tbody tr').count(),count);
+    assert.equal(await page.locator('article img.effect-icon').count(),icons);
+    await shot('traits-'+slug);
+    await page.goto(root+'traits-and-tomes/?mc=26.3');
+  }
   await page.goto(root);
   await page.locator('a.guide-link:has-text("Player Combat Evolved")').click();
   await page.waitForURL('**/player-combat-evolved/?mc=26.3');

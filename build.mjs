@@ -24,7 +24,7 @@ const guides = [
   ['regalia', 'Regalia: Rings & Amulets', 'Ring and amulet effects, loot locations and example builds.', ['Jewelry','Builds','Locations']],
   ['ascendant-armory', 'Ascendant Armory', 'How to add traits at an anvil and earn stars by using your gear.', ['Traits','Cores','Anvil-Mechanics','Practice','Trait-Synergies','Loot-Distribution','Tiers','Advancements']],
   ['afflicta', 'Boons & Blights', 'What each status effect does, where it comes from and how to clear it.', ['Combat','Brewing','Mob-Attacks','Configuration','Developers']],
-  ['traits-and-tomes', 'Traits & Tomes', 'How to earn points, unlock traits and reset your ranks.', []],
+  ['traits-and-tomes', 'Traits & Tomes', 'How to earn points, unlock traits and reset your ranks.', ['Leveling','Starting-Traits','Discoveries','Tomes','Configuration']],
   ['player-combat-evolved', 'Player Combat Evolved', 'Weapon attacks, bow accuracy and how armor weight affects dodges.', []],
   ['heartsight', 'Heartwatch', 'Health, absorption and cursed hearts above players and mobs.', []],
   ['warband', 'Warband', 'How mobs track you, call for help and break through defenses.', ['Squad-System','Siege-and-Repairs','Difficulty','Universal-Behaviors','Illager-War','Multiplayer']],
@@ -39,6 +39,7 @@ const guides = [
   return info;
 });
 const labels = {
+  'Starting-Traits':'Starting traits', 'Leveling':'Leveling and XP',
   'Anvil-Mechanics':'Anvil & grindstone', 'Cores':'Core recipes', 'Practice':'Stars & practice',
   'Jewelry':'Rings & amulets', 'Builds':'Example builds', 'Locations':'Loot & trades',
   'Tiers':'Older gear', 'Trait-Synergies':'Ascendant effects', 'Datapack-Tags':'Data pack tags',
@@ -249,7 +250,7 @@ function render(g, file, raw) {
         const src=t.attrGet('src');
         if(src.startsWith(studio+'wiki/')) t.attrSet('src',src.slice(studio.length-1));
         else if(!src.startsWith('/') && !src.startsWith('https://'))t.attrSet('src',url(g)+src.replace(/^\.\//,''));
-        if (g.id==='afflicta' && src.endsWith('.png')) {
+        if ((g.id==='afflicta' && src.endsWith('.png')) || (g.id==='traits-and-tomes' && src.startsWith('images/icon-'))) {
           t.attrSet('width','24');
           t.attrSet('height','24');
           t.attrSet('class','effect-icon');
