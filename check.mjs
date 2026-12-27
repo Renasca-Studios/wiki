@@ -30,6 +30,10 @@ for(const origin of pages) {
     assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.8'),origin);
     assert(!html.includes('class="downloads"') && !html.includes('modrinth.com/mod/heartsight'),origin);
     assert(html.includes('images/absorption.png') && html.includes('images/curse.png'),origin);
+  } else if(origin.startsWith('/traits-and-tomes/')) {
+    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.1'),origin);
+    assert(!html.includes('class="downloads"') && !html.includes('modrinth.com/mod/traits-and-tomes'),origin);
+    for(const trait of ['Vitality', 'Reach', 'Deadeye', 'Kinship', 'Breach', 'Aegis']) assert(html.includes(trait),origin);
   } else if(origin.startsWith('/player-combat-evolved/')) {
     assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.33'),origin);
     assert(html.includes('cueOffset=23') && html.includes('config/footwork-client.properties'),origin);
@@ -60,8 +64,8 @@ for(const origin of pages) {
   assert.equal(ids.length,new Set(ids).size,origin+' duplicate ids');
 }
 for(const item of entries) { verify(item.href,'/');verify(item.icon,'/'); }
-assert.equal(pages.size,146);
-assert.equal(entries.filter(x=>x.latest && !x.href.includes('#')).length,68);
+assert.equal(pages.size,147);
+assert.equal(entries.filter(x=>x.latest && !x.href.includes('#')).length,69);
 assert(entries.every(x=>x.games.length));
 const xpRules=entries.filter(x=>x.text.includes('destroyExperienceOnDeath'));
 assert(xpRules.length>=2);

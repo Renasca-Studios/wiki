@@ -6,7 +6,7 @@
 
 [Download 1.0.0 for Fabric 26.3 on CurseForge](https://www.curseforge.com/minecraft/mc-mods/regalia/files/10620974).
 
-Upgrading from beta.15? Glass Heart becomes Blood Pact and Long Toss becomes Pestilence. Retired pieces stay in your inventory without an effect. Update both the server and your client together.
+**Private preview for Minecraft 26.3 (Regalia 1.0.1).** The jewelry slots move when you open the recipe book so you can change equipment while you craft. Install the same version on both sides.
 
 With **Just Enough Items** installed, hover over a ring or amulet and press **R**. The **Found in** page lists loot locations, mob drops, trades and recipes for that piece. Craftable items still have a crafting grid. Afflicta jewelry appears only when Afflicta is installed.
 

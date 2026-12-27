@@ -24,6 +24,7 @@ const guides = [
   ['regalia', 'Regalia', 'Ring and amulet effects, loot locations and example builds.', ['Jewelry','Builds','Locations']],
   ['ascendant-armory', 'Ascendant Armory', 'How to add traits at an anvil and earn stars by using your gear.', ['Traits','Cores','Anvil-Mechanics','Practice','Trait-Synergies','Loot-Distribution','Tiers','Advancements']],
   ['afflicta', 'Afflicta', 'How to trigger chain lightning, lift a curse and brew potions.', ['Combat','Brewing','Mob-Attacks','Configuration','Developers']],
+  ['traits-and-tomes', 'Traits & Tomes', 'How to earn points, unlock traits and reset your ranks.', []],
   ['player-combat-evolved', 'Player Combat Evolved', 'Weapon attacks, bow accuracy and how armor weight affects dodges.', []],
   ['heartsight', 'Heartsight', 'How to read health bars and absorption on mobs and players.', []],
   ['warband', 'Warband', 'How mobs track you, call for help and break through defenses.', ['Squad-System','Siege-and-Repairs','Difficulty','Universal-Behaviors','Illager-War','Multiplayer']],
@@ -32,7 +33,7 @@ const guides = [
   ['culltag', 'CullTag', 'When walls hide name tags and how to set the viewing distance.', ['How-It-Works','Configuration','Commands']]
 ].map(([id,title,summary,order]) => {
   const info = {id,title,summary,order};
-  info.icon = id === 'player-combat-evolved' ? 'renasca.svg' : id + (['regalia','tamekind','afflicta','heartsight'].includes(id) ? '.png' : '.webp');
+  info.icon = ['player-combat-evolved','traits-and-tomes'].includes(id) ? 'renasca.svg' : id + (['regalia','tamekind','afflicta','heartsight'].includes(id) ? '.png' : '.webp');
   info.download = id === 'tamekind' ? 'https://www.curseforge.com/minecraft/mc-mods/tamekind'
     : 'https://modrinth.com/mod/' + (id === 'regalia' ? 'regalia-jewelry' : id);
   return info;

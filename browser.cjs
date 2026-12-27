@@ -46,7 +46,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert(await page.locator('dialog input').evaluate(el=>el===document.activeElement));
   await page.keyboard.press('Escape');
   assert(await page.locator('dialog').isHidden());
-  assert.equal(await page.locator('.guide-link').count(),9);
+  assert.equal(await page.locator('.guide-link').count(),10);
   await page.keyboard.press('/');
   await page.locator('dialog input').fill('Exile');
   await page.waitForSelector('.results a');
@@ -355,10 +355,18 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.goto(root);
   assert.equal(await page.locator('#game-filter').inputValue(),'26.1');
   await page.locator('#game-filter').selectOption('');
-  assert.equal(await page.locator('.guide-link:visible').count(),9);
+  assert.equal(await page.locator('.guide-link:visible').count(),10);
   await page.reload();
   assert.equal(await page.locator('#game-filter').inputValue(),'');
   await page.locator('#game-filter').selectOption('26.3');
+  await page.locator('a.guide-link:has-text("Traits & Tomes")').click();
+  await page.waitForURL('**/traits-and-tomes/?mc=26.3');
+  await page.waitForSelector('article img[src*="traits-menu.png"]');
+  assert.equal(await page.locator('article table').nth(1).locator('tbody tr').count(),8);
+  assert.equal(await page.locator('article table').nth(2).locator('tbody tr').count(),8);
+  assert.equal(await page.locator('article table').nth(3).locator('tbody tr').count(),6);
+  await shot('traits-and-tomes');
+  await page.goto(root);
   await page.locator('a.guide-link:has-text("Player Combat Evolved")').click();
   await page.waitForURL('**/player-combat-evolved/?mc=26.3');
   assert.equal(await page.locator('.downloads').count(),0);
