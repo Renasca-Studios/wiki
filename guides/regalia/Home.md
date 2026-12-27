@@ -2,11 +2,11 @@
 
 [All rings and amulets](Jewelry.md) | [Example builds](Builds.md) | [Loot and trades (spoilers)](Locations.md)
 
-**Regalia 1.0.0** for Fabric 26.3 includes 100 rings and 25 amulets. You can wear three different rings and one amulet from the start. Installing Boons & Blights adds [15 rings and 5 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta).
+**Regalia** includes 100 rings and 25 amulets. You can wear three different rings and one amulet from the start. Installing Boons & Blights adds [15 rings and 5 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta).
 
-[Download 1.0.0 for Fabric 26.3 on CurseForge](https://www.curseforge.com/minecraft/mc-mods/regalia/files/10620974).
+**1.0.1** adds support for 26.4 and 26.4.1. Open the recipe book beside your inventory to change jewelry while you craft. Worn amulets now show the gemstone without a raised silver square.
 
-**Private builds** include Regalia 1.0.1 for Minecraft 26.4.1 and 1.0.1-rc.2 for Minecraft 26.3. Amulets sit flat against the chain without a raised stud. The jewelry slots move when you open the recipe book so you can change equipment while you craft. Install the same version on both sides.
+The 1.0.1 files are under review. [Regalia 1.0.0 for 26.3](https://www.curseforge.com/minecraft/mc-mods/regalia/files/10620974) remains available. It hides the jewelry slots while the recipe book is open.
 
 With **Just Enough Items** installed, hover over a ring or amulet and press **R**. The **Found in** page lists loot locations, mob drops, trades and recipes for that piece. Craftable items still have a crafting grid. Boons & Blights jewelry appears only when Boons & Blights is installed.
 
@@ -71,6 +71,6 @@ For example, `disabledItems=Homeward Ring,Quick Sip Ring` disables those two rin
 
 ## Install
 
-Use Minecraft Java 26.3, Java 25, Fabric Loader 0.20.1 or later, [Fabric API](https://modrinth.com/mod/fabric-api) and [Trinkets Updated 4.2.1](https://modrinth.com/mod/trinkets-updated/version/lVR1OKgV). Install the same version of Regalia and its dependencies on the client and server. For the optional collection, use [Boons & Blights](https://renasca-studios.github.io/wiki/afflicta/) 0.1.0-beta.1 or later.
+Use Java 25, Fabric Loader 0.20.1 or later and [Fabric API](https://modrinth.com/mod/fabric-api). For Minecraft 26.3, install [Trinkets Updated 4.2.1](https://modrinth.com/mod/trinkets-updated/version/lVR1OKgV). For 26.4 and 26.4.1, use [Trinkets Updated 4.3.2](https://modrinth.com/mod/trinkets-updated/versions). Install the same version of Regalia and its dependencies on the client and server. For the optional collection, use [Boons & Blights](https://renasca-studios.github.io/wiki/afflicta/) 0.1.0-beta.1 or later.
 
 [Discord](https://discord.gg/rJez3V6mTR) | [Modpack permission](https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0)

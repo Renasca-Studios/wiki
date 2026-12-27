@@ -242,8 +242,10 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert.equal(await page.locator('.release').innerText(),'1.5.0');
   await page.goto(root+'tamekind/?mc=26.3');
   assert.equal(await page.locator('#minecraft').inputValue(),'26.3');
-  await fileLinks('1.1.1-alpha.2','tamekind-1.1.1-alpha.2-26.3.jar',10620965);
-  assert((await page.locator('.jar').innerText()).includes('Download .jar'));
+  assert.equal(await page.locator('.release').innerText(),'1.1.1');
+  assert((await page.locator('.jar').getAttribute('href')).endsWith('tamekind-1.1.1-alpha.2-26.3.jar'));
+  assert((await page.locator('.cf').getAttribute('href')).endsWith('/10620965'));
+  assert((await page.locator('.jar').innerText()).includes('Download 1.1.1-alpha.2'));
   assert((await page.locator('.jar').getAttribute('title')).includes('1.1.1-alpha.2'));
   await selectVersion('#minecraft','26.4.1','/tamekind/');
   assert.equal(await page.locator('#minecraft').inputValue(),'26.4.1');
@@ -291,14 +293,19 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.goto(root+'culltag/?mc=26.2');
   await page.waitForURL('**/culltag/v/1.1.2/?mc=26.2');
   assert.equal(await page.locator('.release').innerText(),'1.1.2');
-  await page.goto(root+'regalia/');
-  assert.equal(await page.locator('.release').innerText(),'1.0.0');
+  await page.goto(root+'regalia/?mc=26.3');
+  assert.equal(await page.locator('.release').innerText(),'1.0.1');
   assert((await page.locator('article').innerText()).includes('Found in'));
   for (const word of ['100 rings and 25 amulets','15 rings and 5 amulets','config/regalia.properties','disabledItems','afflictaJewelryEnabled']) {
     assert((await page.locator('article').innerText()).includes(word),word);
   }
-  await fileLinks('1.0.0','regalia-1.0.0-26.3.jar',10620974);
-  assert.equal(await page.locator('.editions strong').innerText(),'26.3');
+  assert((await page.locator('.jar').getAttribute('href')).endsWith('regalia-1.0.0-26.3.jar'));
+  assert((await page.locator('.jar').innerText()).includes('Download 1.0.0'));
+  assert((await page.locator('.cf').getAttribute('href')).endsWith('/10620974'));
+  for(const mc of ['26.4','26.4.1']) {
+    await selectVersion('#minecraft',mc,'/regalia/');
+    await checkPort('regalia');
+  }
   await page.goto(root+'regalia/jewelry/?mc=26.3');
   for (const [id,words] of Object.entries({
     'long-toss': 'Pestilence Ring',
@@ -442,7 +449,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.keyboard.press('Escape');
   await page.goto(root+'?mc=26.4.1');
   assert.equal(await page.locator('a.guide-link:visible:has-text("Boons & Blights")').count(),1);
-  assert.equal(await page.locator('a.guide-link:visible:has-text("Regalia")').count(),0);
+  assert.equal(await page.locator('a.guide-link:visible:has-text("Regalia")').count(),1);
   assert.equal(await page.locator('a.guide-link:visible:has-text("Heartwatch")').count(),1);
   for(const [slug,release,term] of [
     ['player-combat-evolved','0.1.0-alpha.36','splash or lingering potion'],

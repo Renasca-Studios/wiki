@@ -8,7 +8,7 @@ Find your version on [Modrinth](https://modrinth.com/mod/ascendant-armory/versio
 
 | Minecraft | Ascendant Armory | Pufferfish’s Attributes |
 | --- | --- | --- |
-| 26.4 and 26.4.1 | 1.6.6 on [Modrinth](https://modrinth.com/mod/ascendant-armory/version/UdocGdiC). CurseForge lists [1.6.5](https://www.curseforge.com/minecraft/mc-mods/ascendant-armory/files/10610550) during review. | Included. Remove the separate 26.3 Attributes jar. |
+| 26.4 and 26.4.1 | 1.6.6 on [Modrinth](https://modrinth.com/mod/ascendant-armory/version/UdocGdiC) and [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ascendant-armory/files/10638193). | Included. Remove the separate 26.3 Attributes jar. |
 | 26.3 | 1.6.6 on [Modrinth](https://modrinth.com/mod/ascendant-armory/version/t35UrohY) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ascendant-armory/files/10620880) | Install [0.8.4 for 26.3](https://modrinth.com/mod/attributes/version/6bBHTcWa) separately. |
 | 26.2 | 1.5.1 for 26.2 | Install [0.8.4](https://modrinth.com/mod/attributes/version/eWG492Rx) separately. |
 | 26.1, 26.1.1 and 26.1.2 | 1.5.1 for 26.1 | Install [0.8.4](https://modrinth.com/mod/attributes/version/eWG492Rx) separately. |

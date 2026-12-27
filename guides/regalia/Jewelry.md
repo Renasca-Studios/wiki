@@ -1,6 +1,6 @@
 # All rings and amulets
 
-Fabric 26.3, Regalia 1.0.0. Wear up to three different rings and one amulet. Drawbacks are in **bold**. A dash means the item has no separate cooldown.
+Wear up to three different rings and one amulet. Drawbacks are in **bold**. A dash means the item has no separate cooldown.
 
 [Rings](#rings) | [Amulets](#amulets) | [Boons & Blights](#afflicta) | [Where to find them](Locations.md)
 

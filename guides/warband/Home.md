@@ -24,7 +24,7 @@ When Warband arms a [zombie bruiser](Zombies-and-Drowned.md), swords and axes ar
 
 | Minecraft | Warband download |
 | --- | --- |
-| 26.4 and 26.4.1 | [Modrinth](https://modrinth.com/mod/warband/version/KjWA4IO8). CurseForge lists [1.5.5](https://www.curseforge.com/minecraft/mc-mods/warband/files/10610304) during review. |
+| 26.4 and 26.4.1 | [Modrinth](https://modrinth.com/mod/warband/version/KjWA4IO8) and [CurseForge](https://www.curseforge.com/minecraft/mc-mods/warband/files/10638217). |
 | 26.3 | [Modrinth](https://modrinth.com/mod/warband/version/Z29Xq4Rd) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/warband/files/10620901) |
 
 Install [Fabric API](https://modrinth.com/mod/fabric-api) with Java 25+ and Fabric Loader 0.20.1+. Install on the server for multiplayer or in your own instance for singleplayer. Guests can join without Warband.
