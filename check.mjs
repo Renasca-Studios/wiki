@@ -57,8 +57,8 @@ for(const origin of pages) {
     assert(!html.includes('class="downloads"'),origin);
   } else if(origin.startsWith('/regalia/')) {
     assert(html.includes('data-games="26.4.1,26.4,26.3"') && html.includes('class="release">1.0.1<'),origin);
-    assert(html.includes('/regalia-1.0.0-26.3.jar') && html.includes('Download 1.0.0'),origin);
-    assert(html.includes('class="cf" href="https://www.curseforge.com/minecraft/mc-mods/regalia/files/10620974"'),origin);
+    assert(html.includes('/regalia-1.0.1-26.4.jar') && html.includes('Download .jar'),origin);
+    assert(html.includes('class="cf" href="https://www.curseforge.com/minecraft/mc-mods/regalia/files/10658747"'),origin);
     assert(html.includes('class="jar" href="https://edge.forgecdn.net/') && !html.includes('class="mr"'),origin);
   } else if(origin!=='/') {
     assert(html.includes('class="cf" href="https://www.curseforge.com/'),origin);
@@ -86,14 +86,14 @@ const currentGames=['26.4.1','26.4','26.3'];
 for(const result of xpRules) assert.deepEqual(result.games,currentGames);
 const releases=JSON.parse(read('releases.json'));
 const downloads=JSON.parse(read('downloads.json'));
-assert.deepEqual(releases.regalia,[['1.0.1',{'26.4.1':null,'26.4':null,'26.3':'10620974'}]]);
-assert.equal(downloads['10620974'].curseforge,10620974);
+assert.deepEqual(releases.regalia,[['1.0.1',{'26.4.1':'10658747','26.4':'10658747','26.3':'10658709'}]]);
+assert.equal(downloads['10658709'].curseforge,10658709);
 let redirects=0;
 for(const [id,version,file,approved,older,port,cfPort] of [
   ['ascendant-armory','1.6.6','t35UrohY',10620880,'1.6.5','UdocGdiC',10638193],
   ['dreambound','1.2.4','E6OfGqdA',10620930,'1.2.3','8AFhgSAl',10638208],
   ['warband','1.5.6','Z29Xq4Rd',10620901,'1.5.5','KjWA4IO8',10638217],
-  ['tamekind','1.1.1','10620965',10620965,'1.1.0','10638228',10638228]
+  ['tamekind','1.1.1','10658763',10658763,'1.1.0','10658757',10658757]
 ]) {
   const [latest,files]=releases[id][0];
   assert.equal(latest,version,id);
@@ -107,8 +107,7 @@ for(const [id,version,file,approved,older,port,cfPort] of [
   const install=read('docs/'+id+'/'+(id==='ascendant-armory'?'compatibility/':'')+'index.html').split('<article').at(-1);
   for(const number of [approved,cfPort]) assert(install.includes('/files/'+number+'"'),id);
   for(const key of [file,port]){
-    if(id==='tamekind') assert.equal(downloads[key].previous,'1.1.1-alpha.2');
-    else if(key===file) assert(!downloads[key].previous && !downloads[key].curseforgePrevious,id);
+    assert(!downloads[key].previous && !downloads[key].curseforgePrevious,id);
     if(id!=='tamekind') assert(install.includes('/version/'+key+'"'),id);
   }
   for(const route of pages) {

@@ -6,7 +6,7 @@
 
 **1.0.1** adds support for 26.4 and 26.4.1. Open the recipe book beside your inventory to change jewelry while you craft. Worn amulets now show the gemstone without a raised silver square.
 
-The 1.0.1 files are under review. [Regalia 1.0.0 for 26.3](https://www.curseforge.com/minecraft/mc-mods/regalia/files/10620974) remains available. It hides the jewelry slots while the recipe book is open.
+Download Regalia 1.0.1 for [26.3](https://www.curseforge.com/minecraft/mc-mods/regalia/files/10658709) or [26.4 and 26.4.1](https://www.curseforge.com/minecraft/mc-mods/regalia/files/10658747).
 
 With **Just Enough Items** installed, hover over a ring or amulet and press **R**. The **Found in** page lists loot locations, mob drops, trades and recipes for that piece. Craftable items still have a crafting grid. Boons & Blights jewelry appears only when Boons & Blights is installed.
 

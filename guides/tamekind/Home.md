@@ -18,7 +18,7 @@ Stay in sight to build trust. The more a mount trusts its rider, the faster it m
 
 **1.1.1 is the final release of Tamekind.** It has the same gameplay as 1.1.1-alpha.2. You can keep your world and settings.
 
-While CurseForge reviews the final files, use 1.1.1-alpha.2 for [26.3](https://www.curseforge.com/minecraft/mc-mods/tamekind/files/10620965) or [26.4 and 26.4.1](https://www.curseforge.com/minecraft/mc-mods/tamekind/files/10638228).
+Download Tamekind 1.1.1 for [26.3](https://www.curseforge.com/minecraft/mc-mods/tamekind/files/10658763) or [26.4 and 26.4.1](https://www.curseforge.com/minecraft/mc-mods/tamekind/files/10658757).
 
 Install with [Fabric API](https://modrinth.com/mod/fabric-api), Java 25+ and Fabric Loader 0.20.1+ on the server or in singleplayer. Guests can join with vanilla clients.
 

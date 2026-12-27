@@ -162,13 +162,11 @@
   },
   "10620965": {
     "curseforge": 10620965,
-    "jar": "https://edge.forgecdn.net/files/10620/965/tamekind-1.1.1-alpha.2-26.3.jar",
-    "previous": "1.1.1-alpha.2"
+    "jar": "https://edge.forgecdn.net/files/10620/965/tamekind-1.1.1-alpha.2-26.3.jar"
   },
   "10620974": {
     "curseforge": 10620974,
-    "jar": "https://edge.forgecdn.net/files/10620/974/regalia-1.0.0-26.3.jar",
-    "previous": "1.0.0"
+    "jar": "https://edge.forgecdn.net/files/10620/974/regalia-1.0.0-26.3.jar"
   },
   "UdocGdiC": {
     "curseforge": 10638193,
@@ -184,7 +182,22 @@
   },
   "10638228": {
     "curseforge": 10638228,
-    "jar": "https://edge.forgecdn.net/files/10638/228/tamekind-1.1.1-alpha.2-26.4.jar",
-    "previous": "1.1.1-alpha.2"
+    "jar": "https://edge.forgecdn.net/files/10638/228/tamekind-1.1.1-alpha.2-26.4.jar"
+  },
+  "10658709": {
+    "curseforge": 10658709,
+    "jar": "https://edge.forgecdn.net/files/10658/709/regalia-1.0.1-26.3.jar"
+  },
+  "10658747": {
+    "curseforge": 10658747,
+    "jar": "https://edge.forgecdn.net/files/10658/747/regalia-1.0.1-26.4.jar"
+  },
+  "10658763": {
+    "curseforge": 10658763,
+    "jar": "https://edge.forgecdn.net/files/10658/763/tamekind-1.1.1-26.3.jar"
+  },
+  "10658757": {
+    "curseforge": 10658757,
+    "jar": "https://edge.forgecdn.net/files/10658/757/tamekind-1.1.1-26.4.jar"
   }
 }

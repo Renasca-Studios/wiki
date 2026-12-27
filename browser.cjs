@@ -242,11 +242,8 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert.equal(await page.locator('.release').innerText(),'1.5.0');
   await page.goto(root+'tamekind/?mc=26.3');
   assert.equal(await page.locator('#minecraft').inputValue(),'26.3');
-  assert.equal(await page.locator('.release').innerText(),'1.1.1');
-  assert((await page.locator('.jar').getAttribute('href')).endsWith('tamekind-1.1.1-alpha.2-26.3.jar'));
-  assert((await page.locator('.cf').getAttribute('href')).endsWith('/10620965'));
-  assert((await page.locator('.jar').innerText()).includes('Download 1.1.1-alpha.2'));
-  assert((await page.locator('.jar').getAttribute('title')).includes('1.1.1-alpha.2'));
+  await fileLinks('1.1.1','tamekind-1.1.1-26.3.jar',10658763);
+  assert((await page.locator('.jar').innerText()).includes('Download .jar'));
   await selectVersion('#minecraft','26.4.1','/tamekind/');
   assert.equal(await page.locator('#minecraft').inputValue(),'26.4.1');
   await checkPort('tamekind');
@@ -299,9 +296,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   for (const word of ['100 rings and 25 amulets','15 rings and 5 amulets','config/regalia.properties','disabledItems','afflictaJewelryEnabled']) {
     assert((await page.locator('article').innerText()).includes(word),word);
   }
-  assert((await page.locator('.jar').getAttribute('href')).endsWith('regalia-1.0.0-26.3.jar'));
-  assert((await page.locator('.jar').innerText()).includes('Download 1.0.0'));
-  assert((await page.locator('.cf').getAttribute('href')).endsWith('/10620974'));
+  await fileLinks('1.0.1','regalia-1.0.1-26.3.jar',10658709);
   for(const mc of ['26.4','26.4.1']) {
     await selectVersion('#minecraft',mc,'/regalia/');
     await checkPort('regalia');
