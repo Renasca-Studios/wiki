@@ -9,10 +9,22 @@ Edit `config/traits_and_tomes.properties` and restart the server or local game.
 | `additionalXpPerLevel` | 25 | Extra XP required for each level |
 | `traitTomeChance` | 0.01 | Chance per eligible chest, from 0 to 1 |
 | `resetTomeChance` | 0.004 | Chance per eligible kill, from 0 to 1 |
-| `xp.hostile` | 2 | XP per qualifying kill |
-| `xp.crop` | 10 | XP per 20 mature crops |
-| `xp.biome` | 40 | XP per new biome |
-| `xp.trial` | 100 | XP per qualifying trial |
-| `xp.boss` | 100 | XP per qualifying boss victory |
+| `combatCriticalHits` | true | Enables Keen Edge with Player Combat Evolved |
+| `xp.hostile` | 2 | XP per 20 maximum HP, split by damage dealt |
+| `xp.crop` | 10 | XP per 20 mature crops, credited immediately at 0.5 per crop |
+| `xp.biome` | 40 | XP for finding a new biome after the starting biome |
+| `xp.trial` | 100 | XP for a qualifying trial |
+| `xp.boss` | 100 | Shared XP per qualifying boss, split by damage dealt |
+| `xp.treasure` | 5 | Fishing treasure |
+| `xp.breeding` | 2 | Baby bred |
+| `xp.archaeology` | 5 | Brushed find |
+| `xp.structure` | 25 | First visit to each structure location |
+| `xp.raid` | 60 | Each hero of a won raid |
+| `xp.commonOre` | 0.5 | Coal or copper |
+| `xp.ore` | 1 | Iron, gold, lapis, redstone or quartz |
+| `xp.rareOre` | 3 | Diamond or emerald |
+| `xp.scrap` | 2 | Each netherite scrap collected from a furnace |
 
 Set a reward to 0 to disable that source of character XP.
+
+Turning off Keen Edge hides it and suspends the bonus. Its ranks stay allocated until you use a Reset Tome or turn the integration back on.

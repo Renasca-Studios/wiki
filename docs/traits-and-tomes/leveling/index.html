@@ -7,7 +7,7 @@
     <a class="mark" href="/wiki/" aria-label="Renasca Wiki home"><img width="58" height="58" alt="" src="/wiki/assets/renasca.svg"></a>
     <div><button type="button" class="search" aria-label="Search the wiki" aria-haspopup="dialog" aria-keyshortcuts="/"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button><a class="discord" href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 21 21 3M4.5 3H21v16.5"/></svg></a></div>
   </nav></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide measure"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/tome.png" alt=""><a href="/wiki/traits-and-tomes/">Traits & Tomes</a></div>
-        <div class="editions" data-games="26.3"><label>Minecraft <strong>26.3</strong></label><div class="version">Mod version <span class="release">0.1.0-alpha.2</span></div></div>
+        <div class="editions" data-games="26.3"><label>Minecraft <strong>26.3</strong></label><div class="version">Mod version <span class="release">0.1.0-alpha.3</span></div></div>
         <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
         <nav id="sections" aria-label="Traits & Tomes guide"><a  href="/wiki/traits-and-tomes/">Getting started</a><a aria-current="page" href="/wiki/traits-and-tomes/leveling/">Leveling and XP</a><a  href="/wiki/traits-and-tomes/starting-traits/">Starting traits</a><a  href="/wiki/traits-and-tomes/discoveries/">Discoveries</a><a  href="/wiki/traits-and-tomes/tomes/">Tomes</a><a  href="/wiki/traits-and-tomes/configuration/">Configuration</a></nav></aside><article id="content" tabindex="-1"><h1 id="leveling-and-xp">Leveling and XP</h1>
 <p>You start at level 0. Each level gives one point. The first level takes 100 character XP and each new level costs 25 XP more than the previous one. Vanilla XP from orbs, enchanting and grindstones is separate. Use <code>/traits</code> to check your progress.</p>
@@ -20,30 +20,79 @@
 </thead>
 <tbody>
 <tr>
-<td data-field="Activity">Kill a hostile mob</td>
-<td style="text-align:right" data-field="Character XP">2</td>
+<td data-field="Activity">Defeat a hostile mob</td>
+<td style="text-align:right" data-field="Character XP">1 per 10 maximum HP, split by damage</td>
 </tr>
 <tr>
-<td data-field="Activity">Break 20 mature crops, including cocoa and nether wart</td>
-<td style="text-align:right" data-field="Character XP">10</td>
+<td data-field="Activity">Help defeat a Wither, Ender Dragon, Warden or elder guardian</td>
+<td style="text-align:right" data-field="Character XP">100 total, split by damage</td>
+</tr>
+<tr>
+<td data-field="Activity">Harvest a mature crop, including cocoa or nether wart</td>
+<td style="text-align:right" data-field="Character XP">0.5</td>
+</tr>
+<tr>
+<td data-field="Activity">Breed animals</td>
+<td style="text-align:right" data-field="Character XP">2 per baby</td>
+</tr>
+<tr>
+<td data-field="Activity">Reel in fishing treasure</td>
+<td style="text-align:right" data-field="Character XP">5</td>
+</tr>
+<tr>
+<td data-field="Activity">Brush out an archaeological find</td>
+<td style="text-align:right" data-field="Character XP">5</td>
 </tr>
 <tr>
 <td data-field="Activity">Discover a biome after your starting biome</td>
 <td style="text-align:right" data-field="Character XP">40</td>
 </tr>
 <tr>
+<td data-field="Activity">Visit a structure for the first time</td>
+<td style="text-align:right" data-field="Character XP">25 per location</td>
+</tr>
+<tr>
 <td data-field="Activity">Complete your first trial in each trial chamber</td>
 <td style="text-align:right" data-field="Character XP">100</td>
 </tr>
 <tr>
-<td data-field="Activity">Help defeat a Wither, Ender Dragon, Warden or elder guardian</td>
-<td style="text-align:right" data-field="Character XP">100</td>
+<td data-field="Activity">Win a raid</td>
+<td style="text-align:right" data-field="Character XP">60 per hero</td>
 </tr>
 </tbody>
 </table>
-<h2 id="trials-and-boss-fights">Trials and boss fights</h2>
-<p>A trial chamber awards XP once per player, even if you clear several spawners. A standalone trial spawner counts as its own chamber.</p>
-<p>Each boss victory awards the full 100 XP to every credited player. You can deal damage, block the boss’s attack or heal a teammate fighting it. Only the first discovery grants the extra trait point.</p>
+<h2 id="mining-and-smelting">Mining and smelting</h2>
+<table>
+<thead>
+<tr>
+<th scope="col">Block or item</th>
+<th style="text-align:right" scope="col">Character XP</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-field="Block or item">Coal or copper ore</td>
+<td style="text-align:right" data-field="Character XP">0.5</td>
+</tr>
+<tr>
+<td data-field="Block or item">Iron, gold, lapis, redstone or quartz ore</td>
+<td style="text-align:right" data-field="Character XP">1</td>
+</tr>
+<tr>
+<td data-field="Block or item">Diamond or emerald ore</td>
+<td style="text-align:right" data-field="Character XP">3</td>
+</tr>
+<tr>
+<td data-field="Block or item">Netherite scrap collected from a furnace</td>
+<td style="text-align:right" data-field="Character XP">2 per scrap</td>
+</tr>
+</tbody>
+</table>
+<p>Use the right tool without Silk Touch. Fortune still pays once per block. For ancient debris, you earn XP when you collect the smelted scrap.</p>
+<h2 id="playing-together">Playing together</h2>
+<p>If you deal 70% of a boss’s damage, you get 70 XP. The remaining 30 XP goes to the other attackers in proportion to their damage. Only health the target actually lost counts, including the final hit.</p>
+<p>Blocking a boss’s attack or healing a teammate in the fight can still earn you the <a href="/wiki/traits-and-tomes/discoveries/">trait unlock</a> and its one-time bonus point.</p>
+<p>Each trial chamber awards XP once per player, even if you clear several spawners. A standalone trial spawner counts as its own chamber.</p>
 <h2 id="level-costs">Level costs</h2>
 <table class="wide">
 <thead>

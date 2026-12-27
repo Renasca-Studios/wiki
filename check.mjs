@@ -31,11 +31,11 @@ for(const origin of pages) {
     assert(!html.includes('class="downloads"') && !html.includes('modrinth.com/mod/heartsight'),origin);
     assert(html.includes('images/absorption.png') && html.includes('images/curse.png'),origin);
   } else if(origin.startsWith('/traits-and-tomes/')) {
-    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.2'),origin);
+    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.3'),origin);
     assert(!html.includes('class="downloads"') && !html.includes('modrinth.com/mod/traits-and-tomes'),origin);
     const pages = {
-      'starting-traits': ['Vitality', 'Reach', 'Deadeye', 'icon-vitality.png'],
-      'discoveries': ['Kinship', 'Breach', 'Aegis', 'icon-aegis.png'],
+      'starting-traits': ['Vitality', 'Reach', 'Deadeye', 'icon-vitality.png', 'Vaulting'],
+      'discoveries': ['Kinship', 'Breach', 'Keen Edge', 'Aegis', 'icon-aegis.png'],
       'tomes': ['icon-trait_tome.png', 'icon-reset_tome.png'],
       'leveling': ['35,625', 'XP'],
       'configuration': ['maxLevel','resetTomeChance']
@@ -44,11 +44,11 @@ for(const origin of pages) {
     for(const term of pages[page] || ['traits-menu.png', ...Object.keys(pages)])
       assert(html.includes(term), origin+' missing '+term);
   } else if(origin.startsWith('/player-combat-evolved/')) {
-    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.34'),origin);
-    assert(html.includes('cueOffset=23') && html.includes('config/footwork-client.properties'),origin);
+    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-alpha.35'),origin);
+    assert(html.includes('Keen Edge') && html.includes('empty offhand') && !html.includes('cueOffset'),origin);
     assert(!html.includes('class="downloads"'),origin);
   } else if(origin.startsWith('/afflicta/')) {
-    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-beta.4'),origin);
+    assert(html.includes('data-games="26.3"') && html.includes('0.1.0-beta.6'),origin);
     assert(!/wet targets|dry ground|wet mob/i.test(html),origin);
     assert(!html.includes('class="downloads"'),origin);
   } else if(origin.startsWith('/regalia/')) {

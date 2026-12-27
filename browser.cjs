@@ -370,8 +370,8 @@ srv.listen(0,'127.0.0.1',async()=>{
     ['Starting traits','starting-traits',[8],8],
     ['Discoveries','discoveries',[8,6],14],
     ['Tomes','tomes',[2],2],
-    ['Leveling and XP','leveling',[5,5],0],
-    ['Configuration','configuration',[10],0]
+    ['Leveling and XP','leveling',[10,4,5],0],
+    ['Configuration','configuration',[20],0]
   ]) {
     await page.getByRole('article').getByRole('link',{name,exact:true}).click();
     await page.waitForURL('**/traits-and-tomes/'+slug+'/?mc=26.3');
@@ -387,12 +387,12 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.locator('a.guide-link:has-text("Player Combat Evolved")').click();
   await page.waitForURL('**/player-combat-evolved/?mc=26.3');
   assert.equal(await page.locator('.downloads').count(),0);
-  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.34');
-  assert((await page.locator('article').innerText()).includes('2 blocks'));
+  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.35');
+  assert((await page.locator('article').innerText()).includes('Jab through lined-up targets'));
   const combatArticle = await page.locator('article').innerText();
   assert(!/stamina/i.test(combatArticle));
-  for (const text of ['low opening', 'one attack animation', 'cueOffset=23', 'defaults to 15']) assert(combatArticle.includes(text),text);
-  for (const text of ['three ticks (0.15 seconds)', '0.8 seconds', '1.2 seconds', '1.6 seconds', 'The arrow refills', 'even if you hold crouch']) assert(combatArticle.includes(text),text);
+  for (const text of ['low opening', 'Keen Edge', 'empty offhand', 'Crouching alone']) assert(combatArticle.includes(text),text);
+  for (const text of ['0.6 seconds', '0.8 seconds', '1.2 seconds', '1.6 seconds', 'The arrow refills', 'even if you hold crouch']) assert(combatArticle.includes(text),text);
   assert((await page.locator('article').innerText()).includes('Early hits'));
   assert((await page.locator('article').innerText()).includes('Multishot keeps its usual fan'));
   await page.goto(root+'?mc=26.3');
@@ -415,7 +415,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.locator('a.guide-link:has-text("Boons & Blights")').click();
   await page.waitForURL('**/afflicta/?mc=26.3');
   await shot('afflicta');
-  assert.equal(await page.locator('.release').innerText(),'0.1.0-beta.4');
+  assert.equal(await page.locator('.release').innerText(),'0.1.0-beta.6');
   assert((await page.locator('article').innerText()).includes('25%, 50% or 75%'));
   assert.equal(await page.locator('.downloads').count(),0);
   const effects = page.locator('article table').first();
@@ -429,6 +429,8 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert.doesNotMatch(await effects.innerText(),/\b(?:Regalia|jewelry|rings?|amulets?|Iron Vow|Bodkin)\b/i);
   assert.equal(await effects.locator('a[href*="regalia"]').count(),0);
   assert.equal(await page.locator('article a[href*="regalia/jewelry/"][href*="collection=afflicta"]').count(),1);
+  await effects.locator('img').evaluateAll(images=>images.forEach(image=>{image.loading='eager'}));
+  await page.waitForFunction(() => [...document.querySelectorAll('article table img')].every(img => img.complete));
   assert(await effects.locator('img').evaluateAll(images=>images.every(image=>image.complete && image.naturalWidth>0)));
   await page.locator('article a[href*="brewing"]').first().click();
   await page.waitForURL('**/afflicta/brewing/?mc=26.3');

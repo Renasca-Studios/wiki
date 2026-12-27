@@ -4,17 +4,35 @@ You start at level 0. Each level gives one point. The first level takes 100 char
 
 | Activity | Character XP |
 | --- | ---: |
-| Kill a hostile mob | 2 |
-| Break 20 mature crops, including cocoa and nether wart | 10 |
+| Defeat a hostile mob | 1 per 10 maximum HP, split by damage |
+| Help defeat a Wither, Ender Dragon, Warden or elder guardian | 100 total, split by damage |
+| Harvest a mature crop, including cocoa or nether wart | 0.5 |
+| Breed animals | 2 per baby |
+| Reel in fishing treasure | 5 |
+| Brush out an archaeological find | 5 |
 | Discover a biome after your starting biome | 40 |
+| Visit a structure for the first time | 25 per location |
 | Complete your first trial in each trial chamber | 100 |
-| Help defeat a Wither, Ender Dragon, Warden or elder guardian | 100 |
+| Win a raid | 60 per hero |
 
-## Trials and boss fights
+## Mining and smelting
 
-A trial chamber awards XP once per player, even if you clear several spawners. A standalone trial spawner counts as its own chamber.
+| Block or item | Character XP |
+| --- | ---: |
+| Coal or copper ore | 0.5 |
+| Iron, gold, lapis, redstone or quartz ore | 1 |
+| Diamond or emerald ore | 3 |
+| Netherite scrap collected from a furnace | 2 per scrap |
 
-Each boss victory awards the full 100 XP to every credited player. You can deal damage, block the boss’s attack or heal a teammate fighting it. Only the first discovery grants the extra trait point.
+Use the right tool without Silk Touch. Fortune still pays once per block. For ancient debris, you earn XP when you collect the smelted scrap.
+
+## Playing together
+
+If you deal 70% of a boss’s damage, you get 70 XP. The remaining 30 XP goes to the other attackers in proportion to their damage. Only health the target actually lost counts, including the final hit.
+
+Blocking a boss’s attack or healing a teammate in the fight can still earn you the [trait unlock](Discoveries.md) and its one-time bonus point.
+
+Each trial chamber awards XP once per player, even if you clear several spawners. A standalone trial spawner counts as its own chamber.
 
 ## Level costs
 

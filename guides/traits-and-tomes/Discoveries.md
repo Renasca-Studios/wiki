@@ -11,7 +11,9 @@ These traits start at rank zero when you unlock them. You choose where to spend 
 | ![](images/icon-kinship.png) **Kinship** | Tame an animal | Your tamed animals take 5% less damage |
 | ![](images/icon-long_ride.png) **Long Ride** | Ride a horse for 1,000 blocks | +4% mount speed |
 | ![](images/icon-smithing.png) **Smithing** | Repair a diamond item at an anvil | −6% anvil repair cost |
-| ![](images/icon-vaulting.png) **Vaulting** | Jump across a four-block gap on foot | +3% jump height |
+| ![](images/icon-keen_edge.png) **Keen Edge** | Land a melee critical hit with Player Combat Evolved installed | +2 percentage points to your melee critical chance |
+
+Keen Edge takes a fully recovered sword, axe or melee trident from 5% to 25% at rank ten. Projectiles and secondary sweep hits don’t get this bonus.
 
 Aegis changes how long a new effect lasts. At rank ten a 30-second harmful effect wears off in 15 seconds.
 

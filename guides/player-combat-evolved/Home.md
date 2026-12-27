@@ -1,15 +1,16 @@
 # Player Combat Evolved
 
-**Private preview 0.1.0-alpha.34 for Fabric 26.3.** The server checks for the same version on every client before you join. There’s no public download yet.
+**Private preview 0.1.0-alpha.35 for Fabric 26.3.** The server checks for the same version on every client before you join. There’s no public download yet.
 
 ## Attacks
 
 | Action | What happens |
 | --- | --- |
 | Left-click with a sword | Swing immediately. Early hits deal reduced damage to one target. Wait for a full swing to sweep nearby targets, including animals. |
-| Hold right-click with a sword | Release when the meter fills to thrust through enemies in a line. |
-| Hold right-click with an axe | Release at full charge to throw it. Pick it up where it lands, or enchant it with Loyalty to bring it back. |
-| Crouch with a shield equipped | Raise the shield automatically. Blocking still wears down the shield. |
+| Right-click with a shield in your offhand | Block. Crouching alone leaves your shield down. |
+| Hold right-click with an axe and an empty offhand | Release after 0.6 seconds to throw. Pick up the axe where it lands, or use Loyalty to bring it back. Changing slots cancels the throw. |
+| Left-click with a spear | Jab through lined-up targets. You can keep sprinting as you jab. |
+| Hold right-click with a spear | Charge as usual. An offhand shield takes priority. |
 | Hold a fully drawn bow | You can hold the shot as long as you want. Accuracy starts dropping two seconds after full draw. |
 
 The circle around your aim shows where the arrow can land. Drawing the bow tightens it. Crouching on the ground halves the spread. In midair the circle widens, even if you hold crouch.
@@ -20,22 +21,11 @@ A sword can hit a mob’s legs through a low opening even when its head is behin
 
 Watch where you swing. A sweep can hit your own pets, and thrown axes and tridents can strike them too. Attacks and snowball knockback against other players follow the server’s PvP and friendly fire rules.
 
-## When should I release?
+## Critical hits
 
-Sword thrusts and axe throws take **0.6 seconds** to charge once your swing recovers. Release right-click when the two halves below the crosshair form a solid gold diamond. You can hold the charge as long as you like. A short tap won’t launch an attack.
+A fully recovered hit with a sword, axe or melee trident has a **5%** chance to crit. Jumping won’t guarantee one. Only the primary target of a sweep can take critical damage.
 
-After you let go, the server decides whether the attack lands. If its reply is delayed, your weapon stays raised for at most one attack animation.
-
-**If the diamond overlaps the vanilla attack indicator**, set `cueOffset=23` in `config/footwork-client.properties` and restart Minecraft. The mod defaults to 15 and accepts 8 to 60. Higher values move the diamond down.
-
-## Why didn’t I move?
-
-A full thrust moves you **2 blocks** over three ticks. You pass through players and mobs, hitting each target once. Your blade reaches four blocks from where you released. Solid blocks stop the lunge. You can still hit a target in midair, but you need to be on the ground to dash.
-
-**Lunging I** extends the dash by one block. **Lunging II** adds two blocks. Use an enchanting table or apply an enchanted book at an anvil.
-
-
-Hit or miss, the normal attack meter starts refilling **three ticks (0.15 seconds)** after release, as the sword retracts. Clicking early still deals reduced damage without a sweep. If you switch weapons during a charge, the new weapon starts its own charge.
+With [Traits & Tomes](https://renasca-studios.github.io/wiki/traits-and-tomes/discoveries/), your first melee crit unlocks **Keen Edge**. Spend a point to add two percentage points to your chance, up to 25% at rank ten.
 
 ## Dodging
 
