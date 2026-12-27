@@ -88,12 +88,48 @@ const footer = `<footer><div class="measure">
   <p>Independent Minecraft mods. Unaffiliated with Mojang or Microsoft.</p>
 </div></footer>`;
 const search = `<dialog aria-label="Search guides and items"><div class="query">${icon('search')}<input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search">${icon('close')}</button></div><div class="results"></div></dialog>`;
-function layout(title, description, body, home=false) {
+const canonicalPages = new Set();
+function metadata(title, description, guide, file) {
+  const absolute = path => new URL(path, studio).href;
+  const canonical = absolute(guide ? url(guide, file) : base);
+  if (canonicalPages.has(canonical)) throw Error('Duplicate canonical ' + canonical);
+  canonicalPages.add(canonical);
+  const image = absolute(base+'assets/market.webp');
+  const schema = {
+    '@context':'https://schema.org',
+    '@type':guide ? 'TechArticle' : 'CollectionPage',
+    '@id':canonical+'#page', url:canonical, name:title, headline:title, description, inLanguage:'en',
+    publisher:{'@type':'Organization','@id':studio+'#organization',name:'Renasca Studios',url:studio},
+    isPartOf:{'@type':'WebSite','@id':studio+'#website',name:'Renasca Studios',url:studio}
+  };
+  if (guide) {
+    const trail = [['Renasca Wiki',base],[guide.title+(guide.latest?'':' '+guide.version),url(guide)]];
+    if(file!=='Home') trail.push([label(file,guide),url(guide,file)]);
+    schema.breadcrumb = {'@type':'BreadcrumbList',itemListElement:trail.map(([name,link],i)=>({
+      '@type':'ListItem', position:i+1, name, item:absolute(link)
+    }))};
+    schema.about = {'@type':'SoftwareApplication', name:guide.title,
+      softwareVersion:guide.version, applicationCategory:'GameApplication',
+      softwareRequirements:'Minecraft '+guide.games.join(', ')};
+  }
+  return `<link rel="canonical" href="${esc(canonical)}">
+    <meta property="og:type" content="${guide?'article':'website'}">
+    <meta property="og:url" content="${esc(canonical)}">
+    <meta property="og:site_name" content="Renasca Wiki">
+    <meta property="og:title" content="${esc(title)} | Renasca Wiki">
+    <meta property="og:description" content="${esc(description)}">
+    <meta property="og:image" content="${image}">
+    <meta property="og:image:alt" content="The market in Buried Kingdom">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">${JSON.stringify(schema).replaceAll('<','\\u003c')}</script>`;
+}
+function layout(title, description, body, home=false, guide=null, file='Home', missing=false) {
   // A public guide can span several game versions while a server preview only runs on one.
   const previews = new Set([...body.matchAll(/data-preview-mc="([\d.]+)"/g)].map(match=>match[1]));
   const styles = [...previews].map(game=>`main:not(:has(#minecraft option[value="${game}"]:checked)) [data-preview-mc="${game}"]{display:none}`).join('');
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
     <title>${esc(title)} | Renasca Wiki</title><meta name="description" content="${esc(description)}">
+    ${missing ? '<meta name="robots" content="noindex">' : metadata(title,description,guide,file)}
     <link rel="icon" href="${base}assets/renasca.svg"><link rel="stylesheet" href="${base}assets/wiki.css?v=${cssVersion}">${styles ? '<style>'+styles+'</style>' : ''}
     <script defer src="${base}assets/wiki.js?v=${scriptVersion}"></script>
     </head><body${home ? ' class="landing"' : ''}><a class="skip" href="#content">Skip to content</a>${header(home)}${search}${body}
@@ -346,7 +382,11 @@ for(const guide of guides) {
         <nav id="sections" aria-label="${g.title} guide">${links}</nav></aside>`;
       const title=(file==='Home'?g.title:label(file,g)+' | '+g.title)+(g.latest?'':' '+g.version);
       const inner=`<main class="guide measure">${side}<article id="content" tabindex="-1">${page}</article></main>`;
-      write('docs/'+url(g,file).slice(base.length)+'index.html',layout(title,g.latest?g.summary:`${g.title} ${g.version} for Minecraft ${g.games.join(', ')}`,inner));
+      const intro = page.match(/<p>(.*?)<\/p>/)?.[1]?.replace(/<[^>]+>/g,'').replaceAll('&amp;','&').trim();
+      const topic = file==='Home' ? g.title : `${label(file,g)} in ${g.title}`;
+      const summary = file!=='Home' && intro?.length>=40 && intro.length<130 && !intro.includes('http') ? intro : g.summary;
+      const description = `${topic} for Minecraft ${g.games.join(', ')}. ${summary}`;
+      write('docs/'+url(g,file).slice(base.length)+'index.html', layout(title,description,inner,false,g,file));
     }
   }
 }
@@ -409,5 +449,24 @@ const home=`<main class="home" id="content">
   </section>
 </main>`;
 write('docs/index.html',layout('Minecraft mod guides','Guides, recipes and builds for Minecraft mods from Renasca Studios.',home,true));
+write('docs/404.html',layout('Page not found','Search the Renasca Studios mod guides.',`
+  <main class="home" id="content">
+    <section class="hero">
+      <img src="${base}assets/market.webp" alt="">
+      <h1>Page not found</h1>
+      ${searchButton}
+    </section>
+    <section class="directory measure">
+      <h2>Find a guide</h2>
+      <p>That link led to a missing page. <a href="${base}">Browse all mods</a> or choose a guide below.</p>
+      <ul>${activeList}</ul>
+    </section>
+  </main>`,true,null,'Home',true));
+write('docs/sitemap.xml',[
+  '<?xml version="1.0" encoding="UTF-8"?>',
+  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+  ...[...canonicalPages].sort().map(link=>`  <url><loc>${esc(link)}</loc></url>`),
+  '</urlset>', ''
+].join('\n'));
 write('docs/search.json',JSON.stringify(index));
 console.log(guides.length+' mods, '+index.length+' search results');

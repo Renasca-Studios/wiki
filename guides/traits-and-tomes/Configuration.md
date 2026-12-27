@@ -1,13 +1,15 @@
 # Configuration
 
-Edit `config/traits_and_tomes.properties` and restart the server or local game.
+For singleplayer, open **Mods**, select **Traits & Tomes**, then choose **Configure**. The screen requires Mod Menu and YetAnotherConfigLib. Save and restart Minecraft to apply the changes.
+
+For a dedicated server, edit `config/traits_and_tomes.properties` and restart the server. Server settings apply to everyone who joins.
 
 | Setting | Default | What it changes |
 | --- | ---: | --- |
 | `maxLevel` | 50 | Set to 0 for unlimited levels. XP costs keep increasing. |
 | `firstLevelXp` | 100 | XP for level one, minimum 1 |
 | `additionalXpPerLevel` | 25 | Extra XP required for each level |
-| `traitTomeChance` | 0.01 | Chance per eligible chest, from 0 to 1 |
+| `traitTomeChance` | 0.01 | Base chance from 0 to 1, scaled by [loot source](Tomes.md) |
 | `resetTomeChance` | 0.004 | Chance per eligible kill, from 0 to 1 |
 | `combatCriticalHits` | true | Enables Keen Edge with Player Combat Evolved |
 | `xp.hostile` | 2 | XP per 20 maximum HP, split by damage dealt |
@@ -18,7 +20,7 @@ Edit `config/traits_and_tomes.properties` and restart the server or local game.
 | `xp.treasure` | 5 | Fishing treasure |
 | `xp.breeding` | 2 | Baby bred |
 | `xp.archaeology` | 5 | Brushed find |
-| `xp.structure` | 25 | First visit to each structure location |
+| `xp.chest` | 5 | First player to open a generated chest or chest minecart |
 | `xp.raid` | 60 | Each hero of a won raid |
 | `xp.commonOre` | 0.5 | Coal or copper |
 | `xp.ore` | 1 | Iron, gold, lapis, redstone or quartz |

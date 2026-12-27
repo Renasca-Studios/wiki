@@ -11,9 +11,11 @@ You start at level 0. Each level gives one point. The first level takes 100 char
 | Reel in fishing treasure | 5 |
 | Brush out an archaeological find | 5 |
 | Discover a biome after your starting biome | 40 |
-| Visit a structure for the first time | 25 per location |
+| Open a fresh loot chest or chest minecart | 5 for the first opener |
 | Complete your first trial in each trial chamber | 100 |
 | Win a raid | 60 per hero |
+
+The first player to open a generated chest earns the XP. Reopening it, filling a chest yourself or opening the starting bonus chest gives none. Walking into a structure still shows its name.
 
 ## Mining and smelting
 

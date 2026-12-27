@@ -371,7 +371,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   for (const [name, slug, counts, icons] of [
     ['Starting traits','starting-traits',[8],8],
     ['Discoveries','discoveries',[8,6],14],
-    ['Tomes','tomes',[2],2],
+    ['Tomes','tomes',[2,5],2],
     ['Leveling and XP','leveling',[10,4,5],0],
     ['Configuration','configuration',[20],0]
   ]) {
@@ -449,7 +449,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   for(const [slug,release,term] of [
     ['player-combat-evolved','0.1.0-alpha.36','splash or lingering potion'],
     ['heartsight','0.1.0-alpha.10','health.frozen'],
-    ['traits-and-tomes','0.1.0-alpha.3','26.4.1'],
+    ['traits-and-tomes','0.1.0-alpha.5','26.4.1'],
     ['afflicta','0.1.0-beta.6','26.4.1']
   ]) {
     await page.goto(root+slug+'/?mc=26.4.1');

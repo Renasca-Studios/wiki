@@ -23,8 +23,16 @@ function verify(href, origin) {
   if (u.hash) assert(read(file).includes('id="'+decodeURIComponent(u.hash.slice(1))+'"'),origin+' missing '+href);
   links++;
 }
+const sitemap = new Set([...read('docs/sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]));
+assert.equal(sitemap.size,pages.size);
+assert(read('docs/404.html').includes('name="robots" content="noindex"'));
 for(const origin of pages) {
   const html=read(path.join(root,origin,'index.html'));
+  const canonical = 'https://renasca-studios.github.io/wiki'+origin;
+  assert(sitemap.has(canonical) && html.includes(`rel="canonical" href="${canonical}"`),origin);
+  const data=JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/)[1]);
+  assert.equal(data.url,canonical);
+  if(origin!=='/') assert.equal(data.breadcrumb.itemListElement.at(-1).item,canonical);
   for(const [,link] of html.matchAll(/(?:href|src|data-target|data-mr|data-cf|data-jar)="([^"]+)"/g)) verify(link, origin);
   if(origin.startsWith('/heartsight/')) {
     const previous=origin.includes('/v/');
@@ -33,7 +41,7 @@ for(const origin of pages) {
     assert(!html.includes('class="downloads"') && !html.includes('modrinth.com/mod/heartsight'),origin);
     assert(html.includes('images/absorption.png') && html.includes('images/curse.png'),origin);
   } else if(origin.startsWith('/traits-and-tomes/')) {
-    assert(html.includes('data-games="26.4.1,26.3"') && html.includes('0.1.0-alpha.3'),origin);
+    assert(html.includes('data-games="26.4.1,26.3"') && html.includes('0.1.0-alpha.5'),origin);
     assert(!html.includes('class="downloads"') && !html.includes('modrinth.com/mod/traits-and-tomes'),origin);
     const pages = {
       'starting-traits': ['Vitality', 'Reach', 'Deadeye', 'icon-vitality.png', 'Vaulting'],
