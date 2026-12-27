@@ -2,8 +2,6 @@
 
 Sleep in a regular bed with 10 arrows. Find 54 more and split them between your hotbar and inventory. If you die carrying all 64, Dreambound protects the 10 you saved. **The other 54 drop where you died or go to a compatible grave.**
 
-Download **1.2.4** for Fabric 26.3 on [Modrinth](https://modrinth.com/mod/dreambound/version/E6OfGqdA) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dreambound/files/10620930).
-
 - Finish sleeping or bind a charged respawn anchor to save your gear and XP. A straw bed lets you camp without replacing that save.
 - Run `/dreambound preview` to check your last save. You can move saved gear between slots. Sleep again after renaming, enchanting or upgrading it.
 - Spent XP and durability stay spent.
@@ -18,8 +16,8 @@ Install the matching Dreambound file with [Fabric API](https://modrinth.com/mod/
 
 | Minecraft | Dreambound version and download | Cardinal Components API |
 | --- | --- | --- |
-| 26.4 and 26.4.1 | [1.2.3 for 26.4](https://modrinth.com/mod/dreambound/version/t2Ertoe6) | [8.2.0](https://modrinth.com/mod/cardinal-components-api/version/JsXI6O2U) or newer. Check that it installed on 26.4.1. |
-| 26.3 | [1.2.4 for 26.3](https://modrinth.com/mod/dreambound/version/E6OfGqdA) | [8.1.0](https://modrinth.com/mod/cardinal-components-api/version/TPEXA0ew) or newer. |
+| 26.4 and 26.4.1 | 1.2.4 on [Modrinth](https://modrinth.com/mod/dreambound/version/8AFhgSAl). CurseForge lists [1.2.3](https://www.curseforge.com/minecraft/mc-mods/dreambound/files/10521973) during review. | [8.2.0](https://modrinth.com/mod/cardinal-components-api/version/JsXI6O2U) or newer. Check that it installed on 26.4.1. |
+| 26.3 | 1.2.4 on [Modrinth](https://modrinth.com/mod/dreambound/version/E6OfGqdA) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dreambound/files/10620930) | [8.1.0](https://modrinth.com/mod/cardinal-components-api/version/TPEXA0ew) or newer. |
 | 26.2 | 1.2.2 on [Modrinth](https://modrinth.com/mod/dreambound/version/IraAAMJV) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dreambound/files/10459332) | [8.0.1](https://modrinth.com/mod/cardinal-components-api/version/d78LiKJ8). |
 | 26.1, 26.1.1 and 26.1.2 | 1.2.2 on [Modrinth](https://modrinth.com/mod/dreambound/version/m1SihnzA) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dreambound/files/10459337) | [8.0.1](https://modrinth.com/mod/cardinal-components-api/version/d78LiKJ8). |
 

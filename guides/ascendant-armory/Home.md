@@ -2,9 +2,7 @@
 
 A sword with **Frostbite** slows enemies. Add **Execution Damage** and you’ll have the option to finish the sword with [Cryoexecution](Trait-Synergies.md), dealing up to 21% more damage to slowed targets. You choose the final effect once you have three traits.
 
-Download **1.6.6** for Fabric 26.3 on [Modrinth](https://modrinth.com/mod/ascendant-armory/version/t35UrohY) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ascendant-armory/files/10620880).
-
-Install **Armory 1.6.6** on the server and every client running Minecraft 26.3. [Back up older gear](Tiers.md) before updating. Four- and five-trait items keep three traits and lock in an Ascendant effect.
+Install **Armory 1.6.6** on the server and every client. Use the 26.4 file for Minecraft 26.4 or 26.4.1. On 26.3, [install Pufferfish’s Attributes separately](Compatibility.md#which-file-do-i-need). [Back up older gear](Tiers.md) before updating. Four- and five-trait items keep three traits and lock in an Ascendant effect.
 
 ## What changed in 1.6.6?
 
@@ -32,7 +30,7 @@ Install **Armory 1.6.6** on the server and every client running Minecraft 26.3. 
 
 Look at the top left of the item icon. **One cyan, two magenta or three gold dots** count the traits. **Four red dots** mean the three traits and the Ascendant effect are locked. Held gear and worn armor sparkle in the same colors. [Hide the dots](Configuration.md#anvil-and-gear) in your client settings.
 
-For Minecraft 26.4 or 26.4.1, use Armory 1.6.5. See [installation](Compatibility.md) for all supported versions.
+[Installation and compatibility](Compatibility.md)
 
 [Browse traits](Traits.md) | [Find cores](Loot-Distribution.md) | [Advancements](Advancements.md) | [Commands](Commands.md) | [Settings](Configuration.md)
 

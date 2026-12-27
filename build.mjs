@@ -308,6 +308,7 @@ function editions(guide) {
 }
 
 function versionPicker(g,all,file) {
+  const initial=g.games.find(game=>g.downloads[game]) || g.games[0];
   const choices = all.flatMap(edition=>edition.games.map(game=>{
     const id = edition.downloads[game];
     const item = downloads[id];
@@ -315,13 +316,15 @@ function versionPicker(g,all,file) {
     const mr = id && id!==String(item.curseforge) ? g.download+'/version/'+id : '';
     const target = url(edition,edition.sources.has(file)?file:'Home');
     return {game,version:edition.version,cf,mr,jar:item?.jar||'',previous:item?.previous,
-      cfPrevious:item?.curseforgePrevious || item?.previous,target,selected:game===g.games[0]};
+      cfPrevious:item?.curseforgePrevious || item?.previous,target,selected:game===initial};
   }));
   const current=choices.find(c=>c.selected);
-  const options = choices.map(c=>`<option value="${c.game}" data-target="${c.target}" data-cf="${c.cf}" data-mr="${c.mr}" data-jar="${c.jar}" data-version="${c.version}"${c.selected?' selected':''}>${c.game}</option>`);
+  const fallback = (key, value)=>value ? ' data-'+key+'="'+esc(value)+'"' : '';
+  const options = choices.map(c=>`<option value="${c.game}" data-target="${c.target}" data-cf="${c.cf}" data-mr="${c.mr}" data-jar="${c.jar}" data-version="${c.version}"${fallback("previous",c.previous)}${fallback("cf-previous",c.cfPrevious)}${c.selected?' selected':''}>${c.game}</option>`);
   const control=choices.length===1 ? `<strong>${current.game}</strong>` :
     `<select aria-label="Minecraft version" id="minecraft">${options.join('')}</select>`;
-  const platform=(id,label)=>current[id] ? `<a class="${id}" href="${current[id]}">${label} ${icon('external')}</a>` : '';
+  const platform=(id,label)=>choices.some(c=>c[id]) ?
+    `<a class="${id}" ${current[id] ? 'href="'+current[id]+'"' : 'hidden target="_blank" rel="noopener noreferrer"'}>${label} ${icon('external')}</a>` : '';
   const links=current.jar ? `<div class="downloads">
     <a class="jar" href="${current.jar}"${current.previous ? ' data-previous="'+esc(current.previous)+'"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download ${esc(current.previous || ".jar")}</a>
     <div>${platform('mr','Modrinth')}${platform('cf', current.cfPrevious ? 'CurseForge '+esc(current.cfPrevious) : 'CurseForge')}</div></div>` : '';
@@ -342,6 +345,29 @@ for(const guide of guides) {
       const inner=`<main class="guide measure">${side}<article id="content" tabindex="-1">${page}</article></main>`;
       write('docs/'+url(g,file).slice(base.length)+'index.html',layout(title,g.latest?g.summary:`${g.title} ${g.version} for Minecraft ${g.games.join(', ')}`,inner));
     }
+  }
+}
+// A shared guide takes over the old 26.4 pages. Keep existing bookmarks and section links working.
+const formerGuides = {'ascendant-armory':'1.6.5',dreambound:'1.2.3',warband:'1.5.5',tamekind:'1.1.0'};
+const movedSections = {
+  'ascendant-armory/Anvil-Mechanics': {'#salvage':'#disenchant-your-gear','#disenchant-without-losing-the-item':'#disenchant-your-gear'},
+  'ascendant-armory/Tiers': {'#upgrading-to-165':'#moving-from-165'},
+  'warband/Home': {'#install-155':'#install-156'},
+  'tamekind/How-It-Works': {'#find-the-new-interactions':'#try-it-in-game','#teach-a-dinner-bell':'#farm-routines'}
+};
+for(const [id,version] of Object.entries(formerGuides)) {
+  const old = 'guides/'+id+'/versions/'+version;
+  for(const name of fs.readdirSync(old).filter(name=>name.endsWith('.md') && !name.startsWith('_'))) {
+    const key=name.slice(0,-3);
+    const target=url({id},key);
+    const moved=movedSections[id+'/'+key];
+    const anchor=moved ? '('+JSON.stringify(moved)+'[location.hash] || location.hash)' : 'location.hash';
+    const source=url({root:base+id+'/v/'+version+'/'},key);
+    write('docs/'+source.slice(base.length)+'index.html',`<!doctype html><meta charset="utf-8"><title>Renasca Wiki</title>
+<link rel="canonical" href="${target}">
+<script>location.replace("${target}"+(location.search||"?mc=26.4.1")+${anchor})</script>
+<noscript><meta http-equiv="refresh" content="0;url=${target}?mc=26.4.1"></noscript>
+<a href="${target}?mc=26.4.1">Open the current guide</a>`);
   }
 }
 const games=new Set();

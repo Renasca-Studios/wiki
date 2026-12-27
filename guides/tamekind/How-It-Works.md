@@ -63,7 +63,9 @@ Trust stays steady for ten minutes and fades over the next ten. Feeding a mount 
 
 Animals seek cover in storms, rest in groups and drink at water edges. Heat-sensitive species seek shade. Pigs can wallow. A completed graze can establish a home. A Game Master can pin the animal's current position with `/tamekind home set`.
 
-In 26.3, poplar leaves provide cover. Wool stairs and slabs count as comfortable ground. Sheep, chickens, cows, pigs, rabbits and foxes graze longer in the Dappled Forest. Only [grazers](Datapack-Tags.md#entity-tags) eat grass blocks, and only with `minecraft:mob_griefing` enabled.
+Poplar leaves provide cover. Wool stairs and slabs count as comfortable ground. Sheep, chickens, cows, pigs, rabbits and foxes graze longer in the Dappled Forest. Only [grazers](Datapack-Tags.md#entity-tags) eat grass blocks, and only with `minecraft:mob_griefing` enabled.
+
+In 26.4 and 26.4.1, animals avoid [brittle ice and icicles](Datapack-Tags.md#block-tags). They also recognize the Frostbite as a predator.
 
 ## Size and temperament
 

@@ -75,6 +75,7 @@ aside{position:sticky;top:calc(var(--bar) + 25px);max-height:calc(100dvh - var(-
 .editions label,.version,.filter-games label{display:flex;align-items:center;justify-content:space-between;gap:9px;color:var(--muted);font-size:.94rem}
 .editions select,.filter-games select{color:var(--fg);padding:6px 10px;font-size:.93rem}
 .editions strong,.release{color:var(--fg);font-weight:650;font-variant-numeric:tabular-nums}
+.downloads[hidden],.downloads a[hidden]{display:none}
 .downloads{display:grid;gap:12px;margin-top:10px}
 .downloads div,.downloads a{display:flex;align-items:center;gap:6px}
 .downloads div{justify-content:space-between;flex-wrap:wrap;gap:6px 10px}

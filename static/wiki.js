@@ -36,7 +36,7 @@ function showGuides(value) {
   }
 }
 function showGuide(option,manual) {
-  const {target,version,cf,mr,jar}=option.dataset;
+  const {target,version,cf,mr,jar,previous,cfPrevious}=option.dataset;
   if(target!==location.pathname) {
     const href=inGame(target,option.value);
     if(manual) location.assign(href);
@@ -45,10 +45,24 @@ function showGuide(option,manual) {
   }
   picker.value=option.value;
   one('.release').textContent=version;
-  one('.jar').href=jar;
-  one('.jar').title='Download '+(one('.jar').dataset.previous || version)+' for Minecraft '+option.value;
-  one('.cf').href=cf;
-  if(mr) one('.mr').href=mr;
+  // An edition may be published for only one game or storefront so far.
+  const links=one('.downloads');
+  if(!links) return;
+  links.hidden=!jar;
+  for(const [key,href] of Object.entries({jar,cf,mr})){
+    const link=links.querySelector('.'+key);
+    if(!link) continue;
+    link.hidden=!href;
+    if(href) link.href=href;
+    else link.removeAttribute('href');
+  }
+  if(jar){
+    const download=links.querySelector('.jar');
+    download.title='Download '+(previous || version)+' for Minecraft '+option.value;
+    download.lastChild.textContent=' Download '+(previous || '.jar');
+    const curse=links.querySelector('.cf');
+    if(curse) curse.firstChild.textContent='CurseForge '+(cfPrevious ? cfPrevious+' ' : '');
+  }
 }
 function updateLinks() {
   for(const anchor of document.querySelectorAll('a[href]')){
