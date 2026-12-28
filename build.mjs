@@ -25,7 +25,7 @@ const guides = [
   ['ascendant-armory', 'Ascendant Armory', 'Add traits to your gear at an anvil, then earn stars by using it.', ['Traits','Cores','Anvil-Mechanics','Practice','Trait-Synergies','Loot-Distribution','Tiers','Advancements']],
   ['afflicta', 'Boons & Blights', 'Look up any status effect, what causes it and how to clear it.', ['Combat','Brewing','Mob-Attacks','Configuration','Developers']],
   ['traits-and-tomes', 'Traits & Tomes', 'Earn points, unlock traits and reset your ranks to try another build.', ['Leveling','Starting-Traits','Discoveries','Tomes','Configuration','Add-ons']],
-  ['player-combat-evolved', 'Player Combat Evolved', 'Learn each weapon attack, how bow accuracy works and what armor weight does to your dodge.', []],
+  ['player-combat-evolved', 'Players Evolved', 'Learn each weapon attack, how bow accuracy works and what armor weight does to your dodge.', []],
   ['heartsight', 'Heartwatch', 'See health, absorption and cursed hearts above players and mobs.', []],
   ['warband', 'Warband', 'Mobs track you, call for help and break through your defenses. Learn what to expect from each one.', ['Squad-System','Siege-and-Repairs','Difficulty','Universal-Behaviors','Illager-War','Multiplayer']],
   ['dreambound', 'Dreambound', 'Save at a bed or respawn anchor and find out what you keep when you die.', ['How-It-Works','Rules-and-Edge-Cases','Multiplayer']],

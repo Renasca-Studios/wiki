@@ -11,7 +11,7 @@ Complete a trait’s goal once to add it to your traits screen. It starts at ran
 | ![](images/icon-kinship.png) **Kinship** | Tame an animal | Your tamed animals take 5% less damage |
 | ![](images/icon-long_ride.png) **Long Ride** | Ride a horse for 1,000 blocks | +4% mount speed |
 | ![](images/icon-smithing.png) **Smithing** | Repair a diamond item at an anvil | −6% anvil repair cost |
-| ![](images/icon-keen_edge.png) **Keen Edge** | Land a melee critical hit with Player Combat Evolved installed | +2 percentage points to your melee critical chance |
+| ![](images/icon-keen_edge.png) **Keen Edge** | Land a melee critical hit with Players Evolved installed | +2 percentage points to your melee critical chance |
 
 **Aegis** shortens new effects as they are applied. At rank ten, a harmful effect that would last 30 seconds wears off in 15.
 

@@ -386,7 +386,7 @@ srv.listen(0,'127.0.0.1',async()=>{
     await page.goto(root+'traits-and-tomes/v/0.1.0-alpha.6/?mc=26.3');
   }
   await page.goto(root);
-  await page.locator('a.guide-link:has-text("Player Combat Evolved")').click();
+  await page.locator('a.guide-link:has-text("Players Evolved")').click();
   await page.waitForURL('**/player-combat-evolved/v/0.1.0-alpha.35/?mc=26.3');
   assert.equal(await page.locator('.downloads').count(),0);
   assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.35');

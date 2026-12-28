@@ -8,7 +8,7 @@
 | Ascendant Armory | [Anvils, stars and permanent upgrades](guides/ascendant-armory/Home.md) |
 | Traits & Tomes | [Leveling, discoveries and tomes](guides/traits-and-tomes/Home.md) (alpha) |
 | Boons & Blights | [Combat, brewing and mob attacks](guides/afflicta/Home.md) (beta) |
-| Player Combat Evolved | [Attacks, dodging and armor weight](guides/player-combat-evolved/Home.md) (alpha) |
+| Players Evolved | [Attacks, dodging and armor weight](guides/player-combat-evolved/Home.md) (alpha) |
 | Heartwatch | [Health, absorption and effects](guides/heartsight/Home.md) (alpha) |
 | Warband | [Squads and mob behavior](guides/warband/Home.md) |
 | Dreambound | [Saving and recovering gear](guides/dreambound/Home.md) |

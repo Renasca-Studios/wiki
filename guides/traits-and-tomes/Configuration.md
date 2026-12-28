@@ -23,7 +23,7 @@ If the new XP rewards don’t take effect, look for a missing or invalid entry. 
 | `additionalXpPerLevel` | 25 | Extra XP required for each level |
 | `traitTomeChance` | 0.01 | Base chance from 0 to 1, scaled by [loot source](Tomes.md) |
 | `resetTomeChance` | 0.004 | Chance per eligible kill, from 0 to 1 |
-| `combatCriticalHits` | true | Enables Keen Edge with Player Combat Evolved |
+| `combatCriticalHits` | true | Enables Keen Edge with Players Evolved |
 | `xp.hostile` | 2 | XP per 20 maximum HP, split by damage dealt |
 | `xp.cropPerHarvest` | 0.1 | XP per mature crop. Ten crops give 1 XP |
 | `xp.biome` | 40 | XP for finding a new biome after the starting biome |

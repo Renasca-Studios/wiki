@@ -47,7 +47,7 @@ Most traits gain half their starting bonus with each extra star. This is how a s
 | 3 | 8% |
 | 4 | 10% |
 
-Older items can have different starting values. With Player Combat Evolved, Critical Chance adds three percentage points per star, up to twelve.
+Older items can have different starting values. With Players Evolved, Critical Chance adds three percentage points per star, up to twelve.
 
 Stars also make your [Ascendant effect](Trait-Synergies.md) stronger. Choosing one locks your three traits, but they keep earning stars. Their combined ranks set the strength of the effect.
 

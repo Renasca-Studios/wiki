@@ -1,4 +1,4 @@
-# Player Combat Evolved
+# Players Evolved
 
 You can dodge roll and throw axes. Your armor's weight decides how far you roll and how quickly you get hungry.
 
@@ -49,7 +49,7 @@ To raise your chance, play with [Traits & Tomes](https://renasca-studios.github.
 
 ## Dodging
 
-Set your key first. Look for **Dodge** under **Controls → Key Binds → Player Combat Evolved**.
+Set your key first. Look for **Dodge** under **Controls → Key Binds → Players Evolved**.
 
 - Hold a direction and press Dodge to roll that way.
 - Press Dodge with no direction held to take a shorter step back.
