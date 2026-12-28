@@ -41,7 +41,7 @@ for(const origin of pages) {
     assert(!html.includes('class="downloads"') && !html.includes('modrinth.com/mod/heartsight'),origin);
     assert(html.includes('images/absorption.png') && html.includes('images/curse.png'),origin);
   } else if(origin.startsWith('/traits-and-tomes/')) {
-    assert(html.includes('data-games="26.4.1,26.3"') && html.includes('0.1.0-alpha.5'),origin);
+    assert(html.includes('data-games="26.4.1,26.3"') && html.includes('0.1.0-alpha.6'),origin);
     assert(!html.includes('class="downloads"') && !html.includes('modrinth.com/mod/traits-and-tomes'),origin);
     const pages = {
       'starting-traits': ['Vitality', 'Reach', 'Deadeye', 'icon-vitality.png', 'Vaulting'],

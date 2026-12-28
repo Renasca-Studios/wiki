@@ -1,8 +1,8 @@
 # Configuration
 
-For singleplayer, open **Mods**, select **Traits & Tomes**, then choose **Configure**. The screen requires Mod Menu and YetAnotherConfigLib. Save and restart Minecraft to apply the changes.
+For singleplayer, open **Mods**, select **Traits & Tomes**, then choose **Configure**. The screen requires Mod Menu and YetAnotherConfigLib. Saving applies XP rewards to your open world. Restart Minecraft for other settings.
 
-For a dedicated server, edit `config/traits_and_tomes.properties` and restart the server. Server settings apply to everyone who joins.
+For a dedicated server, edit `config/traits_and_tomes.properties` and run `/traits reload` as an operator. All 14 XP rewards change together for everyone on the server. A successful `/reload` also reads the rates. Set a reward to 0 to disable it. If an entry is missing or invalid, the previous rates stay active. Restart the server for other settings.
 
 | Setting | Default | What it changes |
 | --- | ---: | --- |
@@ -13,7 +13,7 @@ For a dedicated server, edit `config/traits_and_tomes.properties` and restart th
 | `resetTomeChance` | 0.004 | Chance per eligible kill, from 0 to 1 |
 | `combatCriticalHits` | true | Enables Keen Edge with Player Combat Evolved |
 | `xp.hostile` | 2 | XP per 20 maximum HP, split by damage dealt |
-| `xp.crop` | 10 | XP per 20 mature crops, credited immediately at 0.5 per crop |
+| `xp.cropPerHarvest` | 0.1 | XP per mature crop. Ten crops give 1 XP |
 | `xp.biome` | 40 | XP for finding a new biome after the starting biome |
 | `xp.trial` | 100 | XP for a qualifying trial |
 | `xp.boss` | 100 | Shared XP per qualifying boss, split by damage dealt |

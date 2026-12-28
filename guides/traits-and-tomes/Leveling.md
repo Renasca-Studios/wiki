@@ -6,7 +6,7 @@ You start at level 0. Each level gives one point. The first level takes 100 char
 | --- | ---: |
 | Defeat a hostile mob | 1 per 10 maximum HP, split by damage |
 | Help defeat a Wither, Ender Dragon, Warden or elder guardian | 100 total, split by damage |
-| Harvest a mature crop, including cocoa or nether wart | 0.5 |
+| Harvest a mature crop, including cocoa or nether wart | 0.1 |
 | Breed animals | 2 per baby |
 | Reel in fishing treasure | 5 |
 | Brush out an archaeological find | 5 |

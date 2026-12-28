@@ -449,7 +449,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   for(const [slug,release,term] of [
     ['player-combat-evolved','0.1.0-alpha.36','splash or lingering potion'],
     ['heartsight','0.1.0-alpha.10','health.frozen'],
-    ['traits-and-tomes','0.1.0-alpha.5','26.4.1'],
+    ['traits-and-tomes','0.1.0-alpha.6','26.4.1'],
     ['afflicta','0.1.0-beta.6','26.4.1']
   ]) {
     await page.goto(root+slug+'/?mc=26.4.1');
