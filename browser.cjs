@@ -365,7 +365,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert.equal(await page.locator('#game-filter').inputValue(),'');
   await page.locator('#game-filter').selectOption('26.3');
   await page.locator('a.guide-link:has-text("Traits & Tomes")').click();
-  await page.waitForURL('**/traits-and-tomes/?mc=26.3');
+  await page.waitForURL('**/traits-and-tomes/v/0.1.0-alpha.6/?mc=26.3');
   await page.waitForSelector('article img[src*="traits-menu.png"]');
   await shot('traits-and-tomes');
   for (const [name, slug, counts, icons] of [
@@ -376,14 +376,14 @@ srv.listen(0,'127.0.0.1',async()=>{
     ['Configuration','configuration',[20],0]
   ]) {
     await page.getByRole('article').getByRole('link',{name,exact:true}).click();
-    await page.waitForURL('**/traits-and-tomes/'+slug+'/?mc=26.3');
+    await page.waitForURL('**/traits-and-tomes/v/0.1.0-alpha.6/'+slug+'/?mc=26.3');
     const tables = page.locator('article table');
     assert.equal(await tables.count(),counts.length);
     for(const [i, count] of counts.entries())
       assert.equal(await tables.nth(i).locator('tbody tr').count(),count);
     assert.equal(await page.locator('article img.effect-icon').count(),icons);
     await shot('traits-'+slug);
-    await page.goto(root+'traits-and-tomes/?mc=26.3');
+    await page.goto(root+'traits-and-tomes/v/0.1.0-alpha.6/?mc=26.3');
   }
   await page.goto(root);
   await page.locator('a.guide-link:has-text("Player Combat Evolved")').click();
@@ -447,9 +447,9 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert.equal(await page.locator('a.guide-link:visible:has-text("Regalia")').count(),1);
   assert.equal(await page.locator('a.guide-link:visible:has-text("Heartwatch")').count(),1);
   for(const [slug,release,term] of [
-    ['player-combat-evolved','0.1.0-alpha.36','splash or lingering potion'],
+    ['player-combat-evolved','0.1.0-alpha.37','splash or lingering potion'],
     ['heartsight','0.1.0-alpha.10','health.frozen'],
-    ['traits-and-tomes','0.1.0-alpha.6','26.4.1'],
+    ['traits-and-tomes','0.1.0-alpha.7','26.4.1'],
     ['afflicta','0.1.0-beta.6','26.4.1']
   ]) {
     await page.goto(root+slug+'/?mc=26.4.1');

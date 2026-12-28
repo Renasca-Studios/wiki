@@ -1,14 +1,14 @@
 # Player Combat Evolved
 
-**Private preview 0.1.0-alpha.36 for Fabric 26.4.1.** The server checks for the same version on every client before you join. There’s no public download yet.
+**Private preview 0.1.0-alpha.37 for Fabric 26.4.1.** The server checks for the same version on every client before you join. There’s no public download yet.
 
 ## Attacks
 
 | Action | What happens |
 | --- | --- |
 | Left-click with a sword | Swing immediately. Early hits deal reduced damage to one target. Wait for a full swing to sweep nearby targets, including animals. |
-| Right-click with a shield in your offhand | Block. Crouching alone leaves your shield down. |
-| Hold right-click with an axe and an empty offhand | Release after 0.6 seconds to throw. Pick up the axe where it lands, or use Loyalty to bring it back. Changing slots cancels the throw. |
+| Right-click with a shield and an empty main hand | Block. Crouching alone leaves your shield down. |
+| Hold right-click with an axe | An empty offhand or an idle shield lets you wind up. Release after 0.6 seconds to throw. A torch in your offhand takes priority. Pick up the axe where it lands, or use Loyalty to bring it back. Changing slots cancels the throw. |
 | Left-click with a spear | Jab through lined-up targets. You can keep sprinting as you jab. |
 | Hold right-click with a spear | Charge as usual. An offhand shield takes priority. |
 | Throw a splash or lingering potion | Tap right-click for a normal throw. Hold for half a second and release for a faster, flatter throw that travels farther. |

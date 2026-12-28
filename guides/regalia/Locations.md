@@ -4,7 +4,9 @@
 
 In **Just Enough Items**, hover over a piece, press **R** and open **Found in**. The source descriptions are available in English and Spanish.
 
-See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets. Check the [drop chances](#how-rewards-work) for which kills need player credit. Looting does not change the listed chances. Villager prices are in emeralds before demand and discounts. Jewelry offers can vary between villagers.
+This list follows **Neofactum, Regalia 1.0.2**. In the public **1.0.1** download, Grapnel, Quickdraw, Snowshoe and Wick only come from [crafting](Home.md#recipes-in-the-public-101-download). Homeward, Milestone, Slack Line and Soft Landing also have recipes in 1.0.1.
+
+Check the [drop chances](#how-rewards-work) for which kills need player credit. Looting does not change the listed chances. Villager prices are in emeralds before demand and discounts. Jewelry offers can vary between villagers.
 
 | Item | Source |
 | --- | --- |
@@ -45,13 +47,13 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Glass Vein Ring | Stronghold library |
 | Gleaner Ring | Village butcher chest |
 | Glint Ring | Village cartographer chest |
-| Grapnel Amulet | Craft with a tripwire hook, two iron chains, two gold ingots and a diamond. |
+| Grapnel Amulet | Shipwreck map, supply or treasure chest (about 2.67% each) |
 | Harpoon Amulet | Brush suspicious sand in warm ocean ruins. |
 | Harvest Moon Amulet | Raid victory |
 | Hedgehog Ring | Trial chamber |
 | Hemlock Ring | Jungle temple |
 | Hollow Crown Amulet | Wither |
-| Homeward Ring | Craft with a compass and four copper ingots, trade with an expert cartographer for 24 emeralds or check a village cartographer chest. |
+| Homeward Ring | Expert cartographer, 24 emeralds, or a village cartographer chest |
 | Honeycomb Ring | Expert farmer, 18 emeralds |
 | Hourglass Ring | Master librarian, 32 emeralds |
 | Iron Debt Amulet | Warden (50%) |
@@ -65,7 +67,7 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Long Reach Ring | Village toolsmith chest |
 | Marrow Ring | Ruined portal |
 | Mercy Ring | Village temple |
-| Milestone Ring | Craft with leather and four copper ingots, trade with a journeyman mason for 16 emeralds or check a village mason chest. |
+| Milestone Ring | Journeyman mason, 16 emeralds, or a village mason chest |
 | Milkstone Ring | Master farmer, 24 emeralds |
 | Mirror Shard Amulet | Elder Guardian |
 | Moonstone Ring | Stronghold altar |
@@ -82,7 +84,7 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Quarry Heart Amulet | Ominous vault |
 | Quick Pulse Ring | Village temple |
 | Quick Sip Ring | Igloo basement |
-| Quickdraw Ring | Craft with an iron ingot and four copper ingots. |
+| Quickdraw Ring | Village toolsmith chest (about 0.67%) |
 | Quickstring Ring | Expert fletcher, 24 emeralds |
 | Recall Ring | Common chest in an abandoned camp |
 | Recurve Amulet | Raid victory |
@@ -101,12 +103,12 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Sidewinder Ring | Village tannery chest |
 | Skimmer Ring | Drowned (2% on a player kill) |
 | Skipping Stone Ring | Buried treasure |
-| Slack Line Ring | Craft with string and four copper ingots, trade with a journeyman fisherman for 16 emeralds or check a village fisher chest. |
+| Slack Line Ring | Journeyman fisherman, 16 emeralds, or a village fisher chest |
 | Sleight of Hand Ring | Master toolsmith, 28 emeralds |
 | Snakebite Ring | Jungle temple |
-| Snowdrop Ring | Snowy village house chest (8%) |
-| Snowshoe Ring | Craft with rabbit hide and four copper ingots. |
-| Soft Landing Ring | Craft with a feather and four copper ingots or check taiga village houses and village tanneries. |
+| Snowdrop Ring | Snowy village house chest (4% in 1.0.2, 8% in 1.0.1) |
+| Snowshoe Ring | Snowy village house chest (4%) |
+| Soft Landing Ring | Taiga village house or village tannery chest |
 | Sparrow Ring | Trial chamber |
 | Spool Ring | Expert toolsmith, 20 emeralds |
 | Spur Ring | Savanna village house chest |
@@ -126,7 +128,7 @@ See the [crafting patterns](Home.md#make-your-first-ring) for rings and amulets.
 | Vault Ring | Trial chamber |
 | Wayfire Amulet | Wither |
 | Webshot Ring | Cave spider (1% on a player kill) |
-| Wick Ring | Craft with a torch and four copper ingots. |
+| Wick Ring | Mineshaft chest minecart (1.6%) |
 | Widow’s Kiss Ring | Mineshaft |
 | Wildfire Ring | Nether fortress |
 | Windrunner Amulet | Ominous trial |
@@ -163,7 +165,7 @@ Installing Boons & Blights adds these pieces to loot and villager trades.
 
 ## How rewards work
 
-A successful roll adds one piece to the normal loot. **Brushing replaces the usual find** with a single piece of jewelry. The chances below apply to the whole pool. Each available piece in that pool is equally likely.
+A successful roll adds one piece to the normal loot. **Brushing replaces the usual find** with a single piece of jewelry. Odds next to an item are for that piece. The chances below apply to the whole pool. Each available piece in that pool is equally likely.
 
 | Source | Chance | When to look |
 | --- | ---: | --- |
@@ -202,4 +204,4 @@ On victory, each player awarded Hero of the Village gets one amulet. Harvest Moo
 
 ## Villagers
 
-When a villager generates trades at a listed rank, they have a one-in-three chance to sell a ring alongside their regular offers. An expert toolsmith picks between Spool and Piton. With Boons & Blights installed, an expert armorer picks between Bell Metal and Enamel. Each jewelry offer stocks one ring per restock. Prices above are base emerald costs before discounts or demand.
+When a villager generates trades at a listed rank, they have a one-in-three chance to sell a ring alongside their regular offers. An expert toolsmith picks between Spool and Piton. An expert fletcher picks between Quickstring and Fletching. With Boons & Blights installed, an expert armorer picks between Bell Metal and Enamel. Each jewelry offer stocks one ring per restock. Prices above are base emerald costs before discounts or demand.

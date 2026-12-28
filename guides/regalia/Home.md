@@ -4,19 +4,28 @@
 
 **Regalia** includes 100 rings and 25 amulets. You can wear three different rings and one amulet from the start. Installing Boons & Blights adds [15 rings and 5 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta).
 
-**1.0.1** adds support for 26.4 and 26.4.1. Open the recipe book beside your inventory to change jewelry while you craft. Worn amulets now show the gemstone without a raised silver square.
+**Neofactum runs 1.0.2.** Find jewelry in the world or trade for it. All eight crafting recipes are gone. Pieces you already own still work.
 
 Download Regalia 1.0.1 for [26.3](https://www.curseforge.com/minecraft/mc-mods/regalia/files/10658709) or [26.4 and 26.4.1](https://www.curseforge.com/minecraft/mc-mods/regalia/files/10658747).
 
-With **Just Enough Items** installed, hover over a ring or amulet and press **R**. The **Found in** page lists loot locations, mob drops, trades and recipes for that piece. Craftable items still have a crafting grid. Boons & Blights jewelry appears only when Boons & Blights is installed.
+With **Just Enough Items** installed, hover over a ring or amulet and press **R**. The **Found in** page lists loot locations, mob drops and trades. Boons & Blights jewelry appears only when Boons & Blights is installed.
 
 ![Rings and pendant on a player](https://renasca-studios.github.io/wiki/assets/regalia-beta14/jewelry.png)
 
 ![Jewelry beside your armor](https://renasca-studios.github.io/wiki/assets/regalia-beta14/slots.png)
 
-## Make your first ring
+## First finds
 
-Pick up a copper ingot to unlock the recipes. Put four ingots on a crafting table, one on each side of the center ingredient. Leave the corners empty.
+| Look here | What to try |
+| --- | --- |
+| Shipwreck | Wear Grapnel, hook a block with a fishing rod and reel yourself up. |
+| Mineshaft | Bring torches. Wick places one from your inventory in the dark. |
+| Snowy village house | Walk over powder snow with Snowshoe. |
+| Village toolsmith | Quickdraw picks the fastest hotbar tool. Sneak to keep your selection. |
+
+### Recipes in the public 1.0.1 download
+
+These recipes work in 1.0.1 only. Pick up a copper ingot to unlock the ring recipes. Put four ingots on a crafting table, one on each side of the center ingredient. Leave the corners empty.
 
 | Center | Ring | Try it |
 | --- | --- | --- |
@@ -32,9 +41,9 @@ Pick up a copper ingot to unlock the recipes. Put four ingots on a crafting tabl
 
 Homeward updates automatically when you set your spawn at a bed. The needle spins if the bed is missing or in another dimension. Lodestone and recovery compasses keep their own targets.
 
-## Make an amulet
+### Grapnel recipe in 1.0.1
 
-Pick up an iron chain to unlock the **Grapnel Amulet** recipe. You can only get it by crafting.
+Pick up an iron chain to unlock the **Grapnel Amulet** recipe.
 
 | Left | Center | Right |
 | --- | --- | --- |
@@ -60,6 +69,8 @@ The mod includes 16x artwork. For a higher resolution, download [32x](https://re
 
 ## Configuration
 
+In 1.0.2, install Mod Menu and YetAnotherConfigLib to edit local settings under **Mods > Regalia**. You can turn off individual pieces or the whole Boons & Blights collection.
+
 Edit `config/regalia.properties` and restart the game or server. In multiplayer, the server’s settings apply to everyone who joins.
 
 | Setting | Default | What it does |
@@ -67,7 +78,7 @@ Edit `config/regalia.properties` and restart the game or server. In multiplayer,
 | `disabledItems` | Empty | Disables individual pieces. Separate their English names or item IDs with commas. |
 | `afflictaJewelryEnabled` | `true` | Set to `false` to disable all 20 Boons & Blights pieces while keeping Boons & Blights’s effects. |
 
-For example, `disabledItems=Homeward Ring,Quick Sip Ring` disables those two rings. Disabled pieces stay in your inventory and lose their effects. They stop appearing in loot, recipes and new trades. Existing trades show as out of stock.
+For example, `disabledItems=Homeward Ring,Quick Sip Ring` disables those two rings. Disabled pieces stay in your inventory and lose their effects. They stop appearing in loot and new trades. Existing trades show as out of stock.
 
 ## Install
 

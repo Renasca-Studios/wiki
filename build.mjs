@@ -24,7 +24,7 @@ const guides = [
   ['regalia', 'Regalia: Rings & Amulets', 'Ring and amulet effects, loot locations and example builds.', ['Jewelry','Builds','Locations']],
   ['ascendant-armory', 'Ascendant Armory', 'How to add traits at an anvil and earn stars by using your gear.', ['Traits','Cores','Anvil-Mechanics','Practice','Trait-Synergies','Loot-Distribution','Tiers','Advancements']],
   ['afflicta', 'Boons & Blights', 'What each status effect does, where it comes from and how to clear it.', ['Combat','Brewing','Mob-Attacks','Configuration','Developers']],
-  ['traits-and-tomes', 'Traits & Tomes', 'How to earn points, unlock traits and reset your ranks.', ['Leveling','Starting-Traits','Discoveries','Tomes','Configuration']],
+  ['traits-and-tomes', 'Traits & Tomes', 'How to earn points, unlock traits and reset your ranks.', ['Leveling','Starting-Traits','Discoveries','Tomes','Configuration','Add-ons']],
   ['player-combat-evolved', 'Player Combat Evolved', 'Weapon attacks, bow accuracy and how armor weight affects dodges.', []],
   ['heartsight', 'Heartwatch', 'Health, absorption and cursed hearts above players and mobs.', []],
   ['warband', 'Warband', 'How mobs track you, call for help and break through defenses.', ['Squad-System','Siege-and-Repairs','Difficulty','Universal-Behaviors','Illager-War','Multiplayer']],

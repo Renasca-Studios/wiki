@@ -24,13 +24,40 @@
         <nav id="sections" aria-label="Regalia: Rings & Amulets guide"><a aria-current="page" href="/wiki/regalia/">Getting started</a><a  href="/wiki/regalia/jewelry/">Rings &amp; amulets</a><a  href="/wiki/regalia/builds/">Example builds</a><a  href="/wiki/regalia/locations/">Loot &amp; trades</a></nav></aside><article id="content" tabindex="-1"><h1 id="regalia">Regalia</h1>
 <p class="related"><a href="/wiki/regalia/jewelry/">All rings and amulets</a> <a href="/wiki/regalia/builds/">Example builds</a> <a href="/wiki/regalia/locations/">Loot and trades (spoilers)</a></p>
 <p><strong>Regalia</strong> includes 100 rings and 25 amulets. You can wear three different rings and one amulet from the start. Installing Boons &amp; Blights adds <a href="https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta">15 rings and 5 amulets</a>.</p>
-<p><strong>1.0.1</strong> adds support for 26.4 and 26.4.1. Open the recipe book beside your inventory to change jewelry while you craft. Worn amulets now show the gemstone without a raised silver square.</p>
+<p><strong>Neofactum runs 1.0.2.</strong> Find jewelry in the world or trade for it. All eight crafting recipes are gone. Pieces you already own still work.</p>
 <p>Download Regalia 1.0.1 for <a href="https://www.curseforge.com/minecraft/mc-mods/regalia/files/10658709" target="_blank" rel="noopener noreferrer">26.3</a> or <a href="https://www.curseforge.com/minecraft/mc-mods/regalia/files/10658747" target="_blank" rel="noopener noreferrer">26.4 and 26.4.1</a>.</p>
-<p>With <strong>Just Enough Items</strong> installed, hover over a ring or amulet and press <strong>R</strong>. The <strong>Found in</strong> page lists loot locations, mob drops, trades and recipes for that piece. Craftable items still have a crafting grid. Boons &amp; Blights jewelry appears only when Boons &amp; Blights is installed.</p>
+<p>With <strong>Just Enough Items</strong> installed, hover over a ring or amulet and press <strong>R</strong>. The <strong>Found in</strong> page lists loot locations, mob drops and trades. Boons &amp; Blights jewelry appears only when Boons &amp; Blights is installed.</p>
 <p><img src="/wiki/assets/regalia-beta14/jewelry.png" alt="Rings and pendant on a player" loading="lazy"></p>
 <p><img src="/wiki/assets/regalia-beta14/slots.png" alt="Jewelry beside your armor" loading="lazy"></p>
-<h2 id="make-your-first-ring">Make your first ring</h2>
-<p>Pick up a copper ingot to unlock the recipes. Put four ingots on a crafting table, one on each side of the center ingredient. Leave the corners empty.</p>
+<h2 id="first-finds">First finds</h2>
+<table>
+<thead>
+<tr>
+<th scope="col">Look here</th>
+<th scope="col">What to try</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-field="Look here">Shipwreck</td>
+<td data-field="What to try">Wear Grapnel, hook a block with a fishing rod and reel yourself up.</td>
+</tr>
+<tr>
+<td data-field="Look here">Mineshaft</td>
+<td data-field="What to try">Bring torches. Wick places one from your inventory in the dark.</td>
+</tr>
+<tr>
+<td data-field="Look here">Snowy village house</td>
+<td data-field="What to try">Walk over powder snow with Snowshoe.</td>
+</tr>
+<tr>
+<td data-field="Look here">Village toolsmith</td>
+<td data-field="What to try">Quickdraw picks the fastest hotbar tool. Sneak to keep your selection.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="recipes-in-the-public-101-download">Recipes in the public 1.0.1 download</h3>
+<p>These recipes work in 1.0.1 only. Pick up a copper ingot to unlock the ring recipes. Put four ingots on a crafting table, one on each side of the center ingredient. Leave the corners empty.</p>
 <table class="wide">
 <thead>
 <tr>
@@ -79,8 +106,8 @@
 </table>
 <h3 id="finding-your-bed">Finding your bed</h3>
 <p>Homeward updates automatically when you set your spawn at a bed. The needle spins if the bed is missing or in another dimension. Lodestone and recovery compasses keep their own targets.</p>
-<h2 id="make-an-amulet">Make an amulet</h2>
-<p>Pick up an iron chain to unlock the <strong>Grapnel Amulet</strong> recipe. You can only get it by crafting.</p>
+<h3 id="grapnel-recipe-in-101">Grapnel recipe in 1.0.1</h3>
+<p>Pick up an iron chain to unlock the <strong>Grapnel Amulet</strong> recipe.</p>
 <table class="wide">
 <thead>
 <tr>
@@ -116,6 +143,7 @@
 <h2 id="optional-textures">Optional textures</h2>
 <p>The mod includes 16x artwork. For a higher resolution, download <a href="https://renasca-studios.github.io/wiki/assets/regalia-beta9/Regalia-32x-0.1.0-beta.9-26.3.zip">32x</a> or <a href="https://renasca-studios.github.io/wiki/assets/regalia-beta9/Regalia-64x-0.1.0-beta.9-26.3.zip">64x</a>. Put the ZIP in your profile’s <code>resourcepacks</code> folder and enable it in <strong>Options &gt; Resource Packs</strong>. These packs cover part of the collection. Undercurrent uses an anchor design and pieces outside the pack keep their 16x textures.</p>
 <h2 id="configuration">Configuration</h2>
+<p>In 1.0.2, install Mod Menu and YetAnotherConfigLib to edit local settings under <strong>Mods &gt; Regalia</strong>. You can turn off individual pieces or the whole Boons &amp; Blights collection.</p>
 <p>Edit <code>config/regalia.properties</code> and restart the game or server. In multiplayer, the server’s settings apply to everyone who joins.</p>
 <table class="wide">
 <thead>
@@ -138,7 +166,7 @@
 </tr>
 </tbody>
 </table>
-<p>For example, <code>disabledItems=Homeward Ring,Quick Sip Ring</code> disables those two rings. Disabled pieces stay in your inventory and lose their effects. They stop appearing in loot, recipes and new trades. Existing trades show as out of stock.</p>
+<p>For example, <code>disabledItems=Homeward Ring,Quick Sip Ring</code> disables those two rings. Disabled pieces stay in your inventory and lose their effects. They stop appearing in loot and new trades. Existing trades show as out of stock.</p>
 <h2 id="install">Install</h2>
 <p>Use Java 25, Fabric Loader 0.20.1 or later and <a href="https://modrinth.com/mod/fabric-api" target="_blank" rel="noopener noreferrer">Fabric API</a>. For Minecraft 26.3, install <a href="https://modrinth.com/mod/trinkets-updated/version/lVR1OKgV" target="_blank" rel="noopener noreferrer">Trinkets Updated 4.2.1</a>. For 26.4 and 26.4.1, use <a href="https://modrinth.com/mod/trinkets-updated/versions" target="_blank" rel="noopener noreferrer">Trinkets Updated 4.3.2</a>. Install the same version of Regalia and its dependencies on the client and server. For the optional collection, use <a href="https://renasca-studios.github.io/wiki/afflicta/">Boons &amp; Blights</a> 0.1.0-beta.1 or later.</p>
 <p class="related"><a href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord</a> <a href="https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0" target="_blank" rel="noopener noreferrer">Modpack permission</a></p>
