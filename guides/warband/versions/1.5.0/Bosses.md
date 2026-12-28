@@ -1,60 +1,70 @@
 # Bosses
 
-The Wither and Ender Dragon gain Warband phase abilities on top of their vanilla behavior. None of vanilla is replaced - the abilities slot in around the existing AI.
+The Wither and Ender Dragon keep their vanilla AI and gain extra attacks that change as their health drops.
 
-## Toggles
-
-`witherAbilitiesEnabled` and `enderDragonAbilitiesEnabled` can disable each boss independently. The legacy `bossAbilitiesEnabled` key is still honored as the default for both.
-
-### Mod compatibility
-
-If [True Ending](https://modrinth.com/mod/true-ending) is loaded — either as the Fabric mod or as the datapack — Warband automatically suppresses its own Ender Dragon abilities so True Ending's dragon overhaul runs unobstructed. Wither abilities are unaffected. Datapack detection re-checks on `/reload`.
+| Boss | Opening | Phase Two | Last Stand |
+|------|---------|-----------|------------|
+| Wither | Above 50% HP | 50% HP or below | 18% HP or below |
+| Ender Dragon | Above 60% HP | 60% HP or below | 25% HP or below |
 
 ## Wither
 
-Three combat phases keyed to health thresholds. There's an 18-second spawn grace where Wither abilities don't fire (to preserve the vanilla summon-explosion sequence).
+Warband's Wither abilities stay inactive for the first 18 seconds after it spawns. This leaves the vanilla summoning explosion intact.
 
 ### Opening (>50% HP)
-Every 6-10 seconds, alternates between:
-- **Wither Dash**: lunges forward at the target, dealing damage in a 6x5x6 area on impact and applying Wither II for 5 seconds.
-- **Skull Barrage**: fires 8 wither skulls in a coordinated volley.
+Every 6-10 seconds the Wither alternates between two attacks.
+
+- **Wither Dash** lunges at its target. The impact damages a 6x5x6 area and applies Wither II for 5 seconds.
+- **Skull Barrage** fires 8 wither skulls in one volley.
 
 ### Phase Two (<=50% HP, one-shot transition)
-- **Wither Nova**: a one-time explosion at the wither's position. Soul Fire Flame particles, 20x12x20 blast radius, damage falling off with distance (minimum 3 HP at intensity 1.0). Applies Wither II (8 sec) and a strong knockback shove.
-- Summons 4 Wither Skeletons as minions (allied to the wither - friendly fire suppressed). They get Speed I.
+Two things happen once, when the Wither reaches half health.
+
+- **Wither Nova** explodes at the Wither's position with a 20x12x20 blast radius and Soul Fire Flame particles. It applies Wither II for 8 seconds and a strong knockback. Damage falls off with distance, with a minimum of 3 HP at intensity 1.0.
+- **Four Wither Skeletons** arrive with Speed I. They are allied to the Wither, so the two sides cannot hurt each other with friendly fire.
 
 ### Last Stand (<=18% HP, one-shot transition)
-- Gains **Regeneration II, Resistance II, Speed I** for ~10-18 seconds.
-- Casts a target-focused soul-flame barrage in 6 streaming lanes.
-- Fires a 12-skull barrage at the player.
-- Immediately follows with a Wither Dash.
+The Wither gains **Regeneration II, Resistance II and Speed I** for about 10-18 seconds, then attacks in this order.
 
-After Last Stand, attack cadence remains fast (~3-5 second cooldown).
+1. A soul-flame barrage streams at its target in 6 lanes.
+2. A barrage of 12 skulls is fired at the player.
+3. A Wither Dash follows immediately.
+
+Its attacks stay fast for the rest of the fight, with a cooldown of about 3-5 seconds.
 
 ## Ender Dragon
 
-Pre-mapped phases on top of vanilla, with vanilla phase manager respected.
+These phases run on top of the vanilla fight and respect the vanilla phase manager.
 
 ### Opening (>60% HP)
-- Forced into vanilla `STRAFE_PLAYER` phase between attacks (no more roaming).
-- Every ~4-6 seconds, picks one of three attacks:
-  - **Charge** (most common): triggers vanilla `CHARGING_PLAYER` phase with a player-position target. Damage in a 9x6x9 zone on impact (~12 HP at full intensity).
-  - **Ender Gale**: ranged pull-toward-target effect.
-  - **Breath Line**: streams a damaging line toward the target. **Range-clamped to 32 blocks** (no more ghost damage from the dragon being on the other side of the island).
+The dragon stops roaming between attacks and stays in the vanilla `STRAFE_PLAYER` phase. Every 4-6 seconds or so it picks one of three attacks.
+
+- **Charge** is the most common. The dragon enters the vanilla `CHARGING_PLAYER` phase, aims at the player's position and damages a 9x6x9 zone on impact, for about 12 HP at full intensity.
+- **Ender Gale** is a ranged effect that pulls toward the target.
+- **Breath Line** streams a damaging line toward the target. Its range is **limited to 32 blocks**, so it cannot hurt you from the other side of the island.
 
 ### Phase Two (<=60% HP)
-Adds **Blink** to the rotation. Blink:
-1. Dragon freezes in place for 34 ticks (1.7 seconds), pinned via per-tick position reset so vanilla AI doesn't drag it.
-2. Reappears 18 blocks behind the target, 10 blocks up.
-3. Resumes attack rotation.
+The dragon adds **Blink** to its attacks, on a separate cooldown of about 45-70 seconds.
 
-Blink is on a separate ~45-70 second cooldown.
+1. The dragon freezes in place for 34 ticks (1.7 seconds). Its position is reset every tick so vanilla AI cannot move it.
+2. It reappears 18 blocks behind the target and 10 blocks up.
+3. It resumes its normal attacks.
+
+When the dragon freezes, get ready to turn around.
 
 ### Last Stand (<=25% HP)
-Attack cooldown compresses from 4-7 seconds to 2.75-5 seconds. Same rotation, just relentless.
+The attacks stay the same but come faster. The cooldown drops from 4-7 seconds to 2.75-5 seconds.
+
+## Toggles
+
+Use `witherAbilitiesEnabled` and `enderDragonAbilitiesEnabled` to turn off either boss's abilities independently. The older `bossAbilitiesEnabled` key still works as the default for both.
+
+### Mod compatibility
+
+If [True Ending](https://modrinth.com/mod/true-ending) is loaded, Warband turns off its own Ender Dragon abilities so True Ending controls that fight. This works for both the Fabric mod and the datapack, and `/reload` checks for the datapack again. Wither abilities are unaffected.
 
 ## Notes
 
-- All boss damage values listed above are the values used by Warband abilities.
-- The wither's nova has a minimum damage floor of 3 HP so close-range targets always take a hit.
-- Dragon `Breath Line` damage falls off with distance but the per-segment AABBs all check at 4 HP magic damage.
+- The damage values on this page are the ones used by Warband's abilities.
+- Wither Nova's 3 HP minimum means a target at close range always takes a hit.
+- Breath Line damage falls off with distance. Each segment of the line has its own hitbox (AABB) that checks at 4 HP magic damage.

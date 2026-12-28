@@ -1,10 +1,13 @@
 # Using Boons & Blights as a library
 
-Call `AfflictaApi` on the server thread. The server owns the levels, timers and damage. The same jar on each client supplies the icons, particles, sounds and health display.
+Your mod can apply Shock, Bulwark, Curse and the other effects through `AfflictaApi`. Call it on the server thread. The server owns the levels, timers and damage. The same jar on each client supplies the icons, particles, sounds and health display.
 
 ## Add the dependency
 
-Use the jar that matches your project. For 26.4.1, use `afflicta-0.1.0-beta.6+26.4.jar`. The example below uses the 26.3 jar. Use Java 25, Fabric Loader 0.20.1 or later and Fabric API. Place your copy of the preview jar in your project’s `libs` directory. Add this dependency to `build.gradle` in a 26.3 Fabric Loom project.
+You need Java 25, Fabric Loader 0.20.1 or later and Fabric API. Use the jar that matches your project. The example below is for a 26.3 Fabric Loom project. For 26.4.1, use `afflicta-0.1.0-beta.6+26.4.jar`.
+
+1. Place your copy of the preview jar in your project’s `libs` directory.
+2. Add the dependency to `build.gradle`.
 
 ```groovy
 dependencies {
@@ -12,17 +15,21 @@ dependencies {
 }
 ```
 
-Add `"status_plus": ">=0.1.0-beta.1"` inside `depends` in your `fabric.mod.json`. Install Boons & Blights separately on both sides. Keep its classes out of your jar. Clients must match the server's exact Boons & Blights version.
+3. Add `"status_plus": ">=0.1.0-beta.1"` inside `depends` in your `fabric.mod.json`.
+4. Install Boons & Blights separately on both sides. Keep its classes out of your jar.
+
+Clients must match the server's exact Boons & Blights version.
 
 ## Choose the sources
 
-In `config/status_plus.properties`, set `libraryOnly=true` and restart the game or dedicated server. This turns off Boons & Blights's own sources, including weapon hits, mob abilities, lightning, brewing and drinking Dragon's Breath. Integrations can still grant effects. Existing timers continue to run.
+Decide which built-in sources should run alongside your mod. Both switches are in `config/status_plus.properties` and belong to the server. Restart the game or dedicated server after a change.
 
-Leave `libraryOnly=false` and set `mobEffectsEnabled=false` to disable only the extra mob abilities. Both switches belong to the server. Their defaults are `false` and `true` respectively.
+- **Only integrations apply effects.** Set `libraryOnly=true`. This turns off Boons & Blights's own weapon hits, mob abilities, lightning, brewing and drinking Dragon's Breath, along with its other sources. Existing timers continue to run. The default is `false`.
+- **Everything except the extra mob abilities.** Leave `libraryOnly=false` and set `mobEffectsEnabled=false`. The default for `mobEffectsEnabled` is `true`.
 
 ## Apply an effect
 
-Call the following method once when your projectile hits a living target. Pass the shooter as the attacker. A successful third level arms the lightning strike with its one-second warning.
+This example adds one level of Shock when a projectile hits. Call the method once when your projectile hits a living target, and pass the shooter as the attacker. A successful third level arms the lightning strike with its one-second warning.
 
 ```java
 import net.minecraft.world.entity.LivingEntity;
@@ -35,7 +42,7 @@ public final class StormShot {
 }
 ```
 
-Use the API to apply a dose so the timer, immunity and visual cue agree. Levels start at one. For example, `AfflictaApi.level(target, AfflictaApi.Effect.CURSE)` returns zero if the target has no locked hearts.
+Always apply doses through the API so the timer, immunity and visual cue agree. Levels start at one, and zero means the effect isn't present. For example, `AfflictaApi.level(target, AfflictaApi.Effect.CURSE)` returns zero if the target has no locked hearts.
 
 | Call | Behavior |
 | --- | --- |
@@ -49,8 +56,8 @@ Use the API to apply a dose so the timer, immunity and visual cue agree. Levels 
 | `cleanse(target, effect)` | Clear the effect and its timers. Shock and Overloaded reject cleansing. |
 | `libraryOnly()` | Check whether built-in sources are disabled. |
 
-Curse uses a single deadline for all locked HP. Applying it again refreshes that deadline even when the locked amount stays the same. The API returns 1 while health is locked and 0 otherwise. Milk clears the lock without healing. The original `Blights.lockHeart(target)` entry point follows the same rules.
+**Curse timing.** Curse uses a single deadline for all locked HP. Applying it again refreshes that deadline even when the locked amount stays the same. The API returns 1 while health is locked and 0 otherwise. Milk clears the lock without healing. The original `Blights.lockHeart(target)` entry point follows the same rules.
 
-The `Effect` constants are `SHOCK`, `OVERLOADED`, `BULWARK`, `CORRODED`, `EXPOSED`, `CURSE` and `SPORE_SICKNESS`. Use `effect.holder()` to look up an effect for display.
+**Effect constants.** `Effect` contains `SHOCK`, `OVERLOADED`, `BULWARK`, `CORRODED`, `EXPOSED`, `CURSE` and `SPORE_SICKNESS`. Use `effect.holder()` to look up an effect for display.
 
-For optional integration, check `FabricLoader.getInstance().isModLoaded("status_plus")` before calling a separate class that imports Boons & Blights. Test your mod with the jar absent as well as in library mode.
+**Optional integration.** Check `FabricLoader.getInstance().isModLoaded("status_plus")` before calling a separate class that imports Boons & Blights. Test your mod in library mode and with the jar absent.

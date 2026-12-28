@@ -1,6 +1,6 @@
 # Traits & Tomes
 
-Press **J** to spend points on your character. You keep your ranks, discoveries and progress when you die or change gear.
+Level up by playing, then press **J** to spend your points on traits such as extra health, faster sprinting or longer reach. Dying or changing gear never costs you ranks, discoveries or progress.
 
 **Private preview 0.1.0-alpha.6 for Fabric 26.3.** Each client needs the same version as the server, Fabric API and Pufferfish’s Attributes.
 
@@ -8,7 +8,14 @@ Press **J** to spend points on your character. You keep your ranks, discoveries 
 
 ## Spending points
 
-Left-click a trait to add a rank. Right-click to undo a pending rank. Choose **Confirm** to spend the points. A rank costs one point and each trait has ten ranks. The screen only shows traits you’ve discovered.
+1. Press **J** to open the traits screen.
+2. Left-click a trait to add a rank. Each rank costs one point.
+3. Right-click the trait if you want to take a pending rank back.
+4. Choose **Confirm** to spend the points.
+
+Each trait has ten ranks. If a trait is missing from the screen, you haven’t discovered it yet.
+
+To recover points after confirming, you need a [Reset Tome](Tomes.md#reset-tome).
 
 ## Guide
 

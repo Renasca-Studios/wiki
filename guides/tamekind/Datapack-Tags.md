@@ -1,8 +1,8 @@
 # Datapack Tags
 
-Use datapack tags to change which animals and blocks Tamekind recognises.
+Use a datapack to add a modded animal, exclude a species or change which blocks animals eat, rest on and avoid.
 
-Use `"replace": false` to keep existing entries. Mark optional mod IDs with `"required": false`. This example adds a herd animal when placed in `data/tamekind/tags/entity_type/herdable.json`.
+To add a herd animal, for example, place this file at `data/tamekind/tags/entity_type/herdable.json` in your datapack.
 
 ```json
 {
@@ -13,9 +13,13 @@ Use `"replace": false` to keep existing entries. Mark optional mod IDs with `"re
 }
 ```
 
+`"replace": false` keeps the existing entries. `"required": false` marks an ID from a mod that may not be installed.
+
+After adding a species, restart or reload the affected chunks so the animals receive their goals. Saved base sizes and memories are preserved.
+
 ## Entity tags
 
-`data/tamekind/tags/entity_type/`
+Put these files in `data/tamekind/tags/entity_type/`.
 
 | Tag | Effect |
 |---|---|
@@ -30,15 +34,17 @@ Use `"replace": false` to keep existing entries. Mark optional mod IDs with `"re
 | `heat_sensitive` | seeks shade at midday and all summer |
 | `mounts` | feeding counts as feeding a mount, which extends how long the trust lasts |
 
-For a solitary species, use `managed.json` instead. Add the same entry to `grazers.json` only for a grass eater. A predator listed as a threat does not have to be managed. After adding species, restart or reload the affected chunks so the animals receive their goals. Previously saved base sizes and memories are preserved.
+**Solitary animals.** Use `managed.json` instead of `herdable.json`.
 
-The shipped `predators_of/minecraft/fox` includes wolves. Set `predatorTurfConflictEnabled=false` to suppress this Tamekind rivalry at runtime. Vanilla targeting remains independent.
+**Grass eaters.** Add the same entry to `grazers.json`. Leave out species that don't eat grass.
 
-Adding a predator makes prey flee. Only wolves and foxes get Tamekind hunting goals. See [Mod Compatibility](Mod-Compatibility.md).
+**Predators.** Adding a predator makes its prey flee, and the predator doesn't have to be managed. Only wolves and foxes get Tamekind hunting goals. See [Mod Compatibility](Mod-Compatibility.md).
+
+**Wolves and foxes.** The shipped `predators_of/minecraft/fox` tag includes wolves. Set `predatorTurfConflictEnabled=false` to turn off this Tamekind rivalry at runtime. Vanilla targeting remains independent.
 
 ## Block tags
 
-`data/tamekind/tags/block/`
+Put these files in `data/tamekind/tags/block/`. Add soft ground to `comfort_blocks` and custom drinking water to `water_blocks`.
 
 | Tag | Effect |
 |---|---|
@@ -50,15 +56,17 @@ Adding a predator makes prey flee. Only wolves and foxes get Tamekind hunting go
 | `avoid_blocks` | hazard detection and escape destination checks, including lava, fire, cactus, powder snow and the optional 26.4 brittle ice and icicle entries |
 | `soft_avoid_blocks` | avoided when there is a better option. Crops, farmland, snow |
 
-Stampede damage only applies to blocks in both `tamekind:soft_avoid_blocks` and `minecraft:crops`. It requires `stampedeCropDamageEnabled=true` and the mob griefing rule.
-
-Add soft ground to `comfort_blocks` and custom drinking water to `water_blocks`.
+For a stampede to damage a modded crop, the block must be in both `tamekind:soft_avoid_blocks` and `minecraft:crops`. You also need `stampedeCropDamageEnabled=true` and the mob griefing rule.
 
 ## Biome tags
 
+Animals graze longer in biomes listed as comfortable for their species. Each species has its own file at this path.
+
 `data/tamekind/tags/worldgen/biome/comfortable_in/<namespace>/<path>`
 
-An animal grazes longer in a listed biome. Each species has its own list. The Dappled Forest is included for sheep, chickens, cows, pigs, rabbits and foxes. To extend this for cows, add biome IDs to `data/tamekind/tags/worldgen/biome/comfortable_in/minecraft/cow.json`.
+To add a biome for cows, put its ID in `data/tamekind/tags/worldgen/biome/comfortable_in/minecraft/cow.json`.
+
+The Dappled Forest is already included for sheep, chickens, cows, pigs, rabbits and foxes.
 
 ## Missing entries
 

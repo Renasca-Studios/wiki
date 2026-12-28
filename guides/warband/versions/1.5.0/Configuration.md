@@ -1,8 +1,19 @@
 # Configuration
 
-Config file: `config/warband.properties`. Changes take effect on world reload or server restart.
+Warband's settings are in `config/warband.properties`. Changes take effect on world reload or server restart. An operator can also [reload the file](#hot-reload) while the server is running.
+
+| If you want to | Start with |
+|---|---|
+| Choose a preset | [Profiles](#profiles) |
+| Change how quickly areas get harder | [Regional difficulty](#regional-difficulty) |
+| Protect your base from mobs | `siegeMiningEnabled` and `creeperBreachEnabled` |
+| Turn off one tactic | `disabledTactics` |
+| Turn off illager factions | `illagerFactionsEnabled` |
+| Add a mob from another mod | `customMobPools` |
 
 ## Profiles
+
+Set `configProfile` to one of these values. Choose `CUSTOM` if you want every value you set by hand to be respected.
 
 | Key | Notes |
 |-----|-------|
@@ -11,6 +22,8 @@ Config file: `config/warband.properties`. Changes take effect on world reload or
 | `FANTASY` | Full Warband faction/bounty/boss experience. Also accepts `RPG`, `BALANCED`, and `BRUTAL`. |
 
 ## Regional difficulty
+
+These keys control where the world is safe, how fast an area learns from strong players and how fast it calms down. [Difficulty](Difficulty.md) explains how the parts fit together.
 
 | Key | Purpose |
 |-----|---------|
@@ -29,6 +42,8 @@ Config file: `config/warband.properties`. Changes take effect on world reload or
 
 ## Multiplayer
 
+These keys set how fights grow with the group and how much relief follows a death. See [Multiplayer](Multiplayer.md) for the effect in play.
+
 | Key | Purpose |
 |-----|---------|
 | `multiplayerFeaturesEnabled` | Enables threat memory, area smart budgets, shared intel, and death mercy. |
@@ -40,6 +55,8 @@ Config file: `config/warband.properties`. Changes take effect on world reload or
 | `multiplayerDogpilePenalty` | Threat-score penalty per squadmate already targeting the same player. |
 
 ## Siege and anti-cheese *(1.4.0)*
+
+For a world that takes no lasting damage from Warband, set `creeperBreachEnabled=false` and leave `siegeMiningPermanent` at `false`.
 
 | Key | Purpose |
 |-----|---------|
@@ -56,12 +73,16 @@ Config file: `config/warband.properties`. Changes take effect on world reload or
 
 ## Audio cues *(1.4.0)*
 
+These sounds tell you what a mob is about to do and whether you are still hidden.
+
 | Key | Purpose |
 |-----|---------|
 | `tacticalBarksEnabled` | Mobs sound off when committing to a tactic (advance, circle, withdraw, rally, lunge, search), in their own species voice. Default `true`. |
 | `perceptionCuesEnabled` | Mobs react audibly when they half-notice a concealed player, and give an all-clear once they lose the trail. Default `true`. This is what makes crouch/darkness stealth perceptible. |
 
 ## Ranged and projectile tuning *(1.4.0)*
+
+Lower the two bonus limits if skeletons at high difficulty shoot too fast or too accurately.
 
 | Key | Purpose |
 |-----|---------|
@@ -73,21 +94,21 @@ Config file: `config/warband.properties`. Changes take effect on world reload or
 
 ## Modded mob support *(1.4.0)*
 
+Modded mobs that already extend the matching vanilla class are picked up automatically and need no entry. For any other mob, find its entity id with `/data get entity @e[limit=1,sort=nearest] id` and add it to a pool.
+
 | Key | Purpose |
 |-----|---------|
 | `customMobPools` | Opts modded mobs into Warband behaviour pools so they gain the matching tactics and roles, and squad up with their vanilla counterparts. Format: pools separated by `;`, entity ids by `,`, with `>` between a pool and its ids (entity ids already contain `:`). Example: `ZOMBIE_FAMILY>examplemod:armored_zombie;SPIDER>examplemod:giant_spider`. |
 
-Pool names: `SPIDER`, `CAVE_SPIDER`, `ABSTRACT_SKELETON`, `STRAY`, `BOGGED`, `RANGED_ATTACK`, `ZOMBIE_FAMILY`, `CREEPER`, `ENDERMAN`, `ABSTRACT_PIGLIN`, `BLAZE`, `WITCH`, `SLIME_FAMILY`, `HOGLIN_FAMILY`, `ILLAGER_LIKE`, `PHANTOM`, `GUARDIAN`, `SHULKER`, `GHAST`, `RAVAGER`, `WARDEN`.
+The available pool names are `SPIDER`, `CAVE_SPIDER`, `ABSTRACT_SKELETON`, `STRAY`, `BOGGED`, `RANGED_ATTACK`, `ZOMBIE_FAMILY`, `CREEPER`, `ENDERMAN`, `ABSTRACT_PIGLIN`, `BLAZE`, `WITCH`, `SLIME_FAMILY`, `HOGLIN_FAMILY`, `ILLAGER_LIKE`, `PHANTOM`, `GUARDIAN`, `SHULKER`, `GHAST`, `RAVAGER` and `WARDEN`.
 
-Modded mobs that already extend the matching vanilla class are picked up automatically and need no entry. Find an entity id with `/data get entity @e[limit=1,sort=nearest] id`.
-
-Illager mods are handled separately, through entity-type tags — see [Compatibility](Compatibility.md#adding-another-illager-mod-yourself).
+Illager mods use entity-type tags. Follow the steps in [Compatibility](Compatibility.md#adding-another-illager-mod-yourself).
 
 ## Translation *(1.4.1)*
 
-Every name, title and message Warband shows is a translatable component carrying English as its fallback. Nothing needs configuring: with no language file you get English exactly as before, and a resource pack can replace any of it.
+A resource pack can replace any name, title or message Warband shows. Without a language file you see English, with nothing to configure.
 
-Keys live under `warband.`:
+All keys start with `warband.`
 
 | Prefix | Covers |
 |---|---|
@@ -99,11 +120,13 @@ Keys live under `warband.`:
 | `warband.name.*` | The patterns that join the pieces, e.g. `warband.name.with_faction` is `"%1$s %2$s of the %3$s"` |
 | `warband.taunt.*`, `warband.intel.*`, `warband.faction.*` | Bounty hunter taunts, `/warband intel`, faction messages |
 
-Because word order lives in the `warband.name.*` patterns rather than in the code, a language that orders a name differently can say so. Personal names (Arvek, Borran, …) are not translated.
+Edit the `warband.name.*` patterns if your language puts the parts of a name in a different order. Personal names such as Arvek and Borran are not translated.
 
-The full key list is `assets/warband/lang/en_us.json` inside the jar. `/warband` diagnostic output is deliberately left in English, since its labels match the debug log.
+You can find every key in `assets/warband/lang/en_us.json` inside the jar. Diagnostic output from `/warband` stays in English so its labels match the debug log.
 
 ## Tactics and debug
+
+Turn off single tactics or whole groups here. This section also covers jockeys, sun shelter and mobs from spawners.
 
 | Key | Purpose |
 |-----|---------|
@@ -117,6 +140,8 @@ The full key list is `assets/warband/lang/en_us.json` inside the jar. `/warband`
 | `naturalJockeyMinDifficulty` | Difficulty required before a mob is smart enough to form a jockey. Default `0.35`. |
 
 ## Illager War
+
+Each part of the faction system has its own switch, including grudges, bounty hunters and raid changes. [The Illager War](Illager-War.md) describes what each one does in play.
 
 | Key | Purpose |
 |-----|---------|
@@ -138,17 +163,29 @@ The full key list is `assets/warband/lang/en_us.json` inside the jar. `/warband`
 
 ## Other major groups
 
-The file also exposes squad size and spawn chances, stat bonuses, encounter pacing, role visuals/cues, anti-farm thresholds, XP scaling, boss abilities, enderman arrow provoke, and goat horn behavior.
+Open the file itself for settings in these groups.
+
+- Squad size and spawn chances
+- Stat bonuses
+- Encounter pacing
+- Role visuals and cues
+- Anti-farm thresholds
+- XP scaling
+- Boss abilities
+- Enderman arrow provoke
+- Goat horn behavior
 
 ## Bosses
+
+You can turn off Warband's abilities for either boss without affecting the other. See [Bosses](Bosses.md) for the attacks.
 
 | Key | Purpose |
 |-----|---------|
 | `witherAbilitiesEnabled` | Toggle Warband phase abilities for the Wither. Default `true`. |
 | `enderDragonAbilitiesEnabled` | Toggle Warband phase abilities for the Ender Dragon. Default `true`. Auto-suppressed if [True Ending](https://modrinth.com/mod/true-ending) is loaded as either the Fabric mod or the datapack. |
 
-The legacy `bossAbilitiesEnabled` key (single toggle for both bosses) is still read for back-compat — its value seeds the default for both new keys when they are absent.
+Older configs may have `bossAbilitiesEnabled`, a single switch for both bosses. It is still read, and its value becomes the default for either new key that is missing.
 
 ## Hot reload
 
-Run `/warband reload` (op-only) to re-read `config/warband.properties` without restarting the server.
+Operators can run `/warband reload` to re-read `config/warband.properties` without restarting the server.

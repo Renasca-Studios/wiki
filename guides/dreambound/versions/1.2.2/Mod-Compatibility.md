@@ -1,31 +1,46 @@
 # Mod compatibility
 
-See [installation](Home.md#installation) for required dependencies. These integrations are optional. Some mods need client installs too.
+Every mod on this page is optional. Some of them need to be installed on clients too. For the mods Dreambound requires, see [installation](Home.md#installation).
 
 ## Ascendant Armory
 
-With **Dreambound 1.2.2**, earning stars in Ascendant Armory keeps your checkpoint valid. Your gear retains its current durability, kills, practice and remaining charge. Spent charge stays spent.
+**Save again after changing gear.** Earning stars is safe with **Dreambound 1.2.2** and keeps your checkpoint valid.
 
-**Save again after changing gear.** In Armory 1.6.1, this includes adding or replacing a trait and choosing an Ascendant effect. After updating an older world, check your converted gear and make a new save before going into combat.
+| Armory version | Save again after |
+| --- | --- |
+| 1.6.1 | Changing gear, including adding or replacing a trait and choosing an Ascendant effect |
+| 1.5.1 | A tier upgrade or reroll |
 
-In Armory 1.5.1, save again after a tier upgrade or reroll. Keep the item in its saved slot. If Armory cannot verify the changes, [ordinary matching rules](Rules-and-Edge-Cases.md) apply. Salvaging destroys the item permanently.
+Keep the item in its saved slot. It comes back with its current durability, kills, practice and remaining charge. Charge you spent stays spent.
+
+If you updated an older world to Armory 1.6.1, check your converted gear and make a new save before going into combat.
+
+When Armory cannot verify the changes to an item, the [ordinary matching rules](Rules-and-Edge-Cases.md) apply. Salvaging destroys an item permanently.
 
 ## Universal Graves
 
-[Universal Graves](https://modrinth.com/mod/universal-graves) can collect unprotected items. For saved containers, only the surplus goes to the grave. Items the grave rejects can drop at the death site.
+[Universal Graves](https://modrinth.com/mod/universal-graves) can collect the items Dreambound doesn't protect. If you added items to a saved container, only the surplus goes to the grave. Anything the grave rejects can drop at the death site.
 
-`enableUniversalGravesCompat` uses spare inventory slots to pass extra stacks to the grave. Turning it off still lets the grave collect normal drops. Use `debugUniversalGravesCompat` to trace transfers.
-
-Universal Graves controls `giveGraveCompass`. If the compass displaces an item, check your inventory or the ground at respawn.
+| Setting | What it does |
+| --- | --- |
+| `enableUniversalGravesCompat` | Uses spare inventory slots to pass extra stacks to the grave. With it off, the grave can still collect normal drops. |
+| `debugUniversalGravesCompat` | Logs transfers so you can trace them. |
+| `giveGraveCompass` | Belongs to Universal Graves. If the compass displaces an item, check your inventory or the ground at respawn. |
 
 ## Trinkets Updated
 
-[Trinkets Updated](https://modrinth.com/mod/trinkets-updated) works automatically. Each slot, including enabled cosmetic slots, has its own saved contents. Unprotected trinkets drop at death.
+[Trinkets Updated](https://modrinth.com/mod/trinkets-updated) works automatically. Dreambound saves each slot separately, including enabled cosmetic slots. Unprotected trinkets drop when you die.
 
 ## Ohmega
 
-[Ohmega](https://modrinth.com/mod/ohmega) handles unprotected accessories under its own death rules. Extra contents from protected accessory containers drop at the death site. If the API is unavailable, Dreambound logs a warning and leaves those slots to Ohmega. Use Ohmega 1.5.23 for this integration. Support for the 1.6.0 beta is unconfirmed.
+Use [Ohmega](https://modrinth.com/mod/ohmega) 1.5.23 for this integration. Support for the 1.6.0 beta is unconfirmed.
+
+Unprotected accessories follow Ohmega's own death rules. Extra contents from a protected accessory container drop at the death site.
+
+If the Ohmega API is unavailable, Dreambound logs a warning and leaves those slots to Ohmega.
 
 ## Missing accessory slot
 
-If the saved slot is missing, disabled or occupied, check your inventory. Overflow drops at your feet. Minecraft must still recognize the item. Back up the world before removing a mod that adds items.
+If an item's saved slot is missing, disabled or occupied when you respawn, check your inventory first. Anything that doesn't fit drops at your feet.
+
+This only works while Minecraft still recognizes the item. Back up the world before removing a mod that adds items.

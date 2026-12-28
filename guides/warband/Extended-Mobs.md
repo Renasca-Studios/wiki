@@ -1,5 +1,7 @@
 # Other hostile mobs
 
+Find the mob you're facing below. The number is the local difficulty where its special attack becomes available.
+
 | Mob | [Difficulty](Difficulty.md) | What to watch for |
 | --- | --- | --- |
 | Warden | 0.35 | Gets Strength I and Speed for five seconds. Speed rises to level II when the target is more than 12 blocks away. |
@@ -9,4 +11,8 @@
 | Shulker | 0.50 | Applies Slowness to a target in view, making the next projectile harder to dodge. |
 | Ravager | 0.50 | Roars and charges. A blocked ravager can also [dig through walls](Siege-and-Repairs.md). |
 
-`extendedMobTacticsEnabled` controls these special attacks, along with the [Bogged backdash and Stray jump shot](Skeletons.md). Siege mining has its own switch. To keep a ghast's movement but disable its volley, set `ghastVolleyEnabled=false`.
+## Turning these attacks off
+
+- `extendedMobTacticsEnabled=false` turns off these special attacks, along with the [Bogged backdash and Stray jump shot](Skeletons.md).
+- `ghastVolleyEnabled=false` removes the ghast's spread and keeps its movement.
+- Ravager digging belongs to siege mining, which has [its own switch](Siege-and-Repairs.md#server-settings).

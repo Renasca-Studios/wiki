@@ -1,8 +1,15 @@
 # Datapack Tags
 
-Tamekind's tuning lives in tags rather than in Java, so a pack or another mod can reshape it without a code change and without waiting on a release. This is the supported way to influence Tamekind; the API is read-only on purpose.
+Use datapack tags to choose which animals herd, what they fear and where they graze, drink or shelter. You do not need to write code or wait for a Tamekind update. Tags are the supported way to change these rules, since the mod's API is read-only.
 
-Ship your entries with `"replace": false` so you extend rather than clobber, and `"required": false` on any entry naming a mod that might not be installed.
+To add an entry
+
+1. Find the tag you need in the tables below.
+2. Create its JSON file at the path shown for that group in your datapack.
+3. Set `"replace": false` so your entries are added to the existing list.
+4. Set `"required": false` on any entry from a mod that might not be installed.
+
+This example adds a modded capybara.
 
 ```json
 {
@@ -15,7 +22,7 @@ Ship your entries with `"replace": false` so you extend rather than clobber, and
 
 ## Entity tags
 
-`data/tamekind/tags/entity_type/`
+Put these in `data/tamekind/tags/entity_type/`.
 
 | Tag | Effect |
 |---|---|
@@ -28,13 +35,15 @@ Ship your entries with `"replace": false` so you extend rather than clobber, and
 | `heat_sensitive` | seeks shade at midday and all summer |
 | `mounts` | feeding counts as feeding a mount, which extends how long the trust lasts |
 
-`predators_of` is the interesting one. Because a single tag drives fleeing and hunting, adding wolf to `predators_of/minecraft/fox` makes wolves contest foxes in both directions with no code at all. That is exactly how the shipped wolf-versus-fox rivalry works.
+### Setting up predators and prey
 
-**Caveat:** the hunting half only attaches for wolves and foxes today. A modded predator listed in `predators_of` will be fled from correctly, but will not itself hunt. See [Mod Compatibility](Mod-Compatibility.md).
+Name the `predators_of` file after the prey and list its predators inside. For example, wolves and foxes are rivals in Tamekind because wolf is listed in `predators_of/minecraft/fox`. Foxes flee wolves, and wolves hunt foxes.
+
+**Only wolves and foxes can hunt through this tag.** Prey will flee from a modded predator you list, but that predator will not hunt them. See [Mod Compatibility](Mod-Compatibility.md).
 
 ## Block tags
 
-`data/tamekind/tags/block/`
+Put these in `data/tamekind/tags/block/`.
 
 | Tag | Effect |
 |---|---|
@@ -46,16 +55,20 @@ Ship your entries with `"replace": false` so you extend rather than clobber, and
 | `avoid_blocks` | never walked on or stood in. Lava, fire, cactus, powder snow |
 | `soft_avoid_blocks` | avoided when there is a better option. Crops, farmland, snow |
 
-`soft_avoid_blocks` is what keeps a panicking herd off your wheat without making them refuse to cross a field to escape a wolf.
+Most packs only need to add modded hay to `comfort_blocks` and modded pond water to `water_blocks`.
 
-Adding a modded hay-alike to `comfort_blocks` and a modded pond block to `water_blocks` is usually all a pack needs.
+Use `soft_avoid_blocks` for ground that animals should avoid but may cross in an emergency. A panicking herd tries to stay off your wheat, but it can still cross the field to escape a wolf.
 
 ## Biome tags
 
+These tags set where each species feels comfortable. Animals in a comfortable biome graze longer and settle more readily.
+
 `data/tamekind/tags/worldgen/biome/comfortable_in/<namespace>/<path>`
 
-Per-species. An animal in a biome listed as comfortable for its type grazes longer and settles more readily. Keyed by species so a modded desert creature can be comfortable somewhere a cow is not.
+Each species has its own tag, so a modded desert creature can be comfortable in a biome that does not suit a cow.
 
 ## A tag with no file is silently empty
 
-A `TagKey` whose JSON is missing resolves to an empty tag. Nothing throws and nothing logs, and the behaviour it drives simply stops applying to anything. If a habitat behaviour has stopped working after a datapack change, that is the first thing to check.
+If a habitat behaviour stops after a datapack change, first check that the tag's JSON file exists and is in the right place.
+
+A `TagKey` with a missing file becomes an empty tag. The game shows no error and writes nothing to the log. The behaviour simply stops applying to anything.

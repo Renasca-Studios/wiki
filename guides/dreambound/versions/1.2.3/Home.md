@@ -1,16 +1,37 @@
 # Dreambound
 
-Sleep in a regular bed with 10 arrows. Find 54 more and split them between your hotbar and inventory. If you die carrying all 64, Dreambound 1.2.3 protects the 10 you saved. **The other 54 drop where you died or go to a compatible grave.**
+Dreambound saves your gear and XP when you finish sleeping in a regular bed or bind a charged respawn anchor. When you die, you keep the saved items you were still carrying. **Anything you picked up since drops where you died or goes to a compatible grave.**
 
-- Finish sleeping or bind a charged respawn anchor to save your gear and XP. A straw bed lets you camp without replacing that save.
-- Run `/dreambound preview` to check your last save. You can move saved gear between slots. Sleep again after renaming, enchanting or upgrading it.
-- Spent XP and durability stay spent.
+Say you sleep with 10 arrows, find 54 more and split them between your hotbar and inventory. If you die carrying all 64 on 1.2.3, you keep 10. The other 54 drop or go to the grave.
 
-[How to save](How-It-Works.md) | [What comes back](Rules-and-Edge-Cases.md) | [Multiplayer](Multiplayer.md) | [Troubleshooting](Troubleshooting.md)
+## Before you head out
+
+- Sleep in a regular bed to save. You can camp in a straw bed without replacing that save.
+- Run `/dreambound preview` to check what your last save covers.
+- Move saved gear between slots as you like. Sleep again after renaming, enchanting or upgrading it.
+- Expect spent XP and durability to stay spent.
+
+**Playing 1.2.2?** Keep items in their saved slots. The cross-slot recovery rules in this guide apply to 1.2.3.
+
+## Find an answer
+
+| Question | Guide |
+| --- | --- |
+| How do I save with a bed or anchor? | [How to save](How-It-Works.md) |
+| What will I keep when I die? | [What comes back](Rules-and-Edge-Cases.md) |
+| Who gets a save when we sleep together? | [Multiplayer](Multiplayer.md) |
+| Why is my save or item missing? | [Troubleshooting](Troubleshooting.md) |
+| How do I check or manage a save? | [Commands](Commands.md) |
+| What can the server change? | [Settings](Configuration.md) |
+| Does it work with graves and accessories? | [Other mods](Mod-Compatibility.md) |
 
 ## Installation
 
-Install the matching Dreambound file with [Fabric API](https://modrinth.com/mod/fabric-api) and Cardinal Components API on the server or in your singleplayer instance. Use Java 25+ and Fabric Loader 0.20.1+. Joining players can use vanilla clients.
+Dreambound goes on the server or in your singleplayer instance. Players joining a server can use vanilla clients.
+
+1. Set up Java 25+ and Fabric Loader 0.20.1+.
+2. Download the Dreambound file and Cardinal Components API version for your Minecraft version from the table.
+3. Install both with [Fabric API](https://modrinth.com/mod/fabric-api).
 
 | Minecraft | Dreambound version and download | Cardinal Components API |
 | --- | --- | --- |
@@ -20,7 +41,3 @@ Install the matching Dreambound file with [Fabric API](https://modrinth.com/mod/
 | 26.1, 26.1.1 and 26.1.2 | 1.2.2 on [Modrinth](https://modrinth.com/mod/dreambound/version/m1SihnzA) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dreambound/files/10459337) | [8.0.1](https://modrinth.com/mod/cardinal-components-api/version/d78LiKJ8). |
 
 You can also check the [CurseForge file list](https://www.curseforge.com/minecraft/mc-mods/dreambound/files/all) for your Minecraft version.
-
-**Playing 1.2.2?** Keep items in their saved slots. The cross-slot recovery rules in this guide apply to 1.2.3.
-
-[Commands](Commands.md) | [Settings](Configuration.md) | [Other mods](Mod-Compatibility.md)

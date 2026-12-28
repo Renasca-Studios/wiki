@@ -1,13 +1,29 @@
 # How it works
 
-Each viewer has a separate line of sight. CullTag traces from the viewer's eyes to the target's name. A beam can hide a name above a visible face. A low wall can have the opposite effect.
+A name is hidden when a block sits between the viewer's eyes and the floating name. CullTag tests this separately for each viewer, so one player can lose sight of your name while another still sees it.
 
-The line must intersect the block's collision shape. A gap between fence posts can let a name through. A post itself can block it. Water, lava and [transparent blocks](Configuration.md#transparent-blocks) let names through.
+The test follows the name and ignores the body below it.
+
+| What is in the way | Result |
+| --- | --- |
+| A beam across the name | The name can be hidden while the face is visible |
+| A low wall across the face | The name can stay visible while the face is hidden |
+| A fence post | The post can block the name |
+| A gap between fence posts | The name can show through |
+| Water, lava or a [transparent block](Configuration.md#transparent-blocks) | The name shows through |
+
+Fences behave this way because the sightline must cross a block's collision shape to be blocked.
 
 ## What the client sees
 
-For a blocked name, the server sends that viewer a sneaking flag. Vanilla hides the label behind cover. The target's pose and actual crouch state stay unchanged. The label stays hidden as the player moves behind the wall.
+When a name is blocked, the server tells that viewer's game that the target is sneaking. Vanilla already hides a sneaking player's label behind cover, so no client mod is needed. The target's pose and actual crouch state do not change. The label stays hidden as the player moves behind the wall.
 
-Each sweep repeats the check even when nobody moves. Opening a door can restore a name. Switching to spectator, moving out of range or changing dimensions also clears old overrides. A new connection starts with no overrides.
+## When a name comes back
 
-More nearby players mean more sightlines in both directions. Use [stats](Commands.md#reading-stats) to measure the cost on your own server.
+CullTag repeats the check on every sweep, even when nobody moves. Opening a door can therefore restore a name.
+
+Old overrides are also cleared when a player switches to spectator, moves out of range or changes dimensions. A new connection starts with no overrides.
+
+## Cost on a busy server
+
+More nearby players mean more sightlines, because each pair is checked in both directions. Use [stats](Commands.md#reading-stats) to measure the cost on your own server.

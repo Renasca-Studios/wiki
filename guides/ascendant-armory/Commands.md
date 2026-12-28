@@ -2,11 +2,19 @@
 
 ## Anyone
 
-Hold an item in your main hand and type **`/ascensioncores practice`**. The private report shows each rank as a number, progress toward the next star, effects and charge. To check gear directly in your inventory, hover over it and hold **Shift**.
+To see how your gear is progressing, hold it in your main hand and run this command.
+
+```text
+/ascensioncores practice
+```
+
+Only you see the report. It lists each trait’s rank as a number, its progress toward the next star, its effects and its charge.
+
+You can also check gear from your inventory. Hover over the item and hold **Shift**.
 
 ## Operators
 
-These commands require gamemaster permission. Gear commands affect the selected item. Try them on a spare item first. You can inspect [Ascendant gear](Trait-Synergies.md), but commands that edit or reroll traits cannot change it.
+These commands need gamemaster permission. The gear commands affect the item you have selected, so try them on a spare first.
 
 | Command | Result |
 | --- | --- |
@@ -19,8 +27,22 @@ These commands require gamemaster permission. Gear commands affect the selected 
 | `/ascensioncores givecore chaos <count>` | Give yourself 1–64 Chaos Cores. |
 | `/ascensioncores reload` | Reload [settings](Configuration.md) and sync the rules to connected players. |
 
-For example, `/ascensioncores trait set life_steal 0.04` sets a 4% base on an eligible weapon. Pass a positive amount for a curse or discount too. Armory applies the negative sign. Omitting the amount uses the standard value.
+You can inspect [Ascendant gear](Trait-Synergies.md) with commands, but you can’t edit or reroll its traits.
 
-Use `enfeeble` for the trait that applies Weakness. Existing commands using `shock` still work.
+### Set a specific trait
 
-Existing command blocks can still use `level get` and `level set` as aliases for `traits get` and `traits set`. For a single replacement in Survival, use a [Chaos Core](Anvil-Mechanics.md#reroll).
+Run `/ascensioncores info` to find the trait’s ID. This example gives an eligible weapon Life Steal with a 4% base.
+
+```text
+/ascensioncores trait set life_steal 0.04
+```
+
+- Leave out the amount to use the standard value.
+- Use a positive amount for curses and discounts too. Armory applies the negative sign.
+- The trait that applies Weakness is `enfeeble`. Existing commands using `shock` still work.
+
+To replace a single trait in Survival, use a [Chaos Core](Anvil-Mechanics.md#reroll).
+
+### Older command blocks
+
+`level get` and `level set` still work as aliases for `traits get` and `traits set`.

@@ -1,6 +1,8 @@
 # Spiders
 
-Keep moving, but change direction when you see web particles. Spiders aim ahead of you. At point-blank range they prefer to bite.
+Change direction when you see web particles. Spiders aim ahead of you, so running in a straight line takes you into the web. At point-blank range they prefer to bite.
+
+Look up as well. A spider can attack from above.
 
 | [Difficulty](Difficulty.md) | What changes |
 | --- | --- |
@@ -10,6 +12,10 @@ Keep moving, but change direction when you see web particles. Spiders aim ahead 
 | 0.65 | Spiders can leave sticky obstacles in narrow passages. |
 | 0.70 | A spider can leap at a target on a ledge. |
 
-Out of combat, spiders can seek cover in rain. A [skeleton](Skeletons.md) can also mount a riderless spider.
+Out of combat, spiders can seek cover from rain. A [skeleton](Skeletons.md) can also mount a riderless spider.
 
-With [Stormie's Spiders](https://modrinth.com/mod/stormies-spiders) installed, that mod handles ceiling movement. Warband keeps the webs, sticky paths and leaps. Set `temporaryTacticBlocks=false` to prevent temporary block placement.
+## Changing spider behavior
+
+Set `temporaryTacticBlocks=false` to prevent temporary block placement.
+
+If you install [Stormie's Spiders](https://modrinth.com/mod/stormies-spiders), that mod handles ceiling movement. Warband keeps the webs, sticky paths and leaps.

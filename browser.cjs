@@ -222,7 +222,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert((await guideText()).includes('equally likely'));
   await page.goto(root+'warband/v/1.5.5/zombies-and-drowned/?mc=26.4#what-to-expect');
   await page.waitForURL('**/warband/zombies-and-drowned/?mc=26.4#what-to-expect');
-  assert((await guideText()).includes('Frostbite carrying one'));
+  assert((await guideText()).includes('Frostbite with an ice ball'));
   assert((await guideText()).includes('50% chance of a sword'));
   await page.goto(root+'warband/?mc=26.4.1');
   await selectVersion('#minecraft','26.3','/warband/');
@@ -375,7 +375,7 @@ srv.listen(0,'127.0.0.1',async()=>{
     ['Leveling and XP','leveling',[10,4,5],0],
     ['Configuration','configuration',[20],0]
   ]) {
-    await page.getByRole('article').getByRole('link',{name,exact:true}).click();
+    await page.getByRole('article').getByRole('link',{name,exact:true}).first().click();
     await page.waitForURL('**/traits-and-tomes/v/0.1.0-alpha.6/'+slug+'/?mc=26.3');
     const tables = page.locator('article table');
     assert.equal(await tables.count(),counts.length);
@@ -394,7 +394,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   const combatArticle = await page.locator('article').innerText();
   assert(!/stamina/i.test(combatArticle));
   for (const text of ['low opening', 'Keen Edge', 'empty offhand', 'Crouching alone']) assert(combatArticle.includes(text),text);
-  for (const text of ['0.6 seconds', '0.8 seconds', '1.2 seconds', '1.6 seconds', 'The arrow refills', 'even if you hold crouch']) assert(combatArticle.includes(text),text);
+  for (const text of ['0.6 seconds', '0.8 seconds', '1.2 seconds', '1.6 seconds', 'An arrow refills', 'even if you hold crouch']) assert(combatArticle.includes(text),text);
   assert((await page.locator('article').innerText()).includes('Early hits'));
   assert((await page.locator('article').innerText()).includes('Multishot keeps its usual fan'));
   await page.goto(root+'?mc=26.3');
@@ -407,7 +407,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.8');
   assert((await page.locator('article').innerText()).includes('same tick'));
   assert.equal(await page.locator('.downloads').count(),0);
-  assert.equal(await page.locator('article img').count(),2);
+  assert.equal(await page.locator('article img:not(.mod-icon)').count(),2);
   for(const image of await page.locator('article img').all()) await image.evaluate(img=>img.decode());
   await page.keyboard.press('/');
   await page.locator('dialog input').fill('absorption');

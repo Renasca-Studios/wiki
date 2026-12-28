@@ -1,12 +1,17 @@
 # Where to find jewelry
 
-**Spoilers ahead.** The [item list](Jewelry.md) gives you the effects without these locations.
+**Spoilers ahead.** To see only the effects, use the [item list](Jewelry.md).
 
-In **Just Enough Items**, hover over a piece, press **R** and open **Found in**. The source descriptions are available in English and Spanish.
+Find your piece below, then check the [drop chances](#how-rewards-work) for its source. That table also shows which kills need player credit. Looting does not change the listed chances.
 
-This list follows **Neofactum, Regalia 1.0.2**. In the public **1.0.1** download, Grapnel, Quickdraw, Snowshoe and Wick only come from [crafting](Home.md#recipes-in-the-public-101-download). Homeward, Milestone, Slack Line and Soft Landing also have recipes in 1.0.1.
+[Villager](#villagers) prices are in emeralds before demand and discounts. Jewelry offers can vary between villagers.
 
-Check the [drop chances](#how-rewards-work) for which kills need player credit. Looting does not change the listed chances. Villager prices are in emeralds before demand and discounts. Jewelry offers can vary between villagers.
+You can also check in game with **Just Enough Items**. Hover over a piece, press **R** and open **Found in**. The source descriptions are available in English and Spanish.
+
+This list follows **Neofactum, Regalia 1.0.2**. The public **1.0.1** download has two differences for craftable pieces.
+
+- Grapnel, Quickdraw, Snowshoe and Wick only come from [crafting](Home.md#recipes-in-the-public-101-download).
+- Homeward, Milestone, Slack Line and Soft Landing have recipes as well as the sources below.
 
 | Item | Source |
 | --- | --- |
@@ -138,7 +143,7 @@ Check the [drop chances](#how-rewards-work) for which kills need player credit. 
 
 ## Boons & Blights
 
-Installing Boons & Blights adds these pieces to loot and villager trades.
+These pieces join loot and villager trades only when Boons & Blights is installed.
 
 | Item | Source |
 | --- | --- |
@@ -165,7 +170,9 @@ Installing Boons & Blights adds these pieces to loot and villager trades.
 
 ## How rewards work
 
-A successful roll adds one piece to the normal loot. **Brushing replaces the usual find** with a single piece of jewelry. Odds next to an item are for that piece. The chances below apply to the whole pool. Each available piece in that pool is equally likely.
+The chances below tell you how often a source gives any piece from its pool. Each available piece in that pool is equally likely. Odds next to an item in the lists above are for that piece alone.
+
+A successful roll adds one piece to the normal loot. **Brushing replaces the usual find** with a single piece of jewelry.
 
 | Source | Chance | When to look |
 | --- | ---: | --- |
@@ -196,12 +203,30 @@ A successful roll adds one piece to the normal loot. **Brushing replaces the usu
 | Warden | 100% | One amulet, either Iron Debt or Unbroken Seal, with equal odds |
 | Wither, Ender Dragon | 100% | Normal death loot |
 
-The End city pool covers treasure rooms outside the ship. Stronghold altars use corridor chests and storerooms use crossing chests. Trial chamber loot includes corridors, entrances, supplies, intersections and intersection barrels. All three shipwreck chest types qualify. Village temples and plains, taiga and snowy village houses use the 8% chest chance.
+Some source names cover specific chests.
+
+- **End city** means treasure rooms outside the ship.
+- **Stronghold altar** means corridor chests. **Stronghold storeroom** means crossing chests.
+- **Trial chamber** includes corridors, entrances, supplies, intersections and intersection barrels.
+- **Shipwreck** includes all three chest types.
+- **Village temples** and plains, taiga and snowy village houses use the 8% chest chance.
 
 ## Raids
 
-On victory, each player awarded Hero of the Village gets one amulet. Harvest Moon has a 50% chance. Twin Fangs and Recurve each have a 25% chance. The reward goes into your inventory or drops beside you if your inventory is full.
+Win a raid and each player awarded Hero of the Village gets one amulet. It goes into your inventory, or drops beside you if your inventory is full.
+
+- Harvest Moon has a 50% chance.
+- Twin Fangs has a 25% chance.
+- Recurve has a 25% chance.
 
 ## Villagers
 
-When a villager generates trades at a listed rank, they have a one-in-three chance to sell a ring alongside their regular offers. An expert toolsmith picks between Spool and Piton. An expert fletcher picks between Quickstring and Fletching. With Boons & Blights installed, an expert armorer picks between Bell Metal and Enamel. Each jewelry offer stocks one ring per restock. Prices above are base emerald costs before discounts or demand.
+Level a villager to the rank listed beside the ring you want. When they generate trades at that rank, they have a one-in-three chance to sell a ring alongside their regular offers.
+
+Some villagers choose between two rings.
+
+- An expert toolsmith picks Spool or Piton.
+- An expert fletcher picks Quickstring or Fletching.
+- An expert armorer picks Bell Metal or Enamel when Boons & Blights is installed.
+
+Each jewelry offer stocks one ring per restock. The prices above are base emerald costs before discounts or demand.

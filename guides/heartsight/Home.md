@@ -1,53 +1,82 @@
 # Heartwatch
 
-See how much health a mob or another player has left. A bar appears above their head when they take damage or gain absorption.
+Hit a mob or another player and a bar above their head shows how much health they have left. The bar also appears when they gain absorption.
+
+You need Heartwatch and Fabric API on your client. Check [Multiplayer](#multiplayer) before joining a server that runs the mod.
 
 ![A cow has 6 health and 4 absorption. A pig has 10 health and 5 absorption. A sheep has 4 health and Bulwark II.](images/absorption.png)
 
 ## Reading the bars
 
-The **red bar** shows health. Two HP equal one heart. The **gold bar** above it shows absorption, the extra HP that take damage first.
+Numbers are in HP, and two HP equal one heart.
 
-Wither turns the health bar dark gray. A fully frozen target has a blue bar. If both apply, Wither takes priority.
+| What you see | What it means |
+| --- | --- |
+| **Red bar** | Current health |
+| **Gold bar** above the health bar | Absorption, the extra HP that take damage first |
+| Dark gray health bar | The target has Wither |
+| Blue health bar | The target is fully frozen |
+| **Purple on the right** | Maximum health locked by Curse from Boons & Blights |
+| Plus sign inside a full gold strip | Absorption is higher than maximum health |
+| Small **2** on an effect icon | The effect is level II |
+| **+2** beside the effect icons | Two more effects are active |
 
-The pig started with **10 +8**. After a hit for 3 damage, it still has 10 HP and the gold number reads **+5**. Both bars use the same scale. A plus sign inside a full gold strip means absorption exceeds maximum health. The number shows the full amount.
+If a target is withered and fully frozen, the bar is dark gray because Wither takes priority. Boss bars keep their own colors and divisions.
 
-Icons above the bar show up to six active effects. Harmful effects and movement effects come first. A small **2** on an icon means level II. A **+2** beside the icons means two more effects are active. Boss bars keep their own colors and divisions.
+**Absorption.** The pig in the picture started with **10 +8**. It took a hit for 3 damage, so it still has 10 HP and the gold number now reads **+5**. The health and absorption bars use the same scale. When absorption overflows the gold strip, the number still shows the full amount.
 
-Aim at an enemy with a harmful effect like Slowness or Boons & Blights’s Corroded to see the bar even at full health. Look away and healthy targets fade out again.
+**Effects.** Up to six active effects appear as icons above the bar. Harmful effects and movement effects come first.
+
+**Checking a target at full health.** Aim at an enemy with a harmful effect, such as Slowness or Corroded from Boons & Blights, and its bar appears even if it is unhurt. When you look away, the bar on a healthy target fades out again.
 
 ## Distance and Curse
 
-At the same distance, a chicken has a shorter bar than a zombie, and an iron golem has a longer one. Maximum HP sets the width. A hit changes the red fill. Absorption adds a gold strip without stretching the bar.
+A longer bar means more maximum HP. At the same distance, a chicken has a shorter bar than a zombie, and an iron golem has a longer one. Damage changes only the red fill, and absorption adds a gold strip without stretching the bar.
 
-Bars shrink as the target moves away. Long names scale down to fit. If the name needs the whole line, the HP number moves beside the bar. When text gets too small to read, only the bars remain. Moving closer brings the names, HP and effect icons back.
+Bars shrink as the target moves away. Once the text is too small to read, only the bars remain. Move closer to bring back the name, HP and effect icons. Long names scale down to fit, and the HP number moves beside the bar if the name needs the whole line.
 
-With Boons & Blights, **purple on the right** shows how much maximum health Curse has locked on mobs and players. Even at full available health the purple section stays visible. The player below has healed all 14 available HP. Milk unlocks all three purple hearts and leaves them empty until the player heals.
+With Boons & Blights installed, Curse can lock part of a mob's or player's maximum health. The locked part is purple and stays visible even when the target has healed to full available health.
+
+The player below has healed all 14 available HP and still has three locked hearts. Drinking milk unlocks all three, but they stay empty until the player heals.
 
 ![A player at 14 HP has purple across the last three hearts of the overhead bar. The local player has three cracked purple hearts on the right of the HUD.](images/curse.png)
 
 ## Why did a bar disappear?
 
-- At full health with no absorption or locked hearts, the bar fades out in about three quarters of a second unless you’re aiming at a target with a harmful effect.
-- Bars only appear within 32 blocks and in clear view. Sneaking players, invisible targets and players hidden by team settings stay hidden.
-- In a crowd, up to 12 bars appear at once. The target under your crosshair gets first choice, followed by your most recent attacker and then the closest targets. If two bars overlap, one moves up or disappears until there is room.
-- You see your own health on the hotbar. Spectators see no overhead bars.
+| Situation | What happens |
+| --- | --- |
+| The target is at full health with no absorption or locked hearts | The bar fades out in about three quarters of a second, unless you are aiming at the target and it has a harmful effect |
+| The target is more than 32 blocks away or out of clear view | No bar |
+| The target is invisible, a sneaking player or a player hidden by team settings | No bar |
+| More than 12 targets could show a bar | Only 12 bars appear at once |
+| Two bars overlap | One moves up or disappears until there is room |
+| You are looking for your own bar | Your health is on the hotbar |
+| You are in spectator mode | No overhead bars |
+
+In a crowd, the target under your crosshair gets a bar first. Your most recent attacker comes next, followed by the closest targets.
 
 ## Multiplayer
 
-Install Heartwatch and Fabric API on your client to see the bars. If the server runs **Heartwatch alpha.10**, you must have the same version to join. Servers with Heartwatch can send mob absorption and effects that Minecraft sometimes leaves out.
-
-Use **alpha.10** on both sides to share short-lived effects and the overflow count. The server sends icons only for visible targets within 32 blocks. If someone crouches, turns invisible or disappears behind cover, their icons clear that same tick. Team rules that hide a player’s name also hide their icons.
-
-
 **Alpha for Fabric 26.4.1.** There is no public download yet.
+
+To see the bars, install Heartwatch and Fabric API on your client. If the server runs **Heartwatch alpha.10**, you must have the same version to join.
+
+A server with Heartwatch can send mob absorption and effects that Minecraft sometimes leaves out. With **alpha.10** on both sides, you also see short-lived effects and the count of effects that don't fit beside the bar.
+
+Effect icons don't reveal hidden players. The server sends them only for visible targets within 32 blocks. If someone crouches, turns invisible or goes behind cover, their icons clear that same tick. Team rules that hide a player’s name also hide their icons.
 
 ## Client colors
 
+Each player can choose their own palette.
 
-Open `config/heartsight.properties` after the first launch. Change any six-digit RGB value and restart Minecraft. Each player can use a different palette. Delete the file to restore all defaults on the next launch.
+1. Launch Minecraft once with Heartwatch installed.
+2. Open `config/heartsight.properties`.
+3. Change any six-digit RGB value from the table below.
+4. Restart Minecraft.
 
-The frame, empty space and end caps apply to ordinary and boss bars. White leaves effect icons in their original colors. For health and boss bars, remove a `.highlight` line to let Heartwatch derive the top edge from its fill.
+To restore every default, delete the file and launch the game again.
+
+`frame`, `empty` and `ends` apply to ordinary bars and boss bars. Leave `effects.tint` white to keep effect icons in their original colors. For health and boss bars, you can remove a `.highlight` line and Heartwatch will work out the top edge color from the fill.
 
 | Setting | Default | Changes |
 | --- | --- | --- |

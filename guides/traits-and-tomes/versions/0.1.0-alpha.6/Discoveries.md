@@ -1,6 +1,6 @@
 # Discoveries
 
-These traits start at rank zero when you unlock them. You choose where to spend each point.
+Some traits stay hidden until you do something specific in the world, such as taming an animal or surviving with a totem. A newly unlocked trait appears at rank zero, ready for you to spend points on it.
 
 | Trait | How to unlock | Effect per rank |
 | --- | --- | --- |
@@ -13,13 +13,17 @@ These traits start at rank zero when you unlock them. You choose where to spend 
 | ![](images/icon-smithing.png) **Smithing** | Repair a diamond item at an anvil | −6% anvil repair cost |
 | ![](images/icon-keen_edge.png) **Keen Edge** | Land a melee critical hit with Player Combat Evolved installed | +2 percentage points to your melee critical chance |
 
-Keen Edge takes a fully recovered sword, axe or melee trident from 5% to 25% at rank ten. Projectiles and secondary sweep hits don’t get this bonus.
+### How Keen Edge works
 
-Aegis changes how long a new effect lasts. At rank ten a 30-second harmful effect wears off in 15 seconds.
+A fully recovered sword, axe or melee trident starts with a 5% critical chance. Ten ranks raise it to 25%. Projectiles and secondary sweep hits don’t get this bonus.
+
+### How Aegis works
+
+Aegis shortens a harmful effect when you receive it. At rank ten, a 30-second effect wears off in 15 seconds.
 
 ## Unlocks that give a bonus point
 
-The first time you unlock one of these traits, you also get one permanent point. It goes straight to your balance. You can spend it on any discovered trait.
+The first time you unlock each of these six traits, you also get one permanent point. It goes straight to your balance and you can spend it on any discovered trait.
 
 | Trait | How to unlock | Effect per rank |
 | --- | --- | --- |
@@ -30,4 +34,6 @@ The first time you unlock one of these traits, you also get one permanent point.
 | ![](images/icon-pack_leader.png) **Pack Leader** | Tame every wolf variant | Your tamed animals deal 6% more damage |
 | ![](images/icon-undertow.png) **Undertow** | Help defeat an elder guardian | +6% swim speed |
 
-[How boss credit works](Leveling.md) | [Starting traits](Starting-Traits.md)
+You can earn a boss unlock by supporting your team. See [how boss credit works](Leveling.md#playing-together).
+
+For the traits you have from the beginning, see [Starting traits](Starting-Traits.md).

@@ -1,6 +1,6 @@
 # Configuration
 
-Edit `config/culltag.properties` on the server after first start. Run `/culltag reload` to apply changes.
+To change a setting, start the server once so the file exists, edit `config/culltag.properties` on the server, then run `/culltag reload`.
 
 | Key | Default | Effect |
 | --- | --- | --- |
@@ -10,7 +10,9 @@ Edit `config/culltag.properties` on the server after first start. Run `/culltag 
 | `cull_entity_nametags` | `true` | Include visible names on mobs and armor stands. Set to `false` for players only. |
 | `hide_player_waypoints` | `false` | Hide all player dots on the locator bar. Mob markers stay available. |
 
-A shorter interval makes changes appear sooner. Check [sweep time](Commands.md) before and after adjusting it. If the file becomes unreadable, the old settings stay active. Fix the file and reload before relying on toggles to persist.
+**Want names to react faster?** Lower `check_interval_ticks`. Compare the [sweep time](Commands.md) before and after the change.
+
+**Did a reload fail?** CullTag keeps the old settings if it cannot read the file. Fix the file and reload before you rely on `/culltag enable` or `/culltag disable` to persist.
 
 > **Private preview for Minecraft 26.3 (Goobers settings)**
 >
@@ -18,17 +20,30 @@ A shorter interval makes changes appear sooner. Check [sweep time](Commands.md) 
 
 ## Keep raid markers while hiding players
 
-In CullTag 1.1.4 or newer, add `hide_player_waypoints=true` to `config/culltag.properties`. Run `/culltag reload` and check that the reply shows the setting is true. Then run `/gamerule minecraft:locator_bar true`. Update servers running 1.1.3 to use this setting.
+You can leave the locator bar on for mob markers, such as pillagers marked by Raid Bar, and remove every player dot. This needs CullTag 1.1.4 or newer, so update any server still running 1.1.3.
 
-Players can receive markers from mobs such as pillagers marked by Raid Bar. They never appear as locator dots, even in the open or on the same team. This applies in every dimension. Other tracking tools such as an item compass can still reveal a player.
+1. Add `hide_player_waypoints=true` to `config/culltag.properties`.
+2. Run `/culltag reload` and check that the reply shows the setting is true.
+3. Run `/gamerule minecraft:locator_bar true`.
 
-The default is `false`. Changing the setting and reloading updates connected players immediately. The nametag commands `/culltag enable` and `/culltag disable` leave the locator setting alone. Before removing CullTag, switch the game rule off if you want player markers to stay hidden.
+Players then never appear as locator dots, even in the open or on the same team. This applies in every dimension. Other tracking tools such as an item compass can still reveal a player.
+
+The setting is `false` by default. Connected players see a change as soon as you reload. `/culltag enable` and `/culltag disable` only affect nametags and leave the locator setting alone.
+
+Before you remove CullTag, turn the game rule off if you want player markers to stay hidden.
 
 ## Transparent blocks
 
-Glass, panes, bars, chains, ladders, scaffolding, ice and frosted ice let names show through by default. Packed ice and blue ice can block them. The separate 26.4 build also treats brittle ice as transparent.
+| Block | Do names show through by default? |
+| --- | --- |
+| Glass, panes, bars, chains, ladders, scaffolding | Yes |
+| Ice and frosted ice | Yes |
+| Brittle ice | Yes, in the separate 26.4 build |
+| Packed ice and blue ice | No, they can block names |
 
-To make oak leaves transparent to CullTag, put this file in a server datapack at `data/culltag/tags/block/transparent.json`.
+You can add more blocks with a server datapack. This example makes oak leaves transparent to CullTag.
+
+1. Create `data/culltag/tags/block/transparent.json` in the datapack with this content.
 
 ```json
 {
@@ -37,4 +52,5 @@ To make oak leaves transparent to CullTag, put this file in a server datapack at
 }
 ```
 
-Run Minecraft's `/reload` to apply the datapack. Check the server log for the number of transparent blocks. A count of zero means even glass can block names.
+2. Run Minecraft's `/reload` to apply the datapack.
+3. Check the server log for the number of transparent blocks. If the count is zero, even glass can block names.

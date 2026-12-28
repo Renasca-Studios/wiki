@@ -1,12 +1,20 @@
 # Commands
 
+Every player can check their own gear. Changing gear, giving cores and reloading settings require gamemaster permission.
+
 ## Anyone
 
-Hold the item in your main hand and type **`/ascensioncores practice`**. The private chat report shows each rank as a number, along with progress, effects and charge. To check gear directly in your inventory, hover over it and hold **Shift**.
+To see how close a trait is to its next rank, hold the item in your main hand and run this command.
+
+```text
+/ascensioncores practice
+```
+
+Only you see the chat report. It shows each rank as a number, along with progress, effects and charge. For a quick check without a command, hover over the item in your inventory and hold **Shift**.
 
 ## Operators
 
-These commands require gamemaster permission. Gear commands affect the selected item. Try them on a spare item first.
+Gear commands change the item you have selected. Try them on a spare first, because lowering a tier can discard traits.
 
 | Command | Result |
 | --- | --- |
@@ -19,4 +27,12 @@ These commands require gamemaster permission. Gear commands affect the selected 
 | `/ascensioncores givecore chaos <count>` | Give yourself 1–64 Chaos Cores. |
 | `/ascensioncores reload` | Reload [settings](Configuration.md) and sync the rules to connected players. |
 
-For example, `/ascensioncores trait set life_steal 0.04` sets a 4% base on an eligible weapon. Pass a positive amount for a curse or discount too. Armory applies the negative sign. Omitting the amount uses the standard value.
+### Set a trait’s strength
+
+Hold an eligible weapon and run this to give Life Steal a 4% base.
+
+```text
+/ascensioncores trait set life_steal 0.04
+```
+
+Leave out the amount to use the standard value. For a curse or discount, still enter a positive number. Armory applies the negative sign.

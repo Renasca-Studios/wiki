@@ -1,64 +1,57 @@
 # Troubleshooting
 
-Start with `/culltag stats`. It answers most of these in one line.
+Run `/culltag stats` first. It answers most of these problems in one line. The command needs permission level 2.
 
-**Nothing is being hidden at all.**
+## Nothing is being hidden at all
 
-- `enabled=false` in the config, or `/culltag disable` was run and wrote it there.
-- Sweeps climbing with rays at zero means everything is out of range, in another dimension, or
-  filtered out as a spectator or invisible. Check `max_distance` against how far apart things
-  actually are.
-- Sweeps not climbing at all means the tick hook is not running, which usually means the mod
-  failed to load. Check the server log for a mixin error at startup; `culltag.mixins.json`
-  failing is fatal, so the server would not have started.
-- Two players in the same room with a clear view of each other are supposed to see each
-  other's nametags. That is the mod working.
+Two players in the same room with a clear view of each other are supposed to see each other's nametags. Test with a solid wall between you, then compare your stats with this table.
 
-**A nametag shows through glass, a pane or a fence.**
+| What you find | Cause | What to do |
+|---|---|---|
+| `enabled=false` in the config | Culling was turned off in the file or with `/culltag disable` | Run `/culltag enable` |
+| Sweeps climb but rays stay at zero | Everything is out of range, in another dimension, a spectator or invisible | Compare `max_distance` with how far apart things actually are |
+| Sweeps do not climb | The tick hook is not running, which usually means the mod failed to load | Check the server log for a mixin error at startup |
 
-Intended. Those blocks are in `#culltag:transparent` because you can see through them, and
-hiding a nametag behind something you can see through is the opposite of what the mod is for.
-Add blocks to, or remove them from, that tag with a datapack; see
-[Configuration](Configuration.md).
+A failure in `culltag.mixins.json` is fatal, so in that case the server would not have started.
 
-**A named mob's nametag still shows through walls.**
+## A nametag shows through glass, a pane or a fence
 
-- `cull_entity_nametags=false` in the config.
-- The mob is invisible. Invisible entities are deliberately never culled, so that hologram
-  armour stands stay readable.
+This is intended. Blocks in the `#culltag:transparent` tag let nametags show because you can see through them.
 
-**A nametag is stuck hidden.**
+Use a datapack to add blocks to the tag or remove them from it. See [Configuration](Configuration.md).
 
-- `/culltag disable` restores everything unconditionally, including overrides a client is
-  holding that the server has lost track of. If a nametag comes back on disable and gets stuck
-  again on enable, that is a bug worth reporting with the two positions involved.
-- After a hot jar swap, run `/culltag disable` then `/culltag enable`. Clients can be holding
-  overrides pushed by the previous jar that the new one knows nothing about.
+## A named mob's nametag still shows through walls
 
-**A nametag disappears when the target is only *nearly* behind cover.**
+- Check the config for `cull_entity_nametags=false`. Set it to `true` and run `/culltag reload`.
+- Check whether the mob is invisible. Invisible entities are never culled, which keeps hologram armour stands readable.
 
-The ray ends at the nametag, not the eyes, so what matters is whether the floating tag is
-reachable, not whether the body is. That is deliberate and matches what the client would
-draw.
+## A nametag is stuck hidden
 
-**Nametags flicker.**
+1. Run `/culltag disable`. This restores every nametag, including any that a client is still hiding after the server has lost track of it.
+2. Run `/culltag enable`.
+3. If the nametag gets stuck again, report it as a bug and include the two positions involved.
 
-- Check for [PassableFoliage](https://modrinth.com/mod/passable-foliage) or anything else that
-  changes block collision shapes on the client only. That is the usual cause and the reason
-  PassableFoliage is blocked outright.
-- Things sitting on the exact boundary of `max_distance` will flicker as they cross it.
-  Nothing to fix, but it explains the symptom.
+Do the same after a hot jar swap. Clients can still be hiding nametags on instructions from the previous jar, and the new jar knows nothing about them.
 
-**Performance.**
+## A nametag disappears when the target is only *nearly* behind cover
 
-`/culltag stats` reports average sweep time over the last 100 sweeps. If it is genuinely a
-problem, raise `check_interval_ticks` before lowering `max_distance`: the interval divides the
-whole cost, while the distance only trims the things at the edge. Turning off
-`cull_entity_nametags` is the other big lever if you have a lot of named visible mobs. Note
-that player cost grows with the square of how many players are close together, so a hundred
-players spread across a world is cheap and a hundred players in a lobby is not.
+The check looks at the floating nametag above the head. If a block covers the tag, it is hidden even when you can see part of the body. This is deliberate and matches what the client would draw.
 
-**A `culltag_hidden` team is in my `/team list`.**
+## Nametags flicker
 
-Left over from 1.1.x, which used it for a feature that no longer exists. It is deleted
-automatically the first time the server starts on a version newer than 1.1.1.
+- **Near trees or other blocks.** Look for [PassableFoliage](https://modrinth.com/mod/passable-foliage) or another mod that changes block collision shapes on the client only. This is the usual cause and the reason PassableFoliage is blocked outright.
+- **At one particular distance.** Things right on the edge of `max_distance` flicker as they cross it. There is nothing to fix.
+
+## Performance
+
+Check the average sweep time in `/culltag stats`, which covers the last 100 sweeps. If it is genuinely a problem, try these changes in order.
+
+1. Raise `check_interval_ticks`. This divides the whole cost.
+2. Turn off `cull_entity_nametags` if you have a lot of named visible mobs. This is the other big saving.
+3. Lower `max_distance`. This only removes the things at the edge of the range.
+
+Player cost grows with the square of how many players are close together. A hundred players spread across a world is cheap. A hundred players in a lobby is not.
+
+## A `culltag_hidden` team is in my `/team list`
+
+It is left over from 1.1.x, which used it for a feature that no longer exists. It is deleted automatically the first time the server starts on a version newer than 1.1.1.

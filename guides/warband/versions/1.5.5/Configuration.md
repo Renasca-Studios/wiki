@@ -1,10 +1,16 @@
 # Configuration
 
-Edit `config/warband.properties` on the server or in your singleplayer instance. Run `/warband reload` with Game Master permission. If the file can't be read or contains a non-finite number such as `NaN`, Warband keeps the last working settings. Check the log for the affected key.
+Follow these steps to change a setting.
+
+1. Open `config/warband.properties` on the server, or in your own instance for singleplayer.
+2. Edit the value and save the file.
+3. Run `/warband reload` with Game Master permission.
+
+If your change doesn't take effect, check the log for the affected key. Warband keeps the last working settings when the file can't be read or contains a non-finite number such as `NaN`.
 
 ## Profiles
 
-Choose a single `configProfile` value. Use `CUSTOM` if you want individual values to take priority.
+Set `configProfile` to one of these values. Pick `CUSTOM` if you want your individual settings to take priority.
 
 | Profile | Effect |
 | --- | --- |
@@ -12,9 +18,11 @@ Choose a single `configProfile` value. Use `CUSTOM` if you want individual value
 | `VANILLA_PLUS` | Fewer tactical mobs and smaller bonuses. Disables grudges, rivalries, bounty hunters, temporary blocks, boss abilities and horn commands. |
 | `FANTASY` | Sets squad, combat, multiplayer and anti-farm values. Check separate feature switches if you've changed profiles. |
 
-Older configs can use `SOFT` for `VANILLA_PLUS`. `RPG`, `BALANCED` and `BRUTAL` all select `FANTASY`.
+Profile names from older configs still work. `SOFT` selects `VANILLA_PLUS`. `RPG`, `BALANCED` and `BRUTAL` all select `FANTASY`.
 
 ## Regional difficulty
+
+Use these settings to control how quickly an area becomes dangerous, how long it stays that way and how much space around spawn is protected. [Difficulty](Difficulty.md) explains the score itself.
 
 | Key | Purpose |
 |-----|---------|
@@ -33,6 +41,8 @@ Older configs can use `SOFT` for `VANILLA_PLUS`. `RPG`, `BALANCED` and `BRUTAL` 
 
 ## Multiplayer
 
+These settings adjust fights for groups and the easier period after a death. See [Playing together](Multiplayer.md) for the default behavior.
+
 | Key | Purpose |
 |-----|---------|
 | `maxSmartMobsPerPlayer` | Local limit for tactical mobs before counting extra players. Default 24. |
@@ -46,7 +56,7 @@ Older configs can use `SOFT` for `VANILLA_PLUS`. `RPG`, `BALANCED` and `BRUTAL` 
 
 ## Siege and obstacles
 
-See [Siege and repairs](Siege-and-Repairs.md) for repair timing, player edits and the `minecraft:mob_griefing` rule.
+Choose whether mobs can dig, breach walls, climb or open doors. [Siege and repairs](Siege-and-Repairs.md) covers repair timing, player edits and the `minecraft:mob_griefing` rule.
 
 | Key | Purpose |
 |-----|---------|
@@ -63,12 +73,16 @@ See [Siege and repairs](Siege-and-Repairs.md) for repair timing, player edits an
 
 ## Alerts and sound
 
+Private cues reach only the player being tracked. Nearby players can hear the shared ones. See [what the alerts mean](Universal-Behaviors.md#what-the-alerts-mean).
+
 | Setting | Default behavior |
 | --- | --- |
 | `perceptionCuesEnabled=true` | Private sounds and particles when a mob searches for you or spots you |
 | `tacticalBarksEnabled=true` | Shared mob sounds for tactical actions |
 
 ## Ranged and projectile tuning
+
+If ranged mobs feel too fast or accurate, start here. These settings cover [skeleton bows](Skeletons.md#bow-timing), ghast volleys and blaze spreads.
 
 | Key | Purpose |
 |-----|---------|
@@ -80,7 +94,13 @@ See [Siege and repairs](Siege-and-Repairs.md) for repair timing, player edits an
 
 ## Modded mob support
 
-Many mobs that extend a matching vanilla class inherit its tactics automatically. To add a different mob, set `customMobPools` to the pool name, `>` and the entity ID. Separate IDs within a pool with commas and pools with a semicolon.
+Many modded mobs need no setup because they extend a vanilla class and inherit its tactics. For any other mob, add its entity ID to a pool in `customMobPools`.
+
+1. Write the pool name, then `>`, then the entity ID.
+2. Put a comma between IDs in the same pool.
+3. Put a semicolon between pools.
+
+This example adds one zombie and one spider.
 
 ```properties
 customMobPools=ZOMBIE_FAMILY>examplemod:armored_zombie;SPIDER>examplemod:giant_spider
@@ -88,13 +108,17 @@ customMobPools=ZOMBIE_FAMILY>examplemod:armored_zombie;SPIDER>examplemod:giant_s
 
 The available pools are `SPIDER`, `CAVE_SPIDER`, `ABSTRACT_SKELETON`, `STRAY`, `BOGGED`, `RANGED_ATTACK`, `ZOMBIE_FAMILY`, `CREEPER`, `ENDERMAN`, `ABSTRACT_PIGLIN`, `BLAZE`, `WITCH`, `SLIME_FAMILY`, `HOGLIN_FAMILY`, `ILLAGER_LIKE`, `PHANTOM`, `GUARDIAN`, `SHULKER`, `GHAST`, `RAVAGER`, `WARDEN`.
 
-Illager mods are handled separately, through entity-type tags. See [Compatibility](Compatibility.md#adding-another-illager-mod-yourself).
+Illager mods use entity type tags. Follow the steps in [Compatibility](Compatibility.md#adding-another-illager-mod-yourself) to add one.
 
 ## Translation
 
-Warband ships English and Spanish (Spain) for raid warnings, faction reports and command replies. Clients without the language files see English. A resource pack can override `assets/warband/lang/en_us.json` or `es_es.json`. Keep numbered placeholders such as `%1$s` when translating names and messages.
+Raid warnings, faction reports and command replies come in English and Spanish (Spain). Clients without the language files see English.
+
+To change the text, override `assets/warband/lang/en_us.json` or `es_es.json` in a resource pack. Keep numbered placeholders such as `%1$s` when you translate names and messages.
 
 ## Tactics and debug
+
+Turn off a single tactic by name, or switch off a whole group of behaviors. This section also sets the minimum difficulty for spawner mobs.
 
 | Key | Purpose |
 |-----|---------|
@@ -108,6 +132,8 @@ Warband ships English and Spanish (Spain) for raid warnings, faction reports and
 | `naturalJockeyMinDifficulty` | Difficulty required before a mob is smart enough to form a jockey. Default `0.35`. |
 
 ## Illager War
+
+Control factions, grudges, strongholds and raids separately. [The Illager War](Illager-War.md) describes how each one plays.
 
 | Key | Purpose |
 |-----|---------|
@@ -131,13 +157,15 @@ Warband ships English and Spanish (Spain) for raid warnings, faction reports and
 
 ## Other settings
 
-`goatHornCommandEnabled` toggles [goat horn effects](Iron-Golems.md). The file also covers squad size, stat bonuses, encounter pacing, anti-farm thresholds and XP scaling.
+Use `goatHornCommandEnabled` to turn [goat horn effects](Iron-Golems.md#goat-horns) on or off. You can also find settings in the file for squad size, stat bonuses, encounter pacing, anti-farm thresholds and XP scaling.
 
 ## Bosses
+
+Each boss has its own switch. The attacks are listed in [Bosses](Bosses.md).
 
 | Key | Purpose |
 |-----|---------|
 | `witherAbilitiesEnabled` | Toggle Warband phase abilities for the Wither. Default `true`. |
 | `enderDragonAbilitiesEnabled` | Toggle Warband phase abilities for the Ender Dragon. Default `true`. Auto-suppressed if [True Ending](https://modrinth.com/mod/true-ending) is loaded as either the Fabric mod or the datapack. |
 
-If the new keys are absent, Warband uses the old `bossAbilitiesEnabled` value as the default for both.
+An older config may only have `bossAbilitiesEnabled`. Warband uses that value as the default for both bosses until the new keys are present.

@@ -1,28 +1,29 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Squad tactics | Warband 1.5.0 | Renasca Wiki</title><meta name="description" content="Squad tactics in Warband for Minecraft 26.2. Warband mobs above difficulty 0.20 can spawn as coordinated squads with internal roles, a shared blackboard, and group AI.">
+    <title>Squad tactics | Warband 1.5.0 | Renasca Wiki</title><meta name="description" content="Squad tactics in Warband for Minecraft 26.2. Mobs track you, call for help and break through your defenses. Learn what to expect from each one.">
     <link rel="canonical" href="https://renasca-studios.github.io/wiki/warband/v/1.5.0/squad-system/">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://renasca-studios.github.io/wiki/warband/v/1.5.0/squad-system/">
     <meta property="og:site_name" content="Renasca Wiki">
     <meta property="og:title" content="Squad tactics | Warband 1.5.0 | Renasca Wiki">
-    <meta property="og:description" content="Squad tactics in Warband for Minecraft 26.2. Warband mobs above difficulty 0.20 can spawn as coordinated squads with internal roles, a shared blackboard, and group AI.">
+    <meta property="og:description" content="Squad tactics in Warband for Minecraft 26.2. Mobs track you, call for help and break through your defenses. Learn what to expect from each one.">
     <meta property="og:image" content="https://renasca-studios.github.io/wiki/assets/market.webp">
     <meta property="og:image:alt" content="The market in Buried Kingdom">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","@id":"https://renasca-studios.github.io/wiki/warband/v/1.5.0/squad-system/#page","url":"https://renasca-studios.github.io/wiki/warband/v/1.5.0/squad-system/","name":"Squad tactics | Warband 1.5.0","headline":"Squad tactics | Warband 1.5.0","description":"Squad tactics in Warband for Minecraft 26.2. Warband mobs above difficulty 0.20 can spawn as coordinated squads with internal roles, a shared blackboard, and group AI.","inLanguage":"en","publisher":{"@type":"Organization","@id":"https://renasca-studios.github.io/#organization","name":"Renasca Studios","url":"https://renasca-studios.github.io/"},"isPartOf":{"@type":"WebSite","@id":"https://renasca-studios.github.io/#website","name":"Renasca Studios","url":"https://renasca-studios.github.io/"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Renasca Wiki","item":"https://renasca-studios.github.io/wiki/"},{"@type":"ListItem","position":2,"name":"Warband 1.5.0","item":"https://renasca-studios.github.io/wiki/warband/v/1.5.0/"},{"@type":"ListItem","position":3,"name":"Squad tactics","item":"https://renasca-studios.github.io/wiki/warband/v/1.5.0/squad-system/"}]},"about":{"@type":"SoftwareApplication","name":"Warband","softwareVersion":"1.5.0","applicationCategory":"GameApplication","softwareRequirements":"Minecraft 26.2"}}</script>
-    <link rel="icon" href="/wiki/assets/renasca.svg"><link rel="stylesheet" href="/wiki/assets/wiki.css?v=f49c435e67">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","@id":"https://renasca-studios.github.io/wiki/warband/v/1.5.0/squad-system/#page","url":"https://renasca-studios.github.io/wiki/warband/v/1.5.0/squad-system/","name":"Squad tactics | Warband 1.5.0","headline":"Squad tactics | Warband 1.5.0","description":"Squad tactics in Warband for Minecraft 26.2. Mobs track you, call for help and break through your defenses. Learn what to expect from each one.","inLanguage":"en","publisher":{"@type":"Organization","@id":"https://renasca-studios.github.io/#organization","name":"Renasca Studios","url":"https://renasca-studios.github.io/"},"isPartOf":{"@type":"WebSite","@id":"https://renasca-studios.github.io/#website","name":"Renasca Studios","url":"https://renasca-studios.github.io/"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Renasca Wiki","item":"https://renasca-studios.github.io/wiki/"},{"@type":"ListItem","position":2,"name":"Warband 1.5.0","item":"https://renasca-studios.github.io/wiki/warband/v/1.5.0/"},{"@type":"ListItem","position":3,"name":"Squad tactics","item":"https://renasca-studios.github.io/wiki/warband/v/1.5.0/squad-system/"}]},"about":{"@type":"SoftwareApplication","name":"Warband","softwareVersion":"1.5.0","applicationCategory":"GameApplication","softwareRequirements":"Minecraft 26.2"}}</script>
+    <link rel="icon" href="/wiki/assets/renasca.svg"><link rel="stylesheet" href="/wiki/assets/wiki.css?v=a447f2f1d8">
     <script defer src="/wiki/assets/wiki.js?v=d7930ff34f"></script>
     </head><body><a class="skip" href="#content">Skip to content</a><header><nav class="top" aria-label="Main">
     <a class="studio" href="https://renasca-studios.github.io/" target="_blank" rel="noopener noreferrer"><span>Renasca Studios</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 21 21 3M4.5 3H21v16.5"/></svg></a>
     <a class="mark" href="/wiki/" aria-label="Renasca Wiki home"><img width="58" height="58" alt="" src="/wiki/assets/renasca.svg"></a>
     <div><button type="button" class="search" aria-label="Search the wiki" aria-haspopup="dialog" aria-keyshortcuts="/"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><span>Search guides and items</span><kbd>/</kbd></button><a class="discord" href="https://discord.gg/rJez3V6mTR" target="_blank" rel="noopener noreferrer">Discord <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 21 21 3M4.5 3H21v16.5"/></svg></a></div>
-  </nav></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide measure"><aside><a class="back" href="/wiki/">← All mods</a><div class="guide-name"><img class="mod-icon" src="/wiki/assets/warband.webp" alt=""><a href="/wiki/warband/v/1.5.0/">Warband</a></div>
+  </nav></header><dialog aria-label="Search guides and items"><div class="query"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides and items" autocomplete="off" aria-label="Search" autofocus><button aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button></div><div class="results"></div></dialog><main class="guide measure"><div class="guide-head"><div class="trail"><a class="back" href="/wiki/">All mods</a>
+        <div class="guide-name"><img class="mod-icon" src="/wiki/assets/warband.webp" alt=""><a href="/wiki/warband/v/1.5.0/">Warband</a></div></div>
         <div class="editions" data-games="26.2"><label>Minecraft <select aria-label="Minecraft version" id="minecraft"><option value="26.4.1" data-target="/wiki/warband/squad-system/" data-cf="https://www.curseforge.com/minecraft/mc-mods/warband/files/10638217" data-mr="https://modrinth.com/mod/warband/version/KjWA4IO8" data-jar="https://cdn.modrinth.com/data/d0onuC0a/versions/KjWA4IO8/warband-1.5.6%2B26.4.jar" data-version="1.5.6">26.4.1</option><option value="26.4" data-target="/wiki/warband/squad-system/" data-cf="https://www.curseforge.com/minecraft/mc-mods/warband/files/10638217" data-mr="https://modrinth.com/mod/warband/version/KjWA4IO8" data-jar="https://cdn.modrinth.com/data/d0onuC0a/versions/KjWA4IO8/warband-1.5.6%2B26.4.jar" data-version="1.5.6">26.4</option><option value="26.3" data-target="/wiki/warband/squad-system/" data-cf="https://www.curseforge.com/minecraft/mc-mods/warband/files/10620901" data-mr="https://modrinth.com/mod/warband/version/Z29Xq4Rd" data-jar="https://cdn.modrinth.com/data/d0onuC0a/versions/Z29Xq4Rd/warband-1.5.6%2B26.3.jar" data-version="1.5.6">26.3</option><option value="26.2" data-target="/wiki/warband/v/1.5.0/squad-system/" data-cf="https://www.curseforge.com/minecraft/mc-mods/warband/files/8882911" data-mr="https://modrinth.com/mod/warband/version/Tn92Rn7a" data-jar="https://cdn.modrinth.com/data/d0onuC0a/versions/Tn92Rn7a/warband-1.5.0%2B26.2.jar" data-version="1.5.0" selected>26.2</option><option value="26.1.2" data-target="/wiki/warband/v/1.4.0/squad-system/" data-cf="https://www.curseforge.com/minecraft/mc-mods/warband/files/8538198" data-mr="https://modrinth.com/mod/warband/version/L3ipmf6e" data-jar="https://cdn.modrinth.com/data/d0onuC0a/versions/L3ipmf6e/warband-1.4.0.jar" data-version="1.4.0">26.1.2</option><option value="26.1.1" data-target="/wiki/warband/v/1.4.0/squad-system/" data-cf="https://www.curseforge.com/minecraft/mc-mods/warband/files/8538198" data-mr="https://modrinth.com/mod/warband/version/L3ipmf6e" data-jar="https://cdn.modrinth.com/data/d0onuC0a/versions/L3ipmf6e/warband-1.4.0.jar" data-version="1.4.0">26.1.1</option><option value="26.1" data-target="/wiki/warband/v/1.4.0/squad-system/" data-cf="https://www.curseforge.com/minecraft/mc-mods/warband/files/8538198" data-mr="https://modrinth.com/mod/warband/version/L3ipmf6e" data-jar="https://cdn.modrinth.com/data/d0onuC0a/versions/L3ipmf6e/warband-1.4.0.jar" data-version="1.4.0">26.1</option></select></label><div class="version">Mod version <span class="release">1.5.0</span></div><div class="downloads">
     <a class="jar" href="https://cdn.modrinth.com/data/d0onuC0a/versions/Tn92Rn7a/warband-1.5.0%2B26.2.jar" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download .jar</a>
-    <div><a class="mr" href="https://modrinth.com/mod/warband/version/Tn92Rn7a" target="_blank" rel="noopener noreferrer">Modrinth <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 21 21 3M4.5 3H21v16.5"/></svg></a><a class="cf" href="https://www.curseforge.com/minecraft/mc-mods/warband/files/8882911" target="_blank" rel="noopener noreferrer">CurseForge <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 21 21 3M4.5 3H21v16.5"/></svg></a></div></div></div>
-        <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
+    <div><a class="mr" href="https://modrinth.com/mod/warband/version/Tn92Rn7a" target="_blank" rel="noopener noreferrer">Modrinth <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 21 21 3M4.5 3H21v16.5"/></svg></a><a class="cf" href="https://www.curseforge.com/minecraft/mc-mods/warband/files/8882911" target="_blank" rel="noopener noreferrer">CurseForge <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 21 21 3M4.5 3H21v16.5"/></svg></a></div></div></div></div><aside><button type="button" class="show-nav" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Guide pages</button>
         <nav id="sections" aria-label="Warband guide"><a  href="/wiki/warband/v/1.5.0/">Getting started</a><details open><summary>Combat &amp; tactics</summary><a  href="/wiki/warband/v/1.5.0/difficulty/">Difficulty</a><a aria-current="page" href="/wiki/warband/v/1.5.0/squad-system/">Squad tactics</a><a  href="/wiki/warband/v/1.5.0/universal-behaviors/">Detection &amp; alerts</a><a  href="/wiki/warband/v/1.5.0/multiplayer/">Multiplayer</a></details><details><summary>Overworld mobs</summary><a  href="/wiki/warband/v/1.5.0/zombies-and-drowned/">Zombies and drowned</a><a  href="/wiki/warband/v/1.5.0/skeletons/">Skeletons</a><a  href="/wiki/warband/v/1.5.0/creepers/">Creepers</a><a  href="/wiki/warband/v/1.5.0/spiders/">Spiders</a><a  href="/wiki/warband/v/1.5.0/slimes/">Slimes</a><a  href="/wiki/warband/v/1.5.0/phantoms/">Phantoms</a><a  href="/wiki/warband/v/1.5.0/iron-golems/">Iron golems</a></details><details><summary>Raids &amp; bosses</summary><a  href="/wiki/warband/v/1.5.0/illager-war/">Illager war</a><a  href="/wiki/warband/v/1.5.0/bosses/">Bosses</a></details><details><summary>Other mobs</summary><a  href="/wiki/warband/v/1.5.0/blazes-and-witches/">Blazes and witches</a><a  href="/wiki/warband/v/1.5.0/hoglins/">Hoglins</a><a  href="/wiki/warband/v/1.5.0/piglins/">Piglins</a><a  href="/wiki/warband/v/1.5.0/endermen/">Endermen</a><a  href="/wiki/warband/v/1.5.0/extended-mobs/">Extended mobs</a></details><details><summary>Setup &amp; commands</summary><a  href="/wiki/warband/v/1.5.0/commands/">Commands</a><a  href="/wiki/warband/v/1.5.0/configuration/">Configuration</a><a  href="/wiki/warband/v/1.5.0/compatibility/">Compatibility</a></details></nav></aside><article id="content" tabindex="-1"><h1 id="squad-system">Squad System</h1>
-<p>Warband mobs above difficulty 0.20 can spawn as coordinated squads with internal roles, a shared blackboard, and group AI.</p>
+<p>Above difficulty 0.20, mobs can spawn as squads that share a target and split into roles. Kill the leader to break the squad. The others run for about 8 seconds before they steady themselves and attack again.</p>
+<nav class="contents" aria-label="On this page"><div><b>On this page</b><ul><li><a href="#roles">Roles</a></li><li><a href="#tiered-intelligence">Tiered intelligence</a></li><li><a href="#what-a-squad-shares">What a squad shares</a></li><li><a href="#squad-formation">Squad formation</a></li><li><a href="#cap">Cap</a></li></ul></div></nav>
 <h2 id="roles">Roles</h2>
 <table>
 <thead>
@@ -50,21 +51,9 @@
 </tr>
 </tbody>
 </table>
-<p><code>Skirmisher</code> is preserved in save data for compatibility but no longer assigned procedurally - it collapses into Marksman behavior.</p>
-<h2 id="what-a-squad-shares">What a squad shares</h2>
-<p>A squad is a runtime blackboard, not a persisted thing. It holds:</p>
-<ul>
-<li><strong>Members list</strong></li>
-<li><strong>Visible target</strong> (cached, refreshed every 5 ticks via line-of-sight from squadmates)</li>
-<li><strong>Last-known position</strong> of the target (kept ~12 seconds after losing sight)</li>
-<li><strong>Morale</strong> (drops when leader falls, regenerates while leader is alive)</li>
-<li><strong>Routing flag</strong> (set when leader dies)</li>
-<li><strong>Backup cooldown</strong> (30 seconds between reinforcement calls)</li>
-<li><strong>Threat pressure</strong> in multiplayer, so squads can choose between visible players without dogpiling one target forever</li>
-</ul>
-<p>Nearby squads can share last-known-position intel in a short radius. This is not global knowledge: it only spreads between active squads close enough to plausibly hear or see the fight.</p>
+<p>You may see <code>Skirmisher</code> in save data. It is kept for compatibility, is no longer assigned procedurally and behaves like Marksman.</p>
 <h2 id="tiered-intelligence">Tiered intelligence</h2>
-<p>Not every mob deserves the full tactical kit. Warband splits stamped mobs into two families:</p>
+<p>Warband sorts stamped mobs into two families. A mob's family tells you whether it will charge or try to outmaneuver you.</p>
 <h3 id="simple-family">Simple family</h3>
 <ul>
 <li>Zombies (not Drowned)</li>
@@ -72,7 +61,7 @@
 <li>Slimes and Magma Cubes</li>
 <li>Hoglins and Zoglins</li>
 </ul>
-<p>These get the basics only: follow the squad target, regroup near squadmates, call backup if hurt, investigate last-known positions. <strong>No</strong> kite, flank, break-line-of-sight, or retreat. They commit to the fight.</p>
+<p>These mobs commit to the fight. They follow the squad's target, stay near squadmates, call backup when hurt and investigate where you were last seen. They do <strong>not</strong> kite, flank, break line of sight or retreat.</p>
 <h3 id="smart-family">Smart family</h3>
 <ul>
 <li>Drowned</li>
@@ -85,18 +74,35 @@
 <li>Phantoms</li>
 <li>Most extended mobs (Guardian, Shulker, etc.)</li>
 </ul>
-<p>These get the full kit: kite, flank, break LOS, retreat at low HP, investigate, regroup, call backup, plus their family-specific tactics.</p>
-<h2 id="squad-formation">Squad formation</h2>
-<p>When a naturally-spawned smart-eligible mob passes the squad-chance roll, Warband either:</p>
+<p>These mobs have everything the simple family does. They can also kite, flank, break line of sight and use tactics specific to their type. Retreating at low health is part of this kit, but <a href="/wiki/warband/v/1.5.0/universal-behaviors/">Universal Behaviors</a> limits it to illagers, piglins and drowned.</p>
+<h2 id="what-a-squad-shares">What a squad shares</h2>
+<p>Break line of sight to make a squad search for you. It remembers your last-known position for about 12 seconds after losing sight.</p>
+<p>While it is active, a squad keeps track of the following.</p>
 <ul>
-<li>Adds it to a nearby existing squad (within 18 blocks, similar mob family, ~45% chance at diff &gt;=0.35), or</li>
-<li>Starts a fresh squad. At diff &gt;=0.45 the fresh squad spawns 2-5 additional squadmates of the same type to flesh out the formation.</li>
+<li><strong>Members</strong> of the squad.</li>
+<li><strong>Visible target</strong>, refreshed every 5 ticks from what squadmates can see.</li>
+<li><strong>Last-known position</strong> of that target.</li>
+<li><strong>Morale</strong>, which drops when the leader falls and recovers while a leader is alive.</li>
+<li><strong>Routing</strong>, which begins when the leader dies.</li>
+<li><strong>Backup cooldown</strong>, which leaves 30 seconds between calls for reinforcements.</li>
+<li><strong>Threat pressure</strong> in multiplayer, so the squad can choose between visible players without dogpiling one forever.</li>
 </ul>
-<p>The squad-chance curve ramps from <code>naturalSquadChanceMin</code> at diff 0.20 to <code>naturalSquadChanceMax</code> at diff 0.70. Defaults: 0.35 to 0.60.</p>
+<p>This information exists only while the game is running and is not saved. Active squads can pass your last-known position to each other if they are close enough to plausibly hear or see the fight.</p>
+<h2 id="squad-formation">Squad formation</h2>
+<p>A naturally spawned mob that is eligible must first pass the squad-chance roll. Warband then does one of two things.</p>
+<ul>
+<li><strong>Joins an existing squad.</strong> The squad must be within 18 blocks and from a similar mob family. The chance is about 45% from difficulty 0.35.</li>
+<li><strong>Starts a new squad.</strong> From difficulty 0.45, a new squad also spawns 2-5 extra members of the same type.</li>
+</ul>
+<p>The squad chance climbs from <code>naturalSquadChanceMin</code> at difficulty 0.20 to <code>naturalSquadChanceMax</code> at 0.70. The defaults are 0.35 and 0.60.</p>
 <h2 id="cap">Cap</h2>
-<p>To prevent runaway lag, Warband enforces smart-mob budgets. In solo or with multiplayer features disabled, this is <code>maxSmartMobsPerPlayer</code> near the closest player. With multiplayer features enabled, the budget is area-based and increases by <code>multiplayerSmartMobsPerExtraPlayer</code> for each additional nearby active player.</p>
-<p>Spawns above the budget fall through to vanilla/stat-only behavior instead of receiving tactical AI.</p>
-</article></main>
+<p>Warband limits the number of tactical mobs to prevent runaway lag.</p>
+<ul>
+<li><strong>In solo play, or with multiplayer features off</strong>, the limit is <code>maxSmartMobsPerPlayer</code> near the closest player.</li>
+<li><strong>With multiplayer features on</strong>, the limit applies to the area and grows by <code>multiplayerSmartMobsPerExtraPlayer</code> for each additional nearby active player.</li>
+</ul>
+<p>Mobs over the limit still spawn, with vanilla behavior and stat changes only.</p>
+<p class="onward">Read <a href="/wiki/warband/v/1.5.0/universal-behaviors/">Detection &amp; alerts</a> next</p></article></main>
     <footer><div class="measure">
   <a class="signature" href="https://renasca-studios.github.io/" target="_blank" rel="noopener noreferrer"><img width="47" height="47" alt="" src="/wiki/assets/renasca.svg"> Renasca Studios</a>
   <div>

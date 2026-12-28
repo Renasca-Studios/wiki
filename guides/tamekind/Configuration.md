@@ -1,12 +1,20 @@
 # Configuration
 
-Tamekind creates `config/tamekind.properties` on first launch. Existing files are preserved on upgrade. Add a missing key on its own line if you want to change its default.
+Tamekind's settings are in `config/tamekind.properties`, which the mod creates on first launch.
 
-Run `/tamekind reload` after editing the file. A failed reload keeps every active setting and preserves the file for repair. On startup an invalid file leaves the built-in defaults active. Fix the key named in the message and reload again. A successful reload reads missing keys from the built-in defaults and clears temporary profiles.
+To change a setting:
+
+1. Open the file and edit the value. If the key is missing, add it on its own line.
+2. Save the file and run `/tamekind reload`.
+3. If the reload fails, fix the key named in the message and reload again.
+
+A failed reload keeps every active setting and leaves your file in place for repair. If the file is invalid at startup, Tamekind runs on its built-in defaults until you fix it and reload.
+
+Upgrading preserves your existing file. A successful reload uses the built-in default for any missing key and clears temporary profiles.
 
 ## Accepted values
 
-Use `true` or `false` for switches. Values ignore surrounding spaces. Numbers must be finite. The allowed bounds include both endpoints.
+Use `true` or `false` for switches. Numbers must be finite, and both ends of each range below are allowed. Spaces around a value are ignored.
 
 | Settings | Limits |
 | --- | --- |
@@ -22,11 +30,9 @@ Use `true` or `false` for switches. Values ignore surrounding spaces. Numbers mu
 | Speed settings, panic multipliers, `stampedeKnockback`, `panicSoundVolume`, `mountFoodTrustMultiplier`, `crouchFeedTrustMultiplier`, `sentinelAlertRadiusMultiplier`, `isolationAlertMultiplier` | 0 to 8, except `limpSpeedMultiplier` which is a fraction |
 | Other decimal settings | 0 to 1, including trust gains and thresholds, body condition, size variation, `stampedeHerdScaling` and probabilities |
 
-Habitat and escape searches skip unloaded chunks. At maximum range one shelter search can still inspect up to 14,157 positions. Lower the horizontal radius first if dense herds cost too much server time.
-
 ## Profiles
 
-Use one of these temporary presets.
+Try a profile to change the overall feel of the mod without editing the file.
 
 ```
 /tamekind profile vanilla+
@@ -40,39 +46,71 @@ Use one of these temporary presets.
 | `realism` | moderate ranges with habitat, stampedes and daily rhythm |
 | `simulation` | wider ranges and more frequent distance checks |
 
-A profile changes the running game. The next reload reapplies file settings and clears the active preset label. Opt-in features have their own settings.
+Profiles are temporary. The next reload returns to the settings in your file and clears the active preset label. [Opt-in features](#opt-in-systems) have their own settings.
 
 ## Common settings
 
-The generated file documents the remaining options.
+This section covers the settings players change most. The generated file documents the rest.
 
 ### Master switches
 
-`enabled=false` stops Tamekind behaviour. Switches for individual systems include `herdEnabled`, `alertEnabled`, `panicEnabled`, `habitatEnabled`, `trustEnabled`, `stampedeEnabled`, `dailyRhythmEnabled`, `babyAnchoringEnabled`, `parentGuardEnabled` and `homeReturnEnabled`.
+Set `enabled=false` to stop all Tamekind behaviour. To turn off one system, set its switch to `false`.
 
-`predatorTurfConflictEnabled=false` stops Tamekind's wolf-versus-fox pursuit and flight. Vanilla targeting can still occur.
+| System | Switch |
+| --- | --- |
+| Herds | `herdEnabled` |
+| Alerts | `alertEnabled` |
+| Panic | `panicEnabled` |
+| Habitat | `habitatEnabled` |
+| Trust | `trustEnabled` |
+| Stampedes | `stampedeEnabled` |
+| Daily rhythm | `dailyRhythmEnabled` |
+| Babies staying near adults | `babyAnchoringEnabled` |
+| Parents guarding young | `parentGuardEnabled` |
+| Returning home | `homeReturnEnabled` |
+
+Set `predatorTurfConflictEnabled=false` to stop wolves and foxes chasing or fleeing each other through Tamekind. Vanilla targeting can still occur.
 
 ### Farm safety
 
-The flags `respectLeashedAnimals`, `respectMountedAnimals`, `respectNamedAnimals`, `respectBreedingAnimals` and `respectTamedAnimals` default to true. They prevent Tamekind movement goals from starting and interrupt a current movement goal when its animal becomes exempt. Tamed mounts such as horses, llamas and camels count too. Feeding and trust can still work for these animals.
+**Which animals are left alone?** Five settings protect farm animals and pets from Tamekind movement goals. All default to true.
 
-New configs have no breeding limit. With `breedingCrowdControlEnabled=true`, animals in the same pen count toward `breedingCrowdHardLimit` (24 by default) within `breedingCrowdRadius` (6 blocks). The soft limit is ignored. At the limit, a message explains why the feed failed. You keep your food. Growth and pet healing remain available.
+- `respectLeashedAnimals`
+- `respectMountedAnimals`
+- `respectNamedAnimals`
+- `respectBreedingAnimals`
+- `respectTamedAnimals`, which also covers tamed mounts such as horses, llamas and camels
 
-Nest visits, wallowing and searches for grass use `dailyRhythmEnabled` and `grazeSearchRadius` (5 blocks). A hen can return to a nest she remembers within `herdSearchRadius`. Only animals fleeing together add force to a stampede. Simultaneous collisions give each target one combined shove.
+A protected animal won't start a Tamekind movement goal. If it becomes protected partway through one, that goal stops. Feeding and trust can still work.
 
-`calmerBreedingTrustThreshold` no longer affects riding speed. Passive trust requires sight and uses `idleBondRadius` (8 blocks) and `idleBondTickInterval` (600 ticks).
+**Can I limit breeding in a pen?** New configs have no breeding limit. Set `breedingCrowdControlEnabled=true` to add one. Animals in the same pen within `breedingCrowdRadius` (6 blocks) count toward `breedingCrowdHardLimit` (24 by default). The soft limit is ignored.
 
-With `territorialRetaliationEnabled`, adults count only kills they see. By default, three kills with no more than five minutes between them trigger a warning of up to 10 ticks. `cullVengeanceTicks` controls how long animals remember that warning (two minutes by default). More kills refresh the memory without extending the pause.
+At the limit, a message explains why the feed failed and you keep your food. You can still feed babies to help them grow and feed pets to heal them.
 
-Both grass consumption and crop trampling require the `minecraft:mob_griefing` game rule. You can disable this rule and still see animals grazing.
+**Will animals damage grass or crops?** Eating grass blocks and trampling crops both require the `minecraft:mob_griefing` game rule. With the rule off, you can still see animals grazing.
+
+**How far do animals look for farm spots?** Nest visits, wallowing and grass searches use `dailyRhythmEnabled` and `grazeSearchRadius` (5 blocks). A hen can return to a nest she remembers within `herdSearchRadius`.
+
+**How hard does a stampede push?** Only animals fleeing together add force. When several hit a target at once, it takes one combined shove.
+
+**How does passive trust work?** The animal must see you within `idleBondRadius` (8 blocks). Trust builds on the `idleBondTickInterval` timer (600 ticks). `calmerBreedingTrustThreshold` no longer affects riding speed.
+
+**What happens after repeated kills?** With `territorialRetaliationEnabled`, adults count only the kills they see. By default, three kills with no more than five minutes between them trigger a warning of up to 10 ticks. Animals remember that warning for `cullVengeanceTicks` (two minutes by default). More kills refresh the memory without extending the pause.
 
 ### Performance
 
-Most behaviour runs within `fullAiRange` (48 blocks). `simpleAiRange` and `hibernateRange` handle more distant tiers. `shelterSearchRadius` (15) controls the width and depth searched for cover. `shelterVerticalRadius` controls the height searched.
+If dense herds cost too much server time, lower `shelterSearchRadius` first. At maximum range, one shelter search can still inspect up to 14,157 positions. Habitat and escape searches skip unloaded chunks.
+
+| Setting | What it controls |
+| --- | --- |
+| `fullAiRange` (48 blocks) | The range where most behaviour runs |
+| `simpleAiRange` and `hibernateRange` | The more distant simulation tiers |
+| `shelterSearchRadius` (15) | The width and depth searched for cover |
+| `shelterVerticalRadius` | The height searched for cover |
 
 ### Opt-in systems
 
-Each of the following defaults to false.
+These systems are off until you set their keys to `true`.
 
 | Key | What it adds |
 |---|---|
@@ -83,4 +121,10 @@ Each of the following defaults to false.
 
 ### Debugging
 
-`debugLogs` logs the goal table with collisions once per config load, narrates alpha handovers with the resulting scale, and names the source of every hit an animal takes. See [Troubleshooting](Troubleshooting.md).
+Turn on `debugLogs` to record these details in the log.
+
+- The goal table with collisions, once per config load
+- Alpha handovers and the resulting scale
+- The source of every hit an animal takes
+
+[Troubleshooting](Troubleshooting.md) covers common problems.

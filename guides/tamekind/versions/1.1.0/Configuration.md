@@ -1,46 +1,14 @@
 # Configuration
 
-Tamekind creates `config/tamekind.properties` on first launch. Existing files are preserved on upgrade. Add a missing key on its own line if you want to change its default.
+Tamekind's settings are in `config/tamekind.properties`, which it creates on first launch.
 
-Run `/tamekind reload` after editing the file. A failed reload keeps every active setting and preserves the file for repair. On startup an invalid file leaves the built-in defaults active. Fix the key named in the message and reload again. A successful reload reads missing keys from the built-in defaults and clears temporary profiles.
+1. Open the file and change a value. If the key is missing, add it on its own line.
+2. Save the file and run `/tamekind reload`.
+3. If the reload fails, fix the key named in the message and reload again.
 
-## Accepted values
+A failed reload keeps every active setting and leaves your file in place for repair. If the file is invalid at startup, the built-in defaults are active until you fix it.
 
-Use `true` or `false` for switches. Values ignore surrounding spaces. Numbers must be finite. The allowed bounds include both endpoints.
-
-| Settings | Limits |
-| --- | --- |
-| `shelterSearchRadius`, `grazeSearchRadius`, `drinkSearchRadius` | 0 to 16 blocks horizontally |
-| `shelterVerticalRadius` | 0 to 6 blocks above and below |
-| `panicCandidateCount`, `panicEscapeDistance`, `panicDropCheckDepth` | 1 to 32 candidates, 1 to 32 blocks away, 0 to 12 blocks down |
-| Other configured animal search radii | 0 to 64 blocks. Threat scans stop at 96 blocks after modifiers |
-| `fullAiRange`, `simpleAiRange`, `hibernateRange` | 0 to 512 blocks in ascending order, ties allowed |
-| `homeReturnMinDistance`, `homeReturnMaxDistance` | 0 to 256 blocks, minimum no greater than maximum |
-| Crowd limits, minimum herd sizes, `cullVengeanceThreshold` | 0 to 4096. Set the hard crowd limit to 0 to disable the check. Otherwise keep the soft limit at or below the hard limit |
-| Timers and intervals | 0 to 51,840,000 ticks. Some goals enforce a minimum delay |
-| `seasonLengthDays`, `breedingSeason` | 1 to 36,500 days and one of `spring`, `summer`, `autumn`, `winter` or `any` |
-| Speed settings, panic multipliers, `stampedeKnockback`, `panicSoundVolume`, `mountFoodTrustMultiplier`, `crouchFeedTrustMultiplier`, `sentinelAlertRadiusMultiplier`, `isolationAlertMultiplier` | 0 to 8, except `limpSpeedMultiplier` which is a fraction |
-| Other decimal settings | 0 to 1, including trust gains and thresholds, body condition, size variation, `stampedeHerdScaling` and probabilities |
-
-Habitat and escape searches skip unloaded chunks. At maximum range one shelter search can still inspect up to 14,157 positions. Lower the horizontal radius first if dense herds cost too much server time.
-
-## Profiles
-
-Use one of these temporary presets.
-
-```
-/tamekind profile vanilla+
-/tamekind profile realism
-/tamekind profile simulation
-```
-
-| Profile | Character |
-|---|---|
-| `vanilla+` | short ranges with herding, alerts, panic and trust. Disables habitat, stampedes and daily rhythm |
-| `realism` | moderate ranges with habitat, stampedes and daily rhythm |
-| `simulation` | wider ranges and more frequent distance checks |
-
-A profile changes the running game. The next reload reapplies file settings and clears the active preset label. Opt-in features have their own settings.
+Upgrading preserves your existing file. A successful reload uses the built-in default for any missing key and clears temporary profiles.
 
 ## Common settings
 
@@ -48,21 +16,51 @@ The generated file documents the remaining options.
 
 ### Master switches
 
-`enabled=false` stops Tamekind behaviour. Switches for individual systems include `herdEnabled`, `alertEnabled`, `panicEnabled`, `habitatEnabled`, `trustEnabled`, `stampedeEnabled`, `dailyRhythmEnabled`, `babyAnchoringEnabled`, `parentGuardEnabled` and `homeReturnEnabled`.
+Set `enabled=false` to stop all Tamekind behavior. To turn off one system, use its own switch.
+
+| System | Switch |
+|---|---|
+| Herds | `herdEnabled` |
+| Alerts | `alertEnabled` |
+| Panic | `panicEnabled` |
+| Habitat | `habitatEnabled` |
+| Trust | `trustEnabled` |
+| Stampedes | `stampedeEnabled` |
+| Daily rhythm | `dailyRhythmEnabled` |
+| Baby anchoring | `babyAnchoringEnabled` |
+| Parent guarding | `parentGuardEnabled` |
+| Returning home | `homeReturnEnabled` |
 
 `predatorTurfConflictEnabled=false` stops Tamekind's wolf-versus-fox pursuit and flight. Vanilla targeting can still occur.
 
 ### Farm safety
 
-The flags `respectLeashedAnimals`, `respectMountedAnimals`, `respectNamedAnimals`, `respectBreedingAnimals` and `respectTamedAnimals` default to true. They prevent Tamekind movement goals from starting and interrupt a current movement goal when its animal becomes exempt. Tamed mounts such as horses, llamas and camels count too. Feeding and trust can still work for these animals.
+**Keeping animals where you put them.** These flags all default to true.
 
-`breedingCrowdControlEnabled` checks the number of same-species animals nearby when an ordinary feed would begin breeding. The chance of refusing increases between `breedingCrowdSoftLimit` and `breedingCrowdHardLimit`. Refusal leaves the food with the player. Growth and pet healing remain available.
+- `respectLeashedAnimals`
+- `respectMountedAnimals`
+- `respectNamedAnimals`
+- `respectBreedingAnimals`
+- `respectTamedAnimals`, which also covers tamed mounts such as horses, llamas and camels
 
-Both grass consumption and crop trampling require the `minecraft:mob_griefing` game rule. You can disable this rule and still see animals grazing.
+They prevent Tamekind movement goals from starting. If an animal becomes exempt while moving, they interrupt its current movement goal. Feeding and trust can still work for these animals.
+
+**Limiting crowded pens.** With `breedingCrowdControlEnabled`, an ordinary feed that would begin breeding first checks how many animals of the same species are nearby. The chance of refusal increases between `breedingCrowdSoftLimit` and `breedingCrowdHardLimit`. You keep the food if the animal refuses. Growth and pet healing remain available.
+
+**Protecting grass and crops.** Grass consumption and crop trampling both require the `minecraft:mob_griefing` game rule. Turn the rule off and you can still see animals grazing.
 
 ### Performance
 
-Most behaviour runs within `fullAiRange` (48 blocks). `simpleAiRange` and `hibernateRange` handle more distant tiers. `shelterSearchRadius` (15) controls the width and depth searched for cover. `shelterVerticalRadius` controls the height searched.
+If a large farm slows the server, lower these ranges.
+
+| Setting | What it controls |
+|---|---|
+| `fullAiRange` | Range where most behavior runs (48 blocks) |
+| `simpleAiRange`, `hibernateRange` | More distant tiers |
+| `shelterSearchRadius` | Width and depth searched for cover (15) |
+| `shelterVerticalRadius` | Height searched for cover |
+
+Lower the horizontal shelter radius first if dense herds cost too much server time. At maximum range one shelter search can still inspect up to 14,157 positions. Habitat and escape searches skip unloaded chunks.
 
 ### Opt-in systems
 
@@ -77,4 +75,46 @@ Each of the following defaults to false.
 
 ### Debugging
 
-`debugLogs` logs the goal table with collisions once per config load, narrates alpha handovers with the resulting scale, and names the source of every hit an animal takes. See [Troubleshooting](Troubleshooting.md).
+Turn on `debugLogs` to record three things in the log.
+
+- The goal table with collisions, once per config load
+- Alpha handovers with the resulting scale
+- The source of every hit an animal takes
+
+See [Troubleshooting](Troubleshooting.md) for when to use it.
+
+## Profiles
+
+Profiles let you try a different overall feel without editing the file. Run one of these commands.
+
+```
+/tamekind profile vanilla+
+/tamekind profile realism
+/tamekind profile simulation
+```
+
+| Profile | Character |
+|---|---|
+| `vanilla+` | short ranges with herding, alerts, panic and trust. Disables habitat, stampedes and daily rhythm |
+| `realism` | moderate ranges with habitat, stampedes and daily rhythm |
+| `simulation` | wider ranges and more frequent distance checks |
+
+Profiles are temporary presets that change the running game. The next reload reapplies your file settings and clears the active preset label. Opt-in features have their own settings.
+
+## Accepted values
+
+Use `true` or `false` for switches. Numbers must be finite. Spaces around a value are ignored. The lowest and highest numbers in each range are allowed.
+
+| Settings | Limits |
+| --- | --- |
+| `shelterSearchRadius`, `grazeSearchRadius`, `drinkSearchRadius` | 0 to 16 blocks horizontally |
+| `shelterVerticalRadius` | 0 to 6 blocks above and below |
+| `panicCandidateCount`, `panicEscapeDistance`, `panicDropCheckDepth` | 1 to 32 candidates, 1 to 32 blocks away, 0 to 12 blocks down |
+| Other configured animal search radii | 0 to 64 blocks. Threat scans stop at 96 blocks after modifiers |
+| `fullAiRange`, `simpleAiRange`, `hibernateRange` | 0 to 512 blocks in ascending order, ties allowed |
+| `homeReturnMinDistance`, `homeReturnMaxDistance` | 0 to 256 blocks, minimum no greater than maximum |
+| Crowd limits, minimum herd sizes, `cullVengeanceThreshold` | 0 to 4096. Set the hard crowd limit to 0 to disable the check. Otherwise keep the soft limit at or below the hard limit |
+| Timers and intervals | 0 to 51,840,000 ticks. Some goals enforce a minimum delay |
+| `seasonLengthDays`, `breedingSeason` | 1 to 36,500 days and one of `spring`, `summer`, `autumn`, `winter` or `any` |
+| Speed settings, panic multipliers, `stampedeKnockback`, `panicSoundVolume`, `mountFoodTrustMultiplier`, `crouchFeedTrustMultiplier`, `sentinelAlertRadiusMultiplier`, `isolationAlertMultiplier` | 0 to 8, except `limpSpeedMultiplier` which is a fraction |
+| Other decimal settings | 0 to 1, including trust gains and thresholds, body condition, size variation, `stampedeHerdScaling` and probabilities |

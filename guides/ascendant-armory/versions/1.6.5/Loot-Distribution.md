@@ -1,27 +1,52 @@
 # Loot and drop rates
 
-## Where to look
+For the best odds, open ancient city chests, bastion treasure chests and end city treasure. They have four times the standard Ascension Core chance and are the only loot here that can hold Chaos Cores.
 
-Core drops and traits on gear roll separately. Each successful core roll gives one core with [default settings](Configuration.md).
+All rates on this page use the [default settings](Configuration.md).
+
+## Where to look
 
 | Source | Ascension Core | Chaos Core | Chance an eligible item has traits |
 | --- | ---: | ---: | ---: |
 | Standard loot | 5% | None | 40% |
 | Treasure loot | 20% | 10% | 60% |
 
-**Treasure loot** covers ancient city chests, bastion treasure chests and end city treasure. Buried treasure and shipwreck treasure use standard rates.
+Cores and gear traits roll separately. Each successful core roll gives one core.
 
-**Standard loot** includes Abandoned Camp barrels and both chest types, dungeons, mineshafts, strongholds, temples, outposts, village smithies and trial chambers. Regular and ominous vault rewards each get one Ascension Core roll per reward.
+**Treasure loot** comes from these places.
+
+- Ancient city chests
+- Bastion treasure chests
+- End city treasure
+
+**Standard loot** comes from these places.
+
+- Abandoned Camp barrels and both chest types
+- Dungeons, mineshafts, strongholds, temples and outposts
+- Village smithies
+- Trial chambers
+- Buried treasure and shipwreck treasure
+
+Regular and ominous vaults roll once for an Ascension Core on each reward.
 
 ## Hostile mobs
 
-- Each occupied hand or armor slot adds **0.25 percentage points** to the Ascension Core chance. A sword and helmet give a single 0.5% chance.
-- Even an unarmed enemy has a separate **0.4% chance** to drop one Chaos Core. Mob drops must be enabled.
-- With Warband, mobs at or above difficulty 0.45 can give an Ascension bonus. Squad members add another 0.4 percentage points. Leaders can also give a Chaos bonus. Farm suppression removes the Warband bonus.
+Mob drops must be enabled.
+
+| Core | Chance from a hostile mob |
+| --- | --- |
+| Ascension Core | **0.25 percentage points** for each occupied hand or armor slot |
+| Chaos Core | A separate **0.4%**, even if the mob is unarmed |
+
+A mob with a sword and helmet has a single 0.5% chance to drop an Ascension Core.
+
+### Warband bonuses
+
+With Warband installed, mobs at or above difficulty 0.45 can give an Ascension bonus. Squad members add another 0.4 percentage points. Leaders can also give a Chaos bonus. Farm suppression removes the Warband bonus.
 
 ## How rare is gear with three traits?
 
-These odds apply per eligible item. A chest with no equipment cannot produce a three-trait item.
+About 1 in 30 eligible items from standard loot has three traits. In treasure loot it's about 1 in 12. These odds apply to each eligible item, so a chest with no equipment can't give you one.
 
 | Traits on the item | Standard | Treasure |
 | ---: | ---: | ---: |
@@ -30,4 +55,6 @@ These odds apply per eligible item. A chest with no equipment cannot produce a t
 | 2 | 9.51% | 17.14% |
 | 3 | 3.33% | 8.57% |
 
-For each additional trait, the odds are 35% of the preceding count in standard loot and 50% in treasure. Lowering the maximum trait count redistributes the same overall chance across the remaining counts. Traits that come with new loot add no [salvage credit](Anvil-Mechanics.md#salvage).
+For each additional trait, the odds are 35% of the preceding count in standard loot and 50% in treasure. If a server lowers the maximum trait count, the same overall chance is spread across the counts that remain.
+
+Traits that come with new loot add no [salvage credit](Anvil-Mechanics.md#salvage).

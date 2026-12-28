@@ -1,19 +1,27 @@
 # Saving your gear
 
-1. Carry the gear you want to keep. Dreambound saves your inventory, armor, offhand and [supported accessories](Mod-Compatibility.md).
-2. Sleep through the night in a regular bed that sets your spawn. Leaving early cancels the save. A straw bed skips the night without moving your checkpoint.
-3. Check `/dreambound preview` before you leave. Each new save replaces the previous one.
+Sleep through the night in a regular bed that sets your spawn. That saves your XP, inventory, armor, offhand and [supported accessories](Mod-Compatibility.md), and replaces your previous save.
+
+1. Put on or carry everything you want to keep.
+2. Get into the bed and stay there until the night is over. Leaving early cancels the save.
+3. Run `/dreambound preview` before you leave to check what was saved.
+
+On the road, use a straw bed to skip the night without moving your checkpoint.
 
 ## Daytime saves
 
-If the server enables `allowDaytimeCheckpoint`, right-click either half of your bound bed during the day. At a different bed, the first click sets your spawn. Click again to save.
+You can only save during the day if the server enables [`allowDaytimeCheckpoint`](Configuration.md), which is off by default. Right-click either half of the bed you're bound to. At a different bed, the first click sets your spawn and the second click saves.
 
 ## Respawn anchors
 
-Bind your spawn to a charged anchor in the Nether. Adding glowstone or clicking the same bound anchor again leaves your save unchanged. The final charge covers one last respawn.
+In the Nether, bind your spawn to a charged anchor to save. Adding glowstone or clicking the same bound anchor again leaves that save unchanged.
+
+The anchor's final charge covers one last respawn.
 
 ## After death
 
-In 1.2.3, matching items return to the slots they occupied at death, up to your saved total. For example, a helmet you saved in your hotbar and later equipped comes back on your head. New loot drops at the death site or goes to a compatible grave. By default you can use the same save again.
+You get back matching items you were still carrying, up to the total you saved. New loot drops at the death site or goes to a compatible grave.
 
-[Items, XP and repeated deaths](Rules-and-Edge-Cases.md) | [Server settings](Configuration.md)
+In 1.2.3, items return to the slots they occupied when you died. If you saved a helmet in your hotbar and later put it on, it comes back on your head.
+
+By default you can use the same save again. See [items, XP and repeated deaths](Rules-and-Edge-Cases.md) for the detailed rules.

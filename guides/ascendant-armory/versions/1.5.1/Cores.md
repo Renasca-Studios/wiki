@@ -1,8 +1,10 @@
 # Cores
 
+Use an **Ascension Core** to raise your gear’s tier. Use a **Chaos Core** to replace a trait you don’t want. You can craft both or find them in the world.
+
 ## Ascension Core
 
-Craft one with **four gold ingots** and **one emerald**. Pick up a gold ingot to unlock the recipe.
+Craft one with **four gold ingots** and **one emerald**. Picking up a gold ingot unlocks the recipe.
 
 | | | |
 | --- | --- | --- |
@@ -10,11 +12,11 @@ Craft one with **four gold ingots** and **one emerald**. Pick up a gold ingot to
 | Gold ingot | Emerald | Gold ingot |
 | | Gold ingot | |
 
-Put the gear on the left of an anvil and the cores on the right. Each upgrade raises the [tier](Tiers.md) by one. You can choose a trait when a new slot opens.
+At an anvil, put your gear on the left and the cores on the right. Each upgrade raises the [tier](Tiers.md) by one, and higher tiers cost more cores. When a new slot opens, you can [choose its trait](Anvil-Mechanics.md#level-up).
 
 ## Chaos Core
 
-Craft one with **four amethyst shards**, **four ender pearls** and **one Ascension Core**. Getting an Ascension Core unlocks this recipe.
+Craft one with **four amethyst shards**, **four ender pearls** and **one Ascension Core**. Getting an Ascension Core unlocks the recipe.
 
 | | | |
 | --- | --- | --- |
@@ -22,8 +24,16 @@ Craft one with **four amethyst shards**, **four ender pearls** and **one Ascensi
 | Ender pearl | Ascension Core | Ender pearl |
 | Amethyst shard | Ender pearl | Amethyst shard |
 
-One Chaos Core replaces the last trait. Two replace the last two. **Split the stack first** if you want to keep the traits above them. [Check the anvil preview](Anvil-Mechanics.md#reroll) before paying.
+Chaos Cores work from the bottom of the trait list. One core replaces the last trait and two replace the last two.
+
+**Split the stack before you put it in the anvil** if you want to keep the traits higher up. [Check the preview](Anvil-Mechanics.md#reroll) before paying.
 
 ## Finding cores
 
-Search Abandoned Camp barrels and chests, trial vaults and village smithies for Ascension Cores. Ancient cities, bastion treasure and end cities can also give you Chaos Cores. Even an unarmed hostile mob can drop a Chaos Core. [See the odds](Loot-Distribution.md).
+| Where to look | Ascension Cores | Chaos Cores |
+| --- | --- | --- |
+| Abandoned Camp barrels and chests, trial vaults, village smithies | Yes | No |
+| Ancient cities, bastion treasure, end cities | Yes | Yes |
+| [Hostile mobs](Loot-Distribution.md#hostile-mobs) | Yes, with a chance for each piece of equipment | Yes, even from an unarmed mob |
+
+[Loot and drop rates](Loot-Distribution.md) lists the odds for each source.

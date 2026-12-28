@@ -1,12 +1,12 @@
 # Configuration
 
-`config/tamekind.properties`, generated on first run with **every key commented in place**. That file is the reference, not this page: it is generated from the code, so it can never drift out of date the way a wiki table would.
+Most players only need to pick a profile. For finer control, edit `config/tamekind.properties`, which Tamekind creates the first time it runs.
 
-Changes apply on world reload, `/tamekind reload`, or restart.
+To apply an edit, run `/tamekind reload`, reload the world or restart.
 
 ## Profiles
 
-The fastest way to configure Tamekind is not to. Pick a profile:
+A profile sets a matching group of values with one command.
 
 ```
 /tamekind profile vanilla+
@@ -20,29 +20,52 @@ The fastest way to configure Tamekind is not to. Pick a profile:
 | `realism` | the default shape. Everything on at moderate ranges |
 | `simulation` | everything on, wider ranges, more frequent level-of-detail recalculation |
 
-A profile sets a coherent group of values at once. Individual keys in the file still win on next load.
+Individual keys in the file still override the profile the next time the config loads.
 
 ## The keys worth knowing
 
-Out of a hundred-odd keys, these are the ones that change the experience most.
+The file has more than a hundred keys. The ones below change the experience most.
 
 ### Master switches
 
-`enabled` is the kill switch. Then one per subsystem: `herdEnabled`, `alertEnabled`, `panicEnabled`, `habitatEnabled`, `trustEnabled`, `stampedeEnabled`, `dailyRhythmEnabled`, `babyAnchoringEnabled`, `parentGuardEnabled`, `homeReturnEnabled`.
+Set `enabled` to false to turn off all of Tamekind. To turn off one part, use its own switch.
 
-If another mod already does panic or shelter better, turn off that one subsystem rather than the whole mod.
+| Part of the mod | Key |
+|---|---|
+| Herds | `herdEnabled` |
+| Alerts | `alertEnabled` |
+| Panic | `panicEnabled` |
+| Habitat | `habitatEnabled` |
+| Trust | `trustEnabled` |
+| Stampedes | `stampedeEnabled` |
+| Daily rhythm | `dailyRhythmEnabled` |
+| Babies staying near adults | `babyAnchoringEnabled` |
+| Parents guarding hurt babies | `parentGuardEnabled` |
+| Returning home | `homeReturnEnabled` |
+
+If you prefer another mod's panic or shelter behaviour, switch off that part here and keep the rest of Tamekind running.
 
 ### Farm safety
 
-`respectLeashedAnimals`, `respectMountedAnimals`, `respectNamedAnimals`, `respectBreedingAnimals`, `respectTamedAnimals`. All true by default. **Leave them true** unless you specifically want Tamekind moving animals a player has claimed.
+These keys stop Tamekind from moving animals a player has claimed. All five are true by default.
+
+- `respectLeashedAnimals`
+- `respectMountedAnimals`
+- `respectNamedAnimals`
+- `respectBreedingAnimals`
+- `respectTamedAnimals`
+
+**Leave them true** unless you want Tamekind to move those animals.
 
 ### Performance
 
-`fullAiRange` (48) is the big one: most behaviour only runs inside it. `simpleAiRange` and `hibernateRange` handle the tiers beyond. `shelterSearchRadius` (15) scales cubically and is the most expensive single scan in the mod.
+Start with `fullAiRange`, which is 48 by default. Most behaviour only runs inside this range. `simpleAiRange` and `hibernateRange` control the tiers farther out.
+
+`shelterSearchRadius` is 15 by default and controls the most expensive single scan in the mod. Its cost scales cubically, so a small change makes a large difference.
 
 ### Opt-in systems
 
-Off by default, because each changes the game in a way not everyone wants:
+These are off by default because not everyone wants the changes they make.
 
 | Key | What it adds |
 |---|---|
@@ -52,8 +75,14 @@ Off by default, because each changes the game in a way not everyone wants:
 
 ### Debugging
 
-`debugLogs` logs the goal table with collisions once per config load, narrates alpha handovers with the resulting scale, and names the source of every hit an animal takes. See [Troubleshooting](Troubleshooting.md).
+Turn on `debugLogs` to record
+
+- the goal table and its collisions, once per config load
+- each change of alpha and the resulting scale
+- the source of every hit an animal takes
+
+[Troubleshooting](Troubleshooting.md) shows how to enable it and what to look for.
 
 ## Why there is no full table here
 
-Tamekind has over a hundred keys and the properties file documents each one where it lives. Duplicating that here would create a second source of truth that goes stale, so the wiki covers the shape and the file covers the detail.
+Look in `config/tamekind.properties` for the complete list. **Every key has a comment beside it** explaining what it does. The file is generated from the mod's code, so it always matches the version you are running.

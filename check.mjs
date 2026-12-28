@@ -176,7 +176,7 @@ assert(jewelry.some(piece=>piece.title==='Pestilence Ring' && piece.href.endsWit
 assert(!jewelry.some(item=>item.title==="Keystone Amulet"));
 const grindstone=read('docs/ascendant-armory/anvil-mechanics/index.html');
 assert(!/id="salvage"|Destroy item|refundPercent/.test(grindstone));
-assert(grindstone.includes('ordinary enchantments') && grindstone.includes('keeps your Armory traits'));
+assert(grindstone.includes('removes ordinary enchantments') && grindstone.includes('keep the item, its Armory traits and their progress'));
 const optional=jewelry.filter(item=>item.text.includes('Requires Boons & Blights'));
 const baseItems=jewelry.filter(item=>!item.text.includes('Requires Boons & Blights'));
 const ringCount=baseItems.filter(item=>item.title.endsWith(' Ring')).length;

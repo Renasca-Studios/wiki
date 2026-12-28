@@ -1,10 +1,6 @@
 # Piglins
 
-Covers all `AbstractPiglin` (Piglin and Piglin Brute).
-
-## Classification
-
-Smart family. Squad-eligible. Marksman role for piglins carrying crossbows, Bruiser otherwise.
+Hurting one piglin can make its squadmates faster and stronger. This starts at difficulty 0.35, earlier than most tactics. The rules here cover Piglins and Piglin Brutes (all `AbstractPiglin`).
 
 ## Tactics
 
@@ -14,10 +10,14 @@ Smart family. Squad-eligible. Marksman role for piglins carrying crossbows, Brui
 | **Pressure Unreachable** | diff >=0.35 | Will reposition to keep pressure on perched targets. |
 
 ## Why piglins get tactics earlier
-Piglin Social fires at the lowest tactic threshold in the mod (0.35) because the social structure is core to vanilla piglin identity. The other ranged-mob tactics (skeleton smoke, blaze hover, witch support) wait until 0.45+, when the difficulty band is more clearly hostile.
+Piglins already act as a group in vanilla, so Piglin Social starts at 0.35, the lowest tactic threshold in the mod. Skeleton smoke, blaze hover and witch support wait until 0.45 or higher, when the area is more clearly hostile.
+
+## Classification
+
+Piglins are in the smart family and can form squads. A piglin with a crossbow is a Marksman. Any other piglin is a Bruiser.
 
 ## Family rules
-Piglins and Piglin Brutes share friendly-fire immunity. Zombified Piglins do **not** count as the same family - they belong with the zombie family.
+Piglins and Piglin Brutes cannot hurt each other with friendly fire. Zombified Piglins do **not** belong to this family. They count as [zombies](Zombies-and-Drowned.md).
 
 ## Stat buffs
-Standard. Piglins keep their vanilla gold-armor behavior and Crossbow accuracy, just with the linear stat scaling on top.
+Piglins get the standard stat buffs, which scale linearly with difficulty. Their vanilla response to gold armor and their crossbow accuracy are unchanged.

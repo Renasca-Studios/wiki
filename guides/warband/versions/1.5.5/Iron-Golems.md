@@ -1,36 +1,49 @@
 # Iron Golems and Snow Golems
 
-Warband can strengthen golems within 96 blocks of a player at difficulty 0.20 or higher.
+Golems near you can become much tougher defenders. Warband can strengthen any golem within 96 blocks of a player where the [difficulty](Difficulty.md) is 0.20 or higher.
+
+In a raid, sound a [goat horn](#goat-horns) to give them more help.
 
 ## Iron Golem
 
 ### Stat enhancements (scaled by local difficulty)
-- Max Health: up to +80%
-- Attack Damage: up to +40%
-- Movement Speed: up to +10%
-- Knockback Resistance: up to +45% (flat add)
 
-A one-time top-up adds the gained max-HP value to current HP so the golem doesn't get stronger but stay damaged.
+| Stat | Bonus |
+| --- | --- |
+| Max Health | Up to +80% |
+| Attack Damage | Up to +40% |
+| Movement Speed | Up to +10% |
+| Knockback Resistance | Up to +45% (flat add) |
+
+Each golem receives the upgrade once. Its current health rises by the same amount as its maximum health, so the new hearts arrive filled. This top-up also happens only once.
 
 ### Combat
-- **Golem Defend**: priority target acquisition (defends villagers and the local player against hostile mobs).
-- **Golem Spin**: a sweep attack for when surrounded by multiple attackers.
 
-Each golem receives the upgrade once.
+- **Golem Defend** makes the golem prioritize hostile mobs that threaten villagers and the local player.
+- **Golem Spin** is a sweep attack it uses when several attackers surround it.
 
 ## Snow Golem
 
-Snow golems gain extra health, armor, speed and range.
+Snow golems also defend villagers and nearby players. They can take more punishment and notice targets from farther away.
 
-- Max Health: up to **+250%**
-- Movement Speed: up to +20%
-- Armor: up to +6 (flat add)
-- Follow Range: up to +75%
-
-They also defend villagers and nearby players.
+| Stat | Bonus |
+| --- | --- |
+| Max Health | Up to **+250%** |
+| Movement Speed | Up to +20% |
+| Armor | Up to +6 (flat add) |
+| Follow Range | Up to +75% |
 
 ## Goat horns
 
-Sound a goat horn to help golems in a raid. Nearby golems gain Speed I and Resistance I for 12 seconds. Warband illagers in the same area gain Glowing and Weakness for eight seconds. Those targeting you lose that target and can choose again.
+Sound a goat horn when raiders and golems are both close to you.
 
-The effect reaches 32 blocks in each horizontal direction and 16 blocks above and below you. Each player has a 20-second cooldown for the effect. The server can disable it with `goatHornCommandEnabled=false`.
+| Who is nearby | Effect | Duration |
+| --- | --- | --- |
+| Golems | Speed I and Resistance I | 12 seconds |
+| Warband illagers | Glowing and Weakness | Eight seconds |
+
+Illagers targeting you also lose that target. They can choose you again.
+
+The effect reaches 32 blocks in each horizontal direction and 16 blocks above and below you. Each player has a 20-second cooldown for it.
+
+Server owners can disable the effect with `goatHornCommandEnabled=false`.

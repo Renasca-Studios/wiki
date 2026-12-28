@@ -1,8 +1,12 @@
 # Commands
 
-All under `/tamekind`, operator-only, and all read the **nearest animal** unless stated otherwise. Labels are deliberately terse and match the log output, because these are diagnostics rather than player-facing text.
+Stand next to the animal you want to check, then run a `/tamekind` command. Commands read the **nearest animal** unless the table says otherwise, and you need operator permission to use them.
+
+The output is short and technical. Its labels match the ones in the log so you can compare the two.
 
 ## Diagnostics
+
+If an animal never does something you expect, **start with `/tamekind goals`**. [Troubleshooting](Troubleshooting.md) explains how to read the result.
 
 | Command | Shows |
 |---|---|
@@ -17,8 +21,6 @@ All under `/tamekind`, operator-only, and all read the **nearest animal** unless
 | `config` | every config value as loaded |
 | `profile` | the active profile |
 
-**`goals` is the one to reach for first** when a behaviour never fires. See [Troubleshooting](Troubleshooting.md).
-
 ## Changing things
 
 | Command | Effect |
@@ -30,6 +32,6 @@ All under `/tamekind`, operator-only, and all read the **nearest animal** unless
 | `profile <name>` | switches to `vanilla+`, `realism` or `simulation` |
 | `reload` | re-reads `config/tamekind.properties` and re-logs the goal table |
 
-`reload` does not need a restart, which makes it the fast way to turn `debugLogs` on mid-session.
+`reload` works without a restart. Use it to turn on `debugLogs` in the middle of a session.
 
-`forget` deliberately keeps an animal's inherited scale. Descent is not a memory it can be talked out of.
+`forget` does not change an animal's size. The scale it inherited from its parents stays.

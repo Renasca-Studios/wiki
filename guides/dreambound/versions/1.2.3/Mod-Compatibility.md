@@ -1,33 +1,47 @@
 # Mod compatibility
 
-See [installation](Home.md#installation) for required dependencies. These integrations are optional. Some mods need client installs too.
+Dreambound has optional support for Ascendant Armory gear, Universal Graves, and accessories from Trinkets Updated and Ohmega. Some of these mods need client installs too. For the mods Dreambound requires, see [installation](Home.md#installation).
 
 ## Ascendant Armory
 
-With **Dreambound 1.2.2 or 1.2.3**, earning stars in Ascendant Armory keeps your checkpoint valid. Your gear retains its current durability, kills, practice and remaining charge. Spent charge stays spent.
+**Save again whenever you change a piece of gear.** Fighting with it is fine. On Dreambound 1.2.2 or 1.2.3, earning stars keeps your checkpoint valid, and the item keeps its current durability, kills, practice and remaining charge. Spent charge stays spent.
 
-**Save again after changing gear.** In Armory 1.6.1 and 1.6.2, this includes adding or replacing a trait and choosing an Ascendant effect at the anvil. Armory 1.6.2 can verify automatic conversions of older four- and five-trait items. If you update a world, check the converted gear and refresh your checkpoint before fighting.
+| Armory version | When to save again |
+| --- | --- |
+| 1.6.1 and 1.6.2 | After changing gear, including adding or replacing a trait or choosing an Ascendant effect at the anvil |
+| 1.5.1 | After a tier upgrade or reroll |
 
-In Armory 1.5.1, save again after a tier upgrade or reroll. On Dreambound 1.2.2, keep the item in its saved slot. If Armory cannot verify the changes, [ordinary matching rules](Rules-and-Edge-Cases.md) apply. Salvaging destroys the item permanently.
+Armory 1.6.2 can verify automatic conversions of older four- and five-trait items. After updating a world, check the converted gear and refresh your checkpoint before fighting.
+
+On Dreambound 1.2.2, keep the item in its saved slot. If Armory cannot verify the changes, [ordinary matching rules](Rules-and-Edge-Cases.md) apply. Salvaging destroys the item permanently.
 
 ## Universal Graves
 
-[Universal Graves](https://modrinth.com/mod/universal-graves) can collect unprotected items. For saved containers, only the surplus goes to the grave. Items the grave rejects can drop at the death site.
+[Universal Graves](https://modrinth.com/mod/universal-graves) can collect the items Dreambound doesn't protect. If you added loot to a saved container, only the surplus goes to the grave. Items the grave rejects can drop at the death site.
 
-`enableUniversalGravesCompat` uses spare inventory slots to pass extra container contents and, in 1.2.3, unprotected trinkets to the grave. Turning it off still lets the grave collect normal drops. Use `debugUniversalGravesCompat` to trace transfers.
+Leave `enableUniversalGravesCompat` on to pass extra container contents to the grave through spare inventory slots. In 1.2.3 this also covers unprotected trinkets. With it off, the grave still collects normal drops. Turn on `debugUniversalGravesCompat` to trace transfers in the log.
 
-Universal Graves controls `giveGraveCompass`. If the compass displaces an item, check your inventory or the ground at respawn.
+The grave compass comes from the Universal Graves setting `giveGraveCompass`. If it displaces an item, check your inventory or the ground at respawn.
 
 ## Trinkets Updated
 
-[Trinkets Updated](https://modrinth.com/mod/trinkets-updated) works automatically. In 1.2.3, saved trinkets can move between inventory and enabled accessory slots, including cosmetic slots. Protected pieces return where you wore or carried them at death. With Universal Graves enabled, unprotected trinkets go to the grave when there’s room. The rest drop at the death site.
+[Trinkets Updated](https://modrinth.com/mod/trinkets-updated) works automatically. What happens to your trinkets depends on your Dreambound version.
 
-In 1.2.2, keep trinkets in their saved slots. Unprotected trinkets drop at death.
+| Dreambound | Saved trinkets | Unprotected trinkets |
+| --- | --- | --- |
+| 1.2.3 | Can move between inventory and enabled accessory slots, including cosmetic slots. They return where you wore or carried them at death. | With Universal Graves enabled, they go to the grave when there's room. The rest drop at the death site. |
+| 1.2.2 | Keep them in their saved slots. | They drop at death. |
 
 ## Ohmega
 
-[Ohmega](https://modrinth.com/mod/ohmega) handles unprotected accessories under its own death rules. Extra contents from protected accessory containers drop at the death site. If the API is unavailable, Dreambound logs a warning and leaves those slots to Ohmega. Use Ohmega 1.5.23 for this integration. Support for the 1.6.0 beta is unconfirmed.
+Use [Ohmega](https://modrinth.com/mod/ohmega) 1.5.23 for this integration. Support for the 1.6.0 beta is unconfirmed.
+
+Ohmega handles unprotected accessories under its own death rules. If a protected accessory is a container, any extra contents drop at the death site.
+
+If the API is unavailable, Dreambound logs a warning and leaves those slots to Ohmega.
 
 ## Missing accessory slot
 
-If the accessory slot you used at death is missing, disabled or occupied when you respawn, check your inventory. Overflow drops at your feet. Minecraft must still recognize the item. Back up the world before removing a mod that adds items.
+Check your inventory, then the ground at your feet. Items end up there when the accessory slot you used at death is missing, disabled or occupied at respawn.
+
+Minecraft must still recognize the item for it to return. Back up the world before removing a mod that adds items.

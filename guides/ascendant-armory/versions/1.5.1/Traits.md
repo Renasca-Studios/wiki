@@ -1,14 +1,25 @@
 # Traits and curses
 
-**Hold Shift** over gear to see what each trait does. Stars show [rank](Practice.md). A dodge chance tells you how often an effect might happen. A damage or healing percentage tells you how much changes.
+**Hold Shift** over your gear to see what each of its traits does. Use the tables below to compare traits before you pick one at the anvil.
 
 ![Holding Shift shows the conditions, practice counts and cooldowns on a helmet](images/armor-details.png)
 
-The tables show standard starting values at one star. Older gear, custom commands and optional Chaos gambling can give different values. Swords, axes, spears and maces use the melee pool. Bows, crossbows and tridents use the ranged pool.
+## Which traits can my gear get?
+
+- **Swords, axes, spears and maces** use the melee pool. Look for Melee or Both under [Charge](#charge) and [Weapons](#weapons).
+- **Bows, crossbows and tridents** use the ranged pool. Look for Ranged or Both in the same tables.
+- **Armor** has [its own table](#armor).
+- **Tools** use the [shared traits](#shared-traits). Weapons and armor can also get the shared traits that list their pool.
+
+## Reading the numbers
+
+The tables show standard starting values at one star. Stars show [rank](Practice.md), and higher ranks are stronger. Older gear, custom commands and optional Chaos gambling can give different values.
+
+A dodge chance tells you how often an effect might happen. A damage or healing percentage tells you how much changes.
 
 ## Charge
 
-A hit that damages a target and leaves it alive adds charge. At **100**, the effect triggers and you keep the remainder. For example, 96 plus 10 triggers the effect and leaves 6. Pinning only charges on critical shots. See [synergies](Trait-Synergies.md) for bonuses against affected targets.
+These traits build up over several hits. A hit adds charge if it damages the target and leaves it alive. At **100**, the effect triggers and you keep the remainder. For example, 96 plus 10 triggers the effect and leaves 6.
 
 | Trait | Weapons | Charge per hit | Effect |
 | --- | --- | ---: | --- |
@@ -18,6 +29,8 @@ A hit that damages a target and leaves it alive adds charge. At **100**, the eff
 | Wither | Both | 5.5 | Wither for 4 seconds |
 | Heal Suppress | Both | 5.5 | Halves healing for 4 seconds |
 | Pinning | Ranged | 5.5 per critical shot | Slowness VII for 2 seconds |
+
+Pinning only charges on critical shots. Some of these traits pair up for [bonus damage against affected targets](Trait-Synergies.md).
 
 ## Weapons
 
@@ -37,6 +50,8 @@ A hit that damages a target and leaves it alive adds charge. At **100**, the eff
 
 ## Armor
 
+Low Health Guard checks your HP before the hit. Emergency Healing checks it after. A combined cap is the most that trait can reduce damage in total.
+
 | Trait | Effect at rank 1 |
 | --- | --- |
 | Evasion | A 1.25% chance to dodge all damage from a hit. |
@@ -52,6 +67,8 @@ A hit that damages a target and leaves it alive adds charge. At **100**, the eff
 
 ## Shared traits
 
+The four pools are melee, ranged, armor and tools.
+
 | Trait | Gear | Effect at rank 1 |
 | --- | --- | --- |
 | Experience Bonus | All four pools | Gain 12.5% more XP from orbs. |
@@ -64,7 +81,7 @@ A hit that damages a target and leaves it alive adds charge. At **100**, the eff
 
 ## Curses
 
-Cursed traits take up regular slots. They can appear on generated gear and stay at their existing strength. The anvil offers positive replacements. Use enough [Chaos Cores](Anvil-Mechanics.md#reroll) to reach the curse from the bottom of the list.
+A curse is a harmful trait that takes up a regular slot. Curses can appear on generated gear and stay at their existing strength.
 
 | Curse | Standard penalty | ID |
 | --- | --- | --- |
@@ -72,6 +89,8 @@ Cursed traits take up regular slots. They can appear on generated gear and stay 
 | Sluggish Speed | 1.5% slower movement | `curse_sluggish` |
 | Brittle | 0.3 fewer armor points | `curse_brittle` |
 | Weak Strikes | 1.5% less attack damage | `curse_weak` |
+
+**To remove one**, use [Chaos Cores](Anvil-Mechanics.md#reroll) at an anvil. They replace traits from the bottom of the list, so use enough to reach the curse. The anvil offers positive replacements.
 
 ## Disabling traits
 

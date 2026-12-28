@@ -1,8 +1,6 @@
 # What comes back after death
 
-With `minecraft:keep_inventory` enabled, Minecraft handles death. Without a checkpoint, items follow normal death rules. With a checkpoint, **Dreambound 1.2.4** matches items across your inventory, armor, offhand and supported accessory slots. Protected items return where you carried them at death. Splitting and merging stacks never increases the total you saved.
-
-**On 1.2.2**, each slot matches only its own saved contents. Keep gear in place or save again after moving it.
+You keep saved items that you still carry when you die, up to the amount you saved. They return to the slots where you carried them at death. Splitting or merging stacks never increases your saved total.
 
 | When you die | Result |
 | --- | --- |
@@ -14,28 +12,45 @@ With `minecraft:keep_inventory` enabled, Minecraft handles death. Without a chec
 | The item has Curse of Vanishing | It disappears. This takes priority over Binding. |
 | The item has Curse of Binding | Keep up to the saved count, whether you wore the item or carried it. |
 
-Save one helmet and pick up another identical one. Only one returns, even if both have Curse of Binding.
+Duplicates count too. If you save one helmet and pick up another identical one, only one returns, even if both have Curse of Binding.
 
-Dropped items can burn or fall into the void. Protected gear never drops. [Grave and accessory mods](Mod-Compatibility.md) may handle other items.
+Protected gear never drops. Everything else can burn or fall into the void once it hits the ground, unless a [grave or accessory mod](Mod-Compatibility.md) handles it.
+
+**Dreambound 1.2.4** matches items across your inventory, armor, offhand and supported accessory slots. **On 1.2.2**, each slot matches only its own saved contents, so keep gear in place or save again after moving it.
+
+Without a checkpoint, items follow normal death rules. With `minecraft:keep_inventory` enabled, Minecraft handles death instead.
 
 ## Shulker boxes and bundles
 
-A saved box containing 7 diamonds returns with 7 if you added 4 more. The extra 4 drop. If you moved all 7 into a chest, the box comes back empty.
+Dreambound checks the container and its contents separately. Suppose you saved a shulker box with 7 diamonds inside.
 
-You can move the box and rearrange its contents. Each box matches just one saved box. If several look alike, Dreambound favors the one with the most matching contents. It keeps shulker gaps and checks one layer deep. Changing a nested container changes that item. With `containerAwareMatching=false`, editing the contents makes the entire container drop.
+- If you added 4 more, the box returns with 7 and the extra 4 drop.
+- If you moved all 7 into a chest, the box comes back empty.
+
+You can move the box and rearrange its contents. Gaps between items in a shulker are kept. Each box matches just one saved box, and if several look alike, Dreambound favors the one with the most matching contents.
+
+Only one layer is checked. Changing a container inside another container changes that item.
+
+If the server sets `containerAwareMatching=false`, editing the contents makes the entire container drop.
 
 ## XP
 
-By default, if you save at level 10, spend three levels and die at level 7, you return at 7. XP above the saved amount drops as orbs.
+By default, you keep the lower of your saved XP and your current XP. If you save at level 10, spend three levels and die at level 7, you return at 7. XP above the saved amount drops as orbs.
 
-With [`destroyExperienceOnDeath=true`](Configuration.md), the same player returns at **level 0**. You lose every XP point, even without a checkpoint. Graves and orbs hold none. Goobers uses this rule.
+Servers can change this.
 
-Otherwise, Dreambound calculates losses in XP points. `experienceLossPercent` cuts the protected amount by the configured percentage and rounds the retained points down. The difference drops. Setting `restoreExperience=false` leaves XP to Minecraft and other mods.
+- [`destroyExperienceOnDeath=true`](Configuration.md) sends you back at **level 0**. You lose every XP point, even without a checkpoint, and graves and orbs hold none. Goobers uses this rule.
+- `experienceLossPercent` cuts the protected amount by the configured percentage. The loss is calculated in XP points, the points you keep are rounded down and the difference drops.
+- `restoreExperience=false` leaves XP to Minecraft and other mods.
+
+When `destroyExperienceOnDeath=true`, the other two settings have no effect.
 
 ## Repeat deaths
 
-The same save works again unless the server enables `clearSnapshotOnRespawn`. By default, breaking either half of your bed or destroying your anchor ends future protection. An anchor's last charge protects that respawn.
+The same save works again unless the server enables `clearSnapshotOnRespawn`.
 
-Dreambound records the loss of a bed or an anchor’s final charge even for offline players. It can check that record without loading distant chunks. Replacing a bed in the same spot still requires a fresh save. Changes after death leave the pending recovery intact.
+By default, breaking either half of your bed or destroying your anchor ends future protection. An anchor's last charge still protects the respawn that uses it. If the bed or anchor is lost after you die, the recovery already waiting for you is safe.
 
-[Ascendant Armory gear](Mod-Compatibility.md#ascendant-armory) | [Settings](Configuration.md) | [Troubleshooting](Troubleshooting.md)
+Dreambound records a lost bed or an anchor’s final charge even for offline players, and can check that record without loading distant chunks. Replacing a bed in the same spot still requires a fresh save.
+
+Stars, traits and Ascendant effects have their own notes under [Ascendant Armory](Mod-Compatibility.md#ascendant-armory). If something didn't come back as described here, try [Troubleshooting](Troubleshooting.md).

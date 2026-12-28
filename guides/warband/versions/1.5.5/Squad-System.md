@@ -1,6 +1,8 @@
 # Squad tactics
 
-Go after the leader if you see one. Its death can shake the squad for **eight seconds**. Some members retreat, but a zombie horde may keep coming.
+Go after the leader if you see one. Its death can shake the squad for **eight seconds**, and some members retreat. A zombie horde may keep coming.
+
+You can tell the roles apart by how each mob moves.
 
 | Role | How it fights |
 | --- | --- |
@@ -9,18 +11,29 @@ Go after the leader if you see one. Its death can shake the squad for **eight se
 | Marksman | Looks for a clear shot, backs away when rushed and uses cover. A Drowned needs a trident to fight at range. |
 | Support | Helps allies and can back away with the marksmen. |
 
-[Vindicators with axes](Illager-War.md#vindicators) close in for melee in any role, including Leader. Older saves may list a Skirmisher. It normally uses Marksman movement rules.
+[Vindicators with axes](Illager-War.md#vindicators) close in for melee in any role, including Leader.
+
+You may see a Skirmisher listed in an older save. It normally uses Marksman movement rules.
 
 ## Who follows a sighting?
 
-A squad can investigate a member's last sighting even when it loses you. Each member needs its own clear view to take you as a target. Reports expire after 12 seconds without a new observation. See [concealment and alerts](Universal-Behaviors.md).
+The whole squad can investigate the last place one member saw you. Each mob still needs its own clear view to take you as a target.
 
-Basic zombies, spiders, slimes, magma cubes, hoglins and zoglins tend to press the attack. They skip the squad's flanking and ranged movement. Drowned, piglins and illagers can retreat when hurt. Different families still have their own attacks.
+A report expires after 12 seconds without a new observation. To get away, see [concealment and alerts](Universal-Behaviors.md).
+
+## Who retreats?
+
+| Mobs | What to expect |
+| --- | --- |
+| Basic zombies, spiders, slimes, magma cubes, hoglins and zoglins | They tend to press the attack. They skip the squad's flanking and ranged movement. |
+| Drowned, piglins and illagers | They can retreat when hurt. |
+
+Each family still has its own attacks.
 
 ## How groups form
 
-For eligible natural spawns, the default squad chance goes from 35% at [difficulty](Difficulty.md) 0.20 to 60% at 0.70. A mob may join a nearby compatible group or start a new one.
+An eligible natural spawn may join a nearby compatible group or start a new one. By default, the squad chance goes from 35% at [difficulty](Difficulty.md) 0.20 to 60% at 0.70.
 
-As difficulty rises from 0.35 to 0.60, new groups become more likely to spawn extra members around the first mob. Space and the [local limit on tactical mobs](Multiplayer.md) can keep a group small.
+New groups also become more likely to spawn extra members around the first mob as difficulty rises from 0.35 to 0.60. Limited space or the [local limit on tactical mobs](Multiplayer.md) can keep a group small.
 
 Game Masters can inspect a nearby group with `/warband squads` or check one member with `/warband mobdebug`.

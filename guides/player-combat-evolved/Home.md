@@ -1,8 +1,12 @@
 # Player Combat Evolved
 
+You can dodge roll, throw axes, block with a shield on right-click and hold a drawn bow for as long as you like. Your armor's weight decides how far you roll and how quickly you get hungry.
+
 **Private preview 0.1.0-alpha.37 for Fabric 26.4.1.** The server checks for the same version on every client before you join. There’s no public download yet.
 
 ## Attacks
+
+Find your weapon below for its controls and timing.
 
 | Action | What happens |
 | --- | --- |
@@ -14,25 +18,48 @@
 | Throw a splash or lingering potion | Tap right-click for a normal throw. Hold for half a second and release for a faster, flatter throw that travels farther. |
 | Hold a fully drawn bow | You can hold the shot as long as you want. Accuracy starts dropping two seconds after full draw. |
 
-The circle around your aim shows where the arrow can land. Drawing the bow tightens it. Crouching on the ground halves the spread. In midair the circle widens, even if you hold crouch.
+### Aiming bows and crossbows
 
-A crossbow shows a small circle while loading and when loaded. Bolts have no random spread. Multishot keeps its usual fan and arrows still drop over distance.
+With a bow, the circle around your aim shows where the arrow can land. To make it smaller:
 
-A sword can hit a mob’s legs through a low opening even when its head is behind a wall. A full swing checks each nearby target separately. The sweep can catch another mob through the gap while a solid wall shields the one beside it.
+1. Draw the bow fully. The circle tightens as you pull.
+2. Crouch on the ground to halve the spread.
+3. Release within two seconds of full draw, before accuracy starts to drop.
 
-Watch where you swing. A sweep can hit your own pets, and thrown axes and tridents can strike them too. Attacks and snowball knockback against other players follow the server’s PvP and friendly fire rules.
+Shooting in midair widens the circle, even if you hold crouch.
+
+A crossbow shows a small circle while loading and when loaded. Its bolts have no random spread, but they still drop over distance, so aim higher for long shots. Multishot keeps its usual fan.
+
+### Fighting around walls
+
+You can hit a mob's legs with a sword through a low opening, even when its head is behind a wall.
+
+A full swing checks each nearby target separately. If one mob stands in a gap and another stands behind solid wall, the sweep can catch the first while the wall protects the second.
+
+### Pets and other players
+
+Your own pets can be hurt by your sweeps, thrown axes and tridents. Check where they are before you attack.
+
+Attacks and snowball knockback against other players follow the server’s PvP and friendly fire rules.
 
 ## Critical hits
 
-A fully recovered hit with a sword, axe or melee trident has a **5%** chance to crit. Jumping won’t guarantee one. Only the primary target of a sweep can take critical damage.
+You have a **5%** chance to crit with a sword, axe or melee trident. The hit must be fully recovered, so wait between swings. Jumping won't guarantee a crit. When you sweep, only the primary target can take critical damage.
 
-With [Traits & Tomes](https://renasca-studios.github.io/wiki/traits-and-tomes/discoveries/), your first melee crit unlocks **Keen Edge**. Spend a point to add two percentage points to your chance, up to 25% at rank ten.
+To raise your chance, play with [Traits & Tomes](https://renasca-studios.github.io/wiki/traits-and-tomes/discoveries/). Your first melee crit unlocks **Keen Edge**, and each point you spend on it adds two percentage points. At rank ten your chance reaches 25%.
 
 ## Dodging
 
-Look for **Dodge** under **Controls → Key Binds → Player Combat Evolved**. Hold a direction and dodge to roll. With no direction held, you take a shorter step back. You can attack or raise your shield once the movement ends, even while the next dodge is on cooldown.
+Set your key first. Look for **Dodge** under **Controls → Key Binds → Player Combat Evolved**.
 
-The arrow refills while you recover and disappears when you can dodge again. A successful dodge costs exhaustion. Pressing Dodge during recovery costs nothing.
+- Hold a direction and press Dodge to roll that way.
+- Press Dodge with no direction held to take a shorter step back.
+
+You can attack or raise your shield as soon as the movement ends, even while the next dodge is on cooldown.
+
+An arrow refills while you recover. When it disappears, you can dodge again. A successful dodge costs exhaustion, but pressing Dodge during recovery costs nothing.
+
+Lighter armor lets you roll farther, recover sooner and spend less exhaustion.
 
 | Armor weight | Roll distance | Exhaustion | Recovery |
 | --- | --- | --- | --- |
@@ -40,7 +67,15 @@ The arrow refills while you recover and disappears when you can dodge again. A s
 | Medium, over 4 to 8 | 3½ blocks | 2 | 1.2 seconds |
 | Heavy, over 8 | 3 blocks | 3 | 1.6 seconds |
 
-A full diamond set weighs **10** and netherite weighs **12**. Both are heavy. A diamond chestplate and leggings with leather boots and a leather helmet weigh 7, which puts you in medium armor.
+### Checking your armor weight
+
+Hover over the weight above your offhand slot to see your total.
+
+A full diamond set weighs **10** and netherite weighs **12**, so both are heavy. Chestplates and leggings add more weight than helmets and boots of the same material. To get down to medium, you can wear a diamond chestplate and leggings with a leather helmet and leather boots, for a total of 7.
+
+### How armor affects hunger
+
+Armor also changes how much exhaustion you build up from movement. Dodges aren't affected by these percentages and always use the costs in the table above.
 
 | Gear | Extra exhaustion from movement |
 | --- | ---: |
@@ -49,6 +84,4 @@ A full diamond set weighs **10** and netherite weighs **12**. Both are heavy. A 
 | Medium | Normal |
 | Heavy | +20% |
 
-These changes apply to movement. Dodges use the costs in the table above.
-
-By default, four exhaustion costs one point of saturation, or half a hunger icon once saturation runs out. Chestplates and leggings add more weight than helmets and boots of the same material. Hover over the weight above your offhand slot to see your total.
+By default, four exhaustion costs one point of saturation. Once saturation runs out, it costs half a hunger icon instead.

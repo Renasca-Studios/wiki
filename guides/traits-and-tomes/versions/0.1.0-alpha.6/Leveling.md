@@ -1,6 +1,8 @@
 # Leveling and XP
 
-You start at level 0. Each level gives one point. The first level takes 100 character XP and each new level costs 25 XP more than the previous one. Vanilla XP from orbs, enchanting and grindstones is separate. Use `/traits` to check your progress.
+Fight, farm, explore or mine to earn character XP. Every level gives you one trait point. You start at level 0 and need 100 XP for your first level. Each level after that costs 25 XP more than the one before.
+
+Use `/traits` to check your progress. Vanilla XP from orbs, enchanting and grindstones is separate and doesn’t count toward your character level.
 
 | Activity | Character XP |
 | --- | ---: |
@@ -15,7 +17,11 @@ You start at level 0. Each level gives one point. The first level takes 100 char
 | Complete your first trial in each trial chamber | 100 |
 | Win a raid | 60 per hero |
 
-The first player to open a generated chest earns the XP. Reopening it, filling a chest yourself or opening the starting bonus chest gives none. Walking into a structure still shows its name.
+### Why didn’t a chest give XP?
+
+Only the first player to open a generated chest earns its XP. You get none for reopening it, for a chest you filled yourself or for the starting bonus chest.
+
+Walking into a structure still shows its name.
 
 ## Mining and smelting
 
@@ -26,15 +32,17 @@ The first player to open a generated chest earns the XP. Reopening it, filling a
 | Diamond or emerald ore | 3 |
 | Netherite scrap collected from a furnace | 2 per scrap |
 
-Use the right tool without Silk Touch. Fortune still pays once per block. For ancient debris, you earn XP when you collect the smelted scrap.
+- Mine ore with the right tool and without Silk Touch.
+- Fortune doesn’t increase the XP. Each block pays once.
+- Ancient debris pays when you collect the smelted scrap from the furnace.
 
 ## Playing together
 
-If you deal 70% of a boss’s damage, you get 70 XP. The remaining 30 XP goes to the other attackers in proportion to their damage. Only health the target actually lost counts, including the final hit.
+**Boss XP follows damage.** If you deal 70% of a boss’s damage, you get 70 XP. The other attackers share the remaining 30 XP in proportion to their damage. Only health the target actually lost counts, including the final hit.
 
-Blocking a boss’s attack or healing a teammate in the fight can still earn you the [trait unlock](Discoveries.md) and its one-time bonus point.
+**Support can earn the unlock.** Blocking a boss’s attack or healing a teammate in the fight can still earn you the [trait unlock](Discoveries.md) and its one-time bonus point.
 
-Each trial chamber awards XP once per player, even if you clear several spawners. A standalone trial spawner counts as its own chamber.
+**Each trial chamber pays each player once.** Clearing more spawners in the same chamber gives no extra XP. A standalone trial spawner counts as its own chamber.
 
 ## Level costs
 
@@ -46,4 +54,6 @@ Each trial chamber awards XP once per player, even if you clear several spawners
 | 25 | 700 | 10,000 |
 | 50 | 1,325 | 35,625 |
 
-At the default cap of 50, [Trait Tomes](Tomes.md) and [bonus discoveries](Discoveries.md) can still give you points.
+Levels stop at 50 by default. You can still gain points after that from [Trait Tomes](Tomes.md) and [bonus discoveries](Discoveries.md).
+
+Servers can change the XP rewards, level costs and cap in the [configuration](Configuration.md).

@@ -1,8 +1,6 @@
 # Phantoms
 
-## Classification
-
-Smart family. Squad-eligible. Marksman role (their swoop counts as a ranged attack).
+From difficulty 0.45, phantoms in a squad take turns diving, so you get less time to reload between swoops. They can also reach covered spots that would normally keep you safe.
 
 ## Tactics
 
@@ -12,6 +10,10 @@ Smart family. Squad-eligible. Marksman role (their swoop counts as a ranged atta
 | **Pressure Unreachable** | diff >=0.45 | Will swoop into covered positions that would normally be safe from phantoms. |
 
 ## Notes
-- Phantoms don't share family with other mobs - friendly-fire only with other Phantoms.
-- The Harass tactic is most felt with 3+ phantoms in a squad; solo phantoms behave close to vanilla.
-- Phantoms burn in sunlight in vanilla; they don't get the shelter goal (not part of `Zombie`/`AbstractSkeleton` checks). They'll burn out as usual.
+- The staggered dives are most noticeable with 3 or more phantoms in a squad. A phantom on its own behaves close to vanilla.
+- Phantoms still burn in sunlight. They do not look for shade, because that behavior only covers zombies and skeletons.
+- Phantoms are only protected from friendly fire by other Phantoms. They share no family with other mobs.
+
+## Classification
+
+Phantoms are in the smart family and can form squads. Their role is Marksman because their swoop counts as a ranged attack.

@@ -1,10 +1,14 @@
 # Commands
 
-Anyone can run **`/warband intel`** to see their own [illager faction](Illager-War.md) heat and grudges. Every other command below needs Game Master permission, including reports that show player coordinates.
+Run **`/warband intel`** to see which [illager factions](Illager-War.md) are after you. It shows your own heat and grudges, and anyone can use it.
+
+Every other command on this page needs Game Master permission. Some of them reveal player coordinates.
 
 ## Inspect a fight
 
-Run these from the place you're investigating. Many reports use the position and dimension of the command source.
+Stand where the problem is before you run these. Many reports read the position and dimension of whoever or whatever runs the command.
+
+For one mob acting strangely, start with `/warband mobdebug`. For a fight that feels too hard or too easy, start with `/warband difficulty`.
 
 | Command | What to look for |
 | --- | --- |
@@ -19,6 +23,9 @@ Run these from the place you're investigating. Many reports use the position and
 
 ## Change settings or standing
 
-- `/warband reload` reads [config/warband.properties](Configuration.md). If loading fails, the previous settings stay active.
-- `/warband clear <player> <faction>` clears one faction's heat and grudges. Use `BLACK_HORN`, `PALE_AXE`, `RED_LEDGER`, `ASH_BANNER` or `IRON_CHOIR`.
-- `/warband clear <player>` clears them for **every faction**.
+**Apply a config edit** with `/warband reload`. It reads [config/warband.properties](Configuration.md). If loading fails, the previous settings stay active.
+
+**Forgive a player** by clearing their heat and grudges.
+
+- `/warband clear <player> <faction>` clears one faction. Use `BLACK_HORN`, `PALE_AXE`, `RED_LEDGER`, `ASH_BANNER` or `IRON_CHOIR`.
+- `/warband clear <player>` clears **every faction**.

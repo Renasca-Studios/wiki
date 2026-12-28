@@ -1,6 +1,6 @@
 # Boons & Blights
 
-A shield can stop a blow, but it won’t clear Shock. Use this table to see what hit you, how long it lasts and what you can do about it.
+Boons & Blights adds status effects to weapons, potions and mob attacks. If something just hit you, find its icon below to see how long it lasts and how to get rid of it. Milk helps with some effects, but nothing cures Shock.
 
 | Effect | Source | Duration | What happens | How to remove |
 | --- | --- | --- | --- | --- |
@@ -12,16 +12,18 @@ A shield can stop a blow, but it won’t clear Shock. Use this table to see what
 | ![](images/curse.png) **Curse** | [Breath clouds](Mob-Attacks.md), [Dragon’s Breath, potions and tipped arrows](Brewing.md) | 60s after the last application | Locks missing health after damage. Full health leaves nothing to lock. | Milk unlocks all hearts. You still have to heal. |
 | ![](images/cough.png) **Spore Sickness** | Touch a bogged’s spore cloud | 8s / 16s / 32s outside | You can’t sprint. The sickness reaches II after 2s in the cloud and III after 4s. | Leave the cloud and wait, or drink milk or honey. |
 
-**Boons & Blights 0.1.0-beta.6 for Fabric 26.3 and 26.4.1** is a private preview. Servers running Boons & Blights check for the same version on every client. There is no public download yet.
-
 **Lightning range** is 4 blocks per jump, or 8 from a target underwater. Guardians and elder guardians are immune. Rain has no effect.
-
-If you also play with Regalia, [browse its Boons & Blights collection](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta) for rings and amulets that change how these effects work.
 
 ## Try it yourself
 
-Find a group of zombies and hit the toughest one with three fully charged trident jabs. Watch the blue bolts jump from one zombie to the next.
+1. Find a group of zombies.
+2. Hit the toughest one with three fully charged trident jabs.
+3. Watch the blue bolts jump from one zombie to the next.
 
 Hold **Shift** over a trident, axe or brewing ingredient for a hint.
+
+If you also play with Regalia, [browse its Boons & Blights collection](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta) for rings and amulets that change how these effects work.
+
+**Boons & Blights 0.1.0-beta.6 for Fabric 26.3 and 26.4.1** is a private preview. There is no public download yet. Servers running Boons & Blights check for the same version on every client.
 
 [Combat](Combat.md) | [Brewing](Brewing.md) | [Mob attacks](Mob-Attacks.md) | [Setup](Configuration.md)

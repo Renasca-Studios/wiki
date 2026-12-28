@@ -1,6 +1,6 @@
 # Starting traits
 
-These eight traits are available as soon as you open **J**. A point buys one rank. You can put all ten ranks into a single trait or spread them across several.
+You can put points into these eight traits from the start. Press **J** to see them. One point buys one rank, and you can take a single trait to rank ten or spread your points across several.
 
 | Trait | Effect | Per rank | Rank 10 |
 | --- | --- | ---: | ---: |
@@ -13,6 +13,10 @@ These eight traits are available as soon as you open **J**. A point buys one ran
 | ![](images/icon-reach.png) **Reach** | Melee and block interaction range | +0.2 blocks | +2 blocks |
 | ![](images/icon-deadeye.png) **Deadeye** | Arrow speed | +5% | +50% |
 
-Two ranks in Vitality add one full heart. Reach extends both your melee attacks and the distance at which you can interact with blocks. Deadeye makes arrows travel faster.
+## Details worth knowing
 
-[How to unlock more traits](Discoveries.md)
+- **Vitality** needs two ranks for each full heart.
+- **Reach** lets you hit enemies and interact with blocks from farther away.
+- **Deadeye** makes your arrows fly faster.
+
+More traits join the screen as you play. See [how to unlock them](Discoveries.md).

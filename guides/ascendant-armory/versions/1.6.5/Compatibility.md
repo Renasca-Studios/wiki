@@ -1,10 +1,15 @@
 # Install and compatibility
 
-Use Java 25 or later, Fabric Loader 0.20.1 or later and [Fabric API](https://modrinth.com/mod/fabric-api) for your game version. Install matching files on the server and every client. Back up your world and settings before [upgrading](Tiers.md).
+Ascendant Armory goes on the server and on every client, and the files must match.
+
+1. Back up your world and settings if you're [upgrading](Tiers.md).
+2. Install Java 25 or later and Fabric Loader 0.20.1 or later.
+3. Add [Fabric API](https://modrinth.com/mod/fabric-api) for your game version.
+4. Add the Armory file for your game version from the table below. Check whether you need a separate Attributes file.
 
 ## Which file do I need?
 
-Find your version on [Modrinth](https://modrinth.com/mod/ascendant-armory/versions) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ascendant-armory/files/all).
+Download from [Modrinth](https://modrinth.com/mod/ascendant-armory/versions) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ascendant-armory/files/all).
 
 | Minecraft | Ascendant Armory | Pufferfish’s Attributes |
 | --- | --- | --- |
@@ -17,14 +22,14 @@ The 26.4 jar includes Renasca’s unofficial port of Pufferfish’s Attributes. 
 
 ## Optional mods
 
-- **[JEI](https://modrinth.com/mod/jei)** shows recipes, anvil examples and trait ranges. Install [MezzConfig](https://modrinth.com/mod/mezzconfig) with JEI.
-- **[Dreambound](https://modrinth.com/mod/dreambound)** 1.2.3 protects saved gear when you move it, earn stars or spend charge. Sleep again after adding or replacing a trait or choosing an Ascendant effect to save the changed item.
-- **[Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks)** works alongside [grindstone confirmation](Anvil-Mechanics.md#salvage). Scrolling and dragging cannot confirm salvage.
+- **[JEI](https://modrinth.com/mod/jei)** shows recipes, anvil examples and trait ranges. It needs [MezzConfig](https://modrinth.com/mod/mezzconfig) installed too.
+- **[Dreambound](https://modrinth.com/mod/dreambound)** 1.2.3 keeps saved gear protected when you move it, earn stars or spend charge. If you add or replace a trait or choose an Ascendant effect, sleep again to save the changed item.
+- **[Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks)** is safe to use with [grindstone confirmation](Anvil-Mechanics.md#salvage). Scrolling and dragging can't confirm salvage.
 - **[Warband](https://modrinth.com/mod/warband)** can raise [core drop rates](Loot-Distribution.md) on tougher mobs.
 
 ## Other integrations
 
-Check the other mod’s supported Minecraft versions before installing.
+Armory recognizes gear or mobs from these projects. Check which Minecraft versions the other mod supports before you install it.
 
 | Project | What Armory recognizes |
 | --- | --- |
@@ -34,8 +39,15 @@ Check the other mod’s supported Minecraft versions before installing.
 | Better Vanilla Mobs | Rarity replaces the ordinary base drop rates. |
 | Hostile Mobs Improve Over Time | Improved mobs can give a core bonus based on the player’s difficulty score. |
 
-Stackable items such as carved pumpkins cannot receive traits. For unfamiliar gear, try an Ascension Core at the anvil. You can inspect the result before paying.
+### Will it work on my modded gear?
+
+Put the item in an anvil with an Ascension Core. You can inspect the result before paying. Stackable items such as carved pumpkins can't receive traits.
 
 ## Modpacks
 
-The [Renasca Studios Mod License](https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0) allows public and private modpacks to include the unmodified official 1.6.5 jar. Keep the license and copyright notices intact. Please credit Ascendant Armory and link its [official download page](https://modrinth.com/mod/ascendant-armory). Previous MIT releases remain MIT. Third-party libraries keep their own licenses.
+You can include the unmodified official 1.6.5 jar in public and private modpacks under the [Renasca Studios Mod License](https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0).
+
+- Keep the license and copyright notices intact.
+- Please credit Ascendant Armory and link its [official download page](https://modrinth.com/mod/ascendant-armory).
+
+Previous MIT releases remain MIT. Third-party libraries keep their own licenses.

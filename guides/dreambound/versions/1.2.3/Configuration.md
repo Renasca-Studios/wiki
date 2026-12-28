@@ -1,8 +1,10 @@
 # Configuration
 
-Edit `config/dreambound.properties` after the first launch. Run `/dreambound reload` as a Game Master to apply changes. A failed reload keeps your file and the active settings. An unreadable file at startup uses defaults. Reloading preserves pending recoveries.
+1. Launch once with Dreambound installed, then open `config/dreambound.properties`.
+2. Edit the settings below. Switches take `true` or `false`, and any missing key uses its default.
+3. Run `/dreambound reload` as a Game Master to apply the changes. Players waiting to respawn keep their pending recoveries.
 
-Use `true` or `false` for switches. Missing keys use these defaults.
+If a reload fails, your file is left alone and the active settings stay in place. If the file can't be read at startup, Dreambound uses the defaults.
 
 | Checkpoints | Default | Effect |
 | --- | --- | --- |
@@ -26,4 +28,4 @@ Use `true` or `false` for switches. Missing keys use these defaults.
 | `debugUniversalGravesCompat` | `false` | Log protected items, grave transfers and overflow. |
 | `enableOhmegaCompat` | `true` | Include Ohmega accessory slots. |
 
-[Trinkets Updated](Mod-Compatibility.md#trinkets-updated) works automatically.
+[Trinkets Updated](Mod-Compatibility.md#trinkets-updated) has no switch here because it works automatically.

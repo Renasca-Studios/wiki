@@ -1,34 +1,46 @@
 # Compatibility
 
-CullTag is server-side only and touches one thing: outgoing packets about nametags. The places
-it can conflict with something else are all downstream of that.
+CullTag works alongside most mods because it runs only on the server and changes only outgoing packets about nametags. PassableFoliage is the one mod it cannot run with.
 
-**[PassableFoliage](https://modrinth.com/mod/passable-foliage) is a hard incompatibility.** It
-changes leaf collision shapes on both sides, and the two do not agree, so a ray that the server
-thinks hits leaves passes straight through on the client and nametags flicker near any tree.
-Fabric Loader refuses to start with both installed rather than letting that happen quietly.
+| Mod or feature | Works with CullTag? |
+|---|---|
+| [PassableFoliage](https://modrinth.com/mod/passable-foliage) | No. The server will not start with both installed. |
+| Modded glass and windows | Yes, after you add the blocks to a tag |
+| Mods that add named mobs | Yes, automatically |
+| Holograms | Yes, if their armour stands are invisible |
+| Nickname and display-name mods | Yes |
+| Mods that write entity metadata | Yes |
+| Client mods that draw their own nametags | They run, but CullTag cannot hide those labels |
+| Scoreboard teams | Yes. CullTag does not touch them. |
 
-**Blocks another mod adds** are handled by the `#culltag:transparent` tag. A modded glass or
-window block will hide nametags until it is added to that tag, which any datapack can do
-without a CullTag release. See [Configuration](Configuration.md).
+## PassableFoliage
 
-**Mods that add named mobs** are covered automatically. Nothing about `cull_entity_nametags`
-is vanilla-specific: it is every entity that reports a visible custom name.
+PassableFoliage changes leaf collision shapes on both the server and the client, and the two do not agree. The server thinks leaves block the view while the client sees straight through them, so nametags flicker near any tree. Fabric Loader refuses to start with both mods installed so that this cannot happen quietly.
 
-**Hologram plugins and mods** are unaffected, as long as their armour stands are invisible,
-which is nearly always how they are built. Invisible entities are never culled.
+## Modded glass and windows
 
-**Nickname and display-name mods** are fine. Nothing here reads a display name.
+A glass or window block from another mod hides nametags until you add it to the `#culltag:transparent` tag. Any datapack can do this without waiting for a CullTag release. [Configuration](Configuration.md) has an example.
 
-**Other mods that write entity metadata** are fine. CullTag rewrites the shared-flags byte on
-its way out rather than changing it on the entity, so anything else reading or writing that
-byte server-side sees the real value.
+## Modded mobs
 
-**Mods that add their own nametag rendering** on the client cannot be culled by this, because
-CullTag works by giving a vanilla client the inputs that make vanilla's own rules hide the
-tag. A client-side mod that draws its own labels is outside that.
+`cull_entity_nametags` covers every entity that reports a visible custom name, including those from other mods. There is nothing to set up.
 
-**Scoreboard teams are not touched.** Version 1.1.x used a per-viewer team override for its
-crouch-hiding feature, which cost that viewer the target's real team colour. Both the feature
-and the mechanism are gone, and the leftover `culltag_hidden` team is deleted from the world
-scoreboard the first time an upgraded server starts.
+## Holograms
+
+Invisible entities are never culled. Hologram plugins and mods nearly always use invisible armour stands, so their text stays readable. A hologram built with visible armour stands does not get this protection.
+
+## Nicknames and entity data
+
+CullTag never reads a display name, so nickname mods are fine.
+
+It rewrites the shared-flags byte in the outgoing packet and leaves the entity itself unchanged. Any other mod reading or writing that byte on the server sees the real value.
+
+## Client mods that draw nametags
+
+CullTag hides a tag by giving the client the information that makes vanilla's own rules hide it. A client mod that draws its own labels does not follow those rules, so its labels stay visible.
+
+## Scoreboard teams
+
+Team colours are safe in this version. Version 1.1.x used a per-viewer team override for its crouch-hiding feature, which cost that viewer the target's real team colour. Both the feature and the override are gone.
+
+The leftover `culltag_hidden` team is deleted from the world scoreboard the first time an upgraded server starts.

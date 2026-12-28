@@ -1,6 +1,8 @@
 # Skeletons
 
-Ranged skeletons can change firing positions when you rush them. They can also escape behind cover or drop smoke. Their movement comes from ranged tactics, so wounding one won't trigger the [low-health retreat](Universal-Behaviors.md) that Drowned use.
+Rushing a skeleton can make it move. Ranged skeletons can change firing positions, escape behind cover or drop smoke when you close in.
+
+Wounding one won't make it flee. Skeletons move to keep their shot and don't use the [low-health retreat](Universal-Behaviors.md) that Drowned do.
 
 | [Difficulty](Difficulty.md) | Watch for |
 | --- | --- |
@@ -10,10 +12,12 @@ Ranged skeletons can change firing positions when you rush them. They can also e
 | 0.55 | A Stray can freeze water underfoot or jump as it releases a bow shot. Temporary ice thaws back into water. |
 | 0.60 | Smoke can hide a change of position. |
 
-Wither skeletons carrying swords close in for melee. Skeletons and crossbow users stop maneuvering for shots when disarmed, even if they learned ranged tactics in an older world.
+**Check the weapon.** Wither skeletons carrying swords close in for melee. A disarmed skeleton or crossbow user stops maneuvering for shots, even if it learned ranged tactics in an older world.
 
-Sun-sensitive skeletons without helmets can seek shade out of combat. Watch for archers just inside cover at dawn.
+**Check the shade at dawn.** Sun-sensitive skeletons without helmets can seek shelter when out of combat, so an archer may be waiting just inside cover.
 
 ## Bow timing
 
-At high difficulty, skeletons fire faster and aim more accurately. The default caps remove up to 35% of the firing interval and 50% of arrow spread. Set `rangedTuningEnabled=false` to keep vanilla bow timing and spread. This setting leaves pillager crossbows alone.
+Skeletons fire faster and aim more accurately at high difficulty. By default, they can lose up to 35% of the firing interval and 50% of arrow spread.
+
+To keep vanilla bow timing and spread, set `rangedTuningEnabled=false` on the server. Pillager crossbows aren't affected by this setting.

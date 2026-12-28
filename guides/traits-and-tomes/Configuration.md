@@ -1,8 +1,20 @@
 # Configuration
 
-For singleplayer, open **Mods**, select **Traits & Tomes**, then choose **Configure**. The screen requires Mod Menu and YetAnotherConfigLib. Saving applies XP rewards to your open world. Restart Minecraft for other settings.
+You can change XP rewards while the game is running. Every other setting needs a restart.
 
-For a dedicated server, edit `config/traits_and_tomes.properties` and run `/traits reload` as an operator. All 14 XP rewards change together for everyone on the server. A successful `/reload` also reads the rates. Set a reward to 0 to disable it. If an entry is missing or invalid, the previous rates stay active. Restart the server for other settings.
+**In singleplayer**, install Mod Menu and YetAnotherConfigLib to get the settings screen.
+
+1. Open **Mods**, select **Traits & Tomes**, then choose **Configure**.
+2. Change the settings and save. New XP rewards apply to your open world right away.
+3. Restart Minecraft if you changed anything else.
+
+**On a dedicated server**, edit the file directly.
+
+1. Open `config/traits_and_tomes.properties` and change the values.
+2. Run `/traits reload` as an operator. All 14 XP rewards update together for everyone on the server. A successful `/reload` also reads them.
+3. Restart the server if you changed anything else.
+
+If the new XP rewards don’t take effect, look for a missing or invalid entry. The previous rates stay active until it’s fixed.
 
 | Setting | Default | What it changes |
 | --- | ---: | --- |
@@ -27,6 +39,6 @@ For a dedicated server, edit `config/traits_and_tomes.properties` and run `/trai
 | `xp.rareOre` | 3 | Diamond or emerald |
 | `xp.scrap` | 2 | Each netherite scrap collected from a furnace |
 
-Set a reward to 0 to disable that source of character XP.
+Set any `xp.` reward to 0 to stop that activity from giving character XP.
 
-Turning off Keen Edge hides it and suspends the bonus. Its ranks stay allocated until you use a Reset Tome or turn the integration back on.
+Setting `combatCriticalHits` to false hides Keen Edge and suspends its bonus. Points already spent on it stay allocated until the player uses a Reset Tome or you turn the integration back on.

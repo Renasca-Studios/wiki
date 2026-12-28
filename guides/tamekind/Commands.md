@@ -1,8 +1,14 @@
 # Commands
 
-Each command starts with `/tamekind` and requires Game Master permissions. Enable commands in singleplayer. Animal-specific commands select the nearest animal in the `tamekind:managed` tag within 24 blocks. Unsupported species are skipped, even when they are closer.
+Use these commands to find out what an animal is doing, set its home or switch profiles. Type `/tamekind` before every entry in the tables, as in `/tamekind trust`.
+
+You need Game Master permissions. In singleplayer, enable commands for the world.
+
+Stand close to the animal you want to check. Animal-specific commands pick the nearest one in the `tamekind:managed` tag within 24 blocks. They skip unsupported species, even when one is closer to you.
 
 ## Diagnostics
+
+These commands only show information. If an animal isn't doing something you expect, run `/tamekind dump` and `/tamekind goals` beside it and compare the results. [Troubleshooting](Troubleshooting.md) explains what to look for.
 
 | Command | Shows |
 |---|---|
@@ -17,8 +23,6 @@ Each command starts with `/tamekind` and requires Game Master permissions. Enabl
 | `config` | main switches, ranges, intervals and breeding limits |
 | `profile` | the active profile |
 
-For a missing behavior, compare `/tamekind dump` with `/tamekind goals`. See [Troubleshooting](Troubleshooting.md).
-
 ## Changing things
 
 | Command | Effect |
@@ -30,6 +34,8 @@ For a missing behavior, compare `/tamekind dump` with `/tamekind goals`. See [Tr
 | `profile <name>` | switches to `vanilla+`, `realism` or `simulation` |
 | `reload` | reads `config/tamekind.properties` again and clears the active preset label |
 
-`reload` keeps runtime species exclusions. The server clears them on shutdown. For a permanent exclusion, use the `tamekind:disabled` tag. With `debugLogs=true`, the next newly loaded animal logs its goal table after reload.
+**What `forget` keeps.** The animal still has its trust, body condition and inherited size.
 
-`forget` keeps trust, body condition and inherited size.
+**How long `disable` lasts.** A disabled species stays disabled through `reload`. The server clears the exclusion when it shuts down. Add the species to the `tamekind:disabled` tag to exclude it permanently.
+
+**Logging goals after a reload.** With `debugLogs=true`, the next newly loaded animal writes its goal table to the log.

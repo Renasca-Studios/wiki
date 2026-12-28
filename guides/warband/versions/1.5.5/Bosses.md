@@ -1,8 +1,10 @@
 # Bosses
 
+Both bosses change their attacks as they lose health. Keep an eye on the health bar and have room to move before you cross the next threshold.
+
 ## Wither
 
-The first 18 seconds give the Wither time to spawn. Watch its health before moving in.
+The Wither has the first 18 seconds to spawn. Check its health before you move in.
 
 | Health | Warband attacks |
 | --- | --- |
@@ -12,12 +14,20 @@ The first 18 seconds give the Wither time to spawn. Watch its health before movi
 
 ## Ender Dragon
 
-The dragon can charge or pull you toward danger with a gale. Keep a safe path away from the island's edge.
+Stay away from the island's edge and keep a safe path open. The dragon can charge you or use a gale to pull you toward danger.
 
-At **60% health**, the dragon can also send a line of damaging breath toward a target within 32 blocks. If it hangs still in a cloud of portal particles, turn around. It can reappear above and behind its target.
+| Dragon health | What changes |
+| --- | --- |
+| **60%** | It can also send a line of damaging breath toward a target within 32 blocks. |
+| **25%** | The normal gap between special attacks drops from about four to seven seconds to about three to five seconds. |
 
-At **25% health**, the normal gap between special attacks shortens from about four to seven seconds to about three to five seconds.
+If the dragon hangs still in a cloud of portal particles, turn around. It can reappear above and behind its target.
 
 ## Server settings
 
-Use `witherAbilitiesEnabled=false` or `enderDragonAbilitiesEnabled=false` to switch off one boss's extra attacks. When Warband detects [True Ending](https://modrinth.com/mod/true-ending), it leaves the dragon to that mod. The Wither keeps its own setting.
+Each boss has its own switch for Warband's extra attacks.
+
+- `witherAbilitiesEnabled=false` turns them off for the Wither.
+- `enderDragonAbilitiesEnabled=false` turns them off for the dragon.
+
+When Warband detects [True Ending](https://modrinth.com/mod/true-ending), it leaves the dragon to that mod. The Wither still follows its own setting.

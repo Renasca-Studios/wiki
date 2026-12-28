@@ -1,20 +1,36 @@
 # Will my wall grow back?
 
-**Watch how it breaks.** If cracks spread across one block, a miner is digging. Warband can repair that hole. If you hear a fuse and the wall explodes, you'll need to rebuild it yourself.
+It depends on what broke it.
+
+| What you notice | Cause | Will Warband repair it? |
+| --- | --- | --- |
+| Cracks spreading across one block | A miner is digging | It can repair the hole |
+| A fuse, then an explosion | A creeper | No, rebuild it yourself |
 
 ## Mining
 
-When a mob can't find a route to you, it can try to dig through the obstacle. Ravagers qualify at [difficulty](Difficulty.md) 0.50, zombies at 0.55 and illagers at 0.60. Harder blocks take longer.
+A mob that can't find a route to you can try to dig through whatever is in the way.
 
-Dirt, logs, planks, glass, cobblestone and wool, including wool stairs and slabs, are vulnerable. Reinforce exposed spots with obsidian, deepslate or metal blocks. Server datapacks can change which blocks are vulnerable through the `warband:siege_breakable` tag.
+| Mob | [Difficulty](Difficulty.md) |
+| --- | --- |
+| Ravagers | 0.50 |
+| Zombies | 0.55 |
+| Illagers | 0.60 |
+
+**Vulnerable blocks** include dirt, logs, planks, glass, cobblestone and wool, along with wool stairs and slabs. Harder blocks take longer to dig.
+
+**For exposed spots,** use obsidian, deepslate or metal blocks.
+
+Server datapacks can change which blocks are vulnerable through the `warband:siege_breakable` tag.
 
 ## If the hole stays open
 
 1. Allow 90 seconds by default. A server restart keeps the pending repair.
 2. Load the chunk and move out of the opening. Repairs wait for clear space.
-3. Check the surrounding wall. If the structure is gone, the repair is skipped. A block you've put in the gap always takes priority.
+3. Check the surrounding wall. If the structure is gone, the repair is skipped.
+4. Look for a block you've already put in the gap. Your block always takes priority.
 
-A [creeper blast](Creepers.md) can damage blocks the miners can't touch. Other mods that break blocks can also have their own repair rules.
+If it still hasn't closed, a [creeper blast](Creepers.md) may have made the hole. Creepers can damage blocks that miners can't touch. Other mods that break blocks can also have their own repair rules.
 
 ## Server settings
 
@@ -28,6 +44,8 @@ Edit `config/warband.properties` and run `/warband reload` with Game Master perm
 | Stop creepers from deliberately breaching walls | `creeperBreachEnabled=false`. Normal creeper explosions still happen. |
 | Prevent temporary webs, ice, pillars and Enderman obstructions | `temporaryTacticBlocks=false` |
 
-The world rule `/gamerule minecraft:mob_griefing false` also prevents new Warband block changes and damage to abandoned vehicles. Pending repairs still finish. This rule affects vanilla mobs too.
+### Using the mob griefing rule
 
-See [Compatibility](Compatibility.md) if you use Zombie Break & Build.
+`/gamerule minecraft:mob_griefing false` prevents new Warband block changes and damage to abandoned vehicles. Pending repairs still finish. This world rule affects vanilla mobs too.
+
+If you use Zombie Break & Build, see [Compatibility](Compatibility.md).

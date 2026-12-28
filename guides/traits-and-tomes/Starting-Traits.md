@@ -1,6 +1,6 @@
 # Starting traits
 
-These eight traits are available as soon as you open **J**. A point buys one rank. You can put all ten ranks into a single trait or spread them across several.
+You can put points into these eight traits from the start. Press **J** to see them. Each point buys one rank, and you can take one trait straight to rank 10 or spread your points around.
 
 | Trait | Effect | Per rank | Rank 10 |
 | --- | --- | ---: | ---: |
@@ -13,10 +13,11 @@ These eight traits are available as soon as you open **J**. A point buys one ran
 | ![](images/icon-reach.png) **Reach** | Melee and block interaction range | +0.2 blocks | +2 blocks |
 | ![](images/icon-deadeye.png) **Deadeye** | Arrow speed | +5% | +50% |
 
-Two ranks in Vitality add one full heart. Reach extends both your melee attacks and the distance at which you can interact with blocks.
+A few of these are easier to plan around with some extra detail.
 
-**Vaulting** clears a fence at rank 4 and a two-block wall at rank 10 from level ground.
+- **Vitality** needs two ranks for each full heart.
+- **Vaulting** lets you jump a fence at rank 4 and a two-block wall at rank 10, both from level ground.
+- **Reach** applies to melee attacks and to how far away you can interact with blocks.
+- **Deadeye** works with bows and crossbows. Faster arrows hit harder, but the percentage measures launch speed. Damage also depends on speed at impact, enchantments and critical hits.
 
-**Deadeye** speeds up arrows from bows and crossbows. Faster arrows hit harder. The percentage measures launch speed. Damage also depends on speed at impact, enchantments and critical hits.
-
-[How to unlock more traits](Discoveries.md)
+The rest of the traits stay hidden until you find them. See [how to unlock more traits](Discoveries.md).

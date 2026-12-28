@@ -1,6 +1,6 @@
 # Skeletons
 
-Ranged skeletons can change firing positions when you rush them. They can also escape behind cover or drop smoke. Their movement comes from ranged tactics, so wounding one won't trigger the [low-health retreat](Universal-Behaviors.md) that Drowned use.
+Rushing an archer can make it change position, slip behind cover or drop smoke. Expect it to keep moving even at full health. These moves are part of its ranged tactics, so wounding it won't trigger the [low-health retreat](Universal-Behaviors.md) that Drowned use.
 
 | [Difficulty](Difficulty.md) | Watch for |
 | --- | --- |
@@ -10,10 +10,16 @@ Ranged skeletons can change firing positions when you rush them. They can also e
 | 0.55 | A Stray can freeze water underfoot or jump as it releases a bow shot. Temporary ice thaws back into water. |
 | 0.60 | Smoke can hide a change of position. |
 
-Wither skeletons carrying swords close in for melee. Skeletons and crossbow users stop maneuvering for shots when disarmed, even if they learned ranged tactics in an older world.
+## Skeletons without a bow
 
-Sun-sensitive skeletons without helmets can seek shade out of combat. Watch for archers just inside cover at dawn.
+Wither skeletons carrying swords close in for melee. Disarming a skeleton or crossbow user stops it maneuvering for shots, even if it learned ranged tactics in an older world.
+
+## At dawn
+
+Check just inside caves and other cover. Sun-sensitive skeletons without helmets can seek shade when they're out of combat.
 
 ## Bow timing
 
-At high difficulty, skeletons fire faster and aim more accurately. The default caps remove up to 35% of the firing interval and 50% of arrow spread. Set `rangedTuningEnabled=false` to keep vanilla bow timing and spread. This setting leaves pillager crossbows alone.
+Skeletons fire faster and aim more accurately as difficulty rises. By default, the most they can gain is a 35% shorter firing interval and 50% less arrow spread.
+
+Set `rangedTuningEnabled=false` to keep vanilla bow timing and spread. Pillager crossbows aren't affected by this setting.

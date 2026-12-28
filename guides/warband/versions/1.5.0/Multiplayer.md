@@ -1,44 +1,48 @@
 # Multiplayer
 
-Warband is server-side and supports co-op combat without simply multiplying every number.
+In a group, squads favor the players who hurt them, more mobs can use tactics and a death briefly eases the fight nearby. Warband handles all of this on the server.
+
+Set `multiplayerFeaturesEnabled` to turn threat memory, area smart budgets, shared intel and death mercy on or off.
 
 ## Threat memory
 
-When a player damages a squad member, the squad records threat for that player. Threat decays over time. A visible player with higher threat is more likely to be selected, but the dogpile penalty lowers the score for players already being targeted by several squadmates.
+Damage a squad member and the squad remembers you as a threat. Among the players it can see, it is more likely to target the one with the higher threat. Threat fades over time.
 
-This gives damage dealers consequences while avoiding the common multiplayer failure mode where every mob locks one player until they die.
+A dogpile penalty lowers your score when several squadmates are already targeting you. This spreads attention around the group and helps prevent every mob from chasing one player to death.
 
 ## Area smart budget
 
-With `multiplayerFeaturesEnabled=true`, tactical-AI budget is based on the local combat area:
+The budget limits how many mobs in a fight get tactical AI. With `multiplayerFeaturesEnabled=true`, it is based on the local combat area.
 
-- Base budget: `maxSmartMobsPerPlayer`
-- Extra budget: `multiplayerSmartMobsPerExtraPlayer` per additional nearby active player
+- `maxSmartMobsPerPlayer` sets the base budget.
+- `multiplayerSmartMobsPerExtraPlayer` adds to it for each additional nearby active player.
 
-Mobs above the budget still spawn, but they fall through to vanilla/stat-only behavior instead of receiving tactical goals.
+Mobs over the budget still spawn. They use vanilla behavior, with stat changes only, and receive no tactical goals.
 
 ## Shared squad intel
 
-Nearby squads can share last-known-position information in a limited radius. This lets two squads in the same fight react to the same pressure without giving every mob global knowledge.
+Two squads in the same fight can share where you were last seen. This only works between nearby squads in a limited radius, so mobs across the world do not learn your position.
 
 ## Death mercy
 
-When a player dies, Warband can create a short local mercy area:
+When a player dies, Warband can create a short mercy area around the death site. It lowers encounter enhancement pressure there. Nearby mobs can still hurt you, and the region keeps its difficulty memory.
 
-- `multiplayerDeathMercySeconds`
-- `multiplayerDeathMercyRadius`
-- `multiplayerDeathMercyStrength`
-
-This reduces encounter enhancement pressure around the death site. It does not erase regional difficulty memory and does not make nearby mobs harmless.
+| Setting | What it controls |
+|---|---|
+| `multiplayerDeathMercySeconds` | How long the mercy lasts |
+| `multiplayerDeathMercyRadius` | How far it reaches |
+| `multiplayerDeathMercyStrength` | How strongly it lowers the pressure |
 
 ## Group faction consequences
 
-Nearby participants in illager fights can share faction heat and grudge consequences. Revenge patrols can scale with nearby active players, so faction retaliation better matches the group that caused it.
+Fighting illagers together can earn heat and grudges for everyone nearby who took part. Revenge patrols can also scale with the number of nearby active players. See [The Illager War](Illager-War.md).
 
 ## Profiles
 
-The standard config profiles tune multiplayer too:
+The config profiles also change how multiplayer feels.
 
-- `SOFT`: smaller extra-player budget, stronger local death mercy, heavier anti-dogpile protection.
-- `BALANCED`: middle-ground co-op tuning.
-- `BRUTAL`: larger extra-player budget and higher pressure, but shorter mercy and less anti-dogpile protection.
+| Profile | Extra-player budget | Death mercy | Protection from dogpiling |
+|---|---|---|---|
+| `SOFT` | Smaller | Stronger | Heavier |
+| `BALANCED` | Middle ground | Middle ground | Middle ground |
+| `BRUTAL` | Larger, with higher pressure | Shorter | Less |

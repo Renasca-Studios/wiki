@@ -1,5 +1,7 @@
 # Tomes
 
+Look for a Trait Tome when you want an extra point. Use a Reset Tome when you want to spend your points differently.
+
 | Book | Where to find it | What it does |
 | --- | --- | --- |
 | ![](images/icon-trait_tome.png) **Trait Tome** | Structure chests, minecarts and trial vaults | Adds one permanent trait point |
@@ -7,11 +9,13 @@
 
 ## Trait Tome
 
-Right-click a Trait Tome in your hand for one permanent point. You can spend it even after reaching the default level cap of 50. Unread books can be stored or traded.
+Hold the book and right-click to gain one permanent point. The point goes straight to your balance. Your character level and the XP needed for the next level stay the same.
 
-The point goes straight to your balance. Your character level and the XP needed for the next level stay the same.
+Trait Tomes still work after you reach the default level cap of 50. You can store or trade any you haven’t read.
 
 ### Where to look
+
+Ominous trial vaults have the best odds.
 
 | Loot source | Default chance |
 | --- | ---: |
@@ -21,12 +25,15 @@ The point goes straight to your balance. Your character level and the XP needed 
 | Woodland mansion or trial vault | 2% |
 | Ominous trial vault | 4% |
 
-Each vault key gives one roll. A server can change the [base chance](Configuration.md).
+Each vault key gives one roll. Your server may use a different [base chance](Configuration.md).
 
 ## Reset Tome
 
-Use a Reset Tome in your hand or select **Reset** in the traits screen. Confirm to spend one book and recover every point you’ve spent. You keep all your discoveries. The screen counts books in your inventory and offhand.
+1. Use the book in your hand, or press **J** and select **Reset** in the traits screen.
+2. Confirm to spend one book and get back every point you’ve spent.
 
-Resetting keeps your level, XP and bonus points. If you only want to undo a rank before confirming, right-click the trait. That costs nothing.
+You keep your discoveries, level, XP and bonus points. The traits screen counts the books in your inventory and offhand.
 
-[Leveling](Leveling.md) | [Discoveries](Discoveries.md)
+You don’t need a book to undo a rank you haven’t confirmed. Right-click the trait to remove it for free.
+
+For other ways to earn points, see [Leveling](Leveling.md) and [Discoveries](Discoveries.md).

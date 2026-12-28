@@ -2,19 +2,35 @@
 
 [All rings and amulets](Jewelry.md) | [Example builds](Builds.md) | [Loot and trades (spoilers)](Locations.md)
 
-**Regalia** includes 100 rings and 25 amulets. You can wear three different rings and one amulet from the start. Installing Boons & Blights adds [15 rings and 5 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta).
+**Regalia** adds 100 rings and 25 amulets with their own effects. You can wear three different rings and one amulet from the start. Installing Boons & Blights adds [15 rings and 5 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta).
 
-**Neofactum runs 1.0.2.** Find jewelry in the world or trade for it. All eight crafting recipes are gone. Pieces you already own still work.
+**Neofactum runs 1.0.2.** You find jewelry in the world or trade for it there. All eight crafting recipes are gone, and pieces you already own still work.
 
-Download Regalia 1.0.1 for [26.3](https://www.curseforge.com/minecraft/mc-mods/regalia/files/10658709) or [26.4 and 26.4.1](https://www.curseforge.com/minecraft/mc-mods/regalia/files/10658747).
-
-With **Just Enough Items** installed, hover over a ring or amulet and press **R**. The **Found in** page lists loot locations, mob drops and trades. Boons & Blights jewelry appears only when Boons & Blights is installed.
+To play elsewhere, download Regalia 1.0.1 for [26.3](https://www.curseforge.com/minecraft/mc-mods/regalia/files/10658709) or [26.4 and 26.4.1](https://www.curseforge.com/minecraft/mc-mods/regalia/files/10658747), then add the [required mods](#install). This version still has its [crafting recipes](#recipes-in-the-public-101-download).
 
 ![Rings and pendant on a player](https://renasca-studios.github.io/wiki/assets/regalia-beta14/jewelry.png)
 
+## Equip and swap
+
+Shift-click a ring or amulet in your inventory to put it on. The slots sit to the left of your armor.
+
 ![Jewelry beside your armor](https://renasca-studios.github.io/wiki/assets/regalia-beta14/slots.png)
 
+If you can’t see every slot, you may already use a different Trinkets layout. Switch to the flat sidebar with height 4 to see them together.
+
+You can’t wear two of the same ring. Rings show side by side on your hands. Amulets hang from a curved cord over your shoulders and sit above jackets and chestplates.
+
+Combat locks your jewelry for ten seconds. Padlocks appear on the slots, and hovering over an equipped piece shows how long is left.
+
+![Combat lock and Exile Ring tooltip](https://renasca-studios.github.io/wiki/assets/regalia-beta14/combat.png)
+
+A stone flashes when its effect triggers and stays dimly lit during a timed bonus. Hover over a cooling piece to see the time remaining. Swapping in a spare won’t reset it.
+
+The colored lines in a tooltip describe what happens when you wear the piece. Exile, for example, gives you sprint speed and takes two hearts of maximum health. Some amulets change the price you pay. Try [the same three rings with three different amulets](Builds.md#choose-your-penalty) to see the difference.
+
 ## First finds
+
+These places are good early stops.
 
 | Look here | What to try |
 | --- | --- |
@@ -23,9 +39,13 @@ With **Just Enough Items** installed, hover over a ring or amulet and press **R*
 | Snowy village house | Walk over powder snow with Snowshoe. |
 | Village toolsmith | Quickdraw picks the fastest hotbar tool. Sneak to keep your selection. |
 
+Looking for a specific piece? With **Just Enough Items** installed, hover over a ring or amulet and press **R**. The **Found in** page lists loot locations, mob drops and trades. Boons & Blights jewelry appears only when Boons & Blights is installed.
+
 ### Recipes in the public 1.0.1 download
 
-These recipes work in 1.0.1 only. Pick up a copper ingot to unlock the ring recipes. Put four ingots on a crafting table, one on each side of the center ingredient. Leave the corners empty.
+These recipes work in 1.0.1 only. Pick up a copper ingot to unlock the ring recipes.
+
+Put four copper ingots on a crafting table, one on each side of the center ingredient. Leave the corners empty.
 
 | Center | Ring | Try it |
 | --- | --- | --- |
@@ -39,7 +59,9 @@ These recipes work in 1.0.1 only. Pick up a copper ingot to unlock the ring reci
 
 ### Finding your bed
 
-Homeward updates automatically when you set your spawn at a bed. The needle spins if the bed is missing or in another dimension. Lodestone and recovery compasses keep their own targets.
+Wear Homeward and carry an ordinary compass. It updates automatically when you set your spawn at a bed.
+
+If the needle spins, the bed is missing or in another dimension. Lodestone and recovery compasses keep their own targets.
 
 ### Grapnel recipe in 1.0.1
 
@@ -51,37 +73,42 @@ Pick up an iron chain to unlock the **Grapnel Amulet** recipe.
 | Gold ingot | Tripwire hook | Gold ingot |
 | | Diamond | |
 
-## Equip and swap
-
-Shift-click a ring or amulet in your inventory. The slots sit to the left of your armor. If you already use a different Trinkets layout, switch to the flat sidebar with height 4 to see every slot together.
-
-Rings sit side by side on your hands. Amulets hang from a curved cord over your shoulders and sit above jackets and chestplates.
-
-Wearing two of the same ring is blocked. Padlocks appear on the slots during the ten-second combat lock. Hover over equipped jewelry to see how long is left. Stones flash when an effect triggers and stay dimly lit for timed bonuses. Hover over a cooling piece to see the time remaining. Swapping in a spare won’t reset it.
-
-![Combat lock and Exile Ring tooltip](https://renasca-studios.github.io/wiki/assets/regalia-beta14/combat.png)
-
-The colored lines describe what happens when you wear a piece. On Exile, you gain sprint speed and give up two hearts of maximum health. Some amulets change the price you pay. Try [the same three rings with three different amulets](Builds.md#choose-your-penalty) to see the difference.
-
-## Optional textures
-
-The mod includes 16x artwork. For a higher resolution, download [32x](https://renasca-studios.github.io/wiki/assets/regalia-beta9/Regalia-32x-0.1.0-beta.9-26.3.zip) or [64x](https://renasca-studios.github.io/wiki/assets/regalia-beta9/Regalia-64x-0.1.0-beta.9-26.3.zip). Put the ZIP in your profile’s `resourcepacks` folder and enable it in **Options > Resource Packs**. These packs cover part of the collection. Undercurrent uses an anchor design and pieces outside the pack keep their 16x textures.
-
 ## Configuration
 
-In 1.0.2, install Mod Menu and YetAnotherConfigLib to edit local settings under **Mods > Regalia**. You can turn off individual pieces or the whole Boons & Blights collection.
+You can turn off individual pieces or the whole Boons & Blights collection. In multiplayer, the server’s settings apply to everyone who joins.
 
-Edit `config/regalia.properties` and restart the game or server. In multiplayer, the server’s settings apply to everyone who joins.
+In 1.0.2, install Mod Menu and YetAnotherConfigLib to edit local settings under **Mods > Regalia**. You can also edit `config/regalia.properties` and restart the game or server.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
 | `disabledItems` | Empty | Disables individual pieces. Separate their English names or item IDs with commas. |
 | `afflictaJewelryEnabled` | `true` | Set to `false` to disable all 20 Boons & Blights pieces while keeping Boons & Blights’s effects. |
 
-For example, `disabledItems=Homeward Ring,Quick Sip Ring` disables those two rings. Disabled pieces stay in your inventory and lose their effects. They stop appearing in loot and new trades. Existing trades show as out of stock.
+For example, `disabledItems=Homeward Ring,Quick Sip Ring` disables those two rings.
+
+Disabled pieces stay in your inventory and lose their effects. They stop appearing in loot and new trades. Existing trades show as out of stock.
+
+## Optional textures
+
+The mod includes 16x artwork. Two resource packs offer a higher resolution for part of the collection.
+
+1. Download [32x](https://renasca-studios.github.io/wiki/assets/regalia-beta9/Regalia-32x-0.1.0-beta.9-26.3.zip) or [64x](https://renasca-studios.github.io/wiki/assets/regalia-beta9/Regalia-64x-0.1.0-beta.9-26.3.zip).
+2. Put the ZIP in your profile’s `resourcepacks` folder.
+3. Enable it in **Options > Resource Packs**.
+
+Undercurrent uses an anchor design in these packs. Pieces outside the pack keep their 16x textures.
 
 ## Install
 
-Use Java 25, Fabric Loader 0.20.1 or later and [Fabric API](https://modrinth.com/mod/fabric-api). For Minecraft 26.3, install [Trinkets Updated 4.2.1](https://modrinth.com/mod/trinkets-updated/version/lVR1OKgV). For 26.4 and 26.4.1, use [Trinkets Updated 4.3.2](https://modrinth.com/mod/trinkets-updated/versions). Install the same version of Regalia and its dependencies on the client and server. For the optional collection, use [Boons & Blights](https://renasca-studios.github.io/wiki/afflicta/) 0.1.0-beta.1 or later.
+Regalia needs Java 25, Fabric Loader 0.20.1 or later, [Fabric API](https://modrinth.com/mod/fabric-api) and Trinkets Updated. Pick the Trinkets Updated version for your game.
+
+| Minecraft | Trinkets Updated |
+| --- | --- |
+| 26.3 | [Trinkets Updated 4.2.1](https://modrinth.com/mod/trinkets-updated/version/lVR1OKgV) |
+| 26.4 and 26.4.1 | [Trinkets Updated 4.3.2](https://modrinth.com/mod/trinkets-updated/versions) |
+
+For multiplayer, install the same version of Regalia and its dependencies on the client and server.
+
+The optional collection needs [Boons & Blights](https://renasca-studios.github.io/wiki/afflicta/) 0.1.0-beta.1 or later.
 
 [Discord](https://discord.gg/rJez3V6mTR) | [Modpack permission](https://gist.github.com/Legendile7/d2354b0fd82cb05616e5eab92ccccdb0)

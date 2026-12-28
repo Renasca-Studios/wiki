@@ -1,6 +1,6 @@
 # Squad System
 
-Warband mobs above difficulty 0.20 can spawn as coordinated squads with internal roles, a shared blackboard, and group AI.
+Above difficulty 0.20, mobs can spawn as squads that share a target and split into roles. Kill the leader to break the squad. The others run for about 8 seconds before they steady themselves and attack again.
 
 ## Roles
 
@@ -11,24 +11,11 @@ Warband mobs above difficulty 0.20 can spawn as coordinated squads with internal
 | **Marksman** | Anything with a ranged attack. Kites, breaks line of sight, seeks elevation. |
 | **Support** | Heals or buffs squadmates (e.g. witches in illager invasions). Kites with the marksmen. |
 
-`Skirmisher` is preserved in save data for compatibility but no longer assigned procedurally - it collapses into Marksman behavior.
-
-## What a squad shares
-
-A squad is a runtime blackboard, not a persisted thing. It holds:
-- **Members list**
-- **Visible target** (cached, refreshed every 5 ticks via line-of-sight from squadmates)
-- **Last-known position** of the target (kept ~12 seconds after losing sight)
-- **Morale** (drops when leader falls, regenerates while leader is alive)
-- **Routing flag** (set when leader dies)
-- **Backup cooldown** (30 seconds between reinforcement calls)
-- **Threat pressure** in multiplayer, so squads can choose between visible players without dogpiling one target forever
-
-Nearby squads can share last-known-position intel in a short radius. This is not global knowledge: it only spreads between active squads close enough to plausibly hear or see the fight.
+You may see `Skirmisher` in save data. It is kept for compatibility, is no longer assigned procedurally and behaves like Marksman.
 
 ## Tiered intelligence
 
-Not every mob deserves the full tactical kit. Warband splits stamped mobs into two families:
+Warband sorts stamped mobs into two families. A mob's family tells you whether it will charge or try to outmaneuver you.
 
 ### Simple family
 - Zombies (not Drowned)
@@ -36,7 +23,7 @@ Not every mob deserves the full tactical kit. Warband splits stamped mobs into t
 - Slimes and Magma Cubes
 - Hoglins and Zoglins
 
-These get the basics only: follow the squad target, regroup near squadmates, call backup if hurt, investigate last-known positions. **No** kite, flank, break-line-of-sight, or retreat. They commit to the fight.
+These mobs commit to the fight. They follow the squad's target, stay near squadmates, call backup when hurt and investigate where you were last seen. They do **not** kite, flank, break line of sight or retreat.
 
 ### Smart family
 - Drowned
@@ -49,18 +36,38 @@ These get the basics only: follow the squad target, regroup near squadmates, cal
 - Phantoms
 - Most extended mobs (Guardian, Shulker, etc.)
 
-These get the full kit: kite, flank, break LOS, retreat at low HP, investigate, regroup, call backup, plus their family-specific tactics.
+These mobs have everything the simple family does. They can also kite, flank, break line of sight and use tactics specific to their type. Retreating at low health is part of this kit, but [Universal Behaviors](Universal-Behaviors.md) limits it to illagers, piglins and drowned.
+
+## What a squad shares
+
+Break line of sight to make a squad search for you. It remembers your last-known position for about 12 seconds after losing sight.
+
+While it is active, a squad keeps track of the following.
+
+- **Members** of the squad.
+- **Visible target**, refreshed every 5 ticks from what squadmates can see.
+- **Last-known position** of that target.
+- **Morale**, which drops when the leader falls and recovers while a leader is alive.
+- **Routing**, which begins when the leader dies.
+- **Backup cooldown**, which leaves 30 seconds between calls for reinforcements.
+- **Threat pressure** in multiplayer, so the squad can choose between visible players without dogpiling one forever.
+
+This information exists only while the game is running and is not saved. Active squads can pass your last-known position to each other if they are close enough to plausibly hear or see the fight.
 
 ## Squad formation
 
-When a naturally-spawned smart-eligible mob passes the squad-chance roll, Warband either:
-- Adds it to a nearby existing squad (within 18 blocks, similar mob family, ~45% chance at diff >=0.35), or
-- Starts a fresh squad. At diff >=0.45 the fresh squad spawns 2-5 additional squadmates of the same type to flesh out the formation.
+A naturally spawned mob that is eligible must first pass the squad-chance roll. Warband then does one of two things.
 
-The squad-chance curve ramps from `naturalSquadChanceMin` at diff 0.20 to `naturalSquadChanceMax` at diff 0.70. Defaults: 0.35 to 0.60.
+- **Joins an existing squad.** The squad must be within 18 blocks and from a similar mob family. The chance is about 45% from difficulty 0.35.
+- **Starts a new squad.** From difficulty 0.45, a new squad also spawns 2-5 extra members of the same type.
+
+The squad chance climbs from `naturalSquadChanceMin` at difficulty 0.20 to `naturalSquadChanceMax` at 0.70. The defaults are 0.35 and 0.60.
 
 ## Cap
 
-To prevent runaway lag, Warband enforces smart-mob budgets. In solo or with multiplayer features disabled, this is `maxSmartMobsPerPlayer` near the closest player. With multiplayer features enabled, the budget is area-based and increases by `multiplayerSmartMobsPerExtraPlayer` for each additional nearby active player.
+Warband limits the number of tactical mobs to prevent runaway lag.
 
-Spawns above the budget fall through to vanilla/stat-only behavior instead of receiving tactical AI.
+- **In solo play, or with multiplayer features off**, the limit is `maxSmartMobsPerPlayer` near the closest player.
+- **With multiplayer features on**, the limit applies to the area and grows by `multiplayerSmartMobsPerExtraPlayer` for each additional nearby active player.
+
+Mobs over the limit still spawn, with vanilla behavior and stat changes only.

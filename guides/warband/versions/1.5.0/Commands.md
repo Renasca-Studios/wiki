@@ -1,6 +1,8 @@
 # Commands
 
-All `/warband` commands are server-side. Debug subcommands require gamemaster permission.
+Start with `/warband difficulty` to see why an area is hard, or `/warband mobdebug` to see what the nearest stamped mob is doing. A stamped mob is one Warband has assigned a difficulty.
+
+All `/warband` commands run on the server. Debug subcommands require gamemaster permission, as do the commands marked below.
 
 ## Inspection
 
@@ -21,6 +23,8 @@ All `/warband` commands are server-side. Debug subcommands require gamemaster pe
 
 ## Debug spawning
 
+Use these to test a fight at a chosen difficulty without travelling to a harder area.
+
 | Command | Purpose |
 |---------|---------|
 | `/warband debug spawn <difficulty>` | Spawns a stamped debug zombie at the chosen difficulty. |
@@ -31,17 +35,21 @@ All `/warband` commands are server-side. Debug subcommands require gamemaster pe
 
 ### Why `debug stamp` exists
 
-`/summon` stamps a mob at the **local** difficulty, which near world spawn is `0.00` - no tactics at all. That made every difficulty-gated behaviour impossible to exercise without travelling first. Summon whatever mob you want, run `/warband debug stamp 0.9`, and confirm with `/warband mobdebug`.
+A mob made with `/summon` is stamped at the **local** difficulty. Near world spawn that is `0.00`, so it has no tactics at all. To test a mob at a higher difficulty, stamp it again.
 
-Note that the server **console** sits at the world origin, which is inside terrain, so mobs spawned from it suffocate immediately and every check reports no mobs found. Run these as a player in-game.
+1. Summon the mob you want.
+2. Run `/warband debug stamp 0.9`.
+3. Check the result with `/warband mobdebug`.
+
+Run these commands as a player in the game. The server **console** sits at the world origin, inside terrain, so mobs spawned from it suffocate immediately and every check reports that no mobs were found.
 
 ## Practical debugging flow
 
-1. Use `/warband difficulty` and `/warband region` to confirm local pressure.
-2. Use `/warband mobs` to confirm stamped mobs exist nearby.
-3. Use `/warband mobdebug` on a suspicious mob to inspect tactics and goal binding.
-4. Use `/warband squads` and `/warband players` in multiplayer fights to inspect target pressure and budgets.
-5. Set `debugTacticLogs=true` to emit a machine-readable trace to the server log. Every line is `key=value`, so grepping for `EVENT=` gives the full record of what Warband decided:
+1. Run `/warband difficulty` and `/warband region` to confirm local pressure.
+2. Run `/warband mobs` to confirm there are stamped mobs nearby.
+3. Run `/warband mobdebug` near a mob that is acting oddly to see its tactics and goal binding.
+4. In multiplayer fights, run `/warband squads` and `/warband players` to see target pressure and budgets.
+5. Set `debugTacticLogs=true` to write a trace to the server log. Details are stored as `key=value`, so searching for `EVENT=` gives the full record of what Warband decided.
 
 ```
 [Warband] EVENT=SIEGE_BLOCK_REMOVED pos=12 64 -30 block=minecraft:dirt permanent=false restoreIn=1800t

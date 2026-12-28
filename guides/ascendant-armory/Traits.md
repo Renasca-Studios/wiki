@@ -1,16 +1,19 @@
 # Traits and curses
 
-**Hold Shift** over gear to see what each trait does. Stars show [rank](Practice.md). A dodge chance tells you how often an effect might happen. A damage or healing percentage tells you how much changes.
+Find your gear below to see which traits it can have. To check an item you already own, hover over it and **hold Shift**.
 
-The tables show standard starting values at one star. Older gear, custom commands and optional Chaos gambling can give different values. Swords, axes, spears and maces use the melee pool. Bows, crossbows and tridents use the ranged pool.
+- **Swords, axes, spears and maces** use the melee traits in [Charge](#charge) and [Weapons](#weapons), plus [shared traits](#shared-traits).
+- **Bows, crossbows and tridents** use the ranged traits in [Charge](#charge) and [Weapons](#weapons), plus [shared traits](#shared-traits).
+- **Armor** uses [armor traits](#armor) and [shared traits](#shared-traits).
+- **Tools** use [shared traits](#shared-traits).
+
+The tables show standard values at one star. Traits get stronger as they earn [stars](Practice.md). Older gear, custom commands and optional Chaos gambling can give different values.
+
+A dodge chance tells you how often an effect might happen. A damage or healing percentage tells you how much changes.
 
 ## Charge
 
-Hits that deal damage add charge, including killing blows. At **100**, the effect triggers on a surviving target and you keep the remainder. A standard one-star Frostbite gains 13 per hit, so the eighth hit slows the target and leaves 4 charge. Pinning only charges on critical shots.
-
-If a kill fills the meter, it shows **100/100** until the next qualifying hit leaves the target alive. You can save one activation and keep the excess charge from the hit that filled the meter.
-
-Heal Suppress lasts 80 game ticks. Pausing the world now pauses the effect.
+These traits apply an effect after several hits. Each hit that deals damage adds charge, including killing blows. At **100**, the effect triggers on a target that survives the hit.
 
 | Trait | Weapons | Charge per hit at 1 star | At 4 stars | Effect |
 | --- | --- | ---: | ---: | --- |
@@ -21,9 +24,19 @@ Heal Suppress lasts 80 game ticks. Pausing the world now pauses the effect.
 | Heal Suppress | Both | 11 | 27.5 | Halves healing for 4 seconds |
 | Pinning | Ranged, critical shots only | 11 | 27.5 | Slowness VII for 2 seconds |
 
+You keep any charge above 100. A standard one-star Frostbite gains 13 per hit, so the eighth hit slows the target and leaves 4 charge.
+
+**What if a kill fills the meter?** It shows **100/100** until your next qualifying hit leaves the target alive. You can save one activation and keep the excess charge from the hit that filled the meter.
+
+**Pinning** only charges on critical shots.
+
+**Heal Suppress** lasts 80 game ticks. Pausing the world now pauses the effect.
+
 **Enfeeble** used to be called Shock. It still applies vanilla Weakness and pairs with Wither for [Stormbreaker](Trait-Synergies.md). Boons & Blights’s [Shock](https://renasca-studios.github.io/wiki/afflicta/combat/) is a separate effect.
 
 ## Weapons
+
+These traits work without charge. Searing, Chain Damage and Overcharge Damage have extra rules below the table.
 
 | Trait | Weapons | Effect at rank 1 |
 | --- | --- | --- |
@@ -41,22 +54,31 @@ Heal Suppress lasts 80 game ticks. Pausing the world now pauses the effect.
 | Overcharge Damage | Ranged | Deal 14% more damage after holding a ready weapon for one extra second. |
 | Searing | Both | Deal 5% more damage to a target that’s already on fire. |
 
-**Searing** adds **5%, 10%, 15% or 20%** damage at one through four stars. Only hits against burning hostile mobs earn [practice](Practice.md) for Searing. A hit that starts a fire won’t qualify on its own.
+### Searing
 
-**Chain Damage** starts over when you switch weapons or targets. Only hits with the trait build the streak.
+Set the target on fire first. Searing then adds **5%, 10%, 15% or 20%** damage at one through four stars.
 
-**Overcharge Damage** applies when you hold a fully drawn bow, a ready trident or a loaded crossbow for **one extra second** before firing. Keep the same crossbow in the same hand. A critical hit alone no longer triggers Overcharge. From the start of a bow draw, that’s two seconds with an ordinary bow or 1.5 seconds with Regalia’s Quickstring.
+Only hits against hostile mobs that are already burning earn [practice](Practice.md) for Searing. The hit that starts the fire doesn’t count on its own.
 
-With **Overcharge Damage** and **Critical Damage** at one star, an overcharged shot gets 14% extra damage. A critical shot gets 17.5%. A shot that does both gets **31.5%**.
+### Chain Damage
+
+Keep hitting the same target with the same weapon. The streak starts over when you switch either one, and only hits with the trait build it.
+
+### Overcharge Damage
+
+Hold a fully drawn bow, a ready trident or a loaded crossbow for **one extra second** before firing. With a crossbow, keep the same one in the same hand. A critical hit alone no longer triggers Overcharge.
+
+From the start of the draw, that takes two seconds with an ordinary bow or 1.5 seconds with Regalia’s Quickstring.
+
+Overcharge Damage adds together with Critical Damage. With both at one star, you get these bonuses.
+
+- An overcharged shot deals 14% extra damage.
+- A critical shot deals 17.5% extra damage.
+- A shot that does both deals **31.5%** extra damage.
 
 ## Armor
 
-**Upgrading older armor?** Emergency Healing becomes **Low Health Guard** on login, pickup or equip. If the armor already has Low Health Guard, it gets the first unused trait from Natural Regeneration, Melee Resistance, Max Health, Effect Resist and Sneak Guard, in that order.
-
-The replacement keeps its stars, progress and relative roll strength. Other traits and the Ascendant lock stay intact. For healing after a hit, try Regalia’s [Second Wind Ring](https://renasca-studios.github.io/wiki/regalia/jewelry/#second-wind).
-
 Evasion and damage guards can’t protect you from the void or other damage that bypasses invulnerability.
-
 | Trait | Effect at rank 1 |
 | --- | --- |
 | Evasion | A 1.25% chance to dodge all damage from a hit. |
@@ -69,7 +91,23 @@ Evasion and damage guards can’t protect you from the void or other damage that
 | Tamed Resistance | Your tamed animals take 0.2 less damage. |
 | Consuming Speed | Eat and drink 6.5% faster. |
 
+### What happened to Emergency Healing?
+
+It becomes **Low Health Guard** when you log in, pick up the armor or equip it. If the armor already has Low Health Guard, it gets the first unused trait from this list.
+
+1. Natural Regeneration
+2. Melee Resistance
+3. Max Health
+4. Effect Resist
+5. Sneak Guard
+
+The replacement keeps its stars, progress and relative roll strength. Other traits and the Ascendant lock stay intact.
+
+If you want healing after a hit, try Regalia’s [Second Wind Ring](https://renasca-studios.github.io/wiki/regalia/jewelry/#second-wind).
+
 ## Shared traits
+
+“All four pools” means melee weapons, ranged weapons, armor and tools.
 
 | Trait | Gear | Effect at rank 1 |
 | --- | --- | --- |
@@ -83,7 +121,9 @@ Evasion and damage guards can’t protect you from the void or other damage that
 
 ## Curses
 
-Cursed traits take up regular slots. They can appear on generated gear and stay at their existing strength. The anvil offers positive replacements until you lock the item. Use [one Chaos Core](Anvil-Mechanics.md#reroll) and five XP levels. Choose the curse with the top arrows and a replacement with the bottom arrows.
+Curses can appear on generated gear. Each one takes up a regular trait slot and stays at its existing strength.
+
+To remove a curse, replace it at an anvil with [one Chaos Core](Anvil-Mechanics.md#reroll) and five XP levels. Choose the curse with the top arrows and a positive trait with the bottom arrows. Do this before you make the item Ascendant, because the lock is permanent.
 
 | Curse | Standard penalty | ID |
 | --- | --- | --- |
@@ -94,4 +134,4 @@ Cursed traits take up regular slots. They can appear on generated gear and stay 
 
 ## Disabling traits
 
-Operators can check IDs with `/ascensioncores info` and exclude them from [future offers](Configuration.md#trait-pools). Existing gear keeps its traits.
+Operators can keep a trait out of [future offers](Configuration.md#trait-pools). Run `/ascensioncores info` to find its ID. Gear that already has the trait keeps it.

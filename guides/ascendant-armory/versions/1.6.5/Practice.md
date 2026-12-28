@@ -1,10 +1,19 @@
 # Stars and practice
 
-**✦✦✦ Frostbite** means Frostbite is rank three. On a sword, **33/150** means you’ve landed 33 of the 150 hits needed for the fourth star. Hold **Shift** for effects, charge and training instructions, or use `/ascensioncores practice` with the item in your main hand for the full chat report.
+Use your gear in Survival and its positive traits earn stars, up to four each. Training costs no XP.
+
+Hold **Shift** over an item to check its progress.
+
+| Tooltip | Meaning |
+| --- | --- |
+| **✦✦✦ Frostbite** | Frostbite is rank three. |
+| **33/150** on a sword | You've landed 33 of the 150 hits needed for the fourth star. |
+
+The tooltip also shows effects, charge and training instructions. For the full chat report, hold the item in your main hand and run `/ascensioncores practice`.
 
 ## Does practice split between traits?
 
-Every qualifying action gives **one use to each positive trait** on the item. A single sword hit can train three traits at once. This costs no XP. Curses never train. At four stars the bar disappears.
+No. Every qualifying action gives **one use to each positive trait** on the item, so a single sword hit can train three traits at once. Curses never train. The progress bar disappears at four stars.
 
 | Gear | What counts in Survival | Uses for star 2 | More for 3 | More for 4 | Total |
 | --- | --- | ---: | ---: | ---: | ---: |
@@ -13,16 +22,32 @@ Every qualifying action gives **one use to each positive trait** on the item. A 
 | Worn armor | Take a damaging melee or projectile hit from a hostile mob | 40 | 60 | 100 | 200 |
 | Mining tool | Break a block faster with the right tool for its drops | 120 | 200 | 320 | 640 |
 
-Weapon and armor practice each have a 10-tick cooldown. Mining the same spot again within five minutes normally earns no practice. A fresh vein counts block by block.
+### Why didn't my last use count?
+
+- Weapon and armor practice each have a 10-tick cooldown.
+- Mining the same spot again within five minutes normally earns nothing. A fresh vein counts block by block.
 
 ## When should I add another trait?
 
-A sword’s first trait can reach four stars on its own after 300 qualifying hits. Adding another trait early lets it start training sooner. If the first trait has **40/50** hits when you add the second, ten more hits earn the first trait its second star and bring the new trait to **10/50**.
+Add it early if you want it to start training sooner. Waiting doesn't make the first trait stronger, and a sword's first trait can reach four stars on its own after 300 qualifying hits.
+
+Say your first trait has **40/50** hits when you add a second. Ten more hits give the first trait its second star and bring the new one to **10/50**.
 
 ## How much stronger is a star?
 
-Most traits gain half their starting bonus with each extra star. A standard Life Steal roll starts at 4%, then goes to 6%, 8% and 10%. Older items can have different starting values. With Player Combat Evolved, Critical Chance adds three percentage points per star, up to twelve.
+Most traits gain half their starting bonus with each extra star. Here is a standard Life Steal roll.
 
-Choosing an [Ascendant effect](Trait-Synergies.md) locks your three traits. They keep earning stars, and their combined ranks determine how strong the effect is.
+| Stars | Life Steal |
+| ---: | ---: |
+| 1 | 4% |
+| 2 | 6% |
+| 3 | 8% |
+| 4 | 10% |
 
-Practice and [charge](Traits.md#charge) travel with the item when you trade it. A [Chaos Core](Anvil-Mechanics.md#reroll) resets only the trait you replace.
+Older items can have different starting values. With Player Combat Evolved, Critical Chance adds three percentage points per star, up to twelve.
+
+## What happens to my stars later?
+
+- **Choosing an [Ascendant effect](Trait-Synergies.md)** locks your three traits. They keep earning stars, and their combined ranks set how strong the effect is.
+- **Trading the item** passes on its practice and [charge](Traits.md#charge).
+- **Using a [Chaos Core](Anvil-Mechanics.md#reroll)** resets only the trait you replace.

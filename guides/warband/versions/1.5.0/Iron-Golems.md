@@ -1,37 +1,35 @@
 # Iron Golems and Snow Golems
 
-Warband upgrades player-side defenders so villages and player builds can actually stand against coordinated raiders. Activates within 96 blocks of a player at difficulty >=0.20.
+Golems near you become much stronger, so they can hold out against organized raiders. The upgrade happens within 96 blocks of a player where difficulty is at least 0.20. The bonuses grow with local difficulty.
+
+| Stat | Iron Golem | Snow Golem |
+|---|---|---|
+| Max health | Up to +80% | Up to **+250%** |
+| Attack damage | Up to +40% | No listed bonus |
+| Movement speed | Up to +10% | Up to +20% |
+| Knockback resistance | Up to +45% (flat add) | No listed bonus |
+| Armor | No listed bonus | Up to +6 (flat add) |
+| Follow range | No listed bonus | Up to +75% |
+
+## What this means in play
+
+A vanilla iron golem dies to a coordinated bruiser squad in seconds. Near a village at hard difficulty, an upgraded one can take on a pair of vindicators, keep swinging through pillager fire and survive the first ravager hit. Its spin attack helps when attackers surround it.
 
 ## Iron Golem
 
 ### Stat enhancements (scaled by local difficulty)
-- Max Health: up to +80%
-- Attack Damage: up to +40%
-- Movement Speed: up to +10%
-- Knockback Resistance: up to +45% (flat add)
-
-A one-time top-up adds the gained max-HP value to current HP so the golem doesn't get stronger but stay damaged.
+The table above lists the maximum bonuses. When a golem is upgraded, it also gains the added maximum health as current health, once. It does not need repairing just to benefit from the upgrade.
 
 ### Goals injected
-- **Golem Defend**: priority target acquisition (defends villagers and the local player against hostile mobs).
-- **Golem Spin**: a sweep attack for when surrounded by multiple attackers.
+- **Golem Defend** makes it look for hostile mobs that threaten villagers or the local player.
+- **Golem Spin** is a sweeping attack for when several attackers surround it.
 
-Each golem is enhanced exactly once (tracked via the `GOLEM_ENHANCED` attachment) so the work isn't redone on every scan.
+Each golem is upgraded only once. The `GOLEM_ENHANCED` attachment records this so later scans do not repeat it.
 
 ## Snow Golem
 
-Snow Golems get a much heavier enhancement since they're glass cannons in vanilla:
-- Max Health: up to **+250%**
-- Movement Speed: up to +20%
-- Armor: up to +6 (flat add)
-- Follow Range: up to +75%
-
-Same Golem Defend goal is added.
+Snow Golems get a much larger health boost because they are so fragile in vanilla. They also use Golem Defend to pick out hostile mobs.
 
 ## Goat Horn integration
 
-Players can use vanilla goat horns to rally golems and disrupt illager squads in the area. See your in-game `/warband` help or the `goat horn behavior` section of `config/warband.properties`.
-
-## What this means in play
-
-A vanilla iron golem dies to a coordinated bruiser squad in seconds. A Warband-enhanced iron golem near a hard-difficulty village will tank a vindicator pair, swing through chip-damage from a pillager, and not fall over to the first ravager swing. Combined with the Spin AoE, they become real fixtures of the defense rather than speed bumps.
+Use a vanilla goat horn to rally golems and disrupt illager squads in the area. For details, see `/warband` help in the game or the `goat horn behavior` section of `config/warband.properties`.

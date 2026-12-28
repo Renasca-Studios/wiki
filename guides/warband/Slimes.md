@@ -1,5 +1,7 @@
 # Slimes and magma cubes
 
-At [difficulty](Difficulty.md) 0.50, a slime or magma cube that sees you within ten blocks can surge toward you with Speed II for four seconds. Leave space to back away before the larger ones split.
+Keep more than ten blocks away until you're ready to fight. From [difficulty](Difficulty.md) 0.50, a slime or magma cube that sees you within ten blocks can surge toward you with Speed II for four seconds.
 
-Warband treats slimes and magma cubes as one family. They keep their usual splitting behavior.
+Leave space behind you before you kill a large one. They still split as usual, and you'll want room to back away.
+
+Slimes and magma cubes count as one family in Warband.

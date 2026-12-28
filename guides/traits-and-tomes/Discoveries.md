@@ -1,6 +1,6 @@
 # Discoveries
 
-These traits start at rank zero when you unlock them. You choose where to spend each point.
+Complete a trait’s goal once to add it to your traits screen. It starts at rank zero, so you need to spend points on it before it does anything.
 
 | Trait | How to unlock | Effect per rank |
 | --- | --- | --- |
@@ -13,13 +13,13 @@ These traits start at rank zero when you unlock them. You choose where to spend 
 | ![](images/icon-smithing.png) **Smithing** | Repair a diamond item at an anvil | −6% anvil repair cost |
 | ![](images/icon-keen_edge.png) **Keen Edge** | Land a melee critical hit with Player Combat Evolved installed | +2 percentage points to your melee critical chance |
 
-Keen Edge takes a fully recovered sword, axe or melee trident from 5% to 25% at rank ten. Projectiles and secondary sweep hits don’t get this bonus.
+**Aegis** shortens new effects as they are applied. At rank ten, a harmful effect that would last 30 seconds wears off in 15.
 
-Aegis changes how long a new effect lasts. At rank ten a 30-second harmful effect wears off in 15 seconds.
+**Keen Edge** takes a fully recovered sword, axe or melee trident from a 5% critical chance to 25% at rank ten. Projectiles and secondary sweep hits don’t get this bonus.
 
 ## Unlocks that give a bonus point
 
-The first time you unlock one of these traits, you also get one permanent point. It goes straight to your balance. You can spend it on any discovered trait.
+These six traits also give you one permanent point the first time you unlock them. The point goes straight to your balance, and you can spend it on any trait you’ve discovered.
 
 | Trait | How to unlock | Effect per rank |
 | --- | --- | --- |
@@ -30,4 +30,4 @@ The first time you unlock one of these traits, you also get one permanent point.
 | ![](images/icon-pack_leader.png) **Pack Leader** | Tame every wolf variant | Your tamed animals deal 6% more damage |
 | ![](images/icon-undertow.png) **Undertow** | Help defeat an elder guardian | +6% swim speed |
 
-[How boss credit works](Leveling.md) | [Starting traits](Starting-Traits.md)
+Fighting a boss with friends? See [how boss credit works](Leveling.md). For the traits you have from the beginning, see [Starting traits](Starting-Traits.md).

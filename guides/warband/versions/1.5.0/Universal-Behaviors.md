@@ -1,105 +1,140 @@
 # Universal Behaviors
 
-Cross-cutting behaviors any qualifying mob can get, regardless of family.
+These behaviors are shared by many kinds of mobs. Use the table to see when the main ones begin and which setting controls each one.
+
+| What mobs do | Who and when | Setting |
+|---|---|---|
+| Break through walls | Zombies from 0.55, illagers from 0.60, ravagers from 0.50 | `siegeMiningEnabled` |
+| Climb ladders and vines | From 0.30 | `climbableBlocksEnabled` |
+| Open wooden doors | Illagers, piglins and drowned from 0.40 | `doorOpeningEnabled` |
+| Run from explosions and wardens | From 0.35 | `explosionAvoidanceEnabled` |
+| Break out of boats and minecarts | All difficulties | `vehicleEscapeEnabled` |
+| Seek shade at dawn | Sun-sensitive zombies and skeletons | `seekShelterEnabled` |
+| Retreat when hurt | Illagers, piglins and drowned from 0.35 | None listed |
 
 ## Squad-shared
 
-These apply to any in-squad mob (smart-family roles):
+These apply to mobs in a squad with smart-family roles.
 
 ### Regroup
-A wandering squadmate paths back toward the squad center. Prevents the squad from splintering across a chase.
+A squadmate that wanders off walks back toward the center of the squad.
 
-Cohesion only applies while **nobody can see the target**. A member that has pulled ahead during a fight is pressing the attack, not straying - regrouping mid-chase used to drag pursuers back toward the group, so hordes never followed a player any real distance.
+This only happens while **nobody can see the target**. A mob that pulls ahead while chasing you keeps chasing, so a horde can follow you over a real distance.
 
 ### Investigate Last Known
-After losing sight of the target, the squad walks toward the spot they last saw the player. Keeps pressure on without granting wallhack vision.
+Break line of sight and the squad walks to where it last saw you. It cannot see you through walls.
 
-Since 1.4.0 every stamped mob also keeps **its own** sighting memory, so mobs that never form squads - creepers, and any zombie spawned alone - can search too. Previously they had no memory at all and simply gave up.
+Since 1.4.0, every stamped mob also has **its own** memory of where it saw you. Creepers and zombies that spawned alone can now search too. Before that, they gave up.
 
 ### Call Backup
-Hurt squad mobs of certain families (zombies, spiders, piglins, hoglins, illagers) can call in one nearby same-family mob to join the squad. Throttled to once per 30 seconds. The call also broadcasts distress to idle squads within ~32 blocks, who path in to investigate via their existing last-known logic.
+A hurt zombie, spider, piglin, hoglin or illager in a squad can call one nearby mob of the same family to join. This can happen once every 30 seconds.
+
+The call also alerts idle squads within about 32 blocks, which come to investigate.
 
 ### Flank (Bruisers only, smart family)
-Bruisers swing around to attack from off-axis instead of all stacking on the centerline.
+Bruisers circle around to attack from the side, so they do not all line up in front of you.
 
 ### Kite + Break LOS (Marksmen and Support)
-Ranged mobs back off when the player closes, and duck behind cover to interrupt sightlines.
+Ranged mobs back away when you close in and duck behind cover to block your view.
 
 ### Ranged Reposition
-Ranged attackers sidestep after lining up shots instead of staying planted. This makes skeletons, pillagers, and other ranged mobs harder to lock into one angle.
+After lining up a shot, ranged attackers sidestep. Expect skeletons, pillagers and other ranged mobs to keep changing their angle.
 
 ### Retreat (intelligent humanoid mobs only, diff >=0.35)
-Restricted to illagers (Raiders), piglins, and drowned. Other monsters (skeletons, creepers, blazes, witches, endermen, phantoms, etc.) fight to the death. Triggers at 35% HP, while the squad is routing, **or** at 60% HP when no squadmates are in support range (pre-emptive pull). Leashed: after ~6 seconds of continuous fleeing the mob commits.
+Only illagers (Raiders), piglins and drowned retreat. Skeletons, creepers, blazes, witches, endermen, phantoms and other monsters fight to the death.
+
+A mob retreats in any of these situations.
+
+- It drops to 35% HP.
+- Its squad is routing.
+- It drops to 60% HP with no squadmates in support range.
+
+After about 6 seconds of continuous fleeing, it turns and commits to the fight.
 
 ## Universal to all stamped mobs
 
 ### Sun Shelter (zombies and skeletons)
-Predictive: at daytime with sky visible and no helmet, sun-sensitive undead path to the nearest shaded tile within ~10 blocks **before** they catch fire. Husks and Wither Skeletons inherit the goal but never trigger it (not sun-sensitive). Toggle: `seekShelterEnabled`.
+Sun-sensitive undead head for the nearest shade within about 10 blocks **before** they catch fire. This happens in daytime when they can see the sky and have no helmet.
+
+Husks and Wither Skeletons inherit this goal but never use it because sunlight does not hurt them. Use `seekShelterEnabled` to turn it on or off.
 
 ### Arrow-Miss Perception
-When a player's arrow strikes (hits a block or any entity), every squad with a member within 12 blocks of the impact has its last-known position set to the shooter's location - the squad walks over to investigate. Solo smart mobs in range may aggro on the shooter directly, gated by their difficulty (~14% chance at diff 0.2, ~70% at diff 1.0).
+Your arrows can give you away. When one hits a block or any entity, every squad with a member within 12 blocks of the impact learns where you shot from and walks over to investigate.
 
-Endermen are excluded from solo aggro - they still require eye contact.
+A smart mob on its own in that range may attack you directly. The chance is about 14% at difficulty 0.2 and about 70% at 1.0. Endermen are excluded and still need eye contact.
 
 ### Pressure Unreachable
-When the target is on a vertical or hard-to-reach perch, eligible smart mobs leap or otherwise press the position instead of giving up.
+If you stand on a perch or another hard-to-reach spot, eligible smart mobs leap at you or press the position in other ways. They do not simply give up.
 
-> *Mob-stack climbing was removed in 1.4.0.* It could never fire, and it tried to pathfind onto another mob's head, which the game cannot do.
+> *Mob-stack climbing was removed in 1.4.0.* It could never trigger, and it relied on walking onto another mob's head, which the game's pathfinding cannot do.
 
 ### Siege Mining (diff >=0.55 zombies, >=0.60 illagers, >=0.50 ravagers)
-When a target genuinely cannot be pathed to, diggers break through the wall in the way. Narrow on purpose:
+If these mobs have no path to you, they break through the wall in the way. To keep them out, build with **obsidian, deepslate or metal blocks**. Containers and beds are also safe. By default they can break dirt, wood, cobble, glass and wool.
 
-- only when pathfinding has actually failed, never as a shortcut past open ground,
-- only blocks in the `siegeMiningBlockTag` (default `warband:siege_breakable`),
-- respects the `mobGriefing` gamerule,
-- capped blocks per breach, and digging shows real block-break cracks so a wall is always heard going before it goes.
+All of these limits apply.
 
-The block chosen is the one that genuinely blocks the mob: its hitbox is swept toward the target and the nearest block whose collision actually gets in the way is broken, so wide mobs, fences, slabs and diagonal approaches all resolve correctly. Dig time scales with block hardness, so soft cover gives way quickly and tough cover costs real time.
+- Pathfinding must have actually failed. Mobs do not dig as a shortcut past open ground.
+- The block must be in `siegeMiningBlockTag`, which defaults to `warband:siege_breakable`.
+- The `mobGriefing` gamerule must allow it.
+- Each breach has a maximum number of blocks.
 
-If [Zombie Break & Build](Compatibility.md) is installed, siege mining stands down and that mod owns block breaking instead.
+You will see normal block-breaking cracks and hear the wall going before it breaks. Harder blocks take longer. Mobs dig the nearest block that physically stops them from moving toward you, which also works for wide mobs, fences, slabs and diagonal approaches.
 
-**Breaches reseal themselves** after `siegeMiningRestoreSeconds` (90) unless `siegeMiningPermanent=true`. A reseal never overwrites anything you built in the gap, waits rather than materialising a block inside you, and is skipped entirely if the structure it belonged to is gone - so a dismantled pillar never sprouts a floating block. A resealed block is also briefly immune to being mined again, so a standoff cannot loop between the same hole being dug and refilled forever.
+**Breaches reseal themselves** after `siegeMiningRestoreSeconds` (90), unless `siegeMiningPermanent=true`.
 
-The default tag is the counterplay: dirt, wood, cobble, glass and wool are breakable, while **obsidian, deepslate, metal blocks, containers and beds are not**. Reinforcing a wall genuinely works.
+- Anything you built in the gap is never overwritten.
+- The game waits if you are standing in the space.
+- Nothing returns if the structure it belonged to is gone, so you will not find floating blocks.
+- A resealed block cannot be mined again for a short time, which prevents an endless loop at the same hole.
+
+If [Zombie Break & Build](Compatibility.md) is installed, that mod handles block breaking and siege mining turns off.
 
 ### Ladder and Vine Climbing (diff >=0.30)
-A mob standing on a climbable goes up it. Unlocks early on purpose - using a ladder is not clever, it is the baseline expectation that a mob understands what it is touching. Toggle: `climbableBlocksEnabled`.
+A mob standing on a ladder or vine climbs it. This begins early, so do not count on a ladder to protect you. Use `climbableBlocksEnabled` to turn it on or off.
 
 ### Door Opening (illagers, piglins, drowned - diff >=0.40)
-The intelligent-humanoid set works a door handle and shuts it behind them. Zombies are excluded deliberately: breaking the door down is their signature, and vanilla already grants it on Hard. Toggle: `doorOpeningEnabled`.
+These mobs open doors and shut them behind them. Zombies do not, because they break doors down, which vanilla already allows on Hard. Use `doorOpeningEnabled` to turn it on or off.
 
 ### Explosion and Warden Avoidance (diff >=0.35)
-Mobs scatter from swelling creepers, lit TNT and wardens instead of walking into the blast. Toggle: `explosionAvoidanceEnabled`.
+Mobs scatter from swelling creepers, lit TNT and wardens. Use `explosionAvoidanceEnabled` to turn this on or off.
 
 ### Vehicle Escape (all difficulties)
-A hostile parked in a boat or minecart breaks out. Not difficulty-gated - being trapped in a vehicle is an exploit at every difficulty, not a challenge smart mobs earn their way out of. Toggle: `vehicleEscapeEnabled`.
+You cannot hold a hostile mob by trapping it in a boat or minecart. It breaks out at every difficulty. Use `vehicleEscapeEnabled` to turn this on or off.
 
 ### Elevated Target Hop
-Melee mobs can jump at targets about two blocks above them, reducing the number of cheap ledges that completely shut down pursuit.
+Melee mobs can jump at you when you are about two blocks above them, so fewer low ledges will stop them.
 
 ### Tactical Detection
-Tactical sight respects visibility conditions. Blindness and Darkness reduce mob sight; invisibility, sneaking, and very small targets reduce how far tactical AI can reliably notice a target. Glowing overrides those penalties.
+You can make yourself harder for mobs to notice.
+
+- Sneaking, invisibility and being very small reduce how far away tactical AI can reliably notice you.
+- Blindness and Darkness reduce a mob's sight.
+- Glowing cancels all of these penalties.
 
 ### Perception Cues - hearing whether you are hidden
-Those detection penalties used to be completely invisible, so nobody knew stealth existed. Since 1.4.0 mobs express the three states:
+Since 1.4.0, mobs make sounds that tell you whether your stealth is working.
 
-- **Suspicious** - when concealment is the *only* reason a mob cannot see you (you are in its line of sight and inside its normal range, but crouching or darkness has cut that range short), it stops, turns to look, and sounds off. This fires precisely when your stealth saved you.
-- **Alert** - a sharper cue when it actually locks on.
-- **All-clear** - a distinct sound once nothing is hunting you any more. This is the half that makes hiding *playable*: without it you never learn you got away.
+- **Suspicious** means your concealment just saved you. The mob has line of sight and you are inside its normal range, but crouching or darkness has shortened that range. It stops, turns to look and makes a sound.
+- **Alert** is a sharper sound when a mob locks on to you.
+- **All-clear** is a distinct sound once nothing is hunting you any more.
 
-Cues are throttled per player, not per mob, so a large squad does not produce a chorus. Toggle: `perceptionCuesEnabled`.
+Cues are limited per player, so a large squad does not make them all at once. Use `perceptionCuesEnabled` to turn them on or off.
 
 ### Tactical Barks - hearing what they intend
-When a mob commits to a tactic it makes a short sound saying which *kind* of thing it is about to do: advancing, circling, withdrawing, rallying, lunging, or searching. Six families rather than one cue per tactic, because thirty distinct noises is not a vocabulary.
+Mobs make a short sound when they commit to a tactic. The six sounds stand for advancing, circling, withdrawing, rallying, lunging and searching.
 
-Every cue is spoken in **that mob's own voice** - a creeper hisses, a zombie groans - with pitch and a layered accent carrying the meaning. Tactics that already announce themselves stay silent: webs play a cobweb cue, siege digging shows block cracks, a breaching creeper is a lit creeper. Toggle: `tacticalBarksEnabled`.
+Each cue uses **that mob's own voice**. A creeper hisses and a zombie groans, with pitch and an added accent carrying the meaning. Tactics that already have a clear signal stay silent. Webs play a cobweb sound, siege digging shows block cracks and a breaching creeper is visibly lit.
+
+Use `tacticalBarksEnabled` to turn barks on or off.
 
 ## Squad target sharing
 
-A squad's target is shared via the blackboard, but each member must have **direct line of sight** to adopt it. The squad isn't omniscient - if a member rounds a corner and loses sight, only the still-seeing members keep the target. Endermen always require eye-contact from players regardless of squad sight.
+A squad shares its target, but each member needs **direct line of sight** before it can attack that target. If one mob rounds a corner and loses sight of you, only the mobs that still see you keep the target. Endermen always need eye contact from a player, whatever their squad can see.
 
-In multiplayer, squads also keep a decaying threat memory for players who damage members. Threat affects which visible player the squad prefers, while a dogpile penalty reduces the score for players already being targeted by several squadmates.
+In multiplayer, the squad also remembers which players hurt its members, and that memory fades over time. It affects which visible player the squad prefers. A dogpile penalty lowers the score of anyone already targeted by several squadmates.
 
 ## Friendly fire
 
-Same-squad and same-family allies don't damage each other. If a creeper blasts a zombie next to it, the zombie doesn't aggro on the creeper. Intentional hits (the attacker was specifically targeting the victim) still drop both targets; collateral splash doesn't.
+Mobs in the same squad or family don't damage each other, and accidental splash does not start a fight. If a creeper blast catches a zombie, the zombie does not turn on the creeper.
+
+A deliberate attack is different. If one mob was specifically targeting the other, both drop their targets.

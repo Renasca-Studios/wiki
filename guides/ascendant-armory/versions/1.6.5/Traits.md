@@ -1,12 +1,23 @@
 # Traits and curses
 
-**Hold Shift** over gear to see what each trait does. Stars show [rank](Practice.md). A dodge chance tells you how often an effect might happen. A damage or healing percentage tells you how much changes.
+Look up your gear below to see which traits it can have. In game, **hold Shift** over an item to see what its own traits do.
 
-The tables show standard starting values at one star. Older gear, custom commands and optional Chaos gambling can give different values. Swords, axes, spears and maces use the melee pool. Bows, crossbows and tridents use the ranged pool.
+| Gear | Where to look |
+| --- | --- |
+| Swords, axes, spears and maces | Melee traits under [Charge](#charge) and [Weapons](#weapons) |
+| Bows, crossbows and tridents | Ranged traits under [Charge](#charge) and [Weapons](#weapons) |
+| Armor | [Armor](#armor) |
+| Any of the four pools, including tools | [Shared traits](#shared-traits) |
+
+The tables show standard values at one star. Older gear, custom commands and optional Chaos gambling can give different values. Stars show a trait's [rank](Practice.md).
+
+A dodge chance tells you how often an effect might happen. A damage or healing percentage tells you how much changes.
 
 ## Charge
 
-A hit that damages a target and leaves it alive adds charge. At **100**, the effect triggers and you keep the remainder. A standard one-star Frostbite gains 13 per hit, so hit eight slows the target and leaves 4 charge. Pinning only charges on critical shots.
+These traits build up over several hits, then trigger at **100** charge. Any charge over 100 carries over.
+
+A hit adds charge if it damages the target and leaves it alive. A standard one-star Frostbite gains 13 per hit, so hit eight slows the target and leaves 4 charge. Pinning only charges on critical shots.
 
 | Trait | Weapons | Charge per hit at 1 star | At 4 stars | Effect |
 | --- | --- | ---: | ---: | --- |
@@ -20,6 +31,8 @@ A hit that damages a target and leaves it alive adds charge. At **100**, the eff
 **Enfeeble** used to be called Shock. It still applies vanilla Weakness and pairs with Wither for [Stormbreaker](Trait-Synergies.md). Afflicta’s [Shock](https://renasca-studios.github.io/wiki/afflicta/combat/) is a separate effect.
 
 ## Weapons
+
+"Both" means the trait can appear on melee and ranged weapons.
 
 | Trait | Weapons | Effect at rank 1 |
 | --- | --- | --- |
@@ -38,6 +51,8 @@ A hit that damages a target and leaves it alive adds charge. At **100**, the eff
 
 ## Armor
 
+Where a combined cap is listed, that's the most you can get from the trait in total.
+
 | Trait | Effect at rank 1 |
 | --- | --- |
 | Evasion | A 1.25% chance to dodge all damage from a hit. |
@@ -53,6 +68,8 @@ A hit that damages a target and leaves it alive adds charge. At **100**, the eff
 
 ## Shared traits
 
+The four pools are melee, ranged, armor and tools.
+
 | Trait | Gear | Effect at rank 1 |
 | --- | --- | --- |
 | Experience Bonus | All four pools | Gain 12.5% more XP from orbs. |
@@ -65,7 +82,7 @@ A hit that damages a target and leaves it alive adds charge. At **100**, the eff
 
 ## Curses
 
-Cursed traits take up regular slots. They can appear on generated gear and stay at their existing strength. The anvil offers positive replacements until you lock the item. Use [one Chaos Core](Anvil-Mechanics.md#reroll) and five XP levels. Choose the curse with the top arrows and a replacement with the bottom arrows.
+A curse is a harmful trait that can appear on generated gear. It takes up a regular slot and never gets stronger or weaker.
 
 | Curse | Standard penalty | ID |
 | --- | --- | --- |
@@ -73,6 +90,14 @@ Cursed traits take up regular slots. They can appear on generated gear and stay 
 | Sluggish Speed | 1.5% slower movement | `curse_sluggish` |
 | Brittle | 0.3 fewer armor points | `curse_brittle` |
 | Weak Strikes | 1.5% less attack damage | `curse_weak` |
+
+### Remove a curse
+
+You can swap a curse for a positive trait at any time before you lock the item. It costs [one Chaos Core](Anvil-Mechanics.md#reroll) and five XP levels.
+
+1. Put the gear on the left of an anvil and the Chaos Core on the right.
+2. Choose the curse with the top arrows.
+3. Choose its replacement with the bottom arrows, then take the item.
 
 ## Disabling traits
 

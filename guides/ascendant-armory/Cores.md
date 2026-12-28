@@ -1,10 +1,10 @@
 # Core recipes
 
-Use a crafting table. Each recipe makes one core. At an anvil, the gear goes on the left and the core on the right. Adding or replacing one trait in Survival costs **one core and five XP levels**.
+You’ll use two kinds of core. An **Ascension Core** adds a trait to your gear, and a **Chaos Core** swaps one trait for another. Each recipe makes one core at a crafting table.
+
+To use a core, put your gear on the left of an anvil and the core on the right. Adding or replacing one trait in Survival costs **one core and five XP levels**.
 
 ## Ascension Core
-
-Add one trait, up to three per item by default. At three traits, you can use another Ascension Core and **12 levels** to [choose a permanent Ascendant effect](Trait-Synergies.md). Pick up a gold ingot to unlock the recipe.
 
 | | | |
 | --- | --- | --- |
@@ -12,11 +12,11 @@ Add one trait, up to three per item by default. At three traits, you can use ano
 | Gold ingot | **Diamond block** | Gold ingot |
 | | Gold ingot | |
 
-Leave all four corners empty. The center takes a full block worth nine diamonds.
+Leave all four corners empty. The center takes a full diamond block, which is worth nine diamonds. Pick up a gold ingot to unlock the recipe.
+
+Gear can hold up to three traits by default. Once an item has three, another Ascension Core and **12 levels** let you [choose a permanent Ascendant effect](Trait-Synergies.md).
 
 ## Chaos Core
-
-[Replace one trait](Anvil-Mechanics.md#reroll) of your choice, even with no free slots. This only works before the final Ascendant upgrade. Pick up an Ascension Core to unlock the recipe.
 
 | | | |
 | --- | --- | --- |
@@ -24,6 +24,15 @@ Leave all four corners empty. The center takes a full block worth nine diamonds.
 | Ender pearl | **Ascension Core** | Ender pearl |
 | Amethyst shard | Ender pearl | Amethyst shard |
 
+Pick up an Ascension Core to unlock the recipe.
+
+You choose [which trait to replace](Anvil-Mechanics.md#reroll), and the item doesn’t need a free slot. Chaos Cores stop working on an item once it has its final Ascendant upgrade.
+
 ## Finding cores
 
-Look for Ascension Cores in Abandoned Camp barrels and chests, trial vaults and village smithies. Ancient cities, bastion treasure and end cities can also give you Chaos Cores. Even an unarmed hostile mob can drop a Chaos Core. [See the odds](Loot-Distribution.md).
+| Core | Where to look |
+| --- | --- |
+| Ascension Core | Abandoned Camp barrels and chests, trial vaults, village smithies, ancient cities, bastion treasure and end cities |
+| Chaos Core | Ancient cities, bastion treasure and end cities |
+
+Hostile mobs can drop Chaos Cores too, even when they’re unarmed. [See the odds](Loot-Distribution.md) for every source.

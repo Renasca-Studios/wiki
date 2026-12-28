@@ -1,8 +1,10 @@
 # Bosses
 
+Warband gives the Wither and the Ender Dragon extra attacks. Both fights change as the boss loses health, so keep an eye on the health bar.
+
 ## Wither
 
-The first 18 seconds give the Wither time to spawn. Watch its health before moving in.
+Warband leaves the first 18 seconds for the Wither to spawn. After that, its attacks depend on its remaining health.
 
 | Health | Warband attacks |
 | --- | --- |
@@ -12,12 +14,17 @@ The first 18 seconds give the Wither time to spawn. Watch its health before movi
 
 ## Ender Dragon
 
-The dragon can charge or pull you toward danger with a gale. Keep a safe path away from the island's edge.
+Fight away from the island's edge. The dragon can charge you or use a gale to pull you toward danger.
 
-At **60% health**, the dragon can also send a line of damaging breath toward a target within 32 blocks. If it hangs still in a cloud of portal particles, turn around. It can reappear above and behind its target.
+**From 60% health**, it can also send a line of damaging breath toward a target within 32 blocks. If the dragon hangs still in a cloud of portal particles, turn around. It can reappear above and behind its target.
 
-At **25% health**, the normal gap between special attacks shortens from about four to seven seconds to about three to five seconds.
+**From 25% health**, special attacks come faster. The usual gap of about four to seven seconds drops to about three to five.
 
 ## Server settings
 
-Use `witherAbilitiesEnabled=false` or `enderDragonAbilitiesEnabled=false` to switch off one boss's extra attacks. When Warband detects [True Ending](https://modrinth.com/mod/true-ending), it leaves the dragon to that mod. The Wither keeps its own setting.
+Each boss has its own switch for the extra attacks.
+
+- `witherAbilitiesEnabled=false` turns them off for the Wither.
+- `enderDragonAbilitiesEnabled=false` turns them off for the dragon.
+
+If Warband detects [True Ending](https://modrinth.com/mod/true-ending), it leaves the dragon to that mod. The Wither still follows its own setting.

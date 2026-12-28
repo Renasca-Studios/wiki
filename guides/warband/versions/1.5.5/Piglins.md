@@ -1,5 +1,12 @@
 # Piglins and piglin brutes
 
-Watch how many are together. Starting at [difficulty](Difficulty.md) 0.35, a piglin in a group of at least three can gain Strength I for four seconds while it sees a target. When morale drops below 45%, a piglin can gain Speed I for four seconds as it tries to rejoin its squad.
+Count them before you attack. A group of three or more can hit harder than the same piglins met separately.
 
-Use cover against crossbows and watch for wounded piglins [pulling back](Universal-Behaviors.md). Piglins and brutes can join the same squad. Zombified piglins belong to the [zombie family](Zombies-and-Drowned.md).
+| When | What a piglin can gain |
+| --- | --- |
+| It sees a target while in a group of at least three, from [difficulty](Difficulty.md) 0.35 | Strength I for four seconds |
+| Its morale drops below 45% and it tries to rejoin its squad | Speed I for four seconds |
+
+Use cover against crossbows. Wounded piglins can [pull back](Universal-Behaviors.md), so watch where they go.
+
+Piglins and brutes can join the same squad. Zombified piglins belong to the [zombie family](Zombies-and-Drowned.md).

@@ -1,6 +1,8 @@
 # Blazes and Witches
 
-Both are smart-family ranged supports. Both default to Marksman role (Witch is flagged as Support by the illager-invasion compat when applicable).
+Blazes hold high ground and shoot from places you struggle to reach. Witches throw buff potions at the mobs beside them, so kill the witch first. Both start using these tactics at difficulty 0.45.
+
+Both are smart-family ranged mobs and default to the Marksman role. The Illager Invasion integration marks witches as Support when it applies.
 
 ## Blazes
 
@@ -12,7 +14,9 @@ Both are smart-family ranged supports. Both default to Marksman role (Witch is f
 | **Pressure Unreachable** | diff >=0.45 | Will reposition to maintain fire on perched players. |
 
 ### Notes
-Blazes share friendly-fire only with other Blazes (no shared family with other Nether mobs). The Hover goal makes a diff-0.6 Blaze a serious tower-defense problem - they pick a perch above your line and stay there.
+Expect trouble if you defend from a tower. At difficulty 0.6, a Blaze picks a perch above your line of fire and stays there.
+
+Blazes are only protected from friendly fire by other Blazes. They share no family with other Nether mobs.
 
 ## Witches
 
@@ -24,10 +28,10 @@ Blazes share friendly-fire only with other Blazes (no shared family with other N
 | **Pressure Unreachable** | diff >=0.45 | Will reposition to maintain potion line on perched players. |
 
 ### Notes
-- Witches don't naturally form witch-only squads, but they slot into illager-faction squads as Support and become the priority kill target.
-- Vanilla potion-throwing behavior is unchanged - the Support tactic adds buff potions thrown at squadmates instead.
-- A witch in an Iron Choir (Ambush) ambush squad pre-buffing bruisers with Strength is one of the more dangerous combos in the mod.
+- Witches don't naturally form squads of their own. They join illager faction squads as Support, where they become the priority kill.
+- They still throw potions at you as in vanilla. Buffing squadmates is an addition.
+- Watch for a witch in an Iron Choir ambush squad. Strength on its bruisers before they reach you is one of the more dangerous combinations in the mod.
 
 ## Vex bond
 
-When an Evoker dies, any vex it summoned dies with it. A player who prioritizes evoker kills actually sees the encounter end, instead of fighting a stack of orphaned vexes after the summoner is down.
+Kill the Evoker to end a vex fight. Any vex it summoned dies with it, so you are not left fighting the leftovers.

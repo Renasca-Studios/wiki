@@ -1,10 +1,10 @@
 # Spiders
 
-Covers Spider and Cave Spider.
+From difficulty 0.45, spiders throw webs, leap from above and drop from ceilings. Cave spiders poison you at close range and gain a burst of speed.
 
-## Classification
-
-Simple family. They commit, follow the squad, and don't retreat. Smart-eligible for squad formation. Default role: Bruiser (or Marksman if vanilla flags them as ranged - they don't).
+- **Keep moving when a web is coming.** Spiders aim ahead of a moving target, but movement is still your best counter. Standing still gets you caught.
+- **Look up in low tunnels.** A spider overhead hovers briefly before it drops.
+- **Keep cave spiders more than 5 blocks away.** Their ambush only works inside that range.
 
 ## Tactics
 
@@ -25,6 +25,10 @@ Simple family. They commit, follow the squad, and don't retreat. Smart-eligible 
 | **Cave Spider Ambush** | diff >=0.45 | When within 5 blocks of the target, applies Poison for 5 seconds and gives itself Speed for 4 seconds - the classic "drop on you and bolt." |
 | **Pressure Unreachable** | diff >=0.45 | Will press toward hard-to-reach positions instead of giving up. |
 
+## Classification
+
+Spiders and Cave Spiders are in the simple family and are eligible to form squads. They follow the squad and do not retreat. Their default role is Bruiser. Marksman is reserved for mobs vanilla marks as ranged, which spiders are not.
+
 ## Family rules
-- Spiders and Cave Spiders share friendly-fire immunity.
-- They are simple-family, so no kiting or break-LOS goals - they straight-line at you. The web/sticky tactics provide their indirect pressure.
+- Spiders and Cave Spiders cannot hurt each other with friendly fire.
+- They run straight at you and do not kite or hide behind cover. Webs and sticky blocks are how they slow you from a distance.

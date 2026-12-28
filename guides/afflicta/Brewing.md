@@ -1,6 +1,10 @@
 # Brewing
 
-Start with water bottles and nether wart in a fueled brewing stand. Once you have **Awkward Potions**, add one ingredient from the table.
+Brew Guard to protect yourself and Etching to weaken an armored enemy. Both start from an **Awkward Potion**.
+
+1. Fuel a brewing stand and add water bottles.
+2. Brew nether wart into them to make Awkward Potions.
+3. Add one ingredient from this table.
 
 | Ingredient | Potion | What it does |
 | --- | --- | --- |
@@ -9,24 +13,30 @@ Start with water bottles and nether wart in a fueled brewing stand. Once you hav
 
 ## Curse
 
-The red **Curse (01:00)** line shows what drinking the bottle does. Hold Shift for the recipe.
+Curse comes from a bottle of **Dragon’s Breath** and locks missing health for a minute. The red **Curse (01:00)** line on the bottle shows what drinking it does. Hold Shift for the recipe.
 
-Drinking **Dragon’s Breath** locks your missing health for a minute. Drinking at full health uses the bottle and leaves you unharmed. To throw it, put the bottle in the bottom of a brewing stand and add gunpowder above it.
+To make a throwable version, put the bottle in the bottom of a brewing stand and add gunpowder above it.
 
-A splash or lingering potion locks existing wounds without dealing damage. A tipped arrow deals its usual damage first, then locks all missing health. Milk releases every lock without healing.
+How you use it changes what happens.
 
-**Against the Wither**, wait for its arrow shield. Splash it with Curse. At 120 HP out of 300, its maximum drops to 120. It’s above half health again, so arrows can hit until it drops back to half its current maximum or the lock expires.
+- **Drinking it** locks your own missing health. At full health you use up the bottle and stay unharmed.
+- **A splash or lingering potion** locks the target's existing wounds and deals no damage.
+- **A tipped arrow** deals its usual damage first, then locks all missing health.
+
+Milk releases every lock, but it doesn't heal you.
+
+**Against the Wither**, wait for its arrow shield and then splash it with Curse. If it has 120 HP out of 300, its maximum drops to 120. That puts it back above half health, so arrows can hit it again. They keep working until it falls to half its current maximum or the lock expires.
 
 ## Splash potions and arrows
 
-1. Add gunpowder to turn the potion into a splash potion.
+1. Add gunpowder to a potion to make a splash potion.
 2. Add dragon's breath to the splash potion to make a lingering potion. Each target gets one dose per cloud.
-3. At a crafting table, surround the lingering potion with eight arrows to make tipped arrows.
+3. Surround the lingering potion with eight arrows at a crafting table to make tipped arrows.
 
 ## Which bottle should I bring?
 
-**Ocean monument**. A guardian beam adds two levels of Shock. Get behind a wall before a second guardian can finish charging.
+**Armored enemies**. Bring Etching and throw it before you attack. Corroded I lowers 20 armor points to 15, and Corroded II lowers them to 10. Each level lasts six seconds from the hit that applied it. The target's health and equipment durability aren't affected. Drinking milk clears both levels at once.
 
-**Armored enemies**. Throw Etching before you attack. Corroded I lowers 20 armor points to 15. Corroded II lowers them to 10. The effect leaves health and equipment durability intact. Each level lasts six seconds from the hit that applied it. Milk clears both at once.
+**Trident fights**. Splash an armored target with Etching before your first jab. You then have six seconds of reduced armor to work with. Each fully charged jab adds one level of Shock.
 
-**Trident fights**. Splash an armored target with Etching before your first jab. Corroded reduces their armor for six seconds. Each fully charged jab adds one level of Shock.
+**Ocean monument**. No bottle here clears Shock, so plan your cover. A guardian beam adds two levels. Get behind a wall before a second guardian can finish charging.

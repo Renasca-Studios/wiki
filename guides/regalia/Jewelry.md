@@ -1,8 +1,12 @@
 # All rings and amulets
 
-Wear up to three different rings and one amulet. Drawbacks are in **bold**. A dash means the item has no separate cooldown.
+Look up what a piece does, what it costs you and how long it takes to recharge. You can wear three different rings and one amulet at once.
+
+Drawbacks are in **bold**. A dash means the item has no separate cooldown.
 
 [Rings](#rings) | [Amulets](#amulets) | [Boons & Blights](#afflicta) | [Where to find them](Locations.md)
+
+Not sure what to combine? Start with an [example build](Builds.md).
 
 ## Rings
 
@@ -141,7 +145,7 @@ Wear up to three different rings and one amulet. Drawbacks are in **bold**. A da
 
 ## Boons & Blights
 
-These 15 rings and 5 amulets require [Boons & Blights](https://renasca-studios.github.io/wiki/afflicta/) 0.1.0-beta.1 or later.
+You need [Boons & Blights](https://renasca-studios.github.io/wiki/afflicta/) 0.1.0-beta.1 or later for these 15 rings and 5 amulets. They share the same slots as the rest of your jewelry.
 
 | Item | Effect | Cooldown |
 | --- | --- | ---: |

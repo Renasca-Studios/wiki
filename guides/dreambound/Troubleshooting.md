@@ -1,20 +1,39 @@
 # Troubleshooting
 
+Start with `/dreambound status` to see whether you have a checkpoint, then `/dreambound preview` to see what it contains.
+
 ## No checkpoint
 
-Run `/dreambound status`. Finish a night in a regular bed that sets your spawn. Leaving early or using a straw bed won't save gear. If another player skipped the night first, see [Multiplayer](Multiplayer.md).
+1. Sleep through a full night in a regular bed that sets your spawn. Leaving early or using a straw bed won't save gear.
+2. Check that your original bed or anchor still works.
+3. On a server, find out whether another player skipped the night before you fell asleep. [Multiplayer](Multiplayer.md) explains who gets a save.
 
-On the server, check for `Dreambound initialized.` in the startup log and `enableBedSleepSnapshots=true` in [settings](Configuration.md). Check that the original bed or anchor still works.
+If you run the server, look for `Dreambound initialized.` in the startup log and `enableBedSleepSnapshots=true` in [settings](Configuration.md).
 
 ## Missing item
 
-Compare `/dreambound preview` with what you carried at death. Moving gear between supported slots is safe in 1.2.3 and later. On 1.2.2, check that the slots still match. Enchanting, dyeing or renaming gear can make it drop in any version. Sleep again after adding or replacing a trait or choosing an Ascendant effect. [Normal practice](Mod-Compatibility.md#ascendant-armory) keeps protection.
+Compare `/dreambound preview` with what you carried at death, then find what changed.
 
-An empty shulker can mean you moved the saved contents elsewhere. If the whole box dropped, check [container matching](Rules-and-Edge-Cases.md#shulker-boxes-and-bundles).
+| What happened | What to know |
+| --- | --- |
+| You moved the item | This is safe between supported slots in 1.2.3 and later. On 1.2.2, the slots must still match. |
+| You enchanted, dyed or renamed it | It can drop in any version. Sleep again after making changes. |
+| You added or replaced a trait, or chose an Ascendant effect | Sleep again afterward. [Normal practice](Mod-Compatibility.md#ascendant-armory) keeps protection. |
+| Your shulker came back empty | You may have moved the saved contents elsewhere. |
+| The whole shulker dropped | Check [container matching](Rules-and-Edge-Cases.md#shulker-boxes-and-bundles). |
 
 ## Grave or accessory problem
 
-- For Universal Graves, enable `debugUniversalGravesCompat`, reload and check the log for protected stacks, grave transfers and overflow.
-- For Ohmega, check `enableOhmegaCompat` and the startup log for `Ohmega detected` or an API warning. Check your inventory and the ground at respawn if a slot was unavailable.
+**Universal Graves.** Enable `debugUniversalGravesCompat`, reload and check the log for protected stacks, grave transfers and overflow.
 
-Describe the problem with the game and mod versions, server or singleplayer, relevant log lines, the preview before death, what changed and what returned. Remove private player and server details.
+**Ohmega.** Check `enableOhmegaCompat`, then look in the startup log for `Ohmega detected` or an API warning. If a slot was unavailable, check your inventory and the ground at respawn.
+
+## Reporting a problem
+
+Remove private player and server details, then include the following.
+
+- Game and mod versions
+- Whether you were on a server or in singleplayer
+- The preview from before you died
+- What changed after you saved, and what returned
+- Relevant log lines

@@ -1,14 +1,14 @@
 # Zombies and Drowned
 
-Look at the Drowned's hand. **A trident means it can keep its distance and throw.** An unarmed Drowned moves in for melee. A thrower skips the horde surround, water rush and leap used by melee zombies.
+Check what it's holding before you decide how to fight.
 
-Zombies, husks, Drowned and zombified piglins count as the same family for recruitment. Drowned can open wooden doors and retreat when hurt. Ordinary zombies keep pressing the attack.
-
-On Minecraft 26.4 and 26.4.1, check a **Frostbite** for an ice ball. A Frostbite carrying one can attack from range. An unarmed one fights up close.
-
-If Warband gives an empty-handed zombie bruiser a weapon, there’s a **50% chance of a sword and 50% chance of an axe**. The chance of getting a weapon, its material and Sharpness stay the same.
+- **A Drowned with a trident** can keep its distance and throw. It skips the horde surround, water rush and leap that melee zombies use.
+- **An unarmed Drowned** moves in for melee.
+- **A Frostbite with an ice ball** can attack from range on Minecraft 26.4 and 26.4.1. An unarmed one fights up close.
 
 ## What to expect
+
+Keep an exit open against a group. Ordinary zombies keep pressing the attack, while Drowned can retreat when hurt and open wooden doors.
 
 | [Difficulty](Difficulty.md) | Tactic |
 | --- | --- |
@@ -19,4 +19,12 @@ If Warband gives an empty-handed zombie bruiser a weapon, there’s a **50% chan
 | 0.70 | Melee zombies push toward a visible target in water. |
 | 0.80 | Melee zombies can leap at a target on a ledge. |
 
-Out of combat, zombies can gather into packs. Sun-sensitive undead without helmets seek shade at dawn. Vanilla conversion rules still apply in water and powder snow.
+## Armed bruisers
+
+When Warband gives an empty-handed zombie bruiser a weapon, there's a **50% chance of a sword and 50% chance of an axe**. This split doesn't affect its chance of getting a weapon, the material or Sharpness.
+
+## Packs and daylight
+
+Zombies, husks, Drowned and zombified piglins can recruit one another because they count as the same family. Out of combat, zombies can gather into packs.
+
+Sun-sensitive undead without helmets seek shade at dawn, so check dark corners in the morning. Vanilla conversion rules still apply in water and powder snow.

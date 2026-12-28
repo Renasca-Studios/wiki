@@ -1,10 +1,11 @@
 # Skeletons
 
-Covers Skeleton, Stray, and Wither Skeleton (all `AbstractSkeleton`).
+Skeletons try to shoot from high ground, back away when you close in and duck out of sight under pressure. As difficulty rises, they also shoot faster and straighter.
 
-## Classification
+This page covers the Skeleton, Stray and Wither Skeleton (all `AbstractSkeleton`). The table also lists a tactic for the Bogged.
 
-Smart family. Default role is **Marksman** since they're ranged - they kite the player, seek elevation, and break line of sight under pressure. Retreat at low HP from diff >=0.35.
+## Bow play
+Expect a squad at difficulty 0.6 to spread into firing positions, stay out of sword range and move as you approach. Positioning is the main change to watch for. Apart from the ranged tuning below, vanilla bow accuracy and timing are unchanged.
 
 ## Tactics
 
@@ -18,14 +19,24 @@ Smart family. Default role is **Marksman** since they're ranged - they kite the 
 | **Dusk Perch** *(passive, all stamped skeletons)* | always | Out-of-combat skeletons climb nearby high ground (sky-exposed, sampled from the heightmap) at dusk/night, so they engage from elevation when a player wanders into range. |
 | **Natural Jockey** *(passive, non-Wither skeletons)* | diff >=0.35 | A smart-enough skeleton out of combat will walk to a nearby riderless spider and mount it. Spider jockeys form in the wild without waiting on vanilla's narrow spawn roll. |
 
-## Family rules
-- All three subtypes share friendly-fire immunity and squad-recruitment as one family.
-- Wither Skeletons inherit the sun-shelter goal but never trigger it (not sun-sensitive).
-- Skeletons predictively path to shade at dawn — see Universal Behaviors > Sun Shelter.
-
 ## Ranged tuning *(1.4.0)*
 
-Skeleton shot cadence and accuracy now scale with **Warband** difficulty, not just the world difficulty setting - previously a skeleton at difficulty 0.9 shot exactly like one standing at world spawn. Bounded by `rangedCadenceBonusMax` (0.35) and `rangedAccuracyBonusMax` (0.50), with a hard floor on shot interval, so a fully-ramped skeleton fires somewhat faster and somewhat straighter, never perfectly. Toggle: `rangedTuningEnabled`.
+Skeleton fire rate and accuracy scale with **Warband** difficulty as well as the world difficulty setting. Before 1.4.0, a skeleton at difficulty 0.9 shot exactly like one at world spawn.
 
-## Bow play
-Vanilla bow accuracy and timing is unchanged - the difference is positioning. A diff-0.6 skeleton squad will set up firing arcs, refuse to bunch into your sword range, and reposition when you start closing.
+| Setting | What it limits | Value |
+|---|---|---|
+| `rangedCadenceBonusMax` | Fire rate bonus | 0.35 |
+| `rangedAccuracyBonusMax` | Accuracy bonus | 0.50 |
+
+There is also a hard minimum on the time between shots. At full difficulty, skeletons fire somewhat faster and somewhat straighter, but never perfectly. Turn the scaling on or off with `rangedTuningEnabled`.
+
+## Classification
+
+Skeletons are in the smart family, and their default role is **Marksman**.
+
+The skeleton notes for this version list a retreat at low health from difficulty 0.35. [Universal Behaviors](Universal-Behaviors.md) limits that retreat to illagers, piglins and drowned, and says skeletons fight to the death.
+
+## Family rules
+- Skeletons, Strays and Wither Skeletons count as one family. They can recruit each other and cannot hurt each other with friendly fire.
+- Skeletons head for shade at dawn before they burn. See Sun Shelter in [Universal Behaviors](Universal-Behaviors.md).
+- Wither Skeletons never seek shade because sunlight does not hurt them, although they inherit the same goal.

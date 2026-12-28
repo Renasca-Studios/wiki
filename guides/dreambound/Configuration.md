@@ -1,8 +1,12 @@
 # Configuration
 
-Edit `config/dreambound.properties` after the first launch. Run `/dreambound reload` as a Game Master to apply changes. A failed reload keeps your file and the active settings. An unreadable file at startup uses defaults. Reloading preserves pending recoveries.
+1. Launch the game or server once to create `config/dreambound.properties`.
+2. Edit the file. Use `true` or `false` for switches.
+3. Run `/dreambound reload` as a Game Master to apply the changes.
 
-Use `true` or `false` for switches. Missing keys use these defaults.
+Reloading is safe while players are waiting to respawn. Their pending recoveries are preserved. If a reload fails, your file and the active settings stay as they were. If the file can't be read at startup, Dreambound uses the defaults. Missing keys use the defaults too.
+
+These settings decide when players can save and how long a save lasts.
 
 | Checkpoints | Default | Effect |
 | --- | --- | --- |
@@ -11,6 +15,8 @@ Use `true` or `false` for switches. Missing keys use these defaults.
 | `allowDaytimeCheckpoint` | `false` | Right-click either half of your bound bed to save during the day. |
 | `clearSnapshotOnRespawn` | `false` | Make each save single-use. |
 | `clearSnapshotOnSpawnpointDestroyed` | `true` | End future protection when the bed or anchor breaks or its last charge runs out. |
+
+These control what players get back and which chat messages they see.
 
 | Recovery | Default | Effect |
 | --- | --- | --- |
@@ -25,10 +31,10 @@ With `destroyExperienceOnDeath=true`, Dreambound ignores `restoreExperience` and
 
 Goobers uses `destroyExperienceOnDeath=true` and `clearSnapshotOnRespawn=false`. Players lose all XP and can reuse their gear checkpoints.
 
+These cover [grave and accessory mods](Mod-Compatibility.md). [Trinkets Updated](Mod-Compatibility.md#trinkets-updated) works automatically.
+
 | Other mods | Default | Effect |
 | --- | --- | --- |
 | `enableUniversalGravesCompat` | `true` | Use spare slots to pass extra container contents and unprotected Trinkets Updated accessories to the grave. |
 | `debugUniversalGravesCompat` | `false` | Log protected items, grave transfers and overflow. |
 | `enableOhmegaCompat` | `true` | Include Ohmega accessory slots. |
-
-[Trinkets Updated](Mod-Compatibility.md#trinkets-updated) works automatically.

@@ -1,13 +1,14 @@
 # Zombies and Drowned
 
-Covers Zombie, Drowned, Zombified Piglin, and Husk.
+Zombies gather into hordes and, from difficulty 0.40, surround you on every side. Walls and perches become less reliable as difficulty rises. This page covers the Zombie, Drowned, Zombified Piglin and Husk.
 
-## Classification
+| Your defense | When zombies can beat it |
+|---|---|
+| Hiding behind a breakable wall | From difficulty 0.55 |
+| Luring them into water to make them passive | From difficulty 0.70 |
+| Standing on a perch | From difficulty 0.80 |
 
-- **Zombie, Husk, Zombified Piglin**: simple family. They commit to the fight - no kiting, flanking, or retreat. They follow the squad target, regroup, and call backup.
-- **Drowned**: smart family. Full tactical kit (kite, flank, break LOS, retreat).
-
-All four are smart-eligible for squad formation.
+Build with obsidian, deepslate or metal blocks to stop them digging through. [Universal Behaviors](Universal-Behaviors.md) explains which blocks are safe.
 
 ## Tactics
 
@@ -20,13 +21,22 @@ All four are smart-eligible for squad formation.
 | **Leap Unreachable** | diff >=0.80 | Will leap to reach players on perches. |
 | **Siege Mine** | diff >=0.55 | When a target genuinely cannot be pathed to, zombies break through the wall in the way. Only blocks in the `warband:siege_breakable` tag, only when pathing has actually failed, and only with `mobGriefing` on. Digging shows real block-break cracks, and breaches reseal themselves after 90s by default. See [Universal Behaviors](Universal-Behaviors.md). |
 
-> **Removed in 1.4.0:** *Mob Stack Climb.* It could never fire — a minimum-distance check ruled it out in exactly the situation it was built for, and it tried to pathfind onto another mob's head, which the game cannot do. Leaping covers "slightly above" and siege mining covers "genuinely unreachable".
+> **Mob Stack Climb was removed in 1.4.0.** It could never trigger. A minimum-distance check ruled it out in the situation it was built for, and it relied on walking onto another mob's head, which the game's pathfinding cannot do. Zombies now leap at targets slightly above them and mine toward targets they cannot reach.
 
 ## Sun shelter
-Predictive: zombies path to shade at dawn (daytime + sky exposure + no helmet) before they catch fire. **Out of combat only** — a zombie that has a target commits to it and burns, as in vanilla. Husks and Drowned aren't sun-sensitive, so the goal never triggers for them.
+Zombies head for shade at dawn before they catch fire. They do this in daytime when they are exposed to the sky and have no helmet.
+
+This happens **out of combat only**. A zombie that is already after you keeps attacking and burns, as in vanilla. Husks and Drowned are not sun-sensitive here, so they never use this behavior.
+
+## Classification
+
+- **Zombies, Husks and Zombified Piglins** are in the simple family. They follow the squad's target, regroup and call backup. They do not kite, flank or retreat.
+- **Drowned** are in the smart family. They can kite, flank, break line of sight and retreat.
+
+All four are eligible to form squads.
 
 ## Friendly family
-All four (Zombie, Drowned, Husk, ZombifiedPiglin) count as the same "zombie family" for friendly-fire and squad-recruitment purposes.
+Zombies, Drowned, Husks and Zombified Piglins all count as the zombie family. They can recruit each other and are protected from each other's friendly fire.
 
 ## Stat buffs
-Like all stamped mobs, Zombies get small linear stat buffs scaled by difficulty: max health, attack damage, movement speed, knockback resistance. The defaults are deliberately modest - the threat is the AI, not stat inflation.
+Zombies get small boosts to max health, attack damage, movement speed and knockback resistance. These rise linearly with difficulty, as they do for all stamped mobs. The defaults are modest, so most of the added danger comes from how zombies behave.

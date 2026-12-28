@@ -1,6 +1,6 @@
 # Advancements
 
-Get an [Ascension Core](Cores.md) to open the **Ascension Cores** tab. The five gear advancements follow the [item tiers](Tiers.md). **Embrace Chaos** is a separate branch.
+Pick up an [Ascension Core](Cores.md) to open the **Ascension Cores** tab. You earn everything here by having the right item in your inventory.
 
 | Advancement | What to put in your inventory |
 | --- | --- |
@@ -12,4 +12,8 @@ Get an [Ascension Core](Cores.md) to open the **Ascension Cores** tab. The five 
 | Divine | A tier 5 item |
 | Embrace Chaos | A Chaos Core |
 
-Found a Divine item but missed Mythic? Each advancement checks the exact tier. Loot counts, so you can earn Divine first. Upgrade another item through the missing tiers or find gear at each tier to fill the gaps.
+The five gear advancements follow the [item tiers](Tiers.md). **Embrace Chaos** sits on its own branch.
+
+## Why did I get Divine but not Mythic?
+
+Each advancement checks for one exact tier, and loot counts. A Divine item from a chest earns Divine and leaves the lower ones locked. To fill the gaps, find gear at each missing tier or upgrade another item through them.

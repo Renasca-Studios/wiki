@@ -1,40 +1,51 @@
 # How It Works
 
-Every `check_interval_ticks`, the server walks each pair of online players, plus each named
-mob or armour stand near each player if `cull_entity_nametags` is on, and casts a ray for
-each. Pairs in different dimensions, and pairs further apart than `max_distance`, are skipped
-and any override they were carrying is removed.
+The server regularly checks whether each player has a clear line to each nearby nametag. If a solid block is in the way, that player stops seeing the nametag through it. Once the line is clear, the nametag comes back on the next check.
 
-**The ray ends at the nametag, not at the eyes.** The tag floats above the head, so an eye to
-eye test answers the wrong question in both directions: a player crouched behind a one-block
-wall whose tag is plainly visible would be hidden, and one whose eyes cleared a ledge but
-whose tag did not would be shown. The end point is read from the entity's own `NAME_TAG`
-attachment, which is the same point the client renders against. That makes the test
-asymmetric, so a player pair costs two rays rather than one.
+## What gets checked
 
-**Glass is not a wall.** The occlusion test is not the game's usual collision raycast, which
-asks "would I walk into this" and answers yes for glass, panes and iron bars. A block hides a
-nametag if it has a collision shape and is **not** in the `#culltag:transparent` block tag.
-See [Configuration](Configuration.md) for what is in that tag and how to change it.
+A sweep runs every `check_interval_ticks`. It covers each pair of online players. If `cull_entity_nametags` is on, it also covers each named mob or armour stand near each player.
 
-**Hiding is one trick, used for everything.** A client never draws a sneaking entity's nametag
-through blocks, so the server sends the viewer a metadata packet with the sneaking bit set on
-the target and the client applies its own existing rule. While the override is on, every later
-metadata packet for that entity is rewritten on its way out so a routine sync cannot clear it.
-When sight comes back, the target's real flags are sent. The bit is read by the renderer for
-every entity type, not just players, which is why named mobs and armour stands work with no
-second mechanism. It is also not the crouch pose, which comes from a separate field, so a
-hidden player is not made to look crouched.
+These cases are skipped before any line of sight test.
 
-Three things worth knowing about the cost:
+| Skipped | What happens |
+|---|---|
+| Different dimensions | Any hidden nametag between the two is restored |
+| Further apart than `max_distance` | Any hidden nametag between the two is restored |
+| Spectators, invisible entities and anything past 64 blocks | No test is needed because none of them can have a nametag drawn |
 
-- **There is no cache between sweeps.** Everything in range is recast every time. An earlier
-  version skipped the ray when a pair was already blocked and neither player had moved, which
-  was wrong: a door opening or a block breaking restores sight without either player moving,
-  and those pairs stayed hidden forever. Recasting is cheap enough that the trade is not close.
-- **Packets are only sent on a change.** The sweep is constant work; the network traffic is
-  proportional to how often things actually move in and out of cover.
-- **Spectators, invisible entities and anything past 64 blocks are skipped before the ray.**
-  None of them can have a nametag drawn, so a ray would decide nothing.
+## Why is a nametag hidden when I can see the body?
 
-Fluids are ignored, so water and lava never hide a nametag.
+The test ends at the floating nametag, which sits above the head. It does not end at the eyes.
+
+- A player crouched behind a one-block wall with their tag in plain view keeps the tag.
+- A player whose eyes clear a ledge while their tag does not has the tag hidden.
+
+The end point comes from the entity's own `NAME_TAG` attachment, the same point the client uses to draw the name. The view from each side is different, so a pair of players needs two rays, one in each direction.
+
+## Which blocks count as cover?
+
+A block hides a nametag if it has a collision shape and is **not** in the `#culltag:transparent` block tag.
+
+CullTag does not use the game's usual collision raycast. That test asks "would I walk into this" and answers yes for glass, panes and iron bars, which you can see through.
+
+Fluids are ignored, so water and lava never hide a nametag. See [Configuration](Configuration.md) for the blocks in the tag and how to change them.
+
+## How can it work without a client mod?
+
+A vanilla client never draws a sneaking entity's nametag through blocks. CullTag uses that existing rule.
+
+1. The server sends the viewer a metadata packet with the sneaking bit set on the target.
+2. The viewer's client hides the nametag behind blocks by itself.
+3. While the nametag is hidden, every later metadata packet for that entity is rewritten on its way out, so a routine sync cannot bring the tag back.
+4. When sight returns, the server sends the target's real flags.
+
+The hidden player does not look crouched, because the crouch pose comes from a separate field. The client reads the sneaking bit for every entity type, so the same method works for named mobs and armour stands.
+
+## What does it cost the server?
+
+**Checking is steady work.** Everything in range is tested again on every sweep, with no cache in between. An earlier version skipped a pair that was already blocked if neither player had moved. Those pairs stayed hidden forever when a door opened or a block broke, because sight had returned without anyone moving. Testing again is cheap enough to be well worth it.
+
+**Network traffic follows changes.** Packets are only sent when a nametag changes state, so traffic depends on how often things move in and out of cover.
+
+Run `/culltag stats` to see the cost on your server. [Commands](Commands.md) explains each number.

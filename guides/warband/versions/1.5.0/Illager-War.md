@@ -1,6 +1,16 @@
 # The Illager War
 
-Illagers are no longer a loose scatter - they belong to one of five rival factions, each with a doctrine that shapes both their positioning in combat and their raid behavior.
+Every illager belongs to one of five factions. Each faction fights in its own way, remembers what you do to its named members and may send someone after you.
+
+| What happened | Where to look |
+|---|---|
+| A named illager escaped from you | [Grudges](#grudges) and [Nemesis scars](#nemesis-scars-140) |
+| An armored hunter is on your trail | [Bounty Hunters](#bounty-hunters) |
+| You want a faction to calm down | [Heat and Forgiveness](#heat-and-forgiveness) |
+| You are about to enter a mansion or outpost | [Strongholds](#strongholds) |
+| A raid is behaving differently | [Raid assault buffs](#raid-assault-buffs-via-illagerraidassaultgoal), [Raid Finale](#raid-finale) and [Raid Predation](#raid-predation) |
+
+Run `/warband intel` to see your current heat and the survivors who hold a grudge against you.
 
 ## The Factions
 
@@ -14,64 +24,49 @@ Illagers are no longer a loose scatter - they belong to one of five rival factio
 
 ## Doctrine effects
 
+A faction's doctrine decides where its members stand in a fight and which buffs they get in a raid.
+
 ### Positioning (in combat, via IllagerDoctrineGoal)
 
-- **Hunt** (Black Horn): all roles aggressively close distance when target is >10 blocks away. Pursuers, not skirmishers.
-- **Siege** (Pale Axe): bruisers always press the assault instead of holding a line. Heavy infantry that don't wait.
-- **Ambush** (Iron Choir): non-bruisers flank wide (11-block radius) to strike from concealment.
-- **Burn** (Ash Banner): markers and support push closer (6-block radius) to ignite.
-- **Command** (Red Ledger): markers and leaders hold a tight forward firing line at 8 blocks.
+- **Hunt** (Black Horn) sends every role after you when you are more than 10 blocks away.
+- **Siege** (Pale Axe) keeps its bruisers attacking. They never hold a line and wait.
+- **Ambush** (Iron Choir) sends everyone except bruisers around you in a wide 11-block radius to strike from concealment.
+- **Burn** (Ash Banner) moves marksmen and support in to a 6-block radius to set targets alight.
+- **Command** (Red Ledger) keeps marksmen and leaders in a tight forward firing line at 8 blocks.
 
 ### Raid assault buffs (via IllagerRaidAssaultGoal)
 
-Active during raids when the squad has selected a priority target (villager or iron golem):
+These apply during a raid once the squad has picked a villager or iron golem as its priority target.
 
-- **Hunt**: bruisers and skirmishers get **Speed II** (4 sec) instead of Speed I.
-- **Siege**: bruisers get **Strength I + Resistance I** (4 sec) - heavy infantry that hit and don't fall.
-- **Command**: at squad size 2+, every member gets **Strength I**; bruisers and leaders also get **Resistance I**.
-- **Burn**: ignites villager priority targets for 3 seconds. Bruisers and skirmishers also briefly ignite their engagement target (golem or player) for 2 seconds.
-- **Ambush**: every squadmate gets **Speed II + Strength I** (4 sec) - the ambush burst.
-
-## Rivalries
-
-When a revenge patrol spawns for one faction (see Grudges), there's a chance a small rival patrol intercepts it on the way - a three-way fight you can turn to your advantage. Iron Choir is self-rival and never participates in intercepts in either direction.
-
-Rival interception also applies to vanilla raids: a medium-or-higher ominous raid can attract a rival patrol that targets the raiders rather than the player.
-
-## Faction Territories
-
-A faction "owns" the area around its seats and camps, and any patch of world with a meaningful cluster of its members. Killing a faction member inside their own territory is a deeper offense and counts harder against you. Killing them inside their rival's territory hits softer — the locals appreciate the cull.
+- **Hunt** gives bruisers and skirmishers **Speed II** for 4 seconds, in place of Speed I.
+- **Siege** gives bruisers **Strength I and Resistance I** for 4 seconds.
+- **Command** gives every member **Strength I** when the squad has 2 or more members. Bruisers and leaders also get **Resistance I**.
+- **Burn** sets priority villagers on fire for 3 seconds. Bruisers and skirmishers also ignite the golem or player they are fighting for 2 seconds.
+- **Ambush** gives every squadmate **Speed II and Strength I** for 4 seconds.
 
 ## Heat and Forgiveness
 
-Faction heat is the per-player pressure that drives bounty hunters and revenge escalation. Three ways to reduce it:
+Heat measures how angry a faction is with you. It drives bounty hunters and stronger revenge. Each player has separate heat with each faction, and there are three ways to lower it.
 
-- **Time**: a player who stays out of a faction's affairs cools off passively at ~1 heat per 10 seconds of online time per faction. Full cool-down from max takes roughly 20 minutes online. Offline time does not count.
-- **Rival kills**: killing a named member of a faction's rival reduces that faction's heat against you ("enemy of my enemy"). Iron Choir is self-rival and never benefits anyone.
-- **Warmarshal kill**: breaks the seat of power and ends grudges from that mansion.
-
-## Strongholds
-
-Mansions and pillager outposts are treated as faction seats:
-- **Mansion**: a faction's capital, with garrison illagers stamped at the `mansionGarrisonFloor` difficulty regardless of regional pressure. Each mansion crowns exactly one **Warmarshal** - a named apex boss, forced to difficulty 1.0, given heavy boss-tier health/damage and Strength, with the full command-AI kit. With Illager Invasion installed, the Invoker is chosen when present; fallback boss residents are only used if no Invoker is detected. Killing a Warmarshal breaks that seat of power, so later cleanup kills there do not create fresh heat or revenge grudges.
-- **Pillager Outpost**: a faction camp, with a lower `outpostGarrisonFloor` than mansions but the same faction-loadout treatment.
-
-Mansion residents are stamped on entity load (since they're saved with the structure, not naturally spawned). Outpost pillagers are stamped on spawn via the SpawnDirector hook.
+- **Wait it out.** Stay out of a faction's affairs and its heat drops by about 1 for every 10 seconds you are online. Cooling down from the maximum takes roughly 20 minutes online. Offline time does not count.
+- **Kill its rivals.** Killing a named member of a faction's rival lowers that faction's heat against you. Iron Choir is its own rival, so its deaths help you with nobody.
+- **Kill the Warmarshal.** This breaks the seat of power and ends grudges from that mansion.
 
 ## Grudges
 
-Wound a named illager (with a custom name from the identity system) and let it live - it remembers.
+If you wound a named illager and it survives, it remembers you.
 
-- The wounded illager flees rather than dies.
-- Days later, that named illager returns at the head of a small revenge patrol, headed for **the very spot the wound was dealt**.
-- A revenge patrol can itself be intercepted by a rival faction (see Rivalries above).
-- In multiplayer, nearby participating players can share the grudge and faction heat consequences. Revenge patrol size can scale with nearby active players.
+1. The wounded illager flees.
+2. Days later, it returns at the head of a small revenge patrol.
+3. The patrol heads for **the very spot the wound was dealt**.
 
-Grudges persist on the player attachment and copy across death.
+A rival faction may intercept that patrol on the way. In multiplayer, nearby players who took part can share the grudge and the faction heat, and patrol size can scale with nearby active players.
+
+Dying does not clear a grudge. It is stored on the player and copied across death.
 
 ## Nemesis scars *(1.4.0)*
 
-A named survivor that escapes you comes back **adapted to how you fought it**:
+A named survivor that escapes you comes back **adapted to how you fought it**. Change your weapon before the rematch.
 
 | You killed its ally with | It returns |
 |---|---|
@@ -80,46 +75,77 @@ A named survivor that escapes you comes back **adapted to how you fought it**:
 | Melee | no longer staggering (knockback resistance) |
 | Explosions | in a Blast Protection chestplate |
 
-Every adaptation is functional rather than cosmetic, and the revenge party announces what changed, so the causal link back to your own tactics is explicit. `/warband intel` lists each survivor's scar alongside its anger and attempts.
+Each adaptation really works in combat. The revenge party announces what changed, and `/warband intel` lists each survivor's scar along with its anger and attempts.
 
-A survivor keeps the scar it earned unless a later fight teaches it a different lesson - a scarless encounter never disarms an established nemesis. Grudges saved before 1.4.0 load normally with no scar.
+A survivor keeps its scar until a later fight teaches it a different one. A fight that leaves no scar does not remove the old one. Grudges saved before 1.4.0 load normally with no scar.
 
 ## Bounty Hunters
 
-Anger a faction enough through repeated killings of its named members and the faction puts a price on you. A relentless elite enforcer of that faction will spawn and pick up your trail. Lower-stake than the Warmarshal but a dedicated single threat rather than a patrol.
+Kill enough named members of a faction and it puts a price on you. An elite enforcer from that faction then spawns and follows your trail. It is less dangerous than a Warmarshal and comes for you as a single dedicated threat.
 
-Faction heat is tracked per-player per-faction on the `ILLAGER_REPUTATION` attachment.
+Prepare for a mobile duel.
 
-Bounty hunters are tuned as a mobile duel:
-- Diamond armor, enchanted weapons, and one totem-style revive.
-- Hybrid crossbow/sword combat, with the sword swapped in at close range.
-- Parkour pillar-building and wind-charge jumps to reach elevated players.
-- Slightly smaller scale so two-block gaps are not a free kill spot.
-- Ambush hold: when the hunter has closed within ~12 blocks of the target without line of sight, they pause and look around for up to 4 seconds instead of sprinting through — "they were waiting around the corner."
+- The hunter wears diamond armor, carries enchanted weapons and has one totem-style revive.
+- It fights with a crossbow and switches to a sword at close range.
+- It builds pillars and uses wind-charge jumps to reach you on high ground.
+- It is slightly smaller than normal, so a two-block gap does not give you free hits.
+- It may wait around a corner. Within about 12 blocks and without line of sight, it can stop and look around for up to 4 seconds.
 
-They drop a vanilla bounty payout on death: emeralds and XP bottles, with chances for a golden apple, diamond, or ominous bottle. The reward is meant to make surviving the hunter feel worthwhile without adding a unique item players should seek out and farm.
+A defeated hunter drops emeralds and XP bottles, with a chance of a golden apple, diamond or ominous bottle. There is no unique item to farm.
 
-Patrol captains and Warmarshals additionally drop a **faction-colored trophy banner** with a custom name, so kills feel distinct per faction.
+Patrol captains and Warmarshals also drop a **faction-colored trophy banner** with a custom name.
+
+Faction heat is tracked per player and per faction on the `ILLAGER_REPUTATION` attachment.
 
 ### Raid Finale
 
-A high-ominous raid summons a faction bounty hunter on the final wave to finish the player personally — a dedicated single threat layered on top of the wave, not a replacement for it.
+A high-ominous raid summons a faction bounty hunter on the final wave to come after the player. The normal wave still arrives with it.
 
 ### Raid Predation
 
-Once no villager or iron golem is left to fight, active raiders pillage every animal in range — leashed, named, tamed, baby, the whole farm. The raid is the setpiece, the destruction is the point.
+Get your animals out of range before the defenders fall. Once no villager or iron golem is left to fight, active raiders kill every animal in range, including leashed, named, tamed and baby animals.
+
+## Strongholds
+
+Mansions are faction seats and pillager outposts are faction camps. Both hold garrisons with faction loadouts.
+
+- **Mansion** garrisons are stamped at the `mansionGarrisonFloor` difficulty regardless of regional pressure. Each mansion crowns exactly one **Warmarshal**.
+- **Pillager Outpost** garrisons use `outpostGarrisonFloor`, which is lower than the mansion value.
+
+A Warmarshal is a named boss fixed at difficulty 1.0. It has boss-level health and damage, Strength and the full command AI. With Illager Invasion installed, the Invoker takes the position when present. Other boss residents are used only if no Invoker is detected.
+
+Kill the Warmarshal first if you plan to clear the building. Its death breaks the seat of power, so later kills there create no fresh heat or revenge grudges.
+
+Mansion residents are saved with the structure, so they are stamped when they load. Outpost pillagers are stamped when they spawn, through the SpawnDirector hook.
+
+## Faction Territories
+
+A faction owns the area around its seats and camps, along with any part of the world where enough of its members gather.
+
+- Killing a member inside its own territory counts harder against you.
+- Killing a member inside its rival's territory counts less.
+
+## Rivalries
+
+When one faction sends a revenge patrol after you, a small patrol from its rival has a chance to intercept it. You can use the three-way fight to your advantage. Iron Choir is its own rival, so it never intercepts anyone and is never intercepted.
+
+Vanilla raids can draw rivals too. A medium-or-higher ominous raid can attract a rival patrol that attacks the raiders and leaves the player alone.
 
 ## Equipment and Identity
 
-When stamped, illagers receive:
-- A **faction loadout** (gear/banners reflecting their faction's colors).
-- A **faction banner** (when applicable).
-- A **named identity** if their role and difficulty warrant it. Named illagers are eligible for grudge memory if they survive a fight with you.
+A stamped illager can receive three things.
+
+- A **faction loadout** with gear and banners in its faction's colors.
+- A **faction banner** when applicable.
+- A **named identity** if its role and difficulty warrant one. Only named illagers can hold a grudge after surviving a fight with you.
 
 ## Compatibility
 
-The faction system extends to any mod-added illagers via the `IllagerInvasionCompat` layer. If you have the Illager Invasion mod installed, its custom illagers automatically join the faction system and use the same doctrines.
+The faction system can include illagers from any mod through the `IllagerInvasionCompat` layer. With Illager Invasion installed, its custom illagers join automatically and use the same doctrines.
 
-Built-in structure compatibility:
-- **[Illager Invasion](https://modrinth.com/mod/illager-invasion)**: `illagerinvasion:illager_fort` and `illagerinvasion:labyrinth` are faction camps.
-- **[The Lost Castle](https://modrinth.com/mod/the-lost-castle)**: `tlc:lost_castle` is a faction seat.
+These modded structures work as strongholds without setup.
+
+- **[Illager Invasion](https://modrinth.com/mod/illager-invasion)** adds `illagerinvasion:illager_fort` and `illagerinvasion:labyrinth` as faction camps.
+- **[The Lost Castle](https://modrinth.com/mod/the-lost-castle)** adds `tlc:lost_castle` as a faction seat.
+
+To add another illager mod, see [Compatibility](Compatibility.md).
