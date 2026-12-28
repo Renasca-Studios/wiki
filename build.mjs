@@ -170,7 +170,7 @@ function catalog(text) {
     count++;
   }
   if(unused.size || count!==entries.length) throw Error('Incomplete catalog: '+[...unused.keys()].join(', '));
-  return `<h1>Rings &amp; amulets</h1><p>Wear up to three different rings and one amulet. Locations stay hidden until you open them.</p>
+  return `<h1>Rings &amp; amulets</h1><p>Wear up to three different rings and one amulet. Open a location only when you want a hint.</p>
     <div class="filters"><input aria-label="Filter by name or effect" type="search" placeholder="Find a name or effect">
     <select aria-label="Collection" id="collection"><option value="">All collections</option><option value="base">Regalia only</option><option value="afflicta">Requires Boons &amp; Blights</option></select>
     <select aria-label="Jewelry type" id="kind"><option value="">All jewelry</option><option value="Ring">Rings</option><option value="Amulet">Amulets</option></select>
@@ -243,33 +243,6 @@ function prepareTable(g, file, table) {
   }
   if (headings.length>2) table[0].attrSet('class','wide');
 }
-
-// Screenshots sit apart from inline sprites, and an italic line after one is its caption.
-function markFigure(tokens, i) {
-  const paragraph=tokens[i-1];
-  if (tokens[i].type!=='inline' || paragraph?.type!=='paragraph_open' || paragraph.hidden) return;
-  const parts=tokens[i].children.filter(t=>t.type!=='softbreak' && t.type!=='hardbreak' && (t.type!=='text' || t.content.trim()));
-  if (!parts.length) return;
-  const screenshot=t=>t.type==='image' && t.attrGet('class')!=='effect-icon' && !t.attrGet('src').includes('/jewelry/');
-  if (parts.every(screenshot)) paragraph.attrSet('class',parts.length>1 ? 'figure gallery' : 'figure');
-  else if (tokens[i-4]?.type==='paragraph_open' && tokens[i-4].attrGet('class')?.startsWith('figure') &&
-    parts[0].type==='em_open' && parts.findIndex(t=>t.type==='em_close')===parts.length-1)
-    paragraph.attrSet('class','caption');
-}
-
-// Long pages list their sections after the introduction. Wide screens move the list beside the text.
-function addContents(html, tokens) {
-  const sections=tokens.flatMap((t,i)=>t.type==='heading_open' && t.tag==='h2' && t.level===0 ? [{
-    id:esc(t.attrGet('id')),
-    name:tokens[i+1].children.filter(c=>c.type==='text' || c.type==='code_inline').map(c=>c.content).join('').trim()
-  }] : []);
-  if (sections.length<3) return html;
-  const anchor=html.indexOf(' id="'+sections[0].id+'"');
-  if (anchor<0) throw Error('Missing section '+sections[0].id);
-  const start=html.lastIndexOf('<',anchor);
-  return html.slice(0,start)+`<nav class="contents" aria-label="On this page"><div><b>On this page</b><ul>${
-    sections.map(({id,name})=>`<li><a href="#${id}">${esc(name)}</a></li>`).join('')}</ul></div></nav>\n`+html.slice(start);
-}
 function render(g, file, raw) {
   const slugs = new GithubSlugger();
   const tokens = md.parse(raw,{});
@@ -320,7 +293,6 @@ function render(g, file, raw) {
         t.attrSet('loading','lazy');
       }
     }
-    markFigure(tokens,i);
   }
   const title = file==='Home' ? g.title : label(file,g);
   // Search only the paragraphs visible for the selected game. All versions opens the default guide.
@@ -337,8 +309,8 @@ function render(g, file, raw) {
     index.push({title,group:g.title,text,icon:base+'assets/'+g.icon,href:url(g,file),games,latest:g.latest && games.includes(g.games[0])});
   }
   if(file==='Jewelry')return catalog(raw);
-  const html=g.id==='regalia' && file==='Builds' ? exampleBuilds(g,tokens) : md.renderer.render(tokens,md.options,{});
-  return addContents(html,tokens);
+  if(g.id==='regalia' && file==='Builds')return exampleBuilds(g,tokens);
+  return md.renderer.render(tokens,md.options,{});
 }
 
 fs.mkdirSync('docs',{recursive:true});
@@ -403,21 +375,12 @@ for(const guide of guides) {
     for(const file of g.files) {
       const page=render(g,file,read(g.sources.get(file)));
       const links=navigation(g,file,f=>`<a ${f===file?'aria-current="page"':''} href="${url(g,f)}">${esc(label(f,g))}</a>`);
-      const overview=file==='Home', single=g.files.length===1;
-      const head=`<div class="guide-head"><div class="trail"><a class="back" href="${base}">All mods</a>
-        <div class="guide-name">${overview?'':art(g)}<a ${single?'aria-current="page" ':''}href="${url(g)}">${esc(g.title)}</a></div></div>
-        ${versionPicker(g,all,file)}</div>`;
-      const side=single ? '' : `<aside><button type="button" class="show-nav" aria-expanded="false" aria-controls="sections">${icon('menu')} Guide pages</button>
-        <nav id="sections" aria-label="${esc(g.title)} guide">${links}</nav></aside>`;
-      // Follow the order of the sidebar, which can differ from the order of the source files.
-      const sequence=[];
-      navigation(g,file,f=>{sequence.push(f); return '';});
-      const next=sequence[sequence.indexOf(file)+1];
-      const onward=single ? '' : `<p class="onward">${next ? `Read <a href="${url(g,next)}">${esc(label(next,g))}</a> next`
-        : `Return to <a href="${url(g)}">${esc(g.title)}</a>`}</p>`;
+      const side=`<aside><a class="back" href="${base}">← All mods</a><div class="guide-name">${art(g)}<a href="${url(g)}">${g.title}</a></div>
+        ${versionPicker(g,all,file)}
+        <button type="button" class="show-nav" aria-expanded="false" aria-controls="sections">${icon('menu')} Guide pages</button>
+        <nav id="sections" aria-label="${g.title} guide">${links}</nav></aside>`;
       const title=(file==='Home'?g.title:label(file,g)+' | '+g.title)+(g.latest?'':' '+g.version);
-      const opened=overview ? page.replace(/<h1[\s\S]*?<\/h1>/,heading=>`<div class="masthead">${art(g)}${heading}</div>`) : page;
-      const inner=`<main class="guide measure${single?' single':''}">${head}${side}<article id="content" tabindex="-1"${overview?' class="overview"':''}>${opened}${onward}</article></main>`;
+      const inner=`<main class="guide measure">${side}<article id="content" tabindex="-1">${page}</article></main>`;
       const intro = page.match(/<p>(.*?)<\/p>/)?.[1]?.replace(/<[^>]+>/g,'').replaceAll('&amp;','&').trim();
       const topic = file==='Home' ? g.title : `${label(file,g)} in ${g.title}`;
       const summary = file!=='Home' && intro?.length>=40 && intro.length<130 && !intro.includes('http') ? intro : g.summary;
@@ -460,8 +423,8 @@ const guideList=archived=>guides.filter(g=>older.has(g.id)===archived).sort((a,b
     }
   });
   return `<li><a class="guide-link" href="${url(g)}" data-choices="${esc(JSON.stringify(choices))}">
-    <img class="guide-icon" src="${base}assets/${g.icon}" alt="" width="72" height="72">
-    <span class="guide-title">${esc(g.title)} <small></small></span><span class="guide-summary">${esc(g.summary)}</span>
+    <img class="guide-icon" src="${base}assets/${g.icon}" alt="" width="52" height="52">
+    <span class="guide-title">${esc(g.title)}<small></small></span><span>${esc(g.summary)}</span>${icon('arrow')}
   </a></li>`;
 }).join('');
 const activeList=guideList(false), olderList=guideList(true);
@@ -477,13 +440,11 @@ const home=`<main class="home" id="content">
       <h2 id="guides">Mod guides</h2>
       <label>Minecraft <select id="game-filter"><option value="">All versions</option>${gameOptions}</select></label>
     </div>
-    <div class="shelf">
-      <ul>${activeList}</ul>
-      <section id="older" aria-labelledby="old-guides">
-        <h2 id="old-guides">Older mods</h2>
-        <ul>${olderList}</ul>
-      </section>
-    </div>
+    <ul>${activeList}</ul>
+    <section id="older" aria-labelledby="old-guides">
+      <h2 id="old-guides">Older mods</h2>
+      <ul>${olderList}</ul>
+    </section>
   </section>
 </main>`;
 write('docs/index.html',layout('Minecraft mod guides','Player guides for every Renasca Studios mod, with item effects, recipes, builds and settings.',home,true));
@@ -495,11 +456,9 @@ write('docs/404.html',layout('Page not found','Search the Renasca Studios mod gu
       ${searchButton}
     </section>
     <section class="directory measure">
-      <div class="filter-games">
-        <h2>Find a guide</h2>
-        <p>There is nothing at this address. Search for what you need, pick a guide here or <a href="${base}">go to the wiki home</a>.</p>
-      </div>
-      <div class="shelf"><ul>${activeList}</ul></div>
+      <h2>Find a guide</h2>
+      <p>That link led to a missing page. <a href="${base}">Browse all mods</a> or choose a guide below.</p>
+      <ul>${activeList}</ul>
     </section>
   </main>`,true,null,'Home',true));
 write('docs/sitemap.xml',[

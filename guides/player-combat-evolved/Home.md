@@ -1,6 +1,6 @@
 # Player Combat Evolved
 
-You can dodge roll, throw axes, block with a shield on right-click and hold a drawn bow for as long as you like. Your armor's weight decides how far you roll and how quickly you get hungry.
+You can dodge roll and throw axes. Your armor's weight decides how far you roll and how quickly you get hungry.
 
 **Private preview 0.1.0-alpha.37 for Fabric 26.4.1.** The server checks for the same version on every client before you join. There’s no public download yet.
 
@@ -11,7 +11,6 @@ Find your weapon below for its controls and timing.
 | Action | What happens |
 | --- | --- |
 | Left-click with a sword | Swing immediately. Early hits deal reduced damage to one target. Wait for a full swing to sweep nearby targets, including animals. |
-| Right-click with a shield and an empty main hand | Block. Crouching alone leaves your shield down. |
 | Hold right-click with an axe | An empty offhand or an idle shield lets you wind up. Release after 0.6 seconds to throw. A torch in your offhand takes priority. Pick up the axe where it lands, or use Loyalty to bring it back. Changing slots cancels the throw. |
 | Left-click with a spear | Jab through lined-up targets. You can keep sprinting as you jab. |
 | Hold right-click with a spear | Charge as usual. An offhand shield takes priority. |
