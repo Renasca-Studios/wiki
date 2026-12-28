@@ -2,7 +2,7 @@
 
 You can dodge roll and throw axes. Your armor's weight decides how far you roll and how quickly you get hungry.
 
-**Private preview 0.1.0-alpha.37 for Fabric 26.4.1.** The server checks for the same version on every client before you join. There’s no public download yet.
+**Private preview 0.1.0-alpha.38 for Fabric 26.4.1.** The server checks for the same version on every client before you join. There’s no public download yet.
 
 ## Attacks
 
@@ -46,6 +46,8 @@ Attacks and snowball knockback against other players follow the server’s PvP a
 You have a **5%** chance to crit with a sword, axe or melee trident. The hit must be fully recovered, so wait between swings. Jumping won't guarantee a crit. When you sweep, only the primary target can take critical damage.
 
 To raise your chance, play with [Traits & Tomes](https://renasca-studios.github.io/wiki/traits-and-tomes/discoveries/). Your first melee crit unlocks **Keen Edge**, and each point you spend on it adds two percentage points. At rank ten your chance reaches 25%.
+
+Step up one-block ledges without jumping. Only on foot.
 
 ## Dodging
 

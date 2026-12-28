@@ -121,7 +121,7 @@ This list follows **Neofactum, Regalia 1.0.2**. The public **1.0.1** download ha
 | Stillness Ring | Ancient city |
 | Sun Idol Amulet | Brush suspicious sand in a desert pyramid. |
 | Sunbaked Ring | Desert village house chest |
-| Surefoot Ring | Plains village |
+| Springheel Ring | Plains village |
 | Swift Stitch Ring | Village shepherd chest |
 | Tailwind Ring | Trial vault |
 | Tide Bell Ring | Elder Guardian |

@@ -8,6 +8,15 @@ Drawbacks are in **bold**. A dash means the item has no separate cooldown.
 
 Not sure what to combine? Start with an [example build](Builds.md).
 
+**Regalia 1.0.2-springheel.2 (Neofactum)**
+
+- Springheel Ring | Jump once more in midair.
+- Cinder Star Amulet | 5s | 1 if burning ↻ 5s
+
+**Regalia 1.0.1**
+
+- Surefoot Ring | Step up one-block ledges without jumping. Only on foot. Sneak to stop at ledges.
+
 ## Rings
 
 | Item | Effect | Cooldown |
@@ -98,7 +107,7 @@ Not sure what to combine? Start with an [example build](Builds.md).
 | **Static Ring** | Midair hits arc to one nearby enemy, or two in rain. | 6s |
 | **Stillness Ring** | Walking and sprinting make no sculk vibrations. | - |
 | **Sunbaked Ring** | Sand, gravel and concrete powder you place stay suspended until disturbed. | - |
-| **Surefoot Ring** | Step up one-block ledges without jumping. Only on foot. Sneak to stop at ledges. | - |
+| **Springheel Ring** | Jump once more in midair. | - |
 | **Swift Stitch Ring** | Pay half as many levels for anvil repairs, rounded up. | - |
 | **Tailwind Ring** | Sprint jumps are one block higher. | - |
 | **Tide Bell Ring** | If you or an ally within 8 blocks has under 2s of air left, refill your air and everyone’s within 8 blocks. | 60s |

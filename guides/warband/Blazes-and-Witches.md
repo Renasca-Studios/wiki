@@ -10,6 +10,12 @@ Hovering alone never triggers a shot. Within 14 blocks, a blaze can add a spread
 
 ## Witches
 
+**Private preview 1.5.8-dev.2 for Fabric 26.4.1.**
+
+| Mob | Immunity |
+| --- | --- |
+| Witch | Poison, Slowness |
+
 From 0.45, a witch in a squad can throw splash potions at its allies.
 
 - **Regeneration** goes first to a badly wounded ally below 55% health.

@@ -1,5 +1,12 @@
 # Skeletons
 
+**Private preview 1.5.8-dev.2 for Fabric 26.4.1.**
+
+| Biome | Natural mob spawns |
+| --- | --- |
+| `#c:is_swamp` (Swamp, Mangrove Swamp, Ice Marsh, Orchid Swamp) | Skeleton → Bogged |
+| Desert, Desert Caves (Husk) | Skeleton → Parched |
+
 Rushing an archer can make it change position, slip behind cover or drop smoke. Expect it to keep moving even at full health. These moves are part of its ranged tactics, so wounding it won't trigger the [low-health retreat](Universal-Behaviors.md) that Drowned use.
 
 | [Difficulty](Difficulty.md) | Watch for |
