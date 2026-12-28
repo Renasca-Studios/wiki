@@ -10,7 +10,7 @@ Hovering alone never triggers a shot. Within 14 blocks, a blaze can add a spread
 
 ## Witches
 
-**Private preview 1.5.8-dev.2 for Fabric 26.4.1.**
+**Private preview 1.5.8-dev.3 for Fabric 26.4.1.**
 
 | Mob | Immunity |
 | --- | --- |

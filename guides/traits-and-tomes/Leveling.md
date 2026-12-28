@@ -6,7 +6,7 @@ Character XP is separate from the vanilla XP you get from orbs, enchanting and g
 
 | Activity | Character XP |
 | --- | ---: |
-| Defeat a hostile mob | 1 per 10 maximum HP, split by damage |
+| Defeat a hostile mob | 4 per 20 maximum HP, split by damage |
 | Help defeat a Wither, Ender Dragon, Warden or elder guardian | 100 total, split by damage |
 | Harvest a mature crop, including cocoa or nether wart | 0.1 |
 | Breed animals | 2 per baby |
@@ -18,8 +18,6 @@ Character XP is separate from the vanilla XP you get from orbs, enchanting and g
 | Win a raid | 60 per hero |
 
 Chest XP goes to the first player who opens a generated chest. You get nothing for reopening it, for a chest you filled yourself or for the starting bonus chest.
-
-Walking into a structure still shows its name.
 
 ## Mining and smelting
 

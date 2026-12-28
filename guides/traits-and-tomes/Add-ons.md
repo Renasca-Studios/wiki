@@ -6,7 +6,7 @@ To set up your project
 
 1. Use Java 25 and the matching Fabric build of Traits & Tomes on both sides.
 2. Add a dependency on `traits_and_tomes` in your Fabric metadata.
-3. For local development, place the jar in `libs` and add `implementation files("libs/traits_and_tomes-0.1.0-alpha.7+26.4.jar")` in Gradle.
+3. For local development, place the jar in `libs` and add `implementation files("libs/traits_and_tomes-0.1.0-alpha.8+26.4.jar")` in Gradle.
 4. Include Fabric API and Pufferfish’s Attributes at runtime.
 
 ## Attribute bonuses without Java
@@ -126,7 +126,7 @@ Each trait needs a card image and text. For `trails:shell`, put an 80 by 100 PNG
 }
 ```
 
-Starter traits use the shared starter text. The book shows ten ranks and formats `HP` and `blocks` in the player's language. It shows any other unit string exactly as you wrote it.
+Starter traits use the shared starter text. The book formats `HP` and `blocks` in the player's language. It shows any other unit string exactly as you wrote it.
 
 ## Saves and compatibility
 

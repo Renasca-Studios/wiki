@@ -43,23 +43,24 @@ for(const origin of pages) {
   } else if(origin.startsWith('/traits-and-tomes/')) {
     const old=origin.includes('/v/');
     assert(html.includes(old ? 'data-games="26.3"' : 'data-games="26.4.1,26.4"'),origin);
-    assert(html.includes(old ? '0.1.0-alpha.6' : '0.1.0-alpha.7'),origin);
+    assert(html.includes(old ? '0.1.0-alpha.6' : '0.1.0-alpha.8'),origin);
     assert(!html.includes('class="downloads"') && !html.includes('modrinth.com/mod/traits-and-tomes'),origin);
     const pages = {
-      'starting-traits': ['Vitality', 'Reach', 'Deadeye', 'icon-vitality.png', 'Vaulting'],
+      'starting-traits': ['Vitality', 'Reach', old ? 'Deadeye' : 'Block reach', 'icon-vitality.png', 'Vaulting'],
       'discoveries': ['Kinship', 'Breach', 'Keen Edge', 'Aegis', 'icon-aegis.png'],
       'tomes': ['icon-trait_tome.png', 'icon-reset_tome.png'],
       'leveling': ['35,625', 'XP'],
       'configuration': ['maxLevel','resetTomeChance']
     };
     const page = origin.split('/')[old ? 4 : 2];
+    if(!old) pages.discoveries.push('Deep Pockets','Conditioning','Deadeye','Breed a pet');
     if(!old) pages['add-ons']=['traits_and_tomes.json','TraitRegistry','starter'];
     for(const term of pages[page] || ['traits-menu.png', ...Object.keys(pages)])
       assert(html.includes(term), origin+' missing '+term);
   } else if(origin.startsWith('/player-combat-evolved/')) {
     const previous=origin.includes('/v/');
     assert(html.includes(previous ? 'data-games="26.3"' : 'data-games="26.4.1"'),origin);
-    assert(html.includes('class="release">'+(previous ? '0.1.0-alpha.35' : '0.1.0-alpha.38')+'<'),origin);
+    assert(html.includes('class="release">'+(previous ? '0.1.0-alpha.35' : '0.1.0-alpha.39')+'<'),origin);
     assert(html.includes('Keen Edge') && html.includes(previous ? 'empty offhand' : 'idle shield') && !html.includes('cueOffset'),origin);
     assert(!html.includes('class="downloads"'),origin);
   } else if(origin.startsWith('/afflicta/')) {

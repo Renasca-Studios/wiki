@@ -8,7 +8,7 @@ Drawbacks are in **bold**. A dash means the item has no separate cooldown.
 
 Not sure what to combine? Start with an [example build](Builds.md).
 
-**Regalia 1.0.2-springheel.2 (Neofactum)**
+**Regalia 1.0.2-springheel.3 (Neofactum)**
 
 - Springheel Ring | Jump once more in midair.
 - Cinder Star Amulet | 5s | 1 if burning ↻ 5s
@@ -94,7 +94,7 @@ Not sure what to combine? Start with an [example build](Builds.md).
 | **Shepherd’s Crook Ring** | Leash an animal to lead the rest of its herd within 16 blocks, including babies. | - |
 | **Sidewinder Ring** | Keep full sideways movement speed while blocking. | - |
 | **Skimmer Ring** | Start sprinting on land to run across water. Stop sprinting to sink. | - |
-| **Skipping Stone Ring** | Thrown tridents bounce to an enemy within 6 blocks. One bounce before Loyalty returns the trident. | 6s |
+| **Skipping Stone Ring** | Thrown tridents bounce to an enemy within 9 blocks. One bounce before Loyalty returns the trident. | 6s |
 | **Slack Line Ring** | Automatically reel in bites. | - |
 | **Sleight of Hand Ring** | Emptying a hotbar slot refills it from matching stacks in your inventory. | - |
 | **Snakebite Ring** | A melee hit deals 1 extra heart of damage. **You get Poison for 3s.** | 6s |
@@ -142,7 +142,7 @@ Not sure what to combine? Start with an [example build](Builds.md).
 | **Outrider Amulet** | Arrows fired from a mount deal double damage. **On foot they deal half damage.** | - |
 | **Palimpsest Amulet** | Drink a potion to double its effect level and halve its duration. **You can keep only one timed potion effect from drinks.** Effects without levels keep their normal duration. | - |
 | **Quarry Heart Amulet** | Sneak to mine a 3×3 face of stone or deepslate. **Each extra block costs 2 pickaxe durability.** Skips ores and protected blocks. Stops before the pick breaks. | - |
-| **Recurve Amulet** | Fully drawn arrows bounce to two more enemies, up to 6 blocks per bounce. The first bounce deals ⅔ of the original damage and the second deals ⅓. Both carry tipped arrow effects. | 4s |
+| **Recurve Amulet** | Fully drawn arrows bounce to two more enemies, up to 5 blocks per bounce. The first bounce deals ⅔ of the original damage and the second deals ⅓. Both carry tipped arrow effects. | 4s |
 | **Saint’s Bell Amulet** | Share half your first second of healing with the most injured ally within 12 blocks, up to 1 heart. If no ally needs it, recover the share yourself after 4s, up to half a heart. | 4s |
 | **Salvage Bell Amulet** | Each XP point repairs 2 durability on held items and armor, even without Mending. **Only leftover XP goes toward levels.** | - |
 | **Sun Idol Amulet** | Fire and lava heal half a heart per second. **Water and rain hurt you for half a heart per second.** | - |

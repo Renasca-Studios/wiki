@@ -21,10 +21,11 @@ If the new XP rewards don’t take effect, look for a missing or invalid entry. 
 | `maxLevel` | 50 | Set to 0 for unlimited levels. XP costs keep increasing. |
 | `firstLevelXp` | 100 | XP for level one, minimum 1 |
 | `additionalXpPerLevel` | 25 | Extra XP required for each level |
+| `showStructureTitles` | false | Structure names |
 | `traitTomeChance` | 0.01 | Base chance from 0 to 1, scaled by [loot source](Tomes.md) |
 | `resetTomeChance` | 0.004 | Chance per eligible kill, from 0 to 1 |
 | `combatCriticalHits` | true | Enables Keen Edge with Players Evolved |
-| `xp.hostile` | 2 | XP per 20 maximum HP, split by damage dealt |
+| `xp.hostile` | 4 | XP per 20 maximum HP, split by damage dealt |
 | `xp.cropPerHarvest` | 0.1 | XP per mature crop. Ten crops give 1 XP |
 | `xp.biome` | 40 | XP for finding a new biome after the starting biome |
 | `xp.trial` | 100 | XP for a qualifying trial |

@@ -4,7 +4,7 @@
 
 **Regalia** adds 100 rings and 25 amulets with their own effects. You can wear three different rings and one amulet from the start. Installing Boons & Blights adds [15 rings and 5 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta).
 
-**Neofactum runs 1.0.2-springheel.2.** You find jewelry in the world or trade for it there. All eight crafting recipes are gone, and pieces you already own still work.
+**Neofactum runs 1.0.2-springheel.3.** You find jewelry in the world or trade for it there. All eight crafting recipes are gone, and pieces you already own still work.
 
 To play elsewhere, download Regalia 1.0.1 for [26.3](https://www.curseforge.com/minecraft/mc-mods/regalia/files/10658709) or [26.4 and 26.4.1](https://www.curseforge.com/minecraft/mc-mods/regalia/files/10658747), then add the [required mods](#install). This version still has its [crafting recipes](#recipes-in-the-public-101-download).
 

@@ -135,7 +135,7 @@
   ],
   "player-combat-evolved": [
     [
-      "0.1.0-alpha.38",
+      "0.1.0-alpha.39",
       {
         "26.4.1": null
       }
@@ -149,7 +149,7 @@
   ],
   "traits-and-tomes": [
     [
-      "0.1.0-alpha.7",
+      "0.1.0-alpha.8",
       {
         "26.4.1": null,
         "26.4": null

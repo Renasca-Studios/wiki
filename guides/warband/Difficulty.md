@@ -1,5 +1,15 @@
 # Difficulty
 
+**Private preview 1.5.8-dev.3 for Fabric 26.4.1.**
+
+| Traits & Tomes | Minimum player score |
+| --- | ---: |
+| Character level 10 | 0.10 |
+| Character level 30 | 0.30 |
+| Character level 50+ | 0.50 |
+
+`characterLevelEnabled=true`
+
 Every place has a local difficulty score between 0 and 1. The higher the score, the more tactics mobs can use there.
 
 When a guide says a tactic starts at 0.45, a mob can use it once the local score reaches 0.45. It still needs the right opening, such as a blocked path or a clear shot.

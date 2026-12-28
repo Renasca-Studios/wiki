@@ -1,5 +1,9 @@
 # Dreambound
 
+**Private preview 1.2.5 for Fabric 26.4.1.**
+
+[Traits & Tomes](https://renasca-studios.github.io/wiki/traits-and-tomes/) | Deep Pockets | `enablePocketsCompat=true`
+
 Dreambound lets you keep the gear you had when you last slept. If you die, saved items come back when you respawn. **Anything you picked up since then drops where you died or goes to a compatible grave.**
 
 Say you sleep in a regular bed with 10 arrows, then find 54 more and split them between your hotbar and inventory. If you die carrying all 64, you keep 10 and the other 54 drop.
