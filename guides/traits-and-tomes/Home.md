@@ -2,11 +2,13 @@
 
 Earn points by playing, then press **J** to spend them on permanent upgrades such as extra hearts, faster sprinting or longer reach. Your ranks, discoveries and progress stay with you when you die or change gear.
 
-**Private preview 0.1.0-alpha.8 for Fabric 26.4 and 26.4.1.** Each client needs the same version as the server, Fabric API and Pufferfish’s Attributes.
+**Private preview 0.1.0-alpha.9 for Fabric 26.4 and 26.4.1.** Each client needs the same version as the server, Fabric API and Pufferfish’s Attributes.
 
 ![Traits & Tomes](images/traits-menu.png)
 
 ## Spending points
+
+Your six starter traits always stay first, and newly discovered traits appear after them in the order you unlock them.
 
 1. Press **J** to open the traits screen.
 2. Left-click a trait to add a rank. Each rank costs one point.

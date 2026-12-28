@@ -2,7 +2,7 @@
 
 You can dodge roll and throw axes. Your armor's weight decides how far you roll and how quickly you get hungry.
 
-**Private preview 0.1.0-alpha.39 for Fabric 26.4.1.** The server checks for the same version on every client before you join. There’s no public download yet.
+**Private preview 0.1.0-alpha.40 for Fabric 26.4.1.** The server checks for the same version on every client before you join. There’s no public download yet.
 
 ## Attacks
 
@@ -68,15 +68,15 @@ Set your key first. Look for **Dodge** under **Controls → Key Binds → Player
 
 You can attack or raise your shield as soon as the movement ends, even while the next dodge is on cooldown.
 
-An arrow refills while you recover. When it disappears, you can dodge again. A successful dodge costs exhaustion, but pressing Dodge during recovery costs nothing.
+The dodge arrow to the right of your hotbar fills upward, and a successful light dodge costs no exhaustion while a failed attempt costs nothing.
 
 Lighter armor lets you roll farther, recover sooner and spend less exhaustion.
 
 | Armor weight | Roll distance | Exhaustion | Recovery |
 | --- | --- | --- | --- |
-| Light, up to 4 | 4 blocks | 1 | 0.8 seconds |
-| Medium, over 4 to 8 | 3½ blocks | 2 | 1.2 seconds |
-| Heavy, over 8 | 3 blocks | 3 | 1.6 seconds |
+| Light, up to 4 | 4 blocks | 0 | 0.8 seconds |
+| Medium, over 4 to 8 | 3½ blocks | 1 | 1.2 seconds |
+| Heavy, over 8 | 3 blocks | 2 | 1.6 seconds |
 
 ### Checking your armor weight
 

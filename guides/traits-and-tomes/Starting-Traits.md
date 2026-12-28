@@ -5,8 +5,8 @@ You can put points into these six traits from the start. Press **J** to see them
 | Trait | Effect | Per rank | Rank 10 |
 | --- | --- | ---: | ---: |
 | ![](images/icon-vitality.png) **Vitality** | Maximum health | +1 HP | +5 hearts |
-| ![](images/icon-endurance.png) **Endurance** | Hunger exhaustion | −4% | −40% |
-| ![](images/icon-swiftness.png) **Swiftness** | Sprint speed | +2% | +20% |
+| ![](images/icon-endurance.png) **Endurance** | Hunger exhaustion | −5% | −50% |
+| ![](images/icon-swiftness.png) **Swiftness** | Sprint speed | +3% | +30% |
 | ![](images/icon-recovery.png) **Recovery** | Healing received | +5% | +50% |
 | ![](images/icon-vaulting.png) **Vaulting** | Jump height | +6.5% | +65% |
 | ![](images/icon-reach.png) **Reach** | Block reach | +0.3 blocks | +3 blocks |

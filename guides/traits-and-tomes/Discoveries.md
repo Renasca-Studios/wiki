@@ -7,7 +7,7 @@ Complete a trait’s goal once to add it to your traits screen. It starts at ran
 | ![](images/icon-aegis.png) **Aegis** | Survive with a Totem of Undying | Harmful effects wear off 10% faster |
 | ![](images/icon-alchemy.png) **Alchemy** | Brew a lingering potion | +5% splash and lingering potion radius |
 | ![](images/icon-angling.png) **Angling** | Fish up treasure in open water | −5% fishing wait time |
-| ![](images/icon-conditioning.png) **Conditioning** | Players Evolved (Heavy >8) | −0.2 armor weight |
+| ![](images/icon-conditioning.png) **Conditioning** | Players Evolved (Heavy >8) | −0.3 armor weight |
 | ![](images/icon-deadeye.png) **Deadeye** | Shoot a mob with an arrow | +5% arrow speed |
 | ![](images/icon-deep_pockets.png) **Deep Pockets** | Inventory 36/36 | +1 inventory slot (max 9) |
 | ![](images/icon-kinship.png) **Kinship** | Tame an animal | Your tamed animals take 5% less damage |

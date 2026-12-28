@@ -447,9 +447,9 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert.equal(await page.locator('a.guide-link:visible:has-text("Regalia")').count(),1);
   assert.equal(await page.locator('a.guide-link:visible:has-text("Heartwatch")').count(),1);
   for(const [slug,release,term] of [
-    ['player-combat-evolved','0.1.0-alpha.39','splash or lingering potion'],
+    ['player-combat-evolved','0.1.0-alpha.40','splash or lingering potion'],
     ['heartsight','0.1.0-alpha.10','health.frozen'],
-    ['traits-and-tomes','0.1.0-alpha.8','26.4.1'],
+    ['traits-and-tomes','0.1.0-alpha.9','26.4.1'],
     ['afflicta','0.1.0-beta.6','26.4.1']
   ]) {
     await page.goto(root+slug+'/?mc=26.4.1');
