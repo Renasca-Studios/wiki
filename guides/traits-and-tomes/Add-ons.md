@@ -30,6 +30,34 @@ Brisk is visible immediately. Shell stays hidden until an operator or a server f
 
 Each rank adds the displayed value. `add_value` uses raw units. `add_multiplied_base` and `add_multiplied_total` take percentage points, so 5 means 5%. The attribute must exist and apply to players. Bonuses are transient and follow the player's ranks through spending, reset, login and respawn. Restart after changing definitions.
 
+## Unlock Shell from buried treasure
+
+Create `data/trails/advancement/discover_shell.json`. Minecraft runs this hidden advancement when a player generates buried treasure loot. It has no display entry and adds no advancement tab.
+
+```json
+{
+  "criteria": {
+    "treasure": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_tables": "minecraft:chests/buried_treasure"
+      }
+    }
+  },
+  "rewards": {
+    "function": "trails:unlock_shell"
+  }
+}
+```
+
+In `data/trails/function/unlock_shell.mcfunction` put this single line.
+
+```mcfunction
+traits @s unlock trails:shell
+```
+
+Join with matching copies of the add-on. Brisk should be visible immediately. Open a fresh buried treasure chest to discover Shell and earn one point. A second chest still gives any configured chest XP. It cannot grant another discovery point.
+
 ## Custom events and effects
 
 Add `"traits_and_tomes:traits": ["example.TrailTraits"]` to the `entrypoints` object in Fabric metadata. The following class registers a starter and an unlockable trait. It runs on the common side.

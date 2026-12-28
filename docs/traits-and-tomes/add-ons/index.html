@@ -43,6 +43,26 @@
 </code></pre>
 <p>Brisk is visible immediately. Shell stays hidden until an operator or a server function runs <code>traits @s unlock trails:shell</code> as a player. For example, a vanilla advancement can call that function when its criteria are met. Only the first discovery grants the extra point. Omitting both boolean fields gives a hidden trait with no bonus point.</p>
 <p>Each rank adds the displayed value. <code>add_value</code> uses raw units. <code>add_multiplied_base</code> and <code>add_multiplied_total</code> take percentage points, so 5 means 5%. The attribute must exist and apply to players. Bonuses are transient and follow the player's ranks through spending, reset, login and respawn. Restart after changing definitions.</p>
+<h2 id="unlock-shell-from-buried-treasure">Unlock Shell from buried treasure</h2>
+<p>Create <code>data/trails/advancement/discover_shell.json</code>. Minecraft runs this hidden advancement when a player generates buried treasure loot. It has no display entry and adds no advancement tab.</p>
+<pre><code class="language-json">{
+  &quot;criteria&quot;: {
+    &quot;treasure&quot;: {
+      &quot;trigger&quot;: &quot;minecraft:player_generates_container_loot&quot;,
+      &quot;conditions&quot;: {
+        &quot;loot_tables&quot;: &quot;minecraft:chests/buried_treasure&quot;
+      }
+    }
+  },
+  &quot;rewards&quot;: {
+    &quot;function&quot;: &quot;trails:unlock_shell&quot;
+  }
+}
+</code></pre>
+<p>In <code>data/trails/function/unlock_shell.mcfunction</code> put this single line.</p>
+<pre><code class="language-mcfunction">traits @s unlock trails:shell
+</code></pre>
+<p>Join with matching copies of the add-on. Brisk should be visible immediately. Open a fresh buried treasure chest to discover Shell and earn one point. A second chest still gives any configured chest XP. It cannot grant another discovery point.</p>
 <h2 id="custom-events-and-effects">Custom events and effects</h2>
 <p>Add <code>&quot;traits_and_tomes:traits&quot;: [&quot;example.TrailTraits&quot;]</code> to the <code>entrypoints</code> object in Fabric metadata. The following class registers a starter and an unlockable trait. It runs on the common side.</p>
 <pre><code class="language-java">package example;
