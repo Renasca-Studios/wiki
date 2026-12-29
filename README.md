@@ -2,6 +2,8 @@
 
 [Read the player guides](https://renasca-studios.github.io/wiki/) or search [Regalia's rings and amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/).
 
+[Neofactum pack guide](guides/neofactum/Home.md)
+
 | Minecraft mod | Player guide |
 | --- | --- |
 | Regalia | [Jewelry, builds and controls](guides/regalia/Home.md) |

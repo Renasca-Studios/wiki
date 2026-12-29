@@ -1,8 +1,8 @@
 # Players Evolved
 
-You can dodge roll and throw axes. Your armor's weight decides how far you roll and how quickly you get hungry.
+You can dodge attacks and throw axes. Your armor's weight affects how far you roll and how hungry you get.
 
-**Private preview 0.1.0-alpha.42 for Fabric 26.4.1.** The server checks for the same version on every client before you join. There’s no public download yet.
+**Private preview 0.1.0-alpha.51 for Fabric 26.4.1.** The server checks for the same version on every client before you join. There’s no public download yet.
 
 ## Attacks
 
@@ -10,14 +10,14 @@ Find your weapon below for its controls and timing.
 
 | Action | What happens |
 | --- | --- |
-| Left-click with a sword | Swing immediately. Early hits deal reduced damage to one target. Wait for a full swing to sweep nearby targets, including animals. |
+| Left-click with a sword | Left click swings at once. An early hit deals reduced damage to one target. A fully recovered swing on the ground sweeps, hitting animals too. Cuts in the air hit one target and can still crit, though jumping never guarantees it. |
 | Hold right-click with an axe | An empty offhand or an idle shield lets you wind up. Tap (3 blocks) / hold for 0.6 seconds (12 blocks). A torch in your offhand takes priority. Pick up the axe where it lands, or use Loyalty to bring it back. Changing slots cancels the throw. |
 | Left-click with a spear | Jab through lined-up targets. You can keep sprinting as you jab. |
 | Hold right-click with a spear | Charge as usual. An offhand shield takes priority. |
 | Throw a splash or lingering potion | Tap right-click for a normal throw. Hold for half a second and release for a faster, flatter throw that travels farther. |
 | Hold a fully drawn bow | You can hold the shot as long as you want. Accuracy starts dropping two seconds after full draw. |
 
-Left-click to cancel | Axe, bow, crossbow, trident, splash potion, lingering potion
+Left click cancels a charging axe, bow, crossbow, trident, splash potion or lingering potion.
 
 ### Aiming bows and crossbows
 
@@ -49,7 +49,9 @@ You have a **5%** chance to crit with a sword, axe or melee trident. The hit mus
 
 To raise your chance, play with [Traits & Tomes](https://renasca-studios.github.io/wiki/traits-and-tomes/discoveries/). Your first melee crit unlocks **Keen Edge**, and each point you spend on it adds two percentage points. At rank ten your chance reaches 25%.
 
-Step up one-block ledges without jumping. Only on foot. Sneak to stop at ledges.
+## Movement
+
+On foot, you step up one-block ledges automatically. Hold sneak to turn auto step off.
 
 | | Sprint speed | Swim speed |
 | --- | ---: | ---: |
@@ -57,7 +59,13 @@ Step up one-block ledges without jumping. Only on foot. Sneak to stop at ledges.
 | Medium | 0% | 0% |
 | Heavy | −10% | −10% |
 
-Double-tap forward to sprint | `doubleTapSprint=false` | `config/footwork-client.properties`
+Double tapping forward to sprint is off by default, and you can enable it with `doubleTapSprint=true` in `config/footwork-client.properties`.
+
+## Third-person animations
+
+Your character has new animations for walking, running, swimming and weapon attacks when seen in third person. Press F5 to switch the camera, unless you have changed that key. The client option `thirdPersonAnimations=true` in `config/footwork-client.properties` keeps them on by default. Set it to `false` to turn them off without changing gameplay.
+
+With Shoulder Surfing Reloaded, the aim circle tracks your crosshair while you draw a bow, trident or axe. It also tracks the crosshair while you load a crossbow or hold a loaded one.
 
 ## Dodging
 

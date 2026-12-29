@@ -238,10 +238,11 @@ article .catalog{list-style:none;padding:0;margin:0;max-width:none}
 .guide-title{font-size:1.22rem;font-weight:700;letter-spacing:-.02em;line-height:1.35;color:var(--fg)}
 .guide-title small{font-size:.9rem;color:var(--accent);font-weight:500;display:block;letter-spacing:0}
 .guide-icon{display:block;object-fit:contain;width:52px;height:52px}
+img[src$="/neofactum.webp"]{object-fit:cover}
 .guide-icon[src$="tome.png"],.guide-icon[src$="afflicta.png"]{image-rendering:pixelated}
-#older{padding-top:clamp(44px,6vw,82px)}
-#older h2{font-size:clamp(1.8rem,3vw,2.5rem);margin-bottom:25px}
-#older:not(:has(li:not([hidden]))){display:none}
+:is(#older,#packs){padding-top:clamp(44px,6vw,82px)}
+:is(#older,#packs) h2{font-size:clamp(1.8rem,3vw,2.5rem);margin-bottom:25px}
+:is(#older,#packs):not(:has(li:not([hidden]))){display:none}
 .guide-link svg{color:var(--accent);width:23px;height:23px;stroke-width:1.4}
 .guide-link:hover .guide-title,.guide-link:focus-visible .guide-title{color:var(--accent)}
 .guide-link:hover,.guide-link:focus-visible{color:var(--fg)}

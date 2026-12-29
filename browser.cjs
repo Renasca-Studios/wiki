@@ -46,9 +46,10 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert(await page.locator('dialog input').evaluate(el=>el===document.activeElement));
   await page.keyboard.press('Escape');
   assert(await page.locator('dialog').isHidden());
-  assert.equal(await page.locator('.guide-link').count(),10);
+  assert.equal(await page.locator('.guide-link').count(),11);
   assert.equal(await page.locator('#older .guide-link').count(),2);
-  await page.waitForFunction(()=>[...document.querySelectorAll('.guide-icon')].filter(i=>i.naturalWidth>0).length===10);
+  assert.equal(await page.locator('#packs .guide-link[href*=neofactum]').count(),1);
+  await page.waitForFunction(()=>[...document.querySelectorAll('.guide-icon')].every(i=>i.naturalWidth>0));
   assert.equal(await page.locator('a.guide-link:has-text("Heartwatch")').count(),1);
   await page.keyboard.press('/');
   await page.locator('dialog input').fill('Exile');
@@ -57,6 +58,11 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.waitForURL('**/regalia/jewelry/#exile');
   await shot('result');
   assert.equal(await page.locator('.piece').count(),JSON.parse(fs.readFileSync('items.json','utf8')).length);
+  await page.goto(root+'neofactum/');
+  await shot('pack');
+  assert.equal(await page.locator('article h1').textContent(),'Neofactum');
+  assert.equal(await page.locator('.release').textContent(),'1.0.0-beta.16');
+  assert.equal(await page.locator('article table tbody tr').count(),5);
   await page.goto(root+'regalia/jewelry/?collection=afflicta');
   await shot('catalog');
   await page.locator('.top .search').click();
@@ -152,6 +158,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert.equal(await page.locator('.top .studio').getAttribute('target'),'_blank');
   await selectVersion('#game-filter','26.2','/wiki/');
   assert.equal(await page.locator('.guide-link:visible').count(),5);
+  assert.equal(await page.locator('#packs').isVisible(),false);
   await page.locator('a.guide-link:has-text("Ascendant Armory")').click();
   await page.waitForURL('**/ascendant-armory/v/1.5.1/?mc=26.2');
   assert.equal(await page.locator('.release').innerText(),'1.5.1');
@@ -360,7 +367,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.goto(root);
   assert.equal(await page.locator('#game-filter').inputValue(),'26.1');
   await page.locator('#game-filter').selectOption('');
-  assert.equal(await page.locator('.guide-link:visible').count(),10);
+  assert.equal(await page.locator('.guide-link:visible').count(),11);
   await page.reload();
   assert.equal(await page.locator('#game-filter').inputValue(),'');
   await page.locator('#game-filter').selectOption('26.3');
@@ -447,7 +454,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert.equal(await page.locator('a.guide-link:visible:has-text("Regalia")').count(),1);
   assert.equal(await page.locator('a.guide-link:visible:has-text("Heartwatch")').count(),1);
   for(const [slug,release,term] of [
-    ['player-combat-evolved','0.1.0-alpha.42','splash or lingering potion'],
+    ['player-combat-evolved','0.1.0-alpha.51','splash or lingering potion'],
     ['heartsight','0.1.0-alpha.10','health.frozen'],
     ['traits-and-tomes','0.1.0-alpha.10','26.4.1'],
     ['afflicta','0.1.0-beta.6','26.4.1']

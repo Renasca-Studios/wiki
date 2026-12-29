@@ -21,6 +21,7 @@ const md = new MarkdownIt({html: false, linkify: false});
 const esc = md.utils.escapeHtml;
 const base = '/wiki/';
 const guides = [
+  ['neofactum', 'Neofactum', 'First night, saved gear, controls and recent changes in the Neofactum preview.', []],
   ['regalia', 'Regalia: Rings & Amulets', 'Look up what each ring and amulet does, where to find it and which ones to wear together.', ['Jewelry','Builds','Locations']],
   ['ascendant-armory', 'Ascendant Armory', 'Add traits to your gear at an anvil, then earn stars by using it.', ['Traits','Cores','Anvil-Mechanics','Practice','Trait-Synergies','Loot-Distribution','Tiers','Advancements']],
   ['afflicta', 'Boons & Blights', 'Look up any status effect, what causes it and how to clear it.', ['Combat','Brewing','Mob-Attacks','Configuration','Developers']],
@@ -366,7 +367,7 @@ function versionPicker(g,all,file) {
   const links=current.jar ? `<div class="downloads">
     <a class="jar" href="${current.jar}"${current.previous ? ' data-previous="'+esc(current.previous)+'"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download ${esc(current.previous || ".jar")}</a>
     <div>${platform('mr','Modrinth')}${platform('cf', current.cfPrevious ? 'CurseForge '+esc(current.cfPrevious) : 'CurseForge')}</div></div>` : '';
-  return `<div class="editions" data-games="${g.games.join(',')}"><label>Minecraft ${control}</label><div class="version">Mod version <span class="release">${g.version}</span></div>${links}</div>`;
+  return `<div class="editions" data-games="${g.games.join(',')}"><label>Minecraft ${control}</label><div class="version">${g.id==='neofactum'?'Pack version':'Mod version'} <span class="release">${g.version}</span></div>${links}</div>`;
 }
 
 for(const guide of guides) {
@@ -414,7 +415,7 @@ for(const [id,version] of Object.entries(formerGuides)) {
 }
 const games=new Set();
 const older=new Set(['ascendant-armory', 'tamekind']);
-const guideList=archived=>guides.filter(g=>older.has(g.id)===archived).sort((a,b)=>a.title.localeCompare(b.title,"en")).map(g=>{
+const guideList=(archived,packs=false)=>guides.filter(g=>older.has(g.id)===archived && (g.id==='neofactum')===packs).sort((a,b)=>a.title.localeCompare(b.title,"en")).map(g=>{
   const choices={};
   releases[g.id].forEach(([version,downloads],i)=>{
     for(const game of Object.keys(downloads)){
@@ -427,7 +428,7 @@ const guideList=archived=>guides.filter(g=>older.has(g.id)===archived).sort((a,b
     <span class="guide-title">${esc(g.title)}<small></small></span><span>${esc(g.summary)}</span>${icon('arrow')}
   </a></li>`;
 }).join('');
-const activeList=guideList(false), olderList=guideList(true);
+const activeList=guideList(false), olderList=guideList(true), packList=guideList(false,true);
 const gameOptions=[...games].sort((a,b)=>b.localeCompare(a,'en',{numeric:true})).map(v=>`<option>${v}</option>`).join('');
 const home=`<main class="home" id="content">
   <section class="hero">
@@ -441,6 +442,10 @@ const home=`<main class="home" id="content">
       <label>Minecraft <select id="game-filter"><option value="">All versions</option>${gameOptions}</select></label>
     </div>
     <ul>${activeList}</ul>
+    <section id="packs" aria-labelledby="pack-guides">
+      <h2 id="pack-guides">Modpack guides</h2>
+      <ul>${packList}</ul>
+    </section>
     <section id="older" aria-labelledby="old-guides">
       <h2 id="old-guides">Older mods</h2>
       <ul>${olderList}</ul>
@@ -458,7 +463,7 @@ write('docs/404.html',layout('Page not found','Search the Renasca Studios mod gu
     <section class="directory measure">
       <h2>Find a guide</h2>
       <p>That link led to a missing page. <a href="${base}">Browse all mods</a> or choose a guide below.</p>
-      <ul>${activeList}</ul>
+      <ul>${activeList}${packList}</ul>
     </section>
   </main>`,true,null,'Home',true));
 write('docs/sitemap.xml',[
@@ -468,4 +473,4 @@ write('docs/sitemap.xml',[
   '</urlset>', ''
 ].join('\n'));
 write('docs/search.json',JSON.stringify(index));
-console.log(guides.length+' mods, '+index.length+' search results');
+console.log(guides.length+' guides, '+index.length+' search results');
