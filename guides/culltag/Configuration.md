@@ -14,9 +14,9 @@ To change a setting, start the server once so the file exists, edit `config/cull
 
 **Did a reload fail?** CullTag keeps the old settings if it cannot read the file. Fix the file and reload before you rely on `/culltag enable` or `/culltag disable` to persist.
 
-> **Private preview for Minecraft 26.3 (Goobers settings)**
+> **Private preview for Minecraft 26.3 (example settings)**
 >
-> Goobers uses `check_interval_ticks=3` and `max_distance=64`. At 20 TPS, names update every 0.15 seconds within 64 blocks.
+> This sample CullTag configuration uses `check_interval_ticks=3` and `max_distance=64`. At 20 TPS, player names update every 0.15 seconds within 64 blocks.
 
 ## Keep raid markers while hiding players
 

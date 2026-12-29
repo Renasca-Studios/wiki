@@ -4,14 +4,14 @@ Your mod can apply Shock, Bulwark, Curse and the other effects through `Afflicta
 
 ## Add the dependency
 
-You need Java 25, Fabric Loader 0.20.1 or later and Fabric API. Use the jar that matches your project. The example below is for a 26.3 Fabric Loom project. For 26.4.1, use `afflicta-0.1.0-beta.6+26.4.jar`.
+You need Java 25, Fabric Loader 0.20.1 or later and Fabric API, and a Fabric Loom project for either 26.4 or 26.4.1 uses the same `afflicta-0.1.0-beta.7+26.4.jar`, as shown below.
 
 1. Place your copy of the preview jar in your project’s `libs` directory.
 2. Add the dependency to `build.gradle`.
 
 ```groovy
 dependencies {
-    implementation files('libs/afflicta-0.1.0-beta.6+26.3.jar')
+    implementation files('libs/afflicta-0.1.0-beta.7+26.4.jar')
 }
 ```
 

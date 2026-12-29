@@ -6,9 +6,9 @@ What counts is the line from the viewer's eyes to the name itself. A low wall ca
 
 **Default range is 64 blocks.** An existing config keeps its own value, so set `max_distance=64` and run `/culltag reload` to use the full range.
 
-> **Private preview for Minecraft 26.3 (Goobers settings)**
+> **Private preview for Minecraft 26.3 (example settings)**
 >
-> On Goobers, CullTag checks names every three ticks within the same 64-block range. [Server settings](Configuration.md)
+> In this example, CullTag checks the visibility of player names every three ticks within 64 blocks. [Server settings](Configuration.md)
 
 ## Installation
 

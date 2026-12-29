@@ -4,10 +4,26 @@ Install the same build of Boons & Blights on the server and every client. For si
 
 You need all of these.
 
-- **Minecraft Java 26.3 or 26.4.1**
+- **Minecraft Java 26.4 or 26.4.1**
 - Java 25
 - Fabric Loader 0.20.1 or newer
 - Fabric API
+
+## Change settings in game
+
+Install [Mod Menu](https://modrinth.com/mod/modmenu) and [YetAnotherConfigLib](https://modrinth.com/mod/yacl) on your client to use the settings screen. Both are optional. Open **Mods > Boons & Blights > Configure**.
+
+**Particle density** goes from 0 to 100 percent and starts at 100. At 0, all particles from this mod are hidden, including the Exposed shield cue. Select **Save** to apply the change immediately.
+
+You can also set the density by hand. Edit this line in `config/status_plus-client.properties`, then restart Minecraft.
+
+```properties
+particleDensity=100
+```
+
+### Singleplayer only
+
+On the title screen or in a singleplayer world, the **Singleplayer only** section also has switches for **Extra mob abilities** and **Library mode**. Restart Minecraft after changing either one. They apply to every world you host and never change a remote server.
 
 ## Turn off mob abilities
 

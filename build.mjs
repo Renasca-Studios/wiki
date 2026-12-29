@@ -49,6 +49,9 @@ const labels = {
   'Universal-Behaviors':'Detection & alerts', 'Squad-System':'Squad tactics'
 };
 const releases = JSON.parse(read('releases.json'));
+// Older builds for a game that already has a newer guide remain directly linkable.
+// Keep them out of search and the Minecraft version picker.
+const archivedBuilds = {heartsight: [['0.1.0-alpha.10', {'26.4.1':null}]]};
 const downloads = JSON.parse(read('downloads.json'));
 const revision = name=>createHash('sha256').update(read('static/'+name)).digest('hex').slice(0,10);
 const cssVersion = revision('wiki.css'), scriptVersion = revision('wiki.js');
@@ -299,7 +302,7 @@ function render(g, file, raw) {
   // Search only the paragraphs visible for the selected game. All versions opens the default guide.
   const byText = new Map();
   const lines = raw.split('\n');
-  for (const game of g.games) {
+  for (const game of g.archived ? [] : g.games) {
     const visible = previews.length ? lines.filter((_,line)=>!previews.some(p=>
       p.game!==game && line>=p.from && line<p.to)).join('\n') : raw;
     if (!byText.has(visible)) byText.set(visible,[]);
@@ -326,7 +329,9 @@ fs.copyFileSync(font+'files/pixelify-sans-latin-wght-normal.woff2','docs/assets/
 fs.copyFileSync(font+'LICENSE','docs/assets/pixelify-LICENSE.txt');
 function editions(guide) {
   const root='guides/'+guide.id;
-  return releases[guide.id].map(([version,downloads,shared],i) => {
+  const current = releases[guide.id];
+  return current.concat(archivedBuilds[guide.id] || []).map(([version,downloads,shared],i) => {
+    const archived = i >= current.length;
     const parts = shared ? [root+'/versions/'+shared] : [];
     parts.push(i===0 ? root : root+'/versions/'+version);
     const sources = new Map();
@@ -342,13 +347,14 @@ function editions(guide) {
     if(!sources.has('Home'))throw Error('Missing overview '+dest);
     const order = ['Home', ...guide.order];
     const files = [...order.filter(f=>sources.has(f)), ...[...sources.keys()].filter(f=>!order.includes(f)).sort()];
-    return {...guide,root:dest,version,downloads,games:Object.keys(downloads),latest:i===0,sources,files};
+    return {...guide,root:dest,version,downloads,games:Object.keys(downloads),latest:i===0,archived,sources,files};
   });
 }
 
 function versionPicker(g,all,file) {
   const initial=g.games.find(game=>g.downloads[game]) || g.games[0];
-  const choices = all.flatMap(edition=>edition.games.map(game=>{
+  const versions = g.archived ? [g] : all.filter(edition=>!edition.archived);
+  const choices = versions.flatMap(edition=>edition.games.map(game=>{
     const id = edition.downloads[game];
     const item = downloads[id];
     const cf = id ? 'https://www.curseforge.com/minecraft/mc-mods/'+g.id+(item.curseforge ? '/files/'+item.curseforge : '/files/all') : '';
@@ -367,7 +373,11 @@ function versionPicker(g,all,file) {
   const links=current.jar ? `<div class="downloads">
     <a class="jar" href="${current.jar}"${current.previous ? ' data-previous="'+esc(current.previous)+'"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download ${esc(current.previous || ".jar")}</a>
     <div>${platform('mr','Modrinth')}${platform('cf', current.cfPrevious ? 'CurseForge '+esc(current.cfPrevious) : 'CurseForge')}</div></div>` : '';
-  return `<div class="editions" data-games="${g.games.join(',')}"><label>Minecraft ${control}</label><div class="version">${g.id==='neofactum'?'Pack version':'Mod version'} <span class="release">${g.version}</span></div>${links}</div>`;
+  const related = all.filter(edition=>edition !== g && (edition.archived || g.archived)
+    && edition.games.some(game=>g.games.includes(game)));
+  const history = related.map(edition=>
+    `<div class="version">${edition.archived?'Archived versions':'Mod version'} <a href="${url(edition,edition.sources.has(file)?file:'Home')}">${edition.version}</a></div>`).join('');
+  return `<div class="editions" data-games="${g.games.join(',')}"><label>Minecraft ${control}</label><div class="version">${g.id==='neofactum'?'Pack version':'Mod version'} <span class="release">${g.version}</span></div>${links}${history}</div>`;
 }
 
 for(const guide of guides) {

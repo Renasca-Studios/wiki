@@ -29,7 +29,7 @@ These control what players get back and which chat messages they see.
 
 With `destroyExperienceOnDeath=true`, Dreambound ignores `restoreExperience` and `experienceLossPercent`. Minecraft’s `keep_inventory` rule still takes priority.
 
-Goobers uses `destroyExperienceOnDeath=true` and `clearSnapshotOnRespawn=false`. Players lose all XP and can reuse their gear checkpoints.
+This example Dreambound configuration uses `destroyExperienceOnDeath=true` and `clearSnapshotOnRespawn=false`. Players lose all XP on death and can reuse their gear checkpoints.
 
 These cover [grave and accessory mods](Mod-Compatibility.md). [Trinkets Updated](Mod-Compatibility.md#trinkets-updated) works automatically.
 

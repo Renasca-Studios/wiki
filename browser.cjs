@@ -422,7 +422,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.keyboard.press('Escape');
   await page.goto(root+'?mc=26.3');
   await page.locator('a.guide-link:has-text("Boons & Blights")').click();
-  await page.waitForURL('**/afflicta/?mc=26.3');
+  await page.waitForURL('**/afflicta/v/0.1.0-beta.6/?mc=26.3');
   await shot('afflicta');
   assert.equal(await page.locator('.release').innerText(),'0.1.0-beta.6');
   assert((await page.locator('article').innerText()).includes('25%, 50% or 75%'));
@@ -442,12 +442,12 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.waitForFunction(() => [...document.querySelectorAll('article table img')].every(img => img.complete));
   assert(await effects.locator('img').evaluateAll(images=>images.every(image=>image.complete && image.naturalWidth>0)));
   await page.locator('article a[href*="brewing"]').first().click();
-  await page.waitForURL('**/afflicta/brewing/?mc=26.3');
+  await page.waitForURL('**/afflicta/v/0.1.0-beta.6/brewing/?mc=26.3');
   await shot('brewing');
   assert((await page.locator('article').innerText()).includes('Turtle scute'));
   await page.keyboard.press('/');
   await page.locator('dialog input').fill('Spore Sickness');
-  await page.waitForSelector('.results a[href*="afflicta/mob-attacks"]');
+  await page.waitForSelector('.results a[href*="afflicta/v/0.1.0-beta.6/mob-attacks"]');
   await page.keyboard.press('Escape');
   await page.goto(root+'?mc=26.4.1');
   assert.equal(await page.locator('a.guide-link:visible:has-text("Boons & Blights")').count(),1);
@@ -455,9 +455,9 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert.equal(await page.locator('a.guide-link:visible:has-text("Heartwatch")').count(),1);
   for(const [slug,release,term] of [
     ['player-combat-evolved','0.1.0-alpha.51','splash or lingering potion'],
-    ['heartsight','0.1.0-alpha.10','health.frozen'],
+    ['heartsight','0.1.0-alpha.11','health.frozen'],
     ['traits-and-tomes','0.1.0-alpha.10','26.4.1'],
-    ['afflicta','0.1.0-beta.6','26.4.1']
+    ['afflicta','0.1.0-beta.7','26.4.1']
   ]) {
     await page.goto(root+slug+'/?mc=26.4.1');
     assert.equal(await page.locator('.release').innerText(),release);
@@ -465,6 +465,19 @@ srv.listen(0,'127.0.0.1',async()=>{
     assert((await page.locator('article').innerText()).includes(term),slug);
     assert.equal(await page.locator('.downloads').count(),0);
   }
+  for(const route of ['heartsight/','afflicta/configuration/']) {
+    await page.goto(root+route+'?mc=26.4');
+    await shot('mod-menu');
+    assert.equal(await page.locator('#minecraft').inputValue(),'26.4');
+    assert.equal(await page.locator('article a[href*="/mod/yacl"]').count(),1);
+    assert.equal(await page.locator('.downloads').count(),0);
+  }
+  await page.goto(root+'heartsight/?mc=26.4.1');
+  await page.locator('.editions a:has-text("alpha.10")').click();
+  await page.waitForURL('**/heartsight/v/0.1.0-alpha.10/?mc=26.4.1');
+  assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.10');
+  await page.locator('.editions a:has-text("alpha.11")').click();
+  await page.waitForURL('**/heartsight/?mc=26.4.1');
   assert.deepEqual(errors,[]);
   console.log(width,'passed');
  }

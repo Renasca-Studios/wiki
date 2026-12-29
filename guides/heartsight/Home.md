@@ -57,20 +57,22 @@ In a crowd, the target under your crosshair gets a bar first. Your most recent a
 
 ## Multiplayer
 
-**Alpha for Fabric 26.4.1.** There is no public download yet.
+Heartwatch 0.1.0-alpha.11 runs on Fabric for Minecraft 26.4 and 26.4.1. It is under review on Modrinth and CurseForge, so there is no public download yet.
 
-To see the bars, install Heartwatch and Fabric API on your client. If the server runs **Heartwatch alpha.10**, you must have the same version to join.
+To see the bars, install Heartwatch and Fabric API on your client. If the server runs **Heartwatch alpha.11**, you must have the same version to join.
 
-A server with Heartwatch can send mob absorption and effects that Minecraft sometimes leaves out. With **alpha.10** on both sides, you also see short-lived effects and the count of effects that don't fit beside the bar.
+A server with Heartwatch can send mob absorption and effects that Minecraft sometimes leaves out. With **alpha.11** on both sides, you also see short-lived effects and the count of effects that don't fit beside the bar.
 
 Effect icons don't reveal hidden players. The server sends them only for visible targets within 32 blocks. If someone crouches, turns invisible or goes behind cover, their icons clear that same tick. Team rules that hide a player’s name also hide their icons.
 
 ## Client colors
 
-Each player can choose their own palette.
+Install [Mod Menu](https://modrinth.com/mod/modmenu) and [YetAnotherConfigLib](https://modrinth.com/mod/yacl) on your client to change colors in game. Both are optional. Open **Mods > Heartwatch > Configure** to customize health and absorption, boss bars, labels and icons. You can preview your palette on a cursed zombie and a boss bar.
+
+Select **Save** to apply your changes immediately, or **Cancel** to discard them. You can also edit the RGB values by hand with the steps below.
 
 1. Launch Minecraft once with Heartwatch installed.
-2. Open `config/heartsight.properties`.
+2. Open `config/heartwatch.properties`.
 3. Change any six-digit RGB value from the table below.
 4. Restart Minecraft.
 

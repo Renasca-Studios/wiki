@@ -39,7 +39,7 @@ By default, you keep the lower of your saved XP and your current XP. If you save
 
 Servers can change this.
 
-- [`destroyExperienceOnDeath=true`](Configuration.md) sends you back at **level 0**. You lose every XP point, even without a checkpoint, and graves and orbs hold none. Goobers uses this rule.
+- [`destroyExperienceOnDeath=true`](Configuration.md) sends you back at **level 0**. You lose every XP point, even without a checkpoint, and graves and orbs hold none.
 - `experienceLossPercent` cuts the protected amount by the configured percentage. The loss is calculated in XP points, the points you keep are rounded down and the difference drops.
 - `restoreExperience=false` leaves XP to Minecraft and other mods.
 
