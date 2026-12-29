@@ -1,6 +1,6 @@
 # Skeletons
 
-**Private preview 1.5.8-dev.4 for Fabric 26.4.1.**
+**Private preview 1.5.8-dev.5 for Fabric 26.4.1.**
 
 | Biome | Natural mob spawns |
 | --- | --- |

@@ -353,7 +353,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.evaluate(()=>window.scrollTo(0,1500));
   assert.equal((await page.locator('header').boundingBox()).y,0);
   assert(await page.locator('.top a.discord').isVisible());
-  assert((await page.locator('article').innerText()).includes('Brushing replaces the usual find'));
+  assert((await page.locator('article').innerText()).includes('Pottery sherds and smithing templates are always kept'));
   assert((await page.locator('article').innerText()).includes('With Boons & Blights, Iron Vow joins the pool (20% each)'));
   await page.goto(root+'warband/siege-and-repairs/?mc=26.3');
   await selectVersion('#minecraft','26.1','/warband/v/1.4.0/');
@@ -449,7 +449,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   for(const [slug,release,term] of [
     ['player-combat-evolved','0.1.0-alpha.42','splash or lingering potion'],
     ['heartsight','0.1.0-alpha.10','health.frozen'],
-    ['traits-and-tomes','0.1.0-alpha.9','26.4.1'],
+    ['traits-and-tomes','0.1.0-alpha.10','26.4.1'],
     ['afflicta','0.1.0-beta.6','26.4.1']
   ]) {
     await page.goto(root+slug+'/?mc=26.4.1');

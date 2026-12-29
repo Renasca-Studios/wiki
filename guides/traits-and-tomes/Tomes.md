@@ -5,7 +5,7 @@ Read a Trait Tome to gain a point. Use a Reset Tome to take back the points youâ
 | Book | Where to find it | What it does |
 | --- | --- | --- |
 | ![](images/icon-trait_tome.png) **Trait Tome** | Structure chests, minecarts and trial vaults | Adds one permanent trait point |
-| ![](images/icon-reset_tome.png) **Reset Tome** | Hostile mobs, 0.4% per kill | Refunds all spent points |
+| ![](images/icon-reset_tome.png) **Reset Tome** | Hostile mobs, 0.4% per kill credited to a player | Refunds all spent points |
 
 ## Trait Tome
 

@@ -8,7 +8,7 @@ Drawbacks are in **bold**. A dash means the item has no separate cooldown.
 
 Not sure what to combine? Start with an [example build](Builds.md).
 
-**Regalia 1.0.2-springheel.3 (Neofactum)**
+**Regalia 1.0.2-springheel.4 (Neofactum)**
 
 - Springheel Ring | Jump once more in midair.
 - Cinder Star Amulet | 5s | 1 if burning ↻ 5s

@@ -1,5 +1,7 @@
 # Where to find jewelry
 
+**Regalia 1.0.2-springheel.4 (Neofactum)**
+
 **Spoilers ahead.** To see only the effects, use the [item list](Jewelry.md).
 
 Find your piece below, then check the [drop chances](#how-rewards-work) for its source. That table also shows which kills need player credit. Looting does not change the listed chances.
@@ -52,7 +54,7 @@ This list follows **Neofactum, Regalia 1.0.2**. The public **1.0.1** download ha
 | Glass Vein Ring | Stronghold library |
 | Gleaner Ring | Village butcher chest |
 | Glint Ring | Village cartographer chest |
-| Grapnel Amulet | Shipwreck map, supply or treasure chest (about 2.67% each) |
+| Grapnel Amulet | Shipwreck map, supply or treasure chest (about 1.33% each) |
 | Harpoon Amulet | Brush suspicious sand in warm ocean ruins. |
 | Harvest Moon Amulet | Raid victory |
 | Hedgehog Ring | Trial chamber |
@@ -172,7 +174,9 @@ These pieces join loot and villager trades only when Boons & Blights is installe
 
 The chances below tell you how often a source gives any piece from its pool. Each available piece in that pool is equally likely. Odds next to an item in the lists above are for that piece alone.
 
-A successful roll adds one piece to the normal loot. **Brushing replaces the usual find** with a single piece of jewelry.
+A successful roll adds one piece to the normal loot. Pottery sherds and smithing templates are always kept. Other brushed finds can be replaced by jewelry.
+
+Shipwreck chests have a 4% chance each. Desert pyramid chests have a 5% chance each.
 
 | Source | Chance | When to look |
 | --- | ---: | --- |
@@ -197,7 +201,7 @@ A successful roll adds one piece to the normal loot. **Brushing replaces the usu
 | Wither skeleton | 1% | Player kill credit required |
 | Witch outside a raid | 2% | Player kill credit required |
 | Witch inside a swamp hut with Boons & Blights | 8% | Extra chance for Caustic on a player kill outside raids |
-| Raid witch | 25% | Player kill credit required |
+| Raid witch | 15% | Player kill credit required |
 | Evoker | 10% | Player kill credit required |
 | Elder guardian | 100% | One of Mirror Shard, Blood Pact, Tide Bell or Confluence (25% each). With Boons & Blights, Iron Vow joins the pool (20% each). |
 | Warden | 100% | One amulet, either Iron Debt or Unbroken Seal, with equal odds |

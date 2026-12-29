@@ -85,7 +85,9 @@ High heat can bring a bounty hunter carrying a crossbow and a sword.
 - It reaches high ground with wind charges or temporary pillars.
 - It can survive one killing blow and gain **Strength I for eight seconds**, so stay on guard after the finishing hit.
 
-Hunters drop emeralds and XP bottles, with a chance at a golden apple, diamond or ominous bottle. Patrol captains and Warmarshals can leave faction banners.
+**Private preview 1.5.8-dev.5 for Fabric 26.4.1.**
+
+Hunters drop emeralds and Bottles o' Enchanting, with a chance at a golden apple or diamond. Patrol captains and Warmarshals can leave faction banners.
 
 ## Protecting animals during a raid
 

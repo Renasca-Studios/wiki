@@ -153,6 +153,11 @@ Factions, grudges, bounty hunters, strongholds and raid changes can each be swit
 
 ## Other settings
 
+- `snowyVillageGolems` defaults to `true` and places two snow golems instead of the initial iron golem in newly generated villages where snow falls.
+- `snowGolemIceBalls` defaults to `true` and lets snow golems throw Ice Balls.
+- `snowGolemHealth` defaults to `8` and sets the starting health of snow golems in HP.
+- `snowGolemSlownessTicks` defaults to `40` and sets how long Slowness II lasts in ticks. Set it to `0` to disable the slow.
+
 Use `goatHornCommandEnabled` to turn [goat horn effects](Iron-Golems.md#goat-horns) on or off. You'll also find squad size, stat bonuses, encounter pacing, anti-farm thresholds and XP scaling in the file.
 
 ## Bosses
