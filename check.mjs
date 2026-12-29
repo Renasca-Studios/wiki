@@ -60,7 +60,7 @@ for(const origin of pages) {
   } else if(origin.startsWith('/player-combat-evolved/')) {
     const previous=origin.includes('/v/');
     assert(html.includes(previous ? 'data-games="26.3"' : 'data-games="26.4.1"'),origin);
-    assert(html.includes('class="release">'+(previous ? '0.1.0-alpha.35' : '0.1.0-alpha.40')+'<'),origin);
+    assert(html.includes('class="release">'+(previous ? '0.1.0-alpha.35' : '0.1.0-alpha.41')+'<'),origin);
     assert(html.includes('Keen Edge') && html.includes(previous ? 'empty offhand' : 'idle shield') && !html.includes('cueOffset'),origin);
     assert(!html.includes('class="downloads"'),origin);
   } else if(origin.startsWith('/afflicta/')) {

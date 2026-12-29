@@ -2,7 +2,7 @@
 
 You can dodge roll and throw axes. Your armor's weight decides how far you roll and how quickly you get hungry.
 
-**Private preview 0.1.0-alpha.40 for Fabric 26.4.1.** The server checks for the same version on every client before you join. There’s no public download yet.
+**Private preview 0.1.0-alpha.41 for Fabric 26.4.1.** The server checks for the same version on every client before you join. There’s no public download yet.
 
 ## Attacks
 
@@ -61,14 +61,14 @@ Double-tap forward to sprint | `doubleTapSprint=false` | `config/footwork-client
 
 ## Dodging
 
-Set your key first. Look for **Dodge** under **Controls → Key Binds → Players Evolved**.
+Dodge is set to **V** on new installs, and you can change it under **Controls > Key Binds > Players Evolved**, while any binding you already have stays as it is.
 
 - Hold a direction and press Dodge to roll that way.
 - Press Dodge with no direction held to take a shorter step back.
 
 You can attack or raise your shield as soon as the movement ends, even while the next dodge is on cooldown.
 
-The dodge arrow to the right of your hotbar fills upward, and a successful light dodge costs no exhaustion while a failed attempt costs nothing.
+The gold arrow to the right of your hotbar is always visible, filling upward after a dodge until it's full and you're ready to go again, and it shows your bound key until your first dodge each session.
 
 Lighter armor lets you roll farther, recover sooner and spend less exhaustion.
 
