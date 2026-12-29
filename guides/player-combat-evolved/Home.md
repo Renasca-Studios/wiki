@@ -2,7 +2,7 @@
 
 You can dodge roll and throw axes. Your armor's weight decides how far you roll and how quickly you get hungry.
 
-**Private preview 0.1.0-alpha.41 for Fabric 26.4.1.** The server checks for the same version on every client before you join. There’s no public download yet.
+**Private preview 0.1.0-alpha.42 for Fabric 26.4.1.** The server checks for the same version on every client before you join. There’s no public download yet.
 
 ## Attacks
 

@@ -161,6 +161,8 @@ Each boss has its own switch. See [Bosses](Bosses.md) for the attacks these sett
 
 | Key | Purpose |
 |-----|---------|
+| `witherExplosionImmunityEnabled` | Makes the Wither immune to explosion damage. Works independently of the special attack settings. Default `true`. |
+| `enderDragonExplosionImmunityEnabled` | Makes the Ender Dragon immune to explosion damage, including from destroyed healing crystals. Works independently of the special attack settings. Default `true`. |
 | `witherAbilitiesEnabled` | Toggle Warband phase abilities for the Wither. Default `true`. |
 | `enderDragonAbilitiesEnabled` | Toggle Warband phase abilities for the Ender Dragon. Default `true`. Auto-suppressed if [True Ending](https://modrinth.com/mod/true-ending) is loaded as either the Fabric mod or the datapack. |
 
