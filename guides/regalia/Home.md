@@ -4,9 +4,11 @@
 
 **Regalia** adds 100 rings and 25 amulets with their own effects. You can wear three different rings and one amulet from the start. Installing Boons & Blights adds [15 rings and 5 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta).
 
-**Neofactum runs 1.0.2-springheel.4.** You find jewelry in the world or trade for it there. All eight crafting recipes are gone, and pieces you already own still work.
+Regalia 1.0.2 removes all eight crafting recipes, and existing jewelry still works. You can find pieces out in the world and through trade.
 
-To play elsewhere, download Regalia 1.0.1 for [26.3](https://www.curseforge.com/minecraft/mc-mods/regalia/files/10658709) or [26.4 and 26.4.1](https://www.curseforge.com/minecraft/mc-mods/regalia/files/10658747), then add the [required mods](#install). This version still has its [crafting recipes](#recipes-in-the-public-101-download).
+The old Surefoot Ring is now the Springheel Ring, which lets you jump a second time in midair.
+
+Regalia 1.0.2 for Minecraft 26.4.1 is available on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/regalia/files/10704350). Check the [required mods](#install) before installing.
 
 ![Rings and pendant on a player](https://renasca-studios.github.io/wiki/assets/regalia-beta14/jewelry.png)
 
@@ -41,43 +43,17 @@ These places are good early stops.
 
 Looking for a specific piece? With **Just Enough Items** installed, hover over a ring or amulet and press **R**. The **Found in** page lists loot locations, mob drops and trades. Boons & Blights jewelry appears only when Boons & Blights is installed.
 
-### Recipes in the public 1.0.1 download
-
-These recipes work in 1.0.1 only. Pick up a copper ingot to unlock the ring recipes.
-
-Put four copper ingots on a crafting table, one on each side of the center ingredient. Leave the corners empty.
-
-| Center | Ring | Try it |
-| --- | --- | --- |
-| Feather | Soft Landing | Jump over your crops without trampling the field. |
-| Compass | Homeward | Equip the ring and carry another ordinary compass. The needle points to your respawn bed. |
-| Leather | Milestone | Sprint down a dirt path, then step onto grass to feel the difference. |
-| String | Slack Line | Cast once. The ring reels in a bite if you don’t do it yourself. |
-| Torch | Wick | Carry torches into a dark cave. The ring places one when you reach dark ground. |
-| Rabbit hide | Snowshoe | Cross powder snow without sinking. |
-| Iron ingot | Quickdraw | Mining selects the fastest tool on your hotbar. Sneak to keep your selection. |
-
 ### Finding your bed
 
 Wear Homeward and carry an ordinary compass. It updates automatically when you set your spawn at a bed.
 
 If the needle spins, the bed is missing or in another dimension. Lodestone and recovery compasses keep their own targets.
 
-### Grapnel recipe in 1.0.1
-
-Pick up an iron chain to unlock the **Grapnel Amulet** recipe.
-
-| Left | Center | Right |
-| --- | --- | --- |
-| Iron chain | | Iron chain |
-| Gold ingot | Tripwire hook | Gold ingot |
-| | Diamond | |
-
 ## Configuration
 
 You can turn off individual pieces or the whole Boons & Blights collection. In multiplayer, the server’s settings apply to everyone who joins.
 
-In 1.0.2, install Mod Menu and YetAnotherConfigLib to edit local settings under **Mods > Regalia**. You can also edit `config/regalia.properties` and restart the game or server.
+For local worlds, you can install the optional [Mod Menu](https://modrinth.com/mod/modmenu) and [YetAnotherConfigLib](https://modrinth.com/mod/yacl), then open **Mods > Regalia > Configure** to turn individual pieces and the Boons & Blights collection on or off. Restart Minecraft after saving. You can also edit `config/regalia.properties` and restart the game or server.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
@@ -104,8 +80,7 @@ Regalia needs Java 25, Fabric Loader 0.20.1 or later, [Fabric API](https://modri
 
 | Minecraft | Trinkets Updated |
 | --- | --- |
-| 26.3 | [Trinkets Updated 4.2.1](https://modrinth.com/mod/trinkets-updated/version/lVR1OKgV) |
-| 26.4 and 26.4.1 | [Trinkets Updated 4.3.2](https://modrinth.com/mod/trinkets-updated/versions) |
+| 26.4.1 | [Trinkets Updated 4.3.2](https://modrinth.com/mod/trinkets-updated/versions) |
 
 For multiplayer, install the same version of Regalia and its dependencies on the client and server.
 

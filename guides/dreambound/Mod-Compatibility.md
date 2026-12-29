@@ -2,6 +2,10 @@
 
 Dreambound works with the mods below, and all of them are optional. Some need to be installed on clients too. For the mods Dreambound requires, see [installation](Home.md#installation).
 
+## Traits & Tomes
+
+For players using Traits & Tomes, `enablePocketsCompat=true` is the default and includes Deep Pockets slots in Dreambound checkpoints. If you have 3 diamonds saved in Deep Pockets and pick up 5 more, you keep the 3 saved diamonds when you die and the other 5 can go to your grave.
+
 ## Ascendant Armory
 
 **Save again after changing gear at the anvil.** This includes adding or replacing a trait and choosing an Ascendant effect.

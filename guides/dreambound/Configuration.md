@@ -1,5 +1,7 @@
 # Configuration
 
+With the optional [Mod Menu](https://modrinth.com/mod/modmenu) and [YetAnotherConfigLib](https://modrinth.com/mod/yacl) installed, Dreambound 1.2.5 lets you edit your local checkpoint, XP and compatibility settings under **Mods > Dreambound > Configure**. Select **Save**, then restart Minecraft to apply your changes. Remote servers keep their own settings.
+
 1. Launch the game or server once to create `config/dreambound.properties`.
 2. Edit the file. Use `true` or `false` for switches.
 3. Run `/dreambound reload` as a Game Master to apply the changes.

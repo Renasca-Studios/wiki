@@ -38,9 +38,13 @@ function showGuides(value) {
 function showGuide(option,manual) {
   const {target,version,cf,mr,jar,previous,cfPrevious}=option.dataset;
   if(target!==location.pathname) {
-    const href=inGame(target,option.value);
+    const href=new URL(target,location.href);
+    // Preserve search filters and item anchors when switching editions.
+    href.search=location.search;
+    href.searchParams.set('mc',option.value);
+    href.hash=location.hash;
     if(manual) location.assign(href);
-    else location.replace(href+location.hash);
+    else location.replace(href);
     return;
   }
   picker.value=option.value;

@@ -1,11 +1,6 @@
 # Skeletons
 
-**Private preview 1.5.8-dev.5 for Fabric 26.4.1.**
-
-| Biome | Natural mob spawns |
-| --- | --- |
-| `#c:is_swamp` (Swamp, Mangrove Swamp, Ice Marsh, Orchid Swamp) | Skeleton → Bogged |
-| Desert, Desert Caves (Husk) | Skeleton → Parched |
+Natural skeleton spawns become bogged in biomes tagged `#c:is_swamp`, including Swamp and Mangrove Swamp. In husk habitats, they become parched.
 
 Rushing an archer can make it change position, slip behind cover or drop smoke. Expect it to keep moving even at full health. These moves are part of its ranged tactics, so wounding it won't trigger the [low-health retreat](Universal-Behaviors.md) that Drowned use.
 

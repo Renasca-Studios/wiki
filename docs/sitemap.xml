@@ -65,6 +65,14 @@
   <url><loc>https://renasca-studios.github.io/wiki/dreambound/v/1.2.2/multiplayer/</loc></url>
   <url><loc>https://renasca-studios.github.io/wiki/dreambound/v/1.2.2/rules-and-edge-cases/</loc></url>
   <url><loc>https://renasca-studios.github.io/wiki/dreambound/v/1.2.2/troubleshooting/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/dreambound/v/1.2.4/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/dreambound/v/1.2.4/commands/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/dreambound/v/1.2.4/configuration/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/dreambound/v/1.2.4/how-it-works/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/dreambound/v/1.2.4/mod-compatibility/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/dreambound/v/1.2.4/multiplayer/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/dreambound/v/1.2.4/rules-and-edge-cases/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/dreambound/v/1.2.4/troubleshooting/</loc></url>
   <url><loc>https://renasca-studios.github.io/wiki/heartsight/</loc></url>
   <url><loc>https://renasca-studios.github.io/wiki/heartsight/v/0.1.0-alpha.10/</loc></url>
   <url><loc>https://renasca-studios.github.io/wiki/heartsight/v/0.1.0-alpha.8/</loc></url>
@@ -75,6 +83,10 @@
   <url><loc>https://renasca-studios.github.io/wiki/regalia/builds/</loc></url>
   <url><loc>https://renasca-studios.github.io/wiki/regalia/jewelry/</loc></url>
   <url><loc>https://renasca-studios.github.io/wiki/regalia/locations/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/regalia/v/1.0.1/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/regalia/v/1.0.1/builds/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/regalia/v/1.0.1/jewelry/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/regalia/v/1.0.1/locations/</loc></url>
   <url><loc>https://renasca-studios.github.io/wiki/tamekind/</loc></url>
   <url><loc>https://renasca-studios.github.io/wiki/tamekind/commands/</loc></url>
   <url><loc>https://renasca-studios.github.io/wiki/tamekind/configuration/</loc></url>
@@ -168,5 +180,28 @@
   <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.0/squad-system/</loc></url>
   <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.0/universal-behaviors/</loc></url>
   <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.0/zombies-and-drowned/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.6/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.6/blazes-and-witches/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.6/bosses/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.6/commands/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.6/compatibility/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.6/configuration/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.6/creepers/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.6/difficulty/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.6/endermen/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.6/extended-mobs/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.6/hoglins/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.6/illager-war/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.6/iron-golems/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.6/multiplayer/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.6/phantoms/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.6/piglins/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.6/siege-and-repairs/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.6/skeletons/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.6/slimes/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.6/spiders/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.6/squad-system/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.6/universal-behaviors/</loc></url>
+  <url><loc>https://renasca-studios.github.io/wiki/warband/v/1.5.6/zombies-and-drowned/</loc></url>
   <url><loc>https://renasca-studios.github.io/wiki/warband/zombies-and-drowned/</loc></url>
 </urlset>

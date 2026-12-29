@@ -8,15 +8,6 @@ Drawbacks are in **bold**. A dash means the item has no separate cooldown.
 
 Not sure what to combine? Start with an [example build](Builds.md).
 
-**Regalia 1.0.2-springheel.4 (Neofactum)**
-
-- Springheel Ring | Jump once more in midair.
-- Cinder Star Amulet | 5s | 1 if burning ↻ 5s
-
-**Regalia 1.0.1**
-
-- Surefoot Ring | Step up one-block ledges without jumping. Only on foot. Sneak to stop at ledges.
-
 ## Rings
 
 | Item | Effect | Cooldown |

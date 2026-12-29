@@ -140,7 +140,13 @@ function layout(title, description, body, home=false, guide=null, file='Home', m
 }
 const index = [];
 const entries = JSON.parse(read('items.json'));
-const byName = new Map(entries.map(item=>[item.name,item]));
+function jewelryIndex(version) {
+  // The item ID and sprite stay the same when Surefoot becomes Springheel.
+  return new Map(entries.map(item=>{
+    const name=version==='1.0.1' && item.image==='surefoot.png' ? 'Surefoot Ring' : item.name;
+    return [name,{...item,name}];
+  }));
+}
 const itemId = image=>image.slice(0,-4).replaceAll('_','-');
 
 function jewelryRows(text) {
@@ -149,9 +155,10 @@ function jewelryRows(text) {
     return {name:raw.replaceAll('**',''),desc,time};
   });
 }
-function catalog(text) {
+function catalog(g,text) {
+  const byName=g.items;
   const unused = new Map(byName);
-  const locations = new Map(read('guides/regalia/Locations.md').split('\n').map(line=>line.split('|').slice(1,3).map(s=>s.trim())));
+  const locations = new Map(read(g.sources.get('Locations')).split('\n').map(line=>line.split('|').slice(1,3).map(s=>s.trim())));
   let count = 0;
   const rows = [];
   for(const {name,desc,time} of jewelryRows(text)) {
@@ -165,7 +172,7 @@ function catalog(text) {
     const id = itemId(image);
     const img = base+'assets/jewelry/'+image;
     if (!locations.has(name)) throw Error('Missing source for '+name);
-    index.push({title:name, group:'Regalia', text:[desc.replaceAll('**',''),requirement].filter(Boolean).join(' '), icon:img, href:base+'regalia/jewelry/#'+id, games:Object.keys(releases.regalia[0][1]),latest:true});
+    index.push({title:name, group:'Regalia', text:[desc.replaceAll('**',''),requirement].filter(Boolean).join(' '), icon:img, href:url(g,'Jewelry')+'#'+id, games:g.games,latest:g.latest});
     rows.push(`<li class="piece" id="${id}" data-type="${type}"${penalty?' data-penalty':''} data-collection="${esc(collection)}">
       <img src="${img}" alt="" width="48" height="48" loading="lazy">
       <div><h3><a href="#${id}">${esc(name)}</a></h3><p>${md.renderInline(desc)}</p>
@@ -185,6 +192,7 @@ function catalog(text) {
 // Keep the GitHub wiki's plain text and sprites usable without JavaScript.
 // On the site, each illustrated section becomes a row of four equipment slots.
 function exampleBuilds(g,tokens) {
+  const byName=g.items;
   const jewelry = new Map(jewelryRows(read(g.sources.get('Jewelry'))).map(item=>[item.name,item]));
   const starts = tokens.flatMap((t,i)=>t.type==='heading_open'?[i]:[]);
   return starts.map((start,i)=>{
@@ -222,6 +230,7 @@ function exampleBuilds(g,tokens) {
 // Wide tables keep real headers. In narrow columns, the website repeats the
 // heading beside each value so a player can follow a row without scrolling.
 function prepareTable(g, file, table) {
+  const byName=g.items;
   const headings=[];
   let cell=0;
   for (let i=0;i<table.length;i++) {
@@ -312,7 +321,7 @@ function render(g, file, raw) {
     const text = file==='Locations' ? 'Loot and trades. Contains spoilers.' : visible.replace(/!\[.*?\]\(.*?\)|https?:\/\/\S+|[|`*#]/g,' ').replace(/\s+/g,' ').trim();
     index.push({title,group:g.title,text,icon:base+'assets/'+g.icon,href:url(g,file),games,latest:g.latest && games.includes(g.games[0])});
   }
-  if(file==='Jewelry')return catalog(raw);
+  if(file==='Jewelry')return catalog(g,raw);
   if(g.id==='regalia' && file==='Builds')return exampleBuilds(g,tokens);
   return md.renderer.render(tokens,md.options,{});
 }
@@ -347,7 +356,8 @@ function editions(guide) {
     if(!sources.has('Home'))throw Error('Missing overview '+dest);
     const order = ['Home', ...guide.order];
     const files = [...order.filter(f=>sources.has(f)), ...[...sources.keys()].filter(f=>!order.includes(f)).sort()];
-    return {...guide,root:dest,version,downloads,games:Object.keys(downloads),latest:i===0,archived,sources,files};
+    const items=guide.id==='regalia' ? jewelryIndex(version) : null;
+    return {...guide,root:dest,version,downloads,games:Object.keys(downloads),latest:i===0,archived,sources,files,items};
   });
 }
 
@@ -405,7 +415,7 @@ const formerGuides = {'ascendant-armory':'1.6.5',dreambound:'1.2.3',warband:'1.5
 const movedSections = {
   'ascendant-armory/Anvil-Mechanics': {'#salvage':'#disenchant-your-gear','#disenchant-without-losing-the-item':'#disenchant-your-gear'},
   'ascendant-armory/Tiers': {'#upgrading-to-165':'#moving-from-165'},
-  'warband/Home': {'#install-155':'#install-156'},
+  'warband/Home': {'#install-155':'#install-warband-158'},
   'tamekind/How-It-Works': {'#find-the-new-interactions':'#try-it-in-game','#teach-a-dinner-bell':'#farm-routines'}
 };
 for(const [id,version] of Object.entries(formerGuides)) {

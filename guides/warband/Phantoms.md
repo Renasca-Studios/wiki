@@ -1,12 +1,6 @@
 # Phantoms
 
-**Private preview 1.5.8-dev.5 for Fabric 26.4.1.**
-
-| Natural spawning | Night | Minimum difficulty |
-| --- | --- | ---: |
-| Phantom | 13,000–22,999 | 0.50 |
-
-`phantomMinDifficulty=0.50`
+Phantoms spawn naturally at night, from 13,000 to 22,999 ticks, where local difficulty is at least 0.50. Missed sleep no longer affects their spawns, and you can change the threshold with `phantomMinDifficulty=0.50`.
 
 Look up again after every pass. The next dive can come from a different angle.
 

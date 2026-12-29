@@ -62,7 +62,7 @@ for(const origin of pages) {
     for(const term of pages[page] || ['traits-menu.png', ...Object.keys(pages)])
       assert(html.includes(term), origin+' missing '+term);
   } else if(origin.startsWith('/neofactum/')) {
-    assert(html.includes('1.0.0-beta.16') && html.includes('Shoulder Surfing') && html.includes('Sound Physics Remastered'),origin);
+    assert(html.includes('1.0.0-beta.17') && html.includes('Shoulder Surfing') && html.includes('Sound Physics Remastered'),origin);
     assert(!html.includes('class="downloads"') && !/goobers/i.test(html),origin);
   } else if(origin.startsWith('/player-combat-evolved/')) {
     const previous=origin.includes('/v/');
@@ -78,9 +78,13 @@ for(const origin of pages) {
     assert(!/wet targets|dry ground|wet mob/i.test(html),origin);
     assert(!html.includes('class="downloads"'),origin);
   } else if(origin.startsWith('/regalia/')) {
-    assert(html.includes('data-games="26.4.1,26.4,26.3"') && html.includes('class="release">1.0.1<'),origin);
-    assert(html.includes('/regalia-1.0.1-26.4.jar') && html.includes('Download .jar'),origin);
-    assert(html.includes('class="cf" href="https://www.curseforge.com/minecraft/mc-mods/regalia/files/10658747"'),origin);
+    const prior=origin.includes('/v/');
+    const version=prior?'1.0.1':'1.0.2';
+    const id=prior?10658747:10704350;
+    assert(html.includes(prior?'data-games="26.4,26.3"':'data-games="26.4.1"'),origin);
+    assert(html.includes('class="release">'+version+'<') && html.includes('Download .jar'),origin);
+    assert(html.includes('class="cf" href="https://www.curseforge.com/minecraft/mc-mods/regalia/files/'+id+'"'),origin);
+    assert(!html.includes('jEO5cBMn') && !html.includes('springheel.4'),origin);
     assert(html.includes('class="jar" href="https://edge.forgecdn.net/') && !html.includes('class="mr"'),origin);
   } else if(origin!=='/') {
     assert(html.includes('class="cf" href="https://www.curseforge.com/'),origin);
@@ -99,54 +103,60 @@ for(const origin of pages) {
   assert.equal(ids.length,new Set(ids).size,origin+' duplicate ids');
 }
 for(const item of entries) { verify(item.href,'/');verify(item.icon,'/'); }
-assert.equal(pages.size,169);
+assert.equal(pages.size,204);
 assert.equal(entries.filter(x=>x.latest && !x.href.includes('#')).length,76);
 assert(entries.every(x=>x.games.length));
 const xpRules=entries.filter(x=>x.text.includes('destroyExperienceOnDeath'));
 assert(xpRules.length>=2);
 const currentGames=['26.4.1','26.4','26.3'];
-for(const result of xpRules) assert.deepEqual(result.games,currentGames);
+for(const result of xpRules) assert.deepEqual(result.games,result.latest?['26.4.1']:['26.4','26.3']);
 const releases=JSON.parse(read('releases.json'));
 const downloads=JSON.parse(read('downloads.json'));
-assert.deepEqual(releases.regalia,[['1.0.1',{'26.4.1':'10658747','26.4':'10658747','26.3':'10658709'}]]);
+assert.deepEqual(releases.regalia,[['1.0.2',{'26.4.1':'10704350'}],['1.0.1',{'26.4':'10658747','26.3':'10658709'}]]);
 assert.equal(downloads['10658709'].curseforge,10658709);
 let redirects=0;
-for(const [id,version,file,approved,older,port,cfPort] of [
+for(const [id,version,file,approved,older,port,cfPort,latestVersion=version,latestFile=port,latestCf=cfPort] of [
   ['ascendant-armory','1.6.6','t35UrohY',10620880,'1.6.5','UdocGdiC',10638193],
-  ['dreambound','1.2.4','E6OfGqdA',10620930,'1.2.3','8AFhgSAl',10638208],
-  ['warband','1.5.6','Z29Xq4Rd',10620901,'1.5.5','KjWA4IO8',10638217],
+  ['dreambound','1.2.4','E6OfGqdA',10620930,'1.2.3','8AFhgSAl',10638208,'1.2.5','pnPNklEn',10704251],
+  ['warband','1.5.6','Z29Xq4Rd',10620901,'1.5.5','KjWA4IO8',10638217,'1.5.8','Sr81yNag',10704301],
   ['tamekind','1.1.1','10658763',10658763,'1.1.0','10658757',10658757]
 ]) {
-  const [latest,files]=releases[id][0];
-  assert.equal(latest,version,id);
+  const [latest,latestDownloads]=releases[id][0];
+  const files=Object.fromEntries(currentGames.map(game=>[game,releases[id].find(([,d])=>d[game])[1][game]]));
+  assert.equal(latest,latestVersion,id);
+  assert.equal(latestDownloads['26.4.1'],latestFile,id);
+  assert.equal(downloads[latestFile].curseforge,latestCf,id);
   assert.deepEqual(Object.keys(files),currentGames,id);
   assert.equal(files['26.3'],file,id);
   assert.equal(downloads[file].curseforge,approved,id);
-  assert.equal(files['26.4.1'],files['26.4'],id);
+  assert.equal(files['26.4.1'],latestFile,id);
   assert.notEqual(files['26.4'],file,id);
   assert.equal(files['26.4'],port,id);
   assert.equal(downloads[port].curseforge,cfPort,id);
   const install=read('docs/'+id+'/'+(id==='ascendant-armory'?'compatibility/':'')+'index.html').split('<article').at(-1);
-  for(const number of [approved,cfPort]) assert(install.includes('/files/'+number+'"'),id);
-  for(const key of [file,port]){
+  for(const number of [approved,cfPort,latestCf]) assert(install.includes('/files/'+number+'"'),id);
+  for(const key of [file,port,latestFile]){
     assert(!downloads[key].previous && !downloads[key].curseforgePrevious,id);
     if(id!=='tamekind') assert(install.includes('/version/'+key+'"'),id);
   }
   for(const route of pages) {
     if(!route.startsWith('/'+id+'/') || route.includes('/v/')) continue;
     const page=read('docs'+route+'index.html');
-    assert(page.includes('data-games="'+currentGames.join(',')+'"') && page.includes('class="release">'+version+'<'),route);
-    assert(page.includes('Download '+(downloads[port].previous || '.jar')) && !page.includes('data-preview-mc'),route);
+    assert(page.includes('data-games="'+Object.keys(latestDownloads).join(',')+'"') && page.includes('class="release">'+latestVersion+'<'),route);
+    assert(page.includes('Download '+(downloads[latestFile].previous || '.jar')) && !page.includes('data-preview-mc'),route);
     assert(!page.includes('in private testing') && !page.includes('submitted build'),route);
-    const defaults=downloads[files['26.4'] || file];
+    const defaults=downloads[latestFile];
     assert(page.includes('class="jar" href="'+defaults.jar+'"'),route);
     for(const game of currentGames) {
       const selected=files[game];
       const option=page.split('<option value="'+game+'"')[1]?.split('>')[0];
-      assert(option?.includes('data-target="/wiki'+route+'"'),route);
+      const target=latestDownloads[game] ? route : route.replace('/'+id+'/', '/'+id+'/v/'+version+'/');
+      assert(option?.includes('data-target="/wiki'+target+'"'),target);
+      const targetPage=read('docs'+target+'index.html');
+      assert(targetPage.includes('class="release">'+(latestDownloads[game] ? latestVersion : version)+'<'),target);
       const item=downloads[selected];
       assert(item && item.jar.includes(game==='26.3' ? '26.3' : '26.4'),id);
-      assert(decodeURIComponent(item.jar).includes(item.previous || version),item.jar);
+      assert(decodeURIComponent(item.jar).includes(item.previous || (latestDownloads[game] ? latestVersion : version)),item.jar);
       assert(option.includes('data-jar="'+item.jar+'"'),route);
       const cf='https://www.curseforge.com/minecraft/mc-mods/'+id+'/files/'+(item.curseforge||'all');
       assert(option.includes('data-cf="'+cf+'"'),route);
@@ -170,7 +180,12 @@ for(const versions of Object.values(releases)){
   const games=versions.flatMap(([,files])=>Object.keys(files));
   assert.equal(games.length,new Set(games).size);
 }
-const jewelry=entries.filter(item=>item.href.includes('/jewelry/#'));
+const jewelry=entries.filter(item=>item.latest && item.href.includes('/jewelry/#'));
+const classic=entries.filter(item=>item.href.includes('/regalia/v/1.0.1/jewelry/#'));
+assert.equal(classic.length,145);
+assert(classic.every(item=>item.games.join(',')==='26.4,26.3'));
+assert(classic.some(item=>item.title==='Surefoot Ring') && jewelry.some(item=>item.title==='Springheel Ring'));
+assert(!classic.some(item=>item.title==='Springheel Ring') && !jewelry.some(item=>item.title==='Surefoot Ring'));
 const catalog=JSON.parse(read('items.json'));
 assert.deepEqual(jewelry.map(i=>i.title).sort(),catalog.map(i=>i.name).sort());
 assert.equal(catalog.length,145);
@@ -192,8 +207,8 @@ const optional=jewelry.filter(item=>item.text.includes('Requires Boons & Blights
 const baseItems=jewelry.filter(item=>!item.text.includes('Requires Boons & Blights'));
 const ringCount=baseItems.filter(item=>item.title.endsWith(' Ring')).length;
 assert.equal(ringCount,100);
-for(const item of baseItems) assert.deepEqual(item.games,currentGames,item.title);
-for(const item of optional) assert.deepEqual(item.games,currentGames,item.title);
+for(const item of baseItems) assert.deepEqual(item.games,['26.4.1'],item.title);
+for(const item of optional) assert.deepEqual(item.games,['26.4.1'],item.title);
 assert.equal(baseItems.length-ringCount,25);
 assert(read('docs/regalia/index.html').includes(ringCount+' rings and 25 amulets'));
 assert.equal(optional.filter(item=>item.title.endsWith(' Ring')).length,15);

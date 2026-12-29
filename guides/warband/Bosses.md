@@ -2,7 +2,7 @@
 
 Warband gives the Wither and the Ender Dragon extra attacks. Both fights change as the boss loses health, so keep an eye on the health bar.
 
-In the private preview, explosions from beds, TNT, fireworks and end crystals deal no damage to the Wither or the Ender Dragon. Destroying a healing crystal still stops the healing, but it no longer hurts the dragon. Explosion damage to players is unchanged.
+Explosions from beds, TNT, fireworks and end crystals deal no damage to the Wither or the Ender Dragon. Destroying a crystal that is healing the dragon stops the healing and leaves the dragon unhurt. Players take explosion damage as normal.
 
 ## Wither
 

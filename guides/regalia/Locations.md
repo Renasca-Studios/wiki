@@ -1,7 +1,5 @@
 # Where to find jewelry
 
-**Regalia 1.0.2-springheel.4 (Neofactum)**
-
 **Spoilers ahead.** To see only the effects, use the [item list](Jewelry.md).
 
 Find your piece below, then check the [drop chances](#how-rewards-work) for its source. That table also shows which kills need player credit. Looting does not change the listed chances.
@@ -9,11 +7,6 @@ Find your piece below, then check the [drop chances](#how-rewards-work) for its 
 [Villager](#villagers) prices are in emeralds before demand and discounts. Jewelry offers can vary between villagers.
 
 You can also check in game with **Just Enough Items**. Hover over a piece, press **R** and open **Found in**. The source descriptions are available in English and Spanish.
-
-This list follows **Neofactum, Regalia 1.0.2**. The public **1.0.1** download has two differences for craftable pieces.
-
-- Grapnel, Quickdraw, Snowshoe and Wick only come from [crafting](Home.md#recipes-in-the-public-101-download).
-- Homeward, Milestone, Slack Line and Soft Landing have recipes as well as the sources below.
 
 | Item | Source |
 | --- | --- |
@@ -24,9 +17,9 @@ This list follows **Neofactum, Regalia 1.0.2**. The public **1.0.1** download ha
 | Arrowcatch Ring | Trial vault or skeleton (0.5%) |
 | Ballast Ring | Buried treasure |
 | Barbed Wire Ring | Mineshaft |
-| Bell Metal Ring | Expert armorer, 20 emeralds |
+| Bell Metal Ring | Journeyman armorer, 12 emeralds |
 | Bellows Ring | Nether fortress |
-| Bitter Root Ring | Expert cleric, 22 emeralds |
+| Bitter Root Ring | Journeyman cleric, 12 emeralds |
 | Blood Pact Amulet | Elder Guardian |
 | Blood Price Ring | End city |
 | Canary Ring | Mineshaft or a village toolsmith chest |
@@ -45,11 +38,11 @@ This list follows **Neofactum, Regalia 1.0.2**. The public **1.0.1** download ha
 | Famine Ring | Monster room chest |
 | Featherweight Ring | Trial chamber |
 | Firebreak Ring | Brush suspicious sand in a desert pyramid. |
-| Fletching Ring | Expert fletcher, 24 emeralds or stray (1%) |
+| Fletching Ring | Expert fletcher, 18 emeralds or stray (1%) |
 | Flint Ring | Ruined portal |
 | Forgeheart Amulet | Wither |
 | Full Cup Ring | Buried treasure or a village butcher chest |
-| Furrow Ring | Journeyman farmer, 16 emeralds |
+| Furrow Ring | Apprentice farmer, 8 emeralds |
 | Gilded Rim Ring | Bastion |
 | Glass Vein Ring | Stronghold library |
 | Gleaner Ring | Village butcher chest |
@@ -60,22 +53,22 @@ This list follows **Neofactum, Regalia 1.0.2**. The public **1.0.1** download ha
 | Hedgehog Ring | Trial chamber |
 | Hemlock Ring | Jungle temple |
 | Hollow Crown Amulet | Wither |
-| Homeward Ring | Expert cartographer, 24 emeralds, or a village cartographer chest |
-| Honeycomb Ring | Expert farmer, 18 emeralds |
-| Hourglass Ring | Master librarian, 32 emeralds |
+| Homeward Ring | Novice cartographer, 5 emeralds, or a village cartographer chest |
+| Honeycomb Ring | Journeyman farmer, 12 emeralds |
+| Hourglass Ring | Expert librarian, 18 emeralds |
 | Iron Debt Amulet | Warden (50%) |
-| Kiln Ring | Master weaponsmith, 28 emeralds |
+| Kiln Ring | Expert weaponsmith, 18 emeralds |
 | Kindling Ring | Ruined portal |
-| Lamplighter Ring | Journeyman toolsmith, 16 emeralds |
+| Lamplighter Ring | Novice toolsmith, 5 emeralds |
 | Last Rites Ring | Igloo basement |
 | Live Wire Ring | Jungle temple |
 | Lodestone Ring | Bastion |
-| Long Arm Ring | Expert mason, 24 emeralds |
+| Long Arm Ring | Journeyman mason, 12 emeralds |
 | Long Reach Ring | Village toolsmith chest |
 | Marrow Ring | Ruined portal |
 | Mercy Ring | Village temple |
-| Milestone Ring | Journeyman mason, 16 emeralds, or a village mason chest |
-| Milkstone Ring | Master farmer, 24 emeralds |
+| Milestone Ring | Novice mason, 5 emeralds, or a village mason chest |
+| Milkstone Ring | Expert farmer, 18 emeralds |
 | Mirror Shard Amulet | Elder Guardian |
 | Moonstone Ring | Stronghold altar |
 | Nine Lives Ring | Woodland mansion |
@@ -87,12 +80,12 @@ This list follows **Neofactum, Regalia 1.0.2**. The public **1.0.1** download ha
 | Palimpsest Amulet | Brush suspicious gravel in trail ruins (rare loot). |
 | Penance Ring | Stronghold altar |
 | Pestilence Ring | Witch drop |
-| Piton Ring | Expert toolsmith, 22 emeralds |
+| Piton Ring | Apprentice toolsmith, 8 emeralds |
 | Quarry Heart Amulet | Ominous vault |
 | Quick Pulse Ring | Village temple |
 | Quick Sip Ring | Igloo basement |
-| Quickdraw Ring | Village toolsmith chest (about 0.67%) |
-| Quickstring Ring | Expert fletcher, 24 emeralds |
+| Quickdraw Ring | Village toolsmith chest (about 0.67%) or Expert toolsmith (18 emeralds) |
+| Quickstring Ring | Expert fletcher, 18 emeralds |
 | Recall Ring | Common chest in an abandoned camp |
 | Recurve Amulet | Raid victory |
 | Red Thread Ring | Stronghold library |
@@ -106,18 +99,18 @@ This list follows **Neofactum, Regalia 1.0.2**. The public **1.0.1** download ha
 | Second Helping Ring | Stronghold storeroom |
 | Second Wind Ring | Normal trial vault |
 | Shed Skin Ring | Buried treasure |
-| Shepherd’s Crook Ring | Journeyman shepherd, 16 emeralds, or a village shepherd chest |
+| Shepherd’s Crook Ring | Apprentice shepherd, 8 emeralds, or a village shepherd chest |
 | Sidewinder Ring | Village tannery chest |
 | Skimmer Ring | Drowned (2% on a player kill) |
 | Skipping Stone Ring | Buried treasure |
-| Slack Line Ring | Journeyman fisherman, 16 emeralds, or a village fisher chest |
-| Sleight of Hand Ring | Master toolsmith, 28 emeralds |
+| Slack Line Ring | Journeyman fisherman, 12 emeralds, or a village fisher chest |
+| Sleight of Hand Ring | Journeyman toolsmith, 12 emeralds |
 | Snakebite Ring | Jungle temple |
-| Snowdrop Ring | Snowy village house chest (4% in 1.0.2, 8% in 1.0.1) |
-| Snowshoe Ring | Snowy village house chest (4%) |
+| Snowdrop Ring | Snowy village house chest (4%) |
+| Snowshoe Ring | Snowy village house chest (4%) or Apprentice leatherworker (8 emeralds) |
 | Soft Landing Ring | Taiga village house or village tannery chest |
 | Sparrow Ring | Trial chamber |
-| Spool Ring | Expert toolsmith, 20 emeralds |
+| Spool Ring | Apprentice toolsmith, 8 emeralds |
 | Spur Ring | Savanna village house chest |
 | Static Ring | Ocean ruin |
 | Stillness Ring | Ancient city |
@@ -153,7 +146,7 @@ These pieces join loot and villager trades only when Boons & Blights is installe
 | Bodkin Ring | Pillager outpost |
 | Caustic Ring | Kill a witch inside a swamp hut outside a raid (8% extra roll). |
 | Copper Coil Ring | Ominous trial vault |
-| Enamel Ring | Expert armorer, 20 emeralds |
+| Enamel Ring | Journeyman armorer, 12 emeralds |
 | Fault Line Ring | Brush suspicious gravel in trail ruins (common loot). |
 | Fulminate Ring | Secret chest in an abandoned camp |
 | Ground Wire Ring | Trial chamber |
@@ -227,10 +220,12 @@ Win a raid and each player awarded Hero of the Village gets one amulet. It goes 
 
 Level a villager to the rank listed beside the ring you want. When they generate trades at that rank, they have a one-in-three chance to sell a ring alongside their regular offers.
 
+Regalia villagers charge a base price of 5 emeralds at Novice, 8 at Apprentice, 12 at Journeyman and 18 at Expert, before discounts and demand. Offers a villager already has keep their old terms, and no ring requires a Master villager.
+
 Some villagers choose between two rings.
 
-- An expert toolsmith picks Spool or Piton.
-- An expert fletcher picks Quickstring or Fletching.
-- An expert armorer picks Bell Metal or Enamel when Boons & Blights is installed.
+- An Apprentice toolsmith offers either Spool or Piton.
+- An Expert fletcher offers either Quickstring or Fletching.
+- A Journeyman armorer offers either Bell Metal or Enamel when Boons & Blights is installed.
 
 Each jewelry offer stocks one ring per restock. The prices above are base emerald costs before discounts or demand.

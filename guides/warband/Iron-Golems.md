@@ -24,7 +24,7 @@ The golem's current health rises by the same amount as its maximum health. This 
 
 ## Snow Golem
 
-In Warband preview 1.5.8-dev.5, two snow golems take the place of the initial iron golem in newly generated villages where snow falls. Villagers can still summon iron golems. Snow golems start with 8 HP and throw Ice Balls. Every third successful hit by the same golem on the same target applies Slowness II for two seconds.
+In newly generated villages where it snows, two snow golems take the place of the first iron golem. Villagers can still summon iron golems. Snow golems start with 8 HP and throw Ice Balls. Every third successful hit from the same golem on the same target applies Slowness II for two seconds.
 
 Snow golems also defend villagers and nearby players. Their upgrade adds health, armor, speed and range.
 

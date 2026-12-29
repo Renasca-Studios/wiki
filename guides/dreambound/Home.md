@@ -1,9 +1,5 @@
 # Dreambound
 
-**Private preview 1.2.5 for Fabric 26.4.1.**
-
-[Traits & Tomes](https://renasca-studios.github.io/wiki/traits-and-tomes/) | Deep Pockets | `enablePocketsCompat=true`
-
 Dreambound lets you keep the gear you had when you last slept. If you die, saved items come back when you respawn. **Anything you picked up since then drops where you died or goes to a compatible grave.**
 
 Say you sleep in a regular bed with 10 arrows, then find 54 more and split them between your hotbar and inventory. If you die carrying all 64, you keep 10 and the other 54 drop.
@@ -14,7 +10,9 @@ Say you sleep in a regular bed with 10 arrows, then find 54 more and split them 
 
 A straw bed lets you camp without replacing your save. Spent XP and lost durability stay spent.
 
-In **1.2.4**, servers can choose to erase all XP on death. Your saved gear is still protected, including gear with Curse of Binding. Binding alone can’t save a new item. See [how the XP setting works](Rules-and-Edge-Cases.md#xp).
+With [Traits & Tomes](https://renasca-studios.github.io/wiki/traits-and-tomes/) installed, Dreambound checkpoints also protect items in your Deep Pockets slots. You get back the saved count when you die, and any extras can go to your grave.
+
+Servers can erase all XP on death through the [XP settings](Rules-and-Edge-Cases.md#xp). Saved gear stays protected, including saved armor with Curse of Binding, but the curse alone cannot save a new item.
 
 | Your question | Where to look |
 | --- | --- |
@@ -35,7 +33,8 @@ Joining players can use vanilla clients.
 
 | Minecraft | Dreambound version and download | Cardinal Components API |
 | --- | --- | --- |
-| 26.4 and 26.4.1 | 1.2.4 on [Modrinth](https://modrinth.com/mod/dreambound/version/8AFhgSAl) and [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dreambound/files/10638208). | [8.2.0](https://modrinth.com/mod/cardinal-components-api/version/JsXI6O2U) or newer. Check that it installed on 26.4.1. |
+| 26.4.1 | 1.2.5 on [Modrinth](https://modrinth.com/mod/dreambound/version/pnPNklEn) and [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dreambound/files/10704251). | [8.2.0](https://modrinth.com/mod/cardinal-components-api/version/JsXI6O2U) or newer. Check that it installed on 26.4.1. |
+| 26.4 | 1.2.4 on [Modrinth](https://modrinth.com/mod/dreambound/version/8AFhgSAl) and [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dreambound/files/10638208). | [8.2.0](https://modrinth.com/mod/cardinal-components-api/version/JsXI6O2U) or newer. |
 | 26.3 | 1.2.4 on [Modrinth](https://modrinth.com/mod/dreambound/version/E6OfGqdA) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dreambound/files/10620930) | [8.1.0](https://modrinth.com/mod/cardinal-components-api/version/TPEXA0ew) or newer. |
 | 26.2 | 1.2.2 on [Modrinth](https://modrinth.com/mod/dreambound/version/IraAAMJV) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dreambound/files/10459332) | [8.0.1](https://modrinth.com/mod/cardinal-components-api/version/d78LiKJ8). |
 | 26.1, 26.1.1 and 26.1.2 | 1.2.2 on [Modrinth](https://modrinth.com/mod/dreambound/version/m1SihnzA) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dreambound/files/10459337) | [8.0.1](https://modrinth.com/mod/cardinal-components-api/version/d78LiKJ8). |

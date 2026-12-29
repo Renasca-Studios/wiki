@@ -1,5 +1,7 @@
 # Configuration
 
+With the optional [Mod Menu](https://modrinth.com/mod/modmenu) and [YetAnotherConfigLib](https://modrinth.com/mod/yacl) installed, you can change Warband's local settings under **Mods > Warband > Configure**. Save your changes, then reopen your local world to apply them. The file steps below also apply to servers.
+
 1. Open `config/warband.properties` on the server, or in your own instance for singleplayer.
 2. Change the setting and save the file.
 3. Run `/warband reload` with Game Master permission.

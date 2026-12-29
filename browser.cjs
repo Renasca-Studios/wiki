@@ -61,7 +61,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.goto(root+'neofactum/');
   await shot('pack');
   assert.equal(await page.locator('article h1').textContent(),'Neofactum');
-  assert.equal(await page.locator('.release').textContent(),'1.0.0-beta.16');
+  assert.equal(await page.locator('.release').textContent(),'1.0.0-beta.17');
   assert.equal(await page.locator('article table tbody tr').count(),5);
   await page.goto(root+'regalia/jewelry/?collection=afflicta');
   await shot('catalog');
@@ -141,7 +141,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.keyboard.press('Tab');
   assert.equal(await visibleTip.locator('b').innerText(),'Gilded Rim Ring');
   await page.keyboard.press('Enter');
-  await page.waitForURL('**/regalia/jewelry/?mc=26.3#gilded-rim');
+  await page.waitForURL('**/regalia/v/1.0.1/jewelry/?mc=26.3#gilded-rim');
   await page.goto(root+'ascendant-armory/');
   await shot('armory');
   if(width<500)await page.locator('.show-nav').click();
@@ -181,8 +181,8 @@ srv.listen(0,'127.0.0.1',async()=>{
     assert(!(await guideText()).includes('CurseForge is reviewing'));
   }
   async function checkPort(id){
-    const [version,files]=releases[id][0];
     const mc=await page.locator('#minecraft').inputValue();
+    const [version,files]=releases[id].find(([,d])=>mc in d);
     assert(['26.4','26.4.1'].includes(mc),id);
     assert.equal(await page.locator('.release').innerText(),version);
     const file=downloads[files[mc]];
@@ -228,18 +228,18 @@ srv.listen(0,'127.0.0.1',async()=>{
   await checkPort('warband');
   assert((await guideText()).includes('equally likely'));
   await page.goto(root+'warband/v/1.5.5/zombies-and-drowned/?mc=26.4#what-to-expect');
-  await page.waitForURL('**/warband/zombies-and-drowned/?mc=26.4#what-to-expect');
+  await page.waitForURL('**/warband/v/1.5.6/zombies-and-drowned/?mc=26.4#what-to-expect');
   assert((await guideText()).includes('Frostbite with an ice ball'));
   assert((await guideText()).includes('50% chance of a sword'));
   await page.goto(root+'warband/?mc=26.4.1');
-  await selectVersion('#minecraft','26.3','/warband/');
+  await selectVersion('#minecraft','26.3','/warband/v/1.5.6/');
   await page.reload();
   assert.equal(await page.locator('#minecraft').inputValue(),'26.3');
   if(width<500)await page.locator('.show-nav').click();
   assert.equal(await page.locator('#sections details').count(),5);
   await page.locator('#sections summary:has-text("Overworld mobs")').click();
   await page.locator('#sections a[href*="/creepers/"]').click();
-  await page.waitForURL('**/warband/creepers/?mc=26.3');
+  await page.waitForURL('**/warband/v/1.5.6/creepers/?mc=26.3');
   if(width<500)await page.locator('.show-nav').click();
   assert.equal(await page.locator('details[open] [aria-current]').count(),1);
   await shot('warband');
@@ -266,15 +266,15 @@ srv.listen(0,'127.0.0.1',async()=>{
   await fileLinks('1.2.4','E6OfGqdA',10620930);
   assert((await page.locator('.mr').getAttribute('href')).endsWith('E6OfGqdA'));
   await page.locator('article a[href*="#xp"]').click();
-  await page.waitForURL('**/dreambound/rules-and-edge-cases/?mc=26.3#xp');
+  await page.waitForURL('**/dreambound/v/1.2.4/rules-and-edge-cases/?mc=26.3#xp');
   const deathRules=await guideText();
   for(const term of ['Curse of Binding','level 0','offline players']) assert(deathRules.includes(term),term);
   await page.locator('article a:has-text("destroyExperienceOnDeath")').click();
-  await page.waitForURL('**/dreambound/configuration/?mc=26.3');
+  await page.waitForURL('**/dreambound/v/1.2.4/configuration/?mc=26.3');
   assert((await guideText()).includes('destroyExperienceOnDeath'));
   await page.keyboard.press('/');
   await page.locator('dialog input').fill('destroyExperienceOnDeath');
-  await page.waitForSelector('.results a[href*="dreambound/configuration"]');
+  await page.waitForSelector('.results a[href*="dreambound/v/1.2.4/configuration"]');
   await page.keyboard.press('Escape');
   await selectVersion('#minecraft','26.4.1','/dreambound/configuration/');
   assert((await guideText()).includes('destroyExperienceOnDeath'));
@@ -305,10 +305,15 @@ srv.listen(0,'127.0.0.1',async()=>{
   }
   await fileLinks('1.0.1','regalia-1.0.1-26.3.jar',10658709);
   for(const mc of ['26.4','26.4.1']) {
-    await selectVersion('#minecraft',mc,'/regalia/');
+    await selectVersion('#minecraft',mc,mc==='26.4'?'/regalia/v/1.0.1/':'/regalia/');
     await checkPort('regalia');
   }
-  await page.goto(root+'regalia/jewelry/?mc=26.3');
+  await page.goto(root+'regalia/jewelry/?mc=26.4.1');
+  assert((await page.locator('#surefoot').innerText()).includes('Springheel Ring'));
+  await page.locator('#trailhead summary').click();
+  assert((await page.locator('#trailhead').innerText()).includes('Novice cartographer, 5 emeralds'));
+  await selectVersion('#minecraft','26.3','/regalia/v/1.0.1/jewelry/');
+  assert((await page.locator('#surefoot').innerText()).includes('Surefoot Ring'));
   for (const [id,words] of Object.entries({
     'long-toss': 'Pestilence Ring',
     hemlock: '10% more damage per distinct harmful effect',
@@ -360,8 +365,17 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.evaluate(()=>window.scrollTo(0,1500));
   assert.equal((await page.locator('header').boundingBox()).y,0);
   assert(await page.locator('.top a.discord').isVisible());
+  assert((await page.locator('article').innerText()).includes('Expert armorer, 20 emeralds'));
+  await selectVersion('#minecraft','26.4.1','/regalia/locations/');
+  assert((await page.locator('article').innerText()).includes('Journeyman armorer, 12 emeralds'));
   assert((await page.locator('article').innerText()).includes('Pottery sherds and smithing templates are always kept'));
   assert((await page.locator('article').innerText()).includes('With Boons & Blights, Iron Vow joins the pool (20% each)'));
+  await page.goto(root+'regalia/jewelry/?collection=afflicta&mc=26.4#enamel');
+  await page.waitForURL('**/regalia/v/1.0.1/jewelry/?collection=afflicta&mc=26.4#enamel');
+  assert.equal(await page.locator('#collection').inputValue(),'afflicta');
+  await selectVersion('#minecraft','26.4.1','/regalia/jewelry/');
+  assert.equal(new URL(page.url()).hash,'#enamel');
+  assert.equal(await page.locator('#collection').inputValue(),'afflicta');
   await page.goto(root+'warband/siege-and-repairs/?mc=26.3');
   await selectVersion('#minecraft','26.1','/warband/v/1.4.0/');
   await page.goto(root);

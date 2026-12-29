@@ -1,14 +1,12 @@
 # Difficulty
 
-**Private preview 1.5.8-dev.5 for Fabric 26.4.1.**
+Your Traits & Tomes character level sets a minimum player gear score for all local difficulty calculations. This is enabled by default, and `characterLevelEnabled=false` turns it off.
 
-| Traits & Tomes | Minimum player score |
-| --- | ---: |
-| Character level 10 | 0.10 |
-| Character level 30 | 0.30 |
-| Character level 50+ | 0.50 |
-
-`characterLevelEnabled=true`
+| Character level | Minimum gear score |
+| --- | --- |
+| 10 | 0.1 |
+| 30 | 0.3 |
+| 50 and above | 0.5 |
 
 Every place has a local difficulty score between 0 and 1. The higher the score, the more tactics mobs can use there.
 
