@@ -208,7 +208,23 @@ Some source names cover specific chests.
 - **Shipwreck** includes all three chest types.
 - **Village temples** and plains, taiga and snowy village houses use the 8% chest chance.
 
-## Raids
+## Neofactum beta.18
+
+These extra sources apply only to Regalia 1.0.3 on Neofactum and are not in the public 1.0.2 release.
+
+| Source | What you can get |
+| --- | --- |
+| Apprentice fisherman | Can sell Grapnel |
+| Journeyman leatherworker | Can sell Outrider |
+| Apprentice armorer | Can sell Rally |
+| Drowned carrying a trident, killed by a player | 10% extra roll for Skipping Stone or Thunderbolt |
+| Trail ruins common suspicious gravel | Separate 3% roll for Rook, Palimpsest or Iron Scales |
+| House chests in supported modded cherry villages | 4% roll for Springheel or Soft Landing |
+| House chests in supported modded swamp villages | 4% roll for Skimmer or Webshot |
+
+In Neofactum beta.18, bundled Regalia 1.0.3 gives each Hero of the Village one amulet, with equal 25% odds of Harvest Moon, Twin Fangs, Recurve, or Windrunner. Windrunner no longer drops from ominous trials in this version.
+
+## Raids (1.0.2)
 
 Win a raid and each player awarded Hero of the Village gets one amulet. It goes into your inventory, or drops beside you if your inventory is full.
 

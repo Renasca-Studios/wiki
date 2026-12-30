@@ -2,9 +2,11 @@
 
 Earn points by playing, then press **J** to spend them on permanent upgrades such as extra hearts, faster sprinting or longer reach. Your ranks, discoveries and progress stay with you when you die or change gear.
 
-**Private preview 0.1.0-alpha.10 for Fabric 26.4 and 26.4.1.** Each client needs the same version as the server, Fabric API and Pufferfish’s Attributes.
+**Private preview 0.1.0-alpha.11 for Fabric 26.4 and 26.4.1.** Each client needs the same version as the server, Fabric API and Pufferfish’s Attributes.
 
 ![Traits & Tomes](images/traits-menu.png)
+
+Neofactum beta.18 includes Traits & Tomes alpha.11 with updated art for all 24 traits.
 
 ## Spending points
 

@@ -47,7 +47,7 @@ for(const origin of pages) {
   } else if(origin.startsWith('/traits-and-tomes/')) {
     const old=origin.includes('/v/');
     assert(html.includes(old ? 'data-games="26.3"' : 'data-games="26.4.1,26.4"'),origin);
-    assert(html.includes(old ? '0.1.0-alpha.6' : '0.1.0-alpha.10'),origin);
+    assert(html.includes(old ? '0.1.0-alpha.6' : '0.1.0-alpha.11'),origin);
     assert(!html.includes('class="downloads"') && !html.includes('modrinth.com/mod/traits-and-tomes'),origin);
     const pages = {
       'starting-traits': ['Vitality', 'Reach', old ? 'Deadeye' : 'Block reach', 'icon-vitality.png', 'Vaulting'],

@@ -30,6 +30,10 @@ Ride a mount once before whistling. It must be alive, available, unleashed and i
 
 Phantoms can spawn only every third night, if difficulty permits. Nighttime sleep still speeds up time, but daytime thunder doesn't let you sleep. Spiders throw webs and pounce.
 
+## Repairs
+
+Mending is stripped from gear and enchanted books, including existing items. Repair Netherite gear at an anvil with Netherite Scrap or ingots.
+
 ## Movement
 
 You step up full blocks moving forwards or sideways, but not backing up, crouching or dodging. Dodging without a direction is a short backstep.
