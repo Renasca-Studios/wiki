@@ -61,8 +61,9 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.goto(root+'neofactum/');
   await shot('pack');
   assert.equal(await page.locator('article h1').textContent(),'Neofactum');
-  assert.equal(await page.locator('.release').textContent(),'1.0.0-beta.18');
-  assert.equal(await page.locator('article table tbody tr').count(),5);
+  assert.equal(await page.locator('.release').textContent(),'1.0.0-beta.19');
+  assert.equal(await page.locator('article table').count(),7);
+  assert.equal(await page.locator('article table').filter({hasText:'Whistle for your last mount'}).locator('tbody tr').count(),5);
   await page.goto(root+'regalia/jewelry/?collection=afflicta');
   await shot('catalog');
   await page.locator('.top .search').click();
@@ -467,30 +468,40 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert.equal(await page.locator('a.guide-link:visible:has-text("Boons & Blights")').count(),1);
   assert.equal(await page.locator('a.guide-link:visible:has-text("Regalia")').count(),1);
   assert.equal(await page.locator('a.guide-link:visible:has-text("Heartwatch")').count(),1);
+  async function checkLinksForCurrentGuide(slug,mc){
+    const id = releases[slug].find(([,games])=>mc in games)[1][mc];
+    const panel = page.locator('.downloads');
+    assert.equal(await panel.isVisible(),!!id,slug);
+    if(id) {
+      assert.equal(await panel.locator('.jar').getAttribute('href'),downloads[id].jar);
+      assert((await panel.locator('.cf').getAttribute('href')).endsWith('/files/'+downloads[id].curseforge));
+    }
+  }
   for(const [slug,release,term] of [
-    ['player-combat-evolved','0.1.0-alpha.51.2','splash or lingering potion'],
-    ['heartsight','0.1.0-alpha.11','health.frozen'],
-    ['traits-and-tomes','0.1.0-alpha.11','26.4.1'],
+    ['player-combat-evolved','0.1.0-alpha.51.3','splash or lingering potion'],
+    ['heartsight','0.1.0-beta.1','health.frozen'],
+    ['traits-and-tomes','0.1.0-alpha.12','26.4.1'],
     ['afflicta','0.1.0-beta.7','26.4.1']
   ]) {
     await page.goto(root+slug+'/?mc=26.4.1');
     assert.equal(await page.locator('.release').innerText(),release);
     assert.equal(await page.locator('#minecraft').inputValue(),'26.4.1');
     assert((await page.locator('article').innerText()).includes(term),slug);
-    assert.equal(await page.locator('.downloads').count(),0);
+    await checkLinksForCurrentGuide(slug,'26.4.1');
   }
   for(const route of ['heartsight/','afflicta/configuration/']) {
     await page.goto(root+route+'?mc=26.4');
+    if(route==='heartsight/') await page.waitForURL('**/heartsight/v/0.1.0-alpha.11/?mc=26.4');
     await shot('mod-menu');
     assert.equal(await page.locator('#minecraft').inputValue(),'26.4');
     assert.equal(await page.locator('article a[href*="/mod/yacl"]').count(),1);
-    assert.equal(await page.locator('.downloads').count(),0);
+    await checkLinksForCurrentGuide(route.split('/')[0],'26.4');
   }
   await page.goto(root+'heartsight/?mc=26.4.1');
   await page.locator('.editions a:has-text("alpha.10")').click();
   await page.waitForURL('**/heartsight/v/0.1.0-alpha.10/?mc=26.4.1');
   assert.equal(await page.locator('.release').innerText(),'0.1.0-alpha.10');
-  await page.locator('.editions a:has-text("alpha.11")').click();
+  await page.locator('.editions a:has-text("beta.1")').click();
   await page.waitForURL('**/heartsight/?mc=26.4.1');
   assert.deepEqual(errors,[]);
   console.log(width,'passed');

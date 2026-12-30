@@ -1,6 +1,6 @@
 # Spiders
 
-Change direction when you see web particles. Spiders aim ahead of you, so running in a straight line takes you into the web. At point-blank range they prefer to bite.
+Change direction when you see web particles. Spiders aim ahead of you, so running in a straight line takes you into the web. Spiders throw a moving web at the spot where they first aimed, and terrain stops it. At point-blank range they prefer to bite.
 
 Look up as well. A spider can attack from above.
 

@@ -30,7 +30,7 @@ If a patrol sees you duck behind a wall, keep moving. The squad can search that 
 - [Blazes and witches](Blazes-and-Witches.md)
 - [Other hostile mobs](Extended-Mobs.md)
 
-## Install Warband 1.5.8
+## Install Warband 1.5.9
 
 1. Use Java 25+ and Fabric Loader 0.20.1+.
 2. Install [Fabric API](https://modrinth.com/mod/fabric-api).
@@ -40,7 +40,7 @@ Guests can join a server without installing Warband.
 
 | Minecraft | Warband download |
 | --- | --- |
-| 26.4.1 | [Modrinth](https://modrinth.com/mod/warband/version/Sr81yNag) and [CurseForge](https://www.curseforge.com/minecraft/mc-mods/warband/files/10704301). |
+| 26.4.1 | [Modrinth](https://modrinth.com/mod/warband/version/wBTGf8MS) and [CurseForge](https://www.curseforge.com/minecraft/mc-mods/warband/files/10734568). |
 | 26.4 | [Modrinth](https://modrinth.com/mod/warband/version/KjWA4IO8) and [CurseForge](https://www.curseforge.com/minecraft/mc-mods/warband/files/10638217). |
 | 26.3 | [Modrinth](https://modrinth.com/mod/warband/version/Z29Xq4Rd) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/warband/files/10620901) |
 

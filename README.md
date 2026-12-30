@@ -11,7 +11,7 @@
 | Traits & Tomes | [Leveling, discoveries and tomes](guides/traits-and-tomes/Home.md) (alpha) |
 | Boons & Blights | [Combat, brewing and mob attacks](guides/afflicta/Home.md) (beta) |
 | Players Evolved | [Attacks, dodging and armor weight](guides/player-combat-evolved/Home.md) (alpha) |
-| Heartwatch | [Health, absorption and effects](guides/heartsight/Home.md) (alpha) |
+| Heartwatch | [Health, absorption and effects](guides/heartsight/Home.md) (beta) |
 | Warband | [Squads and mob behavior](guides/warband/Home.md) |
 | Dreambound | [Saving and recovering gear](guides/dreambound/Home.md) |
 | Tamekind | [Herds and trust](guides/tamekind/Home.md) |

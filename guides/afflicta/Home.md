@@ -24,6 +24,6 @@ Hold **Shift** over a trident, axe or brewing ingredient for a hint.
 
 If you also play with Regalia, [browse its Boons & Blights collection](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta) for rings and amulets that change how these effects work.
 
-Boons & Blights 0.1.0-beta.7 runs on Fabric for Minecraft 26.4 and 26.4.1. It is under review on Modrinth and CurseForge, so there is no public download yet. The server and every client need the same mod version.
+Boons & Blights 0.1.0-beta.7 runs on Fabric for Minecraft 26.4 and 26.4.1. The server and every client need the same mod version.
 
 [Combat](Combat.md) | [Brewing](Brewing.md) | [Mob attacks](Mob-Attacks.md) | [Setup](Configuration.md)

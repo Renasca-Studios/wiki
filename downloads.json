@@ -211,5 +211,25 @@
   "10704350": {
     "curseforge": 10704350,
     "jar": "https://edge.forgecdn.net/files/10704/350/regalia-1.0.2-26.4.1.jar"
+  },
+  "wBTGf8MS": {
+    "curseforge": 10734568,
+    "jar": "https://cdn.modrinth.com/data/d0onuC0a/versions/wBTGf8MS/warband-1.5.9%2B26.4.jar"
+  },
+  "10704105": {
+    "curseforge": 10704105,
+    "jar": "https://edge.forgecdn.net/files/10704/105/afflicta-0.1.0-beta.7-26.4.jar"
+  },
+  "10703954": {
+    "curseforge": 10703954,
+    "jar": "https://edge.forgecdn.net/files/10703/954/lifelines-0.1.0-alpha.11-26.4.jar"
+  },
+  "10734581": {
+    "curseforge": 10734581,
+    "jar": "https://edge.forgecdn.net/files/10734/581/regalia-1.0.3-26.4.jar"
+  },
+  "10734591": {
+    "curseforge": 10734591,
+    "jar": "https://edge.forgecdn.net/files/10734/591/lifelines-0.1.0-beta.1-26.4.jar"
   }
 }

@@ -11,6 +11,8 @@ Find the mob you're facing below. The number is the local difficulty where its s
 | Shulker | 0.50 | Applies Slowness to a target in view, making the next projectile harder to dodge. |
 | Ravager | 0.50 | Roars and charges. A blocked ravager can also [dig through walls](Siege-and-Repairs.md). |
 
+A direct hit from a guardian beam breaks the boat you are riding.
+
 ## Turning these attacks off
 
 - `extendedMobTacticsEnabled=false` turns off these special attacks, along with the [Bogged backdash and Stray jump shot](Skeletons.md).

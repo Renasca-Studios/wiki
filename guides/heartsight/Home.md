@@ -29,6 +29,18 @@ If a target is withered and fully frozen, the bar is dark gray because Wither ta
 
 **Checking a target at full health.** Aim at an enemy with a harmful effect, such as Slowness or Corroded from Boons & Blights, and its bar appears even if it is unhurt. When you look away, the bar on a healthy target fades out again.
 
+## Damage numbers and immunity icons
+
+Damage numbers pop up beside visible targets within 32 blocks when they lose health. They show the HP lost after armor, resistance and absorption, then fade in under a second. Critical hits show larger gold numbers.
+
+Aim at a mob to see icons for the effects it is immune to.
+
+- Heartwatch checks Poison, Wither, Slowness, Weakness, Blindness and Levitation.
+- With Boons & Blights installed, Endermen and the Ender Dragon also show Curse immunity.
+- With Boons & Blights installed, guardians and elder guardians also show Shock immunity.
+
+Change the number colors in the palette settings. Use `text.damage` for normal hits and `text.critical` for critical hits.
+
 ## Distance and Curse
 
 A longer bar means more maximum HP. At the same distance, a chicken has a shorter bar than a zombie, and an iron golem has a longer one. Damage changes only the red fill, and absorption adds a gold strip without stretching the bar.
@@ -57,11 +69,9 @@ In a crowd, the target under your crosshair gets a bar first. Your most recent a
 
 ## Multiplayer
 
-Heartwatch 0.1.0-alpha.11 runs on Fabric for Minecraft 26.4 and 26.4.1. It is under review on Modrinth and CurseForge, so there is no public download yet.
+Heartwatch runs on Minecraft 26.4.1 with Fabric API. If the server runs Heartwatch, you need the same version to join.
 
-To see the bars, install Heartwatch and Fabric API on your client. If the server runs **Heartwatch alpha.11**, you must have the same version to join.
-
-A server with Heartwatch can send mob absorption and effects that Minecraft sometimes leaves out. With **alpha.11** on both sides, you also see short-lived effects and the count of effects that don't fit beside the bar.
+When the server also runs Heartwatch, it sends absorption and effect data for mobs, so their bars can show even brief effects along with a count of any effects that do not fit.
 
 Effect icons don't reveal hidden players. The server sends them only for visible targets within 32 blocks. If someone crouches, turns invisible or goes behind cover, their icons clear that same tick. Team rules that hide a player’s name also hide their icons.
 

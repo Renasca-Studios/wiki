@@ -47,7 +47,7 @@ You can also check in game with **Just Enough Items**. Hover over a piece, press
 | Glass Vein Ring | Stronghold library |
 | Gleaner Ring | Village butcher chest |
 | Glint Ring | Village cartographer chest |
-| Grapnel Amulet | Shipwreck map, supply or treasure chest (about 1.33% each) |
+| Grapnel Amulet | Shipwreck map, supply or treasure chest (about 1.33% each). Apprentice fisherman trade |
 | Harpoon Amulet | Brush suspicious sand in warm ocean ruins. |
 | Harvest Moon Amulet | Raid victory |
 | Hedgehog Ring | Trial chamber |
@@ -74,10 +74,10 @@ You can also check in game with **Just Enough Items**. Hover over a piece, press
 | Nine Lives Ring | Woodland mansion |
 | Nullstone Amulet | End city |
 | Open Hand Ring | Bastion |
-| Outrider Amulet | Secret chest in an abandoned camp |
+| Outrider Amulet | Secret chest in an abandoned camp. Journeyman leatherworker trade |
 | Overcast Ring | Village fisher chest |
 | Pale Thorn Ring | Ancient city |
-| Palimpsest Amulet | Brush suspicious gravel in trail ruins (rare loot). |
+| Palimpsest Amulet | Brush suspicious gravel in trail ruins (rare loot). Common suspicious gravel in trail ruins, 3% shared chance |
 | Penance Ring | Stronghold altar |
 | Pestilence Ring | Witch drop |
 | Piton Ring | Apprentice toolsmith, 8 emeralds |
@@ -90,7 +90,7 @@ You can also check in game with **Just Enough Items**. Hover over a piece, press
 | Recurve Amulet | Raid victory |
 | Red Thread Ring | Stronghold library |
 | Riposte Ring | Trial vault or vindicator (3%) |
-| Rook Ring | Brush suspicious gravel in trail ruins (rare loot). |
+| Rook Ring | Brush suspicious gravel in trail ruins (rare loot). Common suspicious gravel in trail ruins, 3% shared chance |
 | Saint’s Bell Amulet | Evoker |
 | Salt Ring | Buried treasure |
 | Salvage Bell Amulet | Brush suspicious gravel in cold ocean ruins. |
@@ -101,14 +101,14 @@ You can also check in game with **Just Enough Items**. Hover over a piece, press
 | Shed Skin Ring | Buried treasure |
 | Shepherd’s Crook Ring | Apprentice shepherd, 8 emeralds, or a village shepherd chest |
 | Sidewinder Ring | Village tannery chest |
-| Skimmer Ring | Drowned (2% on a player kill) |
-| Skipping Stone Ring | Buried treasure |
+| Skimmer Ring | Drowned (2% on a player kill). House chests in supported modded swamp villages, 4% shared chance |
+| Skipping Stone Ring | Buried treasure. Trident-carrying drowned killed by a player, extra 10% shared chance |
 | Slack Line Ring | Journeyman fisherman, 12 emeralds, or a village fisher chest |
 | Sleight of Hand Ring | Journeyman toolsmith, 12 emeralds |
 | Snakebite Ring | Jungle temple |
 | Snowdrop Ring | Snowy village house chest (4%) |
 | Snowshoe Ring | Snowy village house chest (4%) or Apprentice leatherworker (8 emeralds) |
-| Soft Landing Ring | Taiga village house or village tannery chest |
+| Soft Landing Ring | Taiga village house or village tannery chest. House chests in supported modded cherry villages, 4% shared chance |
 | Sparrow Ring | Trial chamber |
 | Spool Ring | Apprentice toolsmith, 8 emeralds |
 | Spur Ring | Savanna village house chest |
@@ -116,7 +116,7 @@ You can also check in game with **Just Enough Items**. Hover over a piece, press
 | Stillness Ring | Ancient city |
 | Sun Idol Amulet | Brush suspicious sand in a desert pyramid. |
 | Sunbaked Ring | Desert village house chest |
-| Springheel Ring | Plains village |
+| Springheel Ring | Plains village. House chests in supported modded cherry villages, 4% shared chance |
 | Swift Stitch Ring | Village shepherd chest |
 | Tailwind Ring | Trial vault |
 | Tide Bell Ring | Elder Guardian |
@@ -127,11 +127,11 @@ You can also check in game with **Just Enough Items**. Hover over a piece, press
 | Undertow Ring | Shipwreck |
 | Vault Ring | Trial chamber |
 | Wayfire Amulet | Wither |
-| Webshot Ring | Cave spider (1% on a player kill) |
+| Webshot Ring | Cave spider (1% on a player kill). House chests in supported modded swamp villages, 4% shared chance |
 | Wick Ring | Mineshaft chest minecart (1.6%) |
 | Widow’s Kiss Ring | Mineshaft |
 | Wildfire Ring | Nether fortress |
-| Windrunner Amulet | Ominous trial |
+| Windrunner Amulet | Raid victory |
 | Witchglass Amulet | Evoker |
 | Woodpecker Ring | Woodland mansion |
 | Wormhole Ring | End ship |
@@ -151,15 +151,15 @@ These pieces join loot and villager trades only when Boons & Blights is installe
 | Fulminate Ring | Secret chest in an abandoned camp |
 | Ground Wire Ring | Trial chamber |
 | Last Bastion Ring | Ancient city chest |
-| Rally Ring | Village armorer chest |
+| Rally Ring | Village armorer chest. Apprentice armorer trade |
 | Rampart Ring | Bastion |
 | Scour Ring | Village weaponsmith chest |
-| Thunderbolt Ring | Buried treasure |
+| Thunderbolt Ring | Buried treasure. Trident-carrying drowned killed by a player, extra 10% shared chance |
 | Unhexed Ring | Stronghold library |
 | Verdigris Ring | Trial chamber |
 | Conduit Amulet | Brush suspicious sand in a desert well. |
 | Iron Choir Amulet | Ice box chest in an ancient city |
-| Iron Scales Amulet | Brush suspicious gravel in trail ruins (rare loot). |
+| Iron Scales Amulet | Brush suspicious gravel in trail ruins (rare loot). Common suspicious gravel in trail ruins, 3% shared chance |
 | Iron Vow Amulet | Elder guardian |
 | Stormglass Amulet | Ominous trial spawner key reward |
 
@@ -208,33 +208,13 @@ Some source names cover specific chests.
 - **Shipwreck** includes all three chest types.
 - **Village temples** and plains, taiga and snowy village houses use the 8% chest chance.
 
-## Neofactum beta.18
+## Raids
 
-These extra sources apply only to Regalia 1.0.3 on Neofactum and are not in the public 1.0.2 release.
-
-| Source | What you can get |
-| --- | --- |
-| Apprentice fisherman | Can sell Grapnel |
-| Journeyman leatherworker | Can sell Outrider |
-| Apprentice armorer | Can sell Rally |
-| Drowned carrying a trident, killed by a player | 10% extra roll for Skipping Stone or Thunderbolt |
-| Trail ruins common suspicious gravel | Separate 3% roll for Rook, Palimpsest or Iron Scales |
-| House chests in supported modded cherry villages | 4% roll for Springheel or Soft Landing |
-| House chests in supported modded swamp villages | 4% roll for Skimmer or Webshot |
-
-In Neofactum beta.18, bundled Regalia 1.0.3 gives each Hero of the Village one amulet, with equal 25% odds of Harvest Moon, Twin Fangs, Recurve, or Windrunner. Windrunner no longer drops from ominous trials in this version.
-
-## Raids (1.0.2)
-
-Win a raid and each player awarded Hero of the Village gets one amulet. It goes into your inventory, or drops beside you if your inventory is full.
-
-- Harvest Moon has a 50% chance.
-- Twin Fangs has a 25% chance.
-- Recurve has a 25% chance.
+Each player awarded Hero of the Village gets their own amulet, with an equal 25% chance of Harvest Moon, Twin Fangs, Recurve or Windrunner. It goes into your inventory, or drops beside you if your inventory is full.
 
 ## Villagers
 
-Level a villager to the rank listed beside the ring you want. When they generate trades at that rank, they have a one-in-three chance to sell a ring alongside their regular offers.
+Level a villager to the rank listed beside the ring or amulet you want. When they generate trades at that rank, they have a one-in-three chance to sell a ring or amulet alongside their regular offers.
 
 Regalia villagers charge a base price of 5 emeralds at Novice, 8 at Apprentice, 12 at Journeyman and 18 at Expert, before discounts and demand. Offers a villager already has keep their old terms, and no ring requires a Master villager.
 
@@ -244,4 +224,4 @@ Some villagers choose between two rings.
 - An Expert fletcher offers either Quickstring or Fletching.
 - A Journeyman armorer offers either Bell Metal or Enamel when Boons & Blights is installed.
 
-Each jewelry offer stocks one ring per restock. The prices above are base emerald costs before discounts or demand.
+Villagers stock one piece per restock.

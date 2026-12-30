@@ -4,6 +4,8 @@ Warband gives the Wither and the Ender Dragon extra attacks. Both fights change 
 
 Explosions from beds, TNT, fireworks and end crystals deal no damage to the Wither or the Ender Dragon. Destroying a crystal that is healing the dragon stops the healing and leaves the dragon unhurt. Players take explosion damage as normal.
 
+Ender Dragon and Wither health scales once for each extra fighter. Wither skulls lead moving targets, so changing direction helps you avoid them. Blue skulls make one visible turn and then hold their course.
+
 ## Wither
 
 Warband leaves the first 18 seconds for the Wither to spawn. After that, its attacks depend on its remaining health.

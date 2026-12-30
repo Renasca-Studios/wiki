@@ -367,7 +367,8 @@ function versionPicker(g,all,file) {
   const choices = versions.flatMap(edition=>edition.games.map(game=>{
     const id = edition.downloads[game];
     const item = downloads[id];
-    const cf = id ? 'https://www.curseforge.com/minecraft/mc-mods/'+g.id+(item.curseforge ? '/files/'+item.curseforge : '/files/all') : '';
+    const cfSlug = {afflicta:'boons-blights', heartsight:'heartwatch', 'traits-and-tomes':'traits-tomes'}[g.id] || g.id;
+    const cf = id ? 'https://www.curseforge.com/minecraft/mc-mods/'+cfSlug+(item.curseforge ? '/files/'+item.curseforge : '/files/all') : '';
     const mr = id && id!==String(item.curseforge) ? g.download+'/version/'+id : '';
     const target = url(edition,edition.sources.has(file)?file:'Home');
     return {game,version:edition.version,cf,mr,jar:item?.jar||'',previous:item?.previous,
@@ -415,7 +416,7 @@ const formerGuides = {'ascendant-armory':'1.6.5',dreambound:'1.2.3',warband:'1.5
 const movedSections = {
   'ascendant-armory/Anvil-Mechanics': {'#salvage':'#disenchant-your-gear','#disenchant-without-losing-the-item':'#disenchant-your-gear'},
   'ascendant-armory/Tiers': {'#upgrading-to-165':'#moving-from-165'},
-  'warband/Home': {'#install-155':'#install-warband-158'},
+  'warband/Home': {'#install-155':'#install-warband-159'},
   'tamekind/How-It-Works': {'#find-the-new-interactions':'#try-it-in-game','#teach-a-dinner-bell':'#farm-routines'}
 };
 for(const [id,version] of Object.entries(formerGuides)) {

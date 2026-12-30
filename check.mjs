@@ -38,16 +38,19 @@ for(const origin of pages) {
   for(const [,link] of html.matchAll(/(?:href|src|data-target|data-mr|data-cf|data-jar)="([^"]+)"/g)) verify(link, origin);
   if(origin.startsWith('/heartsight/')) {
     const prior=origin.match(/\/v\/([^/]+)\//)?.[1];
-    const games=prior==='0.1.0-alpha.8' ? '26.3' : prior ? '26.4.1' : '26.4.1,26.4';
+    const games=prior==='0.1.0-alpha.8' ? '26.3' : prior==='0.1.0-alpha.11' ? '26.4' : '26.4.1';
     assert(html.includes('data-games="'+games+'"'),origin);
-    assert(html.includes('class="release">'+(prior || '0.1.0-alpha.11')+'<'),origin);
+    assert(html.includes('class="release">'+(prior || '0.1.0-beta.1')+'<'),origin);
     if(!prior) assert(html.includes('config/heartwatch.properties') && html.includes('Mod Menu') && html.includes('YetAnotherConfigLib'),origin);
-    assert(!html.includes('class="downloads"') && !html.includes('modrinth.com/mod/heartsight'),origin);
+    assert.equal(html.includes('class="downloads"'),!prior || prior==='0.1.0-alpha.11',origin);
+    if(prior==='0.1.0-alpha.11') assert(html.includes('/heartwatch/files/10703954'),origin);
+    if(!prior) assert(html.includes('/heartwatch/files/10734591') && html.includes('text.critical'),origin);
     assert(html.includes('images/absorption.png') && html.includes('images/curse.png'),origin);
   } else if(origin.startsWith('/traits-and-tomes/')) {
-    const old=origin.includes('/v/');
-    assert(html.includes(old ? 'data-games="26.3"' : 'data-games="26.4.1,26.4"'),origin);
-    assert(html.includes(old ? '0.1.0-alpha.6' : '0.1.0-alpha.11'),origin);
+    const old=origin.includes('/v/0.1.0-alpha.6/');
+    const previous=origin.includes('/v/0.1.0-alpha.11/');
+    assert(html.includes(old ? 'data-games="26.3"' : previous ? 'data-games="26.4"' : 'data-games="26.4.1"'),origin);
+    assert(html.includes(old ? '0.1.0-alpha.6' : previous ? '0.1.0-alpha.11' : '0.1.0-alpha.12'),origin);
     assert(!html.includes('class="downloads"') && !html.includes('modrinth.com/mod/traits-and-tomes'),origin);
     const pages = {
       'starting-traits': ['Vitality', 'Reach', old ? 'Deadeye' : 'Block reach', 'icon-vitality.png', 'Vaulting'],
@@ -56,18 +59,18 @@ for(const origin of pages) {
       'leveling': ['35,625', 'XP'],
       'configuration': ['maxLevel','resetTomeChance']
     };
-    const page = origin.split('/')[old ? 4 : 2];
+    const page = origin.split('/')[old || previous ? 4 : 2];
     if(!old) pages.discoveries.push('Deep Pockets','Conditioning','Deadeye','Breed a pet');
     if(!old) pages['add-ons']=['traits_and_tomes.json','TraitRegistry','starter'];
     for(const term of pages[page] || ['traits-menu.png', ...Object.keys(pages)])
       assert(html.includes(term), origin+' missing '+term);
   } else if(origin.startsWith('/neofactum/')) {
-    assert(html.includes('1.0.0-beta.18') && html.includes('Whistle for your last mount') && html.includes('third night') && !html.includes('Shoulder Surfing'),origin);
+    assert(html.includes('1.0.0-beta.19') && html.includes('Whistle for your last mount') && html.includes('third night') && !html.includes('Shoulder Surfing'),origin);
     assert(!html.includes('class="downloads"') && !/goobers/i.test(html),origin);
   } else if(origin.startsWith('/player-combat-evolved/')) {
     const previous=origin.includes('/v/');
     assert(html.includes(previous ? 'data-games="26.3"' : 'data-games="26.4.1"'),origin);
-    assert(html.includes('class="release">'+(previous ? '0.1.0-alpha.35' : '0.1.0-alpha.51.2')+'<'),origin);
+    assert(html.includes('class="release">'+(previous ? '0.1.0-alpha.35' : '0.1.0-alpha.51.3')+'<'),origin);
     assert(html.includes('Keen Edge') && html.includes(previous ? 'empty offhand' : 'idle shield') && !html.includes('cueOffset'),origin);
     assert(!html.includes('class="downloads"'),origin);
   } else if(origin.startsWith('/afflicta/')) {
@@ -76,11 +79,12 @@ for(const origin of pages) {
     assert(html.includes('class="release">'+(prior ? '0.1.0-beta.6' : '0.1.0-beta.7')+'<'),origin);
     if(origin==='/afflicta/configuration/') assert(html.includes('particleDensity=100') && html.includes('Mod Menu') && html.includes('YetAnotherConfigLib'),origin);
     assert(!/wet targets|dry ground|wet mob/i.test(html),origin);
-    assert(!html.includes('class="downloads"'),origin);
+    assert.equal(html.includes('class="downloads"'),!prior,origin);
+    if(!prior) assert(html.includes('/boons-blights/files/10704105'),origin);
   } else if(origin.startsWith('/regalia/')) {
     const prior=origin.includes('/v/');
-    const version=prior?'1.0.1':'1.0.2';
-    const id=prior?10658747:10704350;
+    const version=prior?'1.0.1':'1.0.3';
+    const id=prior?10658747:10734581;
     assert(html.includes(prior?'data-games="26.4,26.3"':'data-games="26.4.1"'),origin);
     assert(html.includes('class="release">'+version+'<') && html.includes('Download .jar'),origin);
     assert(html.includes('class="cf" href="https://www.curseforge.com/minecraft/mc-mods/regalia/files/'+id+'"'),origin);
@@ -103,7 +107,7 @@ for(const origin of pages) {
   assert.equal(ids.length,new Set(ids).size,origin+' duplicate ids');
 }
 for(const item of entries) { verify(item.href,'/');verify(item.icon,'/'); }
-assert.equal(pages.size,204);
+assert.equal(pages.size,212);
 assert.equal(entries.filter(x=>x.latest && !x.href.includes('#')).length,76);
 assert(entries.every(x=>x.games.length));
 const xpRules=entries.filter(x=>x.text.includes('destroyExperienceOnDeath'));
@@ -112,13 +116,13 @@ const currentGames=['26.4.1','26.4','26.3'];
 for(const result of xpRules) assert.deepEqual(result.games,result.latest?['26.4.1']:['26.4','26.3']);
 const releases=JSON.parse(read('releases.json'));
 const downloads=JSON.parse(read('downloads.json'));
-assert.deepEqual(releases.regalia,[['1.0.2',{'26.4.1':'10704350'}],['1.0.1',{'26.4':'10658747','26.3':'10658709'}]]);
+assert.deepEqual(releases.regalia,[['1.0.3',{'26.4.1':'10734581'}],['1.0.1',{'26.4':'10658747','26.3':'10658709'}]]);
 assert.equal(downloads['10658709'].curseforge,10658709);
 let redirects=0;
 for(const [id,version,file,approved,older,port,cfPort,latestVersion=version,latestFile=port,latestCf=cfPort] of [
   ['ascendant-armory','1.6.6','t35UrohY',10620880,'1.6.5','UdocGdiC',10638193],
   ['dreambound','1.2.4','E6OfGqdA',10620930,'1.2.3','8AFhgSAl',10638208,'1.2.5','pnPNklEn',10704251],
-  ['warband','1.5.6','Z29Xq4Rd',10620901,'1.5.5','KjWA4IO8',10638217,'1.5.8','Sr81yNag',10704301],
+  ['warband','1.5.6','Z29Xq4Rd',10620901,'1.5.5','KjWA4IO8',10638217,'1.5.9','wBTGf8MS',10734568],
   ['tamekind','1.1.1','10658763',10658763,'1.1.0','10658757',10658757]
 ]) {
   const [latest,latestDownloads]=releases[id][0];
@@ -136,7 +140,8 @@ for(const [id,version,file,approved,older,port,cfPort,latestVersion=version,late
   const install=read('docs/'+id+'/'+(id==='ascendant-armory'?'compatibility/':'')+'index.html').split('<article').at(-1);
   for(const number of [approved,cfPort,latestCf]) assert(install.includes('/files/'+number+'"'),id);
   for(const key of [file,port,latestFile]){
-    assert(!downloads[key].previous && !downloads[key].curseforgePrevious,id);
+    assert(!downloads[key].previous,id);
+    assert.equal(downloads[key].curseforgePrevious,undefined,id);
     if(id!=='tamekind') assert(install.includes('/version/'+key+'"'),id);
   }
   for(const route of pages) {

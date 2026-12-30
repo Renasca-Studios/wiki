@@ -2,7 +2,7 @@
 
 You can dodge attacks and throw axes. Your armor's weight affects how far you roll and how hungry you get.
 
-**Private preview 0.1.0-alpha.51.2 for Fabric 26.4.1.** The server checks for the same version on every client before you join. There’s no public download yet.
+**Private preview 0.1.0-alpha.51.3 for Fabric 26.4.1.** The server checks for the same version on every client before you join. There’s no public download yet.
 
 ## Attacks
 
@@ -51,7 +51,7 @@ To raise your chance, play with [Traits & Tomes](https://renasca-studios.github.
 
 ## Movement
 
-In Neofactum private beta.18, you walk up full blocks without jumping when you move forwards or sideways. This doesn't work while you're backing up, crouching or dodging. If you dodge without pressing a direction, you take a backstep half as long as before.
+Walk forwards or sideways into a full block to step up it. You won't step up automatically while backing up, crouching or dodging. A neutral backstep lasts three ticks (0.15 seconds) and a directional roll lasts six ticks (0.3 seconds).
 
 | | Sprint speed | Swim speed |
 | --- | ---: | ---: |

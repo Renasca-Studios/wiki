@@ -4,11 +4,9 @@
 
 **Regalia** adds 100 rings and 25 amulets with their own effects. You can wear three different rings and one amulet from the start. Installing Boons & Blights adds [15 rings and 5 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta).
 
-Regalia 1.0.2 removes all eight crafting recipes, and existing jewelry still works. You can find pieces out in the world and through trade.
+Regalia has no crafting recipes for its jewelry, so you find pieces out in the world and through trades once you have the [required mods](#install) installed.
 
 The old Surefoot Ring is now the Springheel Ring, which lets you jump a second time in midair.
-
-Regalia 1.0.2 for Minecraft 26.4.1 is available on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/regalia/files/10704350). Check the [required mods](#install) before installing.
 
 ![Rings and pendant on a player](https://renasca-studios.github.io/wiki/assets/regalia-beta14/jewelry.png)
 
