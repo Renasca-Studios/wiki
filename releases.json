@@ -1,7 +1,7 @@
 {
   "neofactum": [
     [
-      "1.0.0-beta.17",
+      "1.0.0-beta.18",
       {
         "26.4.1": null
       }
@@ -165,7 +165,7 @@
   ],
   "player-combat-evolved": [
     [
-      "0.1.0-alpha.51",
+      "0.1.0-alpha.51.2",
       {
         "26.4.1": null
       }

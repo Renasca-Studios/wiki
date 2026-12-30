@@ -62,12 +62,12 @@ for(const origin of pages) {
     for(const term of pages[page] || ['traits-menu.png', ...Object.keys(pages)])
       assert(html.includes(term), origin+' missing '+term);
   } else if(origin.startsWith('/neofactum/')) {
-    assert(html.includes('1.0.0-beta.17') && html.includes('Shoulder Surfing') && html.includes('Sound Physics Remastered'),origin);
+    assert(html.includes('1.0.0-beta.18') && html.includes('Whistle for your last mount') && html.includes('third night') && !html.includes('Shoulder Surfing'),origin);
     assert(!html.includes('class="downloads"') && !/goobers/i.test(html),origin);
   } else if(origin.startsWith('/player-combat-evolved/')) {
     const previous=origin.includes('/v/');
     assert(html.includes(previous ? 'data-games="26.3"' : 'data-games="26.4.1"'),origin);
-    assert(html.includes('class="release">'+(previous ? '0.1.0-alpha.35' : '0.1.0-alpha.51')+'<'),origin);
+    assert(html.includes('class="release">'+(previous ? '0.1.0-alpha.35' : '0.1.0-alpha.51.2')+'<'),origin);
     assert(html.includes('Keen Edge') && html.includes(previous ? 'empty offhand' : 'idle shield') && !html.includes('cueOffset'),origin);
     assert(!html.includes('class="downloads"'),origin);
   } else if(origin.startsWith('/afflicta/')) {

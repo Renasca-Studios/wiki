@@ -61,7 +61,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.goto(root+'neofactum/');
   await shot('pack');
   assert.equal(await page.locator('article h1').textContent(),'Neofactum');
-  assert.equal(await page.locator('.release').textContent(),'1.0.0-beta.17');
+  assert.equal(await page.locator('.release').textContent(),'1.0.0-beta.18');
   assert.equal(await page.locator('article table tbody tr').count(),5);
   await page.goto(root+'regalia/jewelry/?collection=afflicta');
   await shot('catalog');
@@ -468,7 +468,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert.equal(await page.locator('a.guide-link:visible:has-text("Regalia")').count(),1);
   assert.equal(await page.locator('a.guide-link:visible:has-text("Heartwatch")').count(),1);
   for(const [slug,release,term] of [
-    ['player-combat-evolved','0.1.0-alpha.51','splash or lingering potion'],
+    ['player-combat-evolved','0.1.0-alpha.51.2','splash or lingering potion'],
     ['heartsight','0.1.0-alpha.11','health.frozen'],
     ['traits-and-tomes','0.1.0-alpha.10','26.4.1'],
     ['afflicta','0.1.0-beta.7','26.4.1']

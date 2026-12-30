@@ -1,5 +1,7 @@
 # Phantoms
 
+In Warband 1.5.9, included in Neofactum private beta.18, phantoms try to spawn only on every third night. The `phantomNightInterval` config option controls this and defaults to `3`. Set it to `1` to allow attempts every night. The difficulty needed for phantoms to spawn hasn't changed.
+
 Phantoms spawn naturally at night, from 13,000 to 22,999 ticks, where local difficulty is at least 0.50. Missed sleep no longer affects their spawns, and you can change the threshold with `phantomMinDifficulty=0.50`.
 
 Look up again after every pass. The next dive can come from a different angle.
