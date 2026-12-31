@@ -2,7 +2,7 @@
 
 In Neofactum, you explore, fight and build up your character, then sleep to protect the gear you'd hate to lose.
 
-Private beta.19 (version 1.0.0-beta.19, Minecraft 26.4.1)
+Private beta.20 (version 1.0.0-beta.20, Minecraft 26.4.1)
 
 ## Your first day
 
@@ -99,7 +99,7 @@ Ride a mount once before whistling. It must be alive, available, unleashed and i
 
 ## Nights and mobs
 
-Phantoms can spawn only every third night, if difficulty permits. Nighttime sleep still speeds up time, but daytime thunder doesn't let you sleep.
+Every fifth night can bring one group of one or two phantoms if difficulty permits, shared by all players within 256 blocks of each other. Nighttime sleep still speeds up time, but daytime thunder doesn't let you sleep.
 
 | Enemy | What to expect | What to do |
 | --- | --- | --- |
@@ -119,5 +119,5 @@ Mending is stripped from gear and enchanted books, including existing items. Rep
 | Your mount won't come | It may be dead, leashed or in another dimension. |
 | Jewelry won't come off | Wait for the ten-second combat lock to end. |
 | A second ring won't equip | You can't wear two of the same ring. |
-| The traits screen looks small | It draws one GUI scale below yours, with a minimum of 1. Raise your GUI scale to enlarge it. |
+| How do I see all the traits I have allocated? | Open the traits screen and hover over Allocated to see the full list. If it is too long to fit, scroll while hovering to see the rest. |
 | A key does nothing | You may have changed it. Look in your controls settings. |

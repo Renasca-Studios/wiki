@@ -8,7 +8,7 @@ If a patrol sees you duck behind a wall, keep moving. The squad can search that 
 
 - **Being chased?** Watch for smoke and angry particles above a mob, then [lose the patrol](Universal-Behaviors.md). Searches and sightings have sounds too, but nothing appears on the action bar. Raid warnings and faction messages still do.
 - **Facing a squad?** [Pick out the leader](Squad-System.md). With friends, you can [split the group's attention](Multiplayer.md).
-- **Fighting illagers?** [Vindicators](Illager-War.md#vindicators) close in with axes even when the rest of the patrol holds a firing line. Watch the captain as well as the crossbows.
+- **Fighting illagers?** [Vindicators](Illager-War.md#vindicators) close in with axes even when the rest of the patrol holds a firing line. In 1.5.10, pillagers keep their target when you rush them, so they can finish their shot.
 - **Under attack at home?** [Protect your base](Siege-and-Repairs.md) and learn how [creepers](Creepers.md) breach walls.
 - **Near a village?** [Defend it](Iron-Golems.md) with golems and a goat horn.
 - **Wondering who's hunting you?** Run `/warband intel` to [check faction grudges](Illager-War.md).

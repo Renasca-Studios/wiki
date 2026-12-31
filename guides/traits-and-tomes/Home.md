@@ -6,7 +6,7 @@ Traits & Tomes 0.1.0-alpha.12 runs on Fabric 26.4.1, needs Fabric API and Puffer
 
 ![Traits & Tomes](images/traits-menu.png)
 
-The Traits screen displays one GUI scale lower than your game setting, with a minimum of 1. If your GUI scale is 3, it uses 2.
+In private 0.1.0-beta.1, the traits screen follows your Minecraft GUI scale and its framed panel grows as you discover traits. Hover over Allocated to see your list and scroll if it is long. Public 0.1.0-alpha.12 draws the screen one GUI scale step smaller.
 
 ## Spending points
 
