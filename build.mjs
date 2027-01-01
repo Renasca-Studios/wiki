@@ -34,7 +34,7 @@ const guides = [
   ['culltag', 'CullTag', 'Find out when walls hide name tags and set how far away you can see them.', ['How-It-Works','Configuration','Commands']]
 ].map(([id,title,summary,order]) => {
   const info = {id,title,summary,order};
-  info.icon = id === 'player-combat-evolved' ? 'combat.svg' : id === 'traits-and-tomes' ? 'tome.png' : id + (['regalia','tamekind','afflicta','heartsight','dreambound','culltag'].includes(id) ? '.png' : '.webp');
+  info.icon = id === 'player-combat-evolved' ? 'combat.svg' : id === 'traits-and-tomes' ? 'tome.png' : id + (['regalia','tamekind','afflicta','heartsight','dreambound','culltag','ascendant-armory'].includes(id) ? '.png' : '.webp');
   info.download = id === 'tamekind' ? 'https://www.curseforge.com/minecraft/mc-mods/tamekind'
     : 'https://modrinth.com/mod/' + (id === 'regalia' ? 'regalia-jewelry' : id);
   return info;
