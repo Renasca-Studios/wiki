@@ -1,14 +1,11 @@
-<svg width="512" height="512" viewBox="104 104 304 304" xmlns="http://www.w3.org/2000/svg" role="img">
-<title>Renasca Studios</title>
-<path d="M256,120 L244,175 L262,220 L240,270 L258,330 L256,392 L197,300 L170,205 Z" fill="#4a4a52"/>
-<path d="M256,120 L244,175 L170,205 Z" fill="#5b5b64"/>
-<path d="M197,300 L258,330 L256,392 Z" fill="#34343a"/>
-<g stroke="#202024" stroke-width="2" stroke-linecap="round">
-<line x1="244" y1="175" x2="205" y2="195"/>
-<line x1="240" y1="270" x2="208" y2="255"/>
-</g>
-
-<path d="M256,120 L244,175 L262,220 L240,270 L258,330 L256,392 L315,300 L342,205 Z" fill="#ff7a45"/>
-<path d="M256,120 L244,175 L342,205 Z" fill="#ffb35c"/>
-<path d="M315,300 L258,330 L256,392 Z" fill="#e8542e"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="512" height="512" role="img" aria-label="Renasca Studios">
+  <defs><linearGradient id="fire" gradientUnits="userSpaceOnUse" x2="0" y1="20" y2="234"><stop stop-color="#ffdc76"/><stop offset=".5" stop-color="#ff8432"/><stop offset="1" stop-color="#e94526"/></linearGradient></defs><g fill="url(#fire)">
+    <path d="M128 23C114 21 101 25 88 19C91 33 97 44 105 55C112 75 118 96 118 122C118 150 104 164 104 190C104 214 122 232 150 238C136 224 130 210 132 194C134 174 144 156 144 126C144 106 138 92 135 78C132 68 134 60 143 57C150 55 156 59 160 68C165 52 162 41 153 37C149 28 140 23 128 23Z"/>
+    <path d="M12 30C34 66 80 70 120 104V136C78 126 26 100 12 30Z"/>
+    <path d="M244 30C222 66 176 70 136 104V136C178 126 230 100 244 30Z"/>
+    <path d="M27 92C42 112 72 130 105 143C104 154 101 164 97 173C62 168 30 140 27 92Z"/>
+    <path d="M229 92C214 112 184 130 152 143C152 154 150 164 146 173C186 168 226 140 229 92Z"/>
+    <path d="M47 163C60 174 78 181 95 184C94 192 95 200 97 208C74 205 53 190 47 163Z"/>
+    <path d="M209 163C196 174 178 181 142 184C141 192 141 200 142 208C178 205 203 190 209 163Z"/>
+  </g>
 </svg>

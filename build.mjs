@@ -34,7 +34,7 @@ const guides = [
   ['culltag', 'CullTag', 'Find out when walls hide name tags and set how far away you can see them.', ['How-It-Works','Configuration','Commands']]
 ].map(([id,title,summary,order]) => {
   const info = {id,title,summary,order};
-  info.icon = id === 'player-combat-evolved' ? 'combat.svg' : id === 'traits-and-tomes' ? 'tome.png' : id + (['regalia','tamekind','afflicta','heartsight','dreambound','culltag','ascendant-armory'].includes(id) ? '.png' : '.webp');
+  info.icon = id === 'player-combat-evolved' ? 'combat.svg' : id === 'traits-and-tomes' ? 'tome.png' : id === 'neofactum' ? 'neofactum.webp' : id + '.png';
   info.download = id === 'tamekind' ? 'https://www.curseforge.com/minecraft/mc-mods/tamekind'
     : 'https://modrinth.com/mod/' + (id === 'regalia' ? 'regalia-jewelry' : id);
   return info;
@@ -136,7 +136,7 @@ function layout(title, description, body, home=false, guide=null, file='Home', m
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
     <title>${esc(title)} | Renasca Wiki</title><meta name="description" content="${esc(description)}">
     ${missing ? '<meta name="robots" content="noindex">' : metadata(title,description,guide,file)}
-    <link rel="icon" href="${base}assets/renasca.svg"><link rel="stylesheet" href="${base}assets/wiki.css?v=${cssVersion}">${styles ? '<style>'+styles+'</style>' : ''}
+    <link rel="icon" href="${base}assets/renasca-small.svg"><link rel="stylesheet" href="${base}assets/wiki.css?v=${cssVersion}">${styles ? '<style>'+styles+'</style>' : ''}
     <script defer src="${base}assets/wiki.js?v=${scriptVersion}"></script>
     </head><body${home ? ' class="landing"' : ''}><a class="skip" href="#content">Skip to content</a>${header(home)}${search}${body}
     ${footer}</body></html>`;
