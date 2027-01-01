@@ -69,7 +69,7 @@ In a crowd, the target under your crosshair gets a bar first. Your most recent a
 
 ## Multiplayer
 
-Heartwatch runs on Minecraft 26.4.1 with Fabric API. If the server runs Heartwatch, you need the same version to join.
+Heartwatch runs on Minecraft 26.4 and 26.4.1 with Fabric API. If the server runs Heartwatch, you need the same version to join.
 
 When the server also runs Heartwatch, it sends absorption and effect data for mobs, so their bars can show even brief effects along with a count of any effects that do not fit.
 

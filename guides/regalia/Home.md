@@ -78,7 +78,7 @@ Regalia needs Java 25, Fabric Loader 0.20.1 or later, [Fabric API](https://modri
 
 | Minecraft | Trinkets Updated |
 | --- | --- |
-| 26.4.1 | [Trinkets Updated 4.3.2](https://modrinth.com/mod/trinkets-updated/versions) |
+| 26.4, 26.4.1 | [Trinkets Updated 4.3.2](https://modrinth.com/mod/trinkets-updated/versions) |
 
 For multiplayer, install the same version of Regalia and its dependencies on the client and server.
 
