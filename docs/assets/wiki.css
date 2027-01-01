@@ -263,7 +263,7 @@ img[src$="/neofactum.webp"]{object-fit:cover}
   .hero .search{font-size:.96rem;padding:12px;gap:10px}
 }
 
-/* Narrow headers retain the centered phoenix, search shortcut and Discord. */
+/* Narrow headers retain the centered stone, search shortcut and Discord. */
 @media(max-width:1100px){
   .measure{width:90%}
   .guide{gap:4vw}
