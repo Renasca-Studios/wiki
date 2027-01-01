@@ -136,7 +136,7 @@ function layout(title, description, body, home=false, guide=null, file='Home', m
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
     <title>${esc(title)} | Renasca Wiki</title><meta name="description" content="${esc(description)}">
     ${missing ? '<meta name="robots" content="noindex">' : metadata(title,description,guide,file)}
-    <link rel="icon" href="${base}assets/renasca.svg"><link rel="stylesheet" href="${base}assets/wiki.css?v=${cssVersion}">${styles ? '<style>'+styles+'</style>' : ''}
+    <link rel="icon" href="${base}assets/renasca-small.svg"><link rel="stylesheet" href="${base}assets/wiki.css?v=${cssVersion}">${styles ? '<style>'+styles+'</style>' : ''}
     <script defer src="${base}assets/wiki.js?v=${scriptVersion}"></script>
     </head><body${home ? ' class="landing"' : ''}><a class="skip" href="#content">Skip to content</a>${header(home)}${search}${body}
     ${footer}</body></html>`;
