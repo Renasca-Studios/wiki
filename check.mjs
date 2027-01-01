@@ -6,6 +6,9 @@ const root = path.resolve('docs');
 const entries = JSON.parse(fs.readFileSync('docs/search.json','utf8'));
 const pages = new Set(['/',...entries.map(item => item.href.slice(5).split('#')[0])]);
 pages.add('/heartsight/v/0.1.0-alpha.10/');
+pages.add('/heartsight/v/0.1.0-alpha.11/');
+for(const page of ['', 'add-ons/', 'configuration/', 'discoveries/', 'leveling/', 'starting-traits/', 'tomes/'])
+  pages.add('/traits-and-tomes/v/0.1.0-alpha.11/'+page);
 const external = new Set();
 let links=0;
 const read = file => fs.readFileSync(file, 'utf8');
@@ -38,7 +41,7 @@ for(const origin of pages) {
   for(const [,link] of html.matchAll(/(?:href|src|data-target|data-mr|data-cf|data-jar)="([^"]+)"/g)) verify(link, origin);
   if(origin.startsWith('/heartsight/')) {
     const prior=origin.match(/\/v\/([^/]+)\//)?.[1];
-    const games=prior==='0.1.0-alpha.8' ? '26.3' : prior==='0.1.0-alpha.11' ? '26.4' : '26.4.1';
+    const games=prior==='0.1.0-alpha.8' ? '26.3' : prior==='0.1.0-alpha.11' ? '26.4' : prior ? '26.4.1' : '26.4.1,26.4';
     assert(html.includes('data-games="'+games+'"'),origin);
     assert(html.includes('class="release">'+(prior || '0.1.0-beta.1')+'<'),origin);
     if(!prior) assert(html.includes('config/heartwatch.properties') && html.includes('Mod Menu') && html.includes('YetAnotherConfigLib'),origin);
@@ -49,9 +52,11 @@ for(const origin of pages) {
   } else if(origin.startsWith('/traits-and-tomes/')) {
     const old=origin.includes('/v/0.1.0-alpha.6/');
     const previous=origin.includes('/v/0.1.0-alpha.11/');
-    assert(html.includes(old ? 'data-games="26.3"' : previous ? 'data-games="26.4"' : 'data-games="26.4.1"'),origin);
-    assert(html.includes(old ? '0.1.0-alpha.6' : previous ? '0.1.0-alpha.11' : '0.1.0-alpha.12'),origin);
-    assert(!html.includes('class="downloads"') && !html.includes('modrinth.com/mod/traits-and-tomes'),origin);
+    assert(html.includes(old ? 'data-games="26.3"' : previous ? 'data-games="26.4"' : 'data-games="26.4.1,26.4"'),origin);
+    assert(html.includes(old ? '0.1.0-alpha.6' : previous ? '0.1.0-alpha.11' : '0.1.0-beta.1'),origin);
+    assert.equal(html.includes('class="downloads"'),!old && !previous,origin);
+    assert(!html.includes('modrinth.com/mod/traits-and-tomes'),origin);
+    if(!old && !previous) assert(html.includes('/traits-tomes/files/10786439'),origin);
     const pages = {
       'starting-traits': ['Vitality', 'Reach', old ? 'Deadeye' : 'Block reach', 'icon-vitality.png', 'Vaulting'],
       'discoveries': ['Kinship', 'Breach', 'Keen Edge', 'Aegis', 'icon-aegis.png'],
@@ -84,8 +89,8 @@ for(const origin of pages) {
   } else if(origin.startsWith('/regalia/')) {
     const prior=origin.includes('/v/');
     const version=prior?'1.0.1':'1.0.3';
-    const id=prior?10658747:10734581;
-    assert(html.includes(prior?'data-games="26.4,26.3"':'data-games="26.4.1"'),origin);
+    const id=prior?10658709:10734581;
+    assert(html.includes(prior?'data-games="26.3"':'data-games="26.4.1,26.4"'),origin);
     assert(html.includes('class="release">'+version+'<') && html.includes('Download .jar'),origin);
     assert(html.includes('class="cf" href="https://www.curseforge.com/minecraft/mc-mods/regalia/files/'+id+'"'),origin);
     assert(!html.includes('jEO5cBMn') && !html.includes('springheel.4'),origin);
@@ -113,16 +118,16 @@ assert(entries.every(x=>x.games.length));
 const xpRules=entries.filter(x=>x.text.includes('destroyExperienceOnDeath'));
 assert(xpRules.length>=2);
 const currentGames=['26.4.1','26.4','26.3'];
-for(const result of xpRules) assert.deepEqual(result.games,result.latest?['26.4.1']:['26.4','26.3']);
+for(const result of xpRules) assert.deepEqual(result.games,result.latest?['26.4.1','26.4']:['26.3']);
 const releases=JSON.parse(read('releases.json'));
 const downloads=JSON.parse(read('downloads.json'));
-assert.deepEqual(releases.regalia,[['1.0.3',{'26.4.1':'10734581'}],['1.0.1',{'26.4':'10658747','26.3':'10658709'}]]);
+assert.deepEqual(releases.regalia,[['1.0.3',{'26.4.1':'10734581','26.4':'10734581'}],['1.0.1',{'26.3':'10658709'}]]);
 assert.equal(downloads['10658709'].curseforge,10658709);
 let redirects=0;
 for(const [id,version,file,approved,older,port,cfPort,latestVersion=version,latestFile=port,latestCf=cfPort] of [
   ['ascendant-armory','1.6.6','t35UrohY',10620880,'1.6.5','UdocGdiC',10638193],
-  ['dreambound','1.2.4','E6OfGqdA',10620930,'1.2.3','8AFhgSAl',10638208,'1.2.5','pnPNklEn',10704251],
-  ['warband','1.5.6','Z29Xq4Rd',10620901,'1.5.5','KjWA4IO8',10638217,'1.5.9','wBTGf8MS',10734568],
+  ['dreambound','1.2.4','E6OfGqdA',10620930,'1.2.3','V4C9XL1e',10786857,'1.2.5','pnPNklEn',10704251],
+  ['warband','1.5.6','Z29Xq4Rd',10620901,'1.5.5','GXE0yL29',10786421,'1.5.10','GXE0yL29',10786421],
   ['tamekind','1.1.1','10658763',10658763,'1.1.0','10658757',10658757]
 ]) {
   const [latest,latestDownloads]=releases[id][0];
@@ -188,7 +193,7 @@ for(const versions of Object.values(releases)){
 const jewelry=entries.filter(item=>item.latest && item.href.includes('/jewelry/#'));
 const classic=entries.filter(item=>item.href.includes('/regalia/v/1.0.1/jewelry/#'));
 assert.equal(classic.length,145);
-assert(classic.every(item=>item.games.join(',')==='26.4,26.3'));
+assert(classic.every(item=>item.games.join(',')==='26.3'));
 assert(classic.some(item=>item.title==='Surefoot Ring') && jewelry.some(item=>item.title==='Springheel Ring'));
 assert(!classic.some(item=>item.title==='Springheel Ring') && !jewelry.some(item=>item.title==='Surefoot Ring'));
 const catalog=JSON.parse(read('items.json'));
@@ -212,8 +217,8 @@ const optional=jewelry.filter(item=>item.text.includes('Requires Boons & Blights
 const baseItems=jewelry.filter(item=>!item.text.includes('Requires Boons & Blights'));
 const ringCount=baseItems.filter(item=>item.title.endsWith(' Ring')).length;
 assert.equal(ringCount,100);
-for(const item of baseItems) assert.deepEqual(item.games,['26.4.1'],item.title);
-for(const item of optional) assert.deepEqual(item.games,['26.4.1'],item.title);
+for(const item of baseItems) assert.deepEqual(item.games,['26.4.1','26.4'],item.title);
+for(const item of optional) assert.deepEqual(item.games,['26.4.1','26.4'],item.title);
 assert.equal(baseItems.length-ringCount,25);
 assert(read('docs/regalia/index.html').includes(ringCount+' rings and 25 amulets'));
 assert.equal(optional.filter(item=>item.title.endsWith(' Ring')).length,15);

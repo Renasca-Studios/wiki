@@ -61,7 +61,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await page.goto(root+'neofactum/');
   await shot('pack');
   assert.equal(await page.locator('article h1').textContent(),'Neofactum');
-  assert.equal(await page.locator('.release').textContent(),'1.0.0-beta.19');
+  assert.equal(await page.locator('.release').textContent(),releases.neofactum[0][0]);
   assert.equal(await page.locator('article table').count(),7);
   assert.equal(await page.locator('article table').filter({hasText:'Whistle for your last mount'}).locator('tbody tr').count(),5);
   await page.goto(root+'regalia/jewelry/?collection=afflicta');
@@ -229,7 +229,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   await checkPort('warband');
   assert((await guideText()).includes('equally likely'));
   await page.goto(root+'warband/v/1.5.5/zombies-and-drowned/?mc=26.4#what-to-expect');
-  await page.waitForURL('**/warband/v/1.5.6/zombies-and-drowned/?mc=26.4#what-to-expect');
+  await page.waitForURL('**/warband/zombies-and-drowned/?mc=26.4#what-to-expect');
   assert((await guideText()).includes('Frostbite with an ice ball'));
   assert((await guideText()).includes('50% chance of a sword'));
   await page.goto(root+'warband/?mc=26.4.1');
@@ -306,7 +306,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   }
   await fileLinks('1.0.1','regalia-1.0.1-26.3.jar',10658709);
   for(const mc of ['26.4','26.4.1']) {
-    await selectVersion('#minecraft',mc,mc==='26.4'?'/regalia/v/1.0.1/':'/regalia/');
+    await selectVersion('#minecraft',mc,'/regalia/');
     await checkPort('regalia');
   }
   await page.goto(root+'regalia/jewelry/?mc=26.4.1');
@@ -372,7 +372,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   assert((await page.locator('article').innerText()).includes('Pottery sherds and smithing templates are always kept'));
   assert((await page.locator('article').innerText()).includes('With Boons & Blights, Iron Vow joins the pool (20% each)'));
   await page.goto(root+'regalia/jewelry/?collection=afflicta&mc=26.4#enamel');
-  await page.waitForURL('**/regalia/v/1.0.1/jewelry/?collection=afflicta&mc=26.4#enamel');
+  await page.waitForURL('**/regalia/jewelry/?collection=afflicta&mc=26.4#enamel');
   assert.equal(await page.locator('#collection').inputValue(),'afflicta');
   await selectVersion('#minecraft','26.4.1','/regalia/jewelry/');
   assert.equal(new URL(page.url()).hash,'#enamel');
@@ -480,7 +480,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   for(const [slug,release,term] of [
     ['player-combat-evolved','0.1.0-alpha.51.3','splash or lingering potion'],
     ['heartsight','0.1.0-beta.1','health.frozen'],
-    ['traits-and-tomes','0.1.0-alpha.12','26.4.1'],
+    ['traits-and-tomes','0.1.0-beta.1','26.4.1'],
     ['afflicta','0.1.0-beta.7','26.4.1']
   ]) {
     await page.goto(root+slug+'/?mc=26.4.1');
@@ -491,7 +491,7 @@ srv.listen(0,'127.0.0.1',async()=>{
   }
   for(const route of ['heartsight/','afflicta/configuration/']) {
     await page.goto(root+route+'?mc=26.4');
-    if(route==='heartsight/') await page.waitForURL('**/heartsight/v/0.1.0-alpha.11/?mc=26.4');
+    if(route==='heartsight/') await page.waitForURL('**/heartsight/?mc=26.4');
     await shot('mod-menu');
     assert.equal(await page.locator('#minecraft').inputValue(),'26.4');
     assert.equal(await page.locator('article a[href*="/mod/yacl"]').count(),1);

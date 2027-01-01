@@ -231,5 +231,17 @@
   "10734591": {
     "curseforge": 10734591,
     "jar": "https://edge.forgecdn.net/files/10734/591/lifelines-0.1.0-beta.1-26.4.jar"
+  },
+  "GXE0yL29": {
+    "curseforge": 10786421,
+    "jar": "https://cdn.modrinth.com/data/d0onuC0a/versions/GXE0yL29/warband-1.5.10%2B26.4.jar"
+  },
+  "10786439": {
+    "curseforge": 10786439,
+    "jar": "https://edge.forgecdn.net/files/10786/439/traits_and_tomes-0.1.0-beta.1-26.4.jar"
+  },
+  "V4C9XL1e": {
+    "curseforge": 10786857,
+    "jar": "https://cdn.modrinth.com/data/HSL3ldh8/versions/V4C9XL1e/dreambound-26.4-1.2.5.jar"
   }
 }

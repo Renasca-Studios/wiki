@@ -51,7 +51,10 @@ const labels = {
 const releases = JSON.parse(read('releases.json'));
 // Older builds for a game that already has a newer guide remain directly linkable.
 // Keep them out of search and the Minecraft version picker.
-const archivedBuilds = {heartsight: [['0.1.0-alpha.10', {'26.4.1':null}]]};
+const archivedBuilds = {
+  heartsight: [['0.1.0-alpha.11', {'26.4':'10703954'}], ['0.1.0-alpha.10', {'26.4.1':null}]],
+  'traits-and-tomes': [['0.1.0-alpha.11', {'26.4':null}]]
+};
 const downloads = JSON.parse(read('downloads.json'));
 const revision = name=>createHash('sha256').update(read('static/'+name)).digest('hex').slice(0,10);
 const cssVersion = revision('wiki.css'), scriptVersion = revision('wiki.js');
@@ -416,7 +419,7 @@ const formerGuides = {'ascendant-armory':'1.6.5',dreambound:'1.2.3',warband:'1.5
 const movedSections = {
   'ascendant-armory/Anvil-Mechanics': {'#salvage':'#disenchant-your-gear','#disenchant-without-losing-the-item':'#disenchant-your-gear'},
   'ascendant-armory/Tiers': {'#upgrading-to-165':'#moving-from-165'},
-  'warband/Home': {'#install-155':'#install-warband-159'},
+  'warband/Home': {'#install-155':'#install-warband-1510'},
   'tamekind/How-It-Works': {'#find-the-new-interactions':'#try-it-in-game','#teach-a-dinner-bell':'#farm-routines'}
 };
 for(const [id,version] of Object.entries(formerGuides)) {

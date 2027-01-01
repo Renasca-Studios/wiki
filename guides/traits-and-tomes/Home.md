@@ -2,11 +2,11 @@
 
 Earn points by playing, then press **J** to spend them on permanent upgrades such as extra hearts, faster sprinting or longer reach. Your ranks, discoveries and progress stay with you when you die or change gear.
 
-Traits & Tomes 0.1.0-alpha.12 runs on Fabric 26.4.1, needs Fabric API and Pufferfish’s Attributes, and must be the same version on the client and the server.
+Traits & Tomes runs on Fabric 26.4 and 26.4.1, needs Fabric API and Pufferfish’s Attributes, and must be the same version on the client and the server.
 
 ![Traits & Tomes](images/traits-menu.png)
 
-In private 0.1.0-beta.1, the traits screen follows your Minecraft GUI scale and its framed panel grows as you discover traits. Hover over Allocated to see your list and scroll if it is long. Public 0.1.0-alpha.12 draws the screen one GUI scale step smaller.
+The traits screen follows your Minecraft GUI scale and its framed panel grows as you discover traits. Hover over Allocated to see your list and scroll if it is long.
 
 ## Spending points
 
